@@ -1,0 +1,16 @@
+# RTX 5070 Ti requires a PyTorch build with Blackwell support.
+# Install torch/torchvision from the cu128 index first (see README).
+numpy==1.26.4
+scipy==1.14.1
+Pillow==11.0.0
+scikit-learn==1.5.2
+sentence-transformers==3.4.1
+transformers==4.48.3
+huggingface-hub==0.28.1
+ftfy==6.3.1
+regex==2024.11.6
+tqdm==4.67.1
+PyYAML==6.0.2
+requests==2.32.3
+pytest==8.3.5
+# CLIP installed separately with --no-build-isolation; needs setuptools<81.

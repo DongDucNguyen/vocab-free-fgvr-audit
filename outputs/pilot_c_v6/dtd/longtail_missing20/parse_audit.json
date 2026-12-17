@@ -1,0 +1,15 @@
+{
+  "total": 216,
+  "failures": [
+    {
+      "key": "dtd_v6/freckled/freckled_0112.jpg",
+      "error": "Expected exactly one class_name field",
+      "raw": "{}"
+    },
+    {
+      "key": "dtd_v6/freckled/freckled_0169.jpg",
+      "error": "Expected exactly one class_name field",
+      "raw": "{}"
+    }
+  ]
+}

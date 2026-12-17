@@ -1,0 +1,61 @@
+birds: 3 meta requests with 9 images each
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  retry 4/39 after 20s: HTTP Error 429: Too Many Requests
+  retry 5/39 after 25s: HTTP Error 429: Too Many Requests
+  retry 6/39 after 30s: HTTP Error 429: Too Many Requests
+  retry 7/39 after 35s: HTTP Error 429: Too Many Requests
+  retry 8/39 after 40s: HTTP Error 429: Too Many Requests
+  retry 9/39 after 45s: HTTP Error 429: Too Many Requests
+  retry 10/39 after 50s: HTTP Error 429: Too Many Requests
+  retry 11/39 after 55s: HTTP Error 429: Too Many Requests
+  retry 12/39 after 60s: HTTP Error 429: Too Many Requests
+  retry 13/39 after 65s: HTTP Error 429: Too Many Requests
+  retry 14/39 after 70s: HTTP Error 429: Too Many Requests
+  retry 15/39 after 75s: HTTP Error 429: Too Many Requests
+  retry 16/39 after 80s: HTTP Error 429: Too Many Requests
+  retry 17/39 after 85s: HTTP Error 429: Too Many Requests
+  retry 18/39 after 90s: HTTP Error 429: Too Many Requests
+  retry 19/39 after 95s: HTTP Error 429: Too Many Requests
+  retry 20/39 after 100s: HTTP Error 429: Too Many Requests
+  retry 21/39 after 105s: HTTP Error 429: Too Many Requests
+  multi_1 bird / species / ornithologist
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  retry 4/39 after 20s: HTTP Error 429: Too Many Requests
+  retry 5/39 after 25s: HTTP Error 429: Too Many Requests
+  retry 6/39 after 30s: HTTP Error 429: Too Many Requests
+  retry 7/39 after 35s: HTTP Error 429: Too Many Requests
+  retry 8/39 after 40s: HTTP Error 429: Too Many Requests
+  retry 9/39 after 45s: HTTP Error 429: Too Many Requests
+  multi_2 bird / species / ornithologist
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  multi_3 bird / species / ornithologist
+  birds: chosen ('bird', 'species'), same as v1: True
+plantnet: 3 meta requests with 9 images each
+  multi_1 plant / species / botanist
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  retry 4/39 after 20s: HTTP Error 429: Too Many Requests
+  multi_2 plant / species / botanist
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  multi_3 plant / species / botanist
+  plantnet: chosen ('plant', 'species'), same as v1: True
+vnmed: 3 meta requests with 9 images each
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  multi_1 plant / species / botanist
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  retry 4/39 after 20s: HTTP Error 429: Too Many Requests
+  retry 5/39 after 25s: HTTP Error 429: Too Many Requests
+  multi_2 plant / species / botanist
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  multi_3 plant / species / botanist
+  vnmed: chosen ('plant', 'species'), same as v1: True

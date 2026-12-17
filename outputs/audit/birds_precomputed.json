@@ -1,0 +1,14 @@
+{
+  "dataset": "birds",
+  "runs": 10,
+  "features_signature": "d9f8133ec52a9c76",
+  "api_calls_made": 0,
+  "network_disabled": true,
+  "manifest_sha256": "e6c28241454eec7ec8a666704207d3f4a03bb13ffbc3f08caa2e191b0250d890",
+  "code_sha256": "e90a6e9809491c355517120d5231974dbe44daced586528cdba0ae4b16f06995",
+  "model_sha256": {
+    "ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "ViT-L-14.pt": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+  },
+  "status": "image_features_ready_waiting_for_vlm_names"
+}

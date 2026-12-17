@@ -1,0 +1,12 @@
+{
+  "status": "pending_not_sent",
+  "model": "qwen/qwen2.5-vl-72b-instruct",
+  "custom_id": "birds_meta",
+  "image_ids": [
+    "c3b8007593a454a1cd2577ac",
+    "88f4037b2e7555f284969725",
+    "0b7dfcacf9a682ffe6d3d85c"
+  ],
+  "prompt": "You are given a set of images representing a specific object category. Analyze these images and provide information about the main object in the images:\n1. The category describing these specific objects (sungular and plural forms).\n2. The word typically used to describe a unit (or a sub-category) of this category, to distinct such specific similar objects (singular and plural forms).\n3. The word typically used to describe an recognized expert or professional who studied this category and is able to easily distinct its units.\n\nPlease provide this information in this specific format as a JSON object with the following fields:\n{\n    \"category_singular\": \"<category_singular>\",\n    \"category_plural\": \"<category_plural>\",\n    \"unit_singular\": \"<unit_singular>\",\n    \"unit_plural\": \"<unit_plural>\",\n    \"expert_name\": \"<expert_name>\"\n}\n\nDo not provide any additional word or information.\n",
+  "transport_note": "Resolve IDs locally to image bytes. Send no filenames, paths, labels or dataset names."
+}

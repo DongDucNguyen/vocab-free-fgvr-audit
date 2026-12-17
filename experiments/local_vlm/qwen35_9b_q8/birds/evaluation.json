@@ -1,0 +1,82 @@
+{
+  "dataset": "birds",
+  "quantization": "q8",
+  "runs": [
+    {
+      "seed": 1,
+      "cACC": 51.62236796686227,
+      "sACC": 72.13161587715149
+    },
+    {
+      "seed": 2,
+      "cACC": 51.328960994131855,
+      "sACC": 71.95628881454468
+    },
+    {
+      "seed": 3,
+      "cACC": 51.67414566793235,
+      "sACC": 71.9792127609253
+    },
+    {
+      "seed": 4,
+      "cACC": 51.57059026579219,
+      "sACC": 72.03235626220703
+    },
+    {
+      "seed": 5,
+      "cACC": 51.6396272005523,
+      "sACC": 72.1733808517456
+    },
+    {
+      "seed": 6,
+      "cACC": 51.829478771142554,
+      "sACC": 72.13171720504761
+    },
+    {
+      "seed": 7,
+      "cACC": 51.58784949948222,
+      "sACC": 72.2011148929596
+    },
+    {
+      "seed": 8,
+      "cACC": 51.53607179841215,
+      "sACC": 72.10351824760437
+    },
+    {
+      "seed": 9,
+      "cACC": 51.25992405937176,
+      "sACC": 71.96186780929565
+    },
+    {
+      "seed": 10,
+      "cACC": 51.725923369002416,
+      "sACC": 72.16336727142334
+    }
+  ],
+  "metrics": {
+    "cACC": {
+      "mean": 51.57749395926821,
+      "std_sample": 0.17166937661082335
+    },
+    "sACC": {
+      "mean": 72.08344399929047,
+      "std_sample": 0.09297546429257861
+    }
+  },
+  "candidate_names": 269,
+  "selected_names": 178,
+  "test_images": 5794,
+  "feature_signature": "d9f8133ec52a9c76",
+  "records_sha256": "300495e0b5aedcd1d9c05f44c05327f3ae0ce63f842d61f2a651d1b5ac993ebc",
+  "manifest_sha256": "e6c28241454eec7ec8a666704207d3f4a03bb13ffbc3f08caa2e191b0250d890",
+  "code_sha256": "f1a464fbe5f4b9b8e35ae0586e9f482c152c18333dbc6a79f27120cdf9a0996c",
+  "remote_inference_calls": 0,
+  "classifier": "reference B16 alpha=0.7 no final normalization",
+  "limitations": [
+    "Different VLM and quantized runtime, not original Qwen2.5-VL-72B reproduction.",
+    "10 augmentation seeds reuse one VLM output; no independent VLM repetitions.",
+    "Birds uses clean train discovery; not comparable to published_holdout test subset.",
+    "Greedy, non-thinking, schema-constrained JSON; preprocessing is recorded in the backend protocol."
+  ],
+  "inference_protocol_sha256": "352e0d6fd5c350be471e84816b070d29f5a719bb5bcdee8bf8d0ca822654e916"
+}

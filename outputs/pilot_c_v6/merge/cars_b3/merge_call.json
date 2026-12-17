@@ -1,0 +1,507 @@
+{
+  "names": [
+    "Acura Integra",
+    "Acura Integra Type R",
+    "Acura RL",
+    "Acura TL",
+    "Acura TSX",
+    "Acura ZDX",
+    "Aston Martin DBS",
+    "Aston Martin V8 Vantage",
+    "Aston Martin V8 Vantage Roadster",
+    "Aston Martin Vanquish",
+    "Aston Martin Vanquish Volante",
+    "Aston Martin Virage",
+    "Aston Martin Virage Volante",
+    "Audi 100",
+    "Audi 200",
+    "Audi 80",
+    "Audi 90",
+    "Audi A4",
+    "Audi A4 Avant",
+    "Audi A4 Cabriolet",
+    "Audi A5",
+    "Audi A5 Cabriolet",
+    "Audi A6",
+    "Audi R8",
+    "Audi RS4 Cabriolet",
+    "Audi RS5",
+    "Audi S4",
+    "Audi S5 Cabriolet",
+    "Audi S6",
+    "Audi TT",
+    "Audi TT RS",
+    "Audi TT RS Plus",
+    "Audi TT Roadster",
+    "Audi V8",
+    "BMW 1 Series",
+    "BMW 1 Series Convertible",
+    "BMW 1 Series M Coupe",
+    "BMW 3 Series",
+    "BMW 3 Series Touring",
+    "BMW 5 Series",
+    "BMW 6 Series",
+    "BMW M3",
+    "BMW M5",
+    "BMW M6",
+    "BMW X3",
+    "BMW X5",
+    "BMW X6",
+    "BMW Z4",
+    "Bentley Arnage",
+    "Bentley Continental Flying Spur",
+    "Bentley Continental GT",
+    "Bentley Continental Supersports Convertible",
+    "Bentley Mulsanne",
+    "Bugatti Veyron",
+    "Bugatti Veyron 16.4 Grand Sport",
+    "Buick Enclave",
+    "Buick Rainier",
+    "Buick Regal",
+    "Buick Verano",
+    "Cadillac CTS",
+    "Cadillac CTS-V",
+    "Cadillac Escalade",
+    "Cadillac SRX",
+    "Chevrolet Avalanche",
+    "Chevrolet Aveo",
+    "Chevrolet Camaro",
+    "Chevrolet Camaro Convertible",
+    "Chevrolet Cobalt",
+    "Chevrolet Cobalt SS",
+    "Chevrolet Colorado",
+    "Chevrolet Corvette",
+    "Chevrolet Corvette C3",
+    "Chevrolet Corvette C6",
+    "Chevrolet Corvette Z06",
+    "Chevrolet Cruze",
+    "Chevrolet Express",
+    "Chevrolet HHR",
+    "Chevrolet HHR SS",
+    "Chevrolet Impala",
+    "Chevrolet Malibu",
+    "Chevrolet Monte Carlo",
+    "Chevrolet Monte Carlo SS",
+    "Chevrolet Silverado",
+    "Chevrolet Silverado 1500",
+    "Chevrolet Silverado 2500HD",
+    "Chevrolet Sonic",
+    "Chevrolet Tahoe",
+    "Chevrolet TrailBlazer",
+    "Chevrolet Traverse",
+    "Chrysler 300C",
+    "Chrysler 300C SRT-8",
+    "Chrysler Aspen",
+    "Chrysler Crossfire",
+    "Chrysler PT Cruiser",
+    "Chrysler PT Cruiser Convertible",
+    "Chrysler Sebring",
+    "Chrysler Town & Country",
+    "Daewoo Nubira",
+    "Dodge Caliber",
+    "Dodge Caravan",
+    "Dodge Challenger",
+    "Dodge Challenger SRT8",
+    "Dodge Charger",
+    "Dodge Charger SRT8",
+    "Dodge Dakota",
+    "Dodge Durango",
+    "Dodge Grand Caravan",
+    "Dodge Journey",
+    "Dodge Magnum",
+    "Dodge Neon",
+    "Dodge Ram",
+    "Dodge Ram 1500",
+    "Dodge Ram 2500",
+    "Dodge Ram 3500",
+    "Dodge Ram C/V",
+    "Dodge Sprinter",
+    "Dodge Stealth",
+    "Ferrari 458 Italia",
+    "Ferrari 458 Spider",
+    "Ferrari California",
+    "Ferrari FF",
+    "Fiat 500",
+    "Fiat 500 Abarth",
+    "Fiat 500C",
+    "Fisker Karma",
+    "Ford E-Series",
+    "Ford E-Series Van",
+    "Ford Econoline",
+    "Ford Edge",
+    "Ford Expedition",
+    "Ford F-150",
+    "Ford F-350",
+    "Ford Festiva",
+    "Ford Fiesta",
+    "Ford Fiesta Sedan",
+    "Ford Focus",
+    "Ford Freestar",
+    "Ford GT",
+    "Ford Mustang",
+    "Ford Mustang GT",
+    "Ford Ranger",
+    "Ford Taurus Wagon",
+    "Ford Transit",
+    "Ford Windstar",
+    "GMC Acadia",
+    "GMC Canyon",
+    "GMC Savana",
+    "GMC Terrain",
+    "GMC Yukon",
+    "Honda Accord",
+    "Honda Accord Coupe",
+    "Honda Odyssey",
+    "Honda Santa Fe",
+    "Hummer H1",
+    "Hummer H2",
+    "Hummer H2 SUT",
+    "Hummer H3",
+    "Hummer H3T",
+    "Hyundai Accent",
+    "Hyundai Azera",
+    "Hyundai Elantra",
+    "Hyundai Elantra GT",
+    "Hyundai Elantra Touring",
+    "Hyundai Genesis",
+    "Hyundai Genesis Coupe",
+    "Hyundai Santa Fe",
+    "Hyundai Sonata",
+    "Hyundai Tucson",
+    "Hyundai Tucson ix",
+    "Hyundai Veloster",
+    "Hyundai Veracruz",
+    "Hyundai i20",
+    "Hyundai i30",
+    "Infiniti G37 Coupe",
+    "Infiniti QX56",
+    "Infiniti QX80",
+    "Isuzu Ascender",
+    "Jaguar F-Type",
+    "Jaguar XK",
+    "Jaguar XKR",
+    "Jeep Compass",
+    "Jeep Grand Cherokee",
+    "Jeep Liberty",
+    "Jeep Patriot",
+    "Jeep Wrangler",
+    "Lamborghini Aventador",
+    "Lamborghini Diablo",
+    "Lamborghini Estoque",
+    "Lamborghini Gallardo",
+    "Lamborghini Murcielago",
+    "Lamborghini Reventon",
+    "Land Rover Freelander",
+    "Land Rover LR2",
+    "Land Rover Range Rover",
+    "Lincoln Town Car",
+    "MINI Cooper S Convertible",
+    "Maybach 57",
+    "Maybach Exelero",
+    "Mazda CX-9",
+    "Mazda RX-7",
+    "Mazda Tribute",
+    "McLaren MP4-12C",
+    "Mercedes-Benz 300CE Cabriolet",
+    "Mercedes-Benz C-Class",
+    "Mercedes-Benz E-Class",
+    "Mercedes-Benz E-Class Cabriolet",
+    "Mercedes-Benz E63 AMG",
+    "Mercedes-Benz S-Class",
+    "Mercedes-Benz SL-Class",
+    "Mercedes-Benz SL65 AMG Black Series",
+    "Mercedes-Benz Sprinter",
+    "Mercury Grand Marquis",
+    "Mini Cooper S Convertible",
+    "Mini Roadster",
+    "Mitsubishi Eclipse",
+    "Mitsubishi Lancer",
+    "Mitsubishi Lancer Evolution",
+    "Nissan 240SX",
+    "Nissan Altima",
+    "Nissan Juke",
+    "Nissan Juke-R",
+    "Nissan Leaf",
+    "Nissan NV",
+    "Nissan NV Passenger Van",
+    "Nissan NV2500",
+    "Nissan Silvia",
+    "Pontiac Sunfire",
+    "Porsche Cayenne",
+    "Porsche Panamera",
+    "Porsche Panamera Turbo",
+    "Range Rover",
+    "Rolls-Royce Ghost",
+    "Rolls-Royce Phantom",
+    "Rolls-Royce Phantom Coupe",
+    "Rolls-Royce Phantom Drophead Coupe",
+    "Scion xD",
+    "Smart Fortwo",
+    "Smart Fortwo Cabrio",
+    "Spyker C8",
+    "Spyker C8 Aileron",
+    "Spyker C8 Spyder",
+    "Suzuki Aerio",
+    "Suzuki Kizashi",
+    "Suzuki SX4",
+    "Suzuki Swift",
+    "Tesla Model S",
+    "Toyota 4Runner",
+    "Toyota Camry",
+    "Toyota Corolla",
+    "Toyota Echo",
+    "Toyota MR2",
+    "Toyota RAV4",
+    "Toyota Scion xB",
+    "Toyota Sequoia",
+    "Volkswagen Beetle",
+    "Volkswagen Golf",
+    "Volkswagen Golf MK1",
+    "Volkswagen Golf MK2",
+    "Volkswagen Jetta",
+    "Volkswagen Passat",
+    "Volvo 240",
+    "Volvo 740",
+    "Volvo C30",
+    "Volvo C70",
+    "Volvo XC90"
+  ],
+  "prompt": "Below is a list of names of car models, produced by an automatic system. Some entries may be different names for the same model: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same model. Do not group names of different models, even very similar or closely related ones.\n\nReturn only a JSON object {\"groups\": [[\"name\", \"name\"], ...]} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\nAcura Integra\nAcura Integra Type R\nAcura RL\nAcura TL\nAcura TSX\nAcura ZDX\nAston Martin DBS\nAston Martin V8 Vantage\nAston Martin V8 Vantage Roadster\nAston Martin Vanquish\nAston Martin Vanquish Volante\nAston Martin Virage\nAston Martin Virage Volante\nAudi 100\nAudi 200\nAudi 80\nAudi 90\nAudi A4\nAudi A4 Avant\nAudi A4 Cabriolet\nAudi A5\nAudi A5 Cabriolet\nAudi A6\nAudi R8\nAudi RS4 Cabriolet\nAudi RS5\nAudi S4\nAudi S5 Cabriolet\nAudi S6\nAudi TT\nAudi TT RS\nAudi TT RS Plus\nAudi TT Roadster\nAudi V8\nBMW 1 Series\nBMW 1 Series Convertible\nBMW 1 Series M Coupe\nBMW 3 Series\nBMW 3 Series Touring\nBMW 5 Series\nBMW 6 Series\nBMW M3\nBMW M5\nBMW M6\nBMW X3\nBMW X5\nBMW X6\nBMW Z4\nBentley Arnage\nBentley Continental Flying Spur\nBentley Continental GT\nBentley Continental Supersports Convertible\nBentley Mulsanne\nBugatti Veyron\nBugatti Veyron 16.4 Grand Sport\nBuick Enclave\nBuick Rainier\nBuick Regal\nBuick Verano\nCadillac CTS\nCadillac CTS-V\nCadillac Escalade\nCadillac SRX\nChevrolet Avalanche\nChevrolet Aveo\nChevrolet Camaro\nChevrolet Camaro Convertible\nChevrolet Cobalt\nChevrolet Cobalt SS\nChevrolet Colorado\nChevrolet Corvette\nChevrolet Corvette C3\nChevrolet Corvette C6\nChevrolet Corvette Z06\nChevrolet Cruze\nChevrolet Express\nChevrolet HHR\nChevrolet HHR SS\nChevrolet Impala\nChevrolet Malibu\nChevrolet Monte Carlo\nChevrolet Monte Carlo SS\nChevrolet Silverado\nChevrolet Silverado 1500\nChevrolet Silverado 2500HD\nChevrolet Sonic\nChevrolet Tahoe\nChevrolet TrailBlazer\nChevrolet Traverse\nChrysler 300C\nChrysler 300C SRT-8\nChrysler Aspen\nChrysler Crossfire\nChrysler PT Cruiser\nChrysler PT Cruiser Convertible\nChrysler Sebring\nChrysler Town & Country\nDaewoo Nubira\nDodge Caliber\nDodge Caravan\nDodge Challenger\nDodge Challenger SRT8\nDodge Charger\nDodge Charger SRT8\nDodge Dakota\nDodge Durango\nDodge Grand Caravan\nDodge Journey\nDodge Magnum\nDodge Neon\nDodge Ram\nDodge Ram 1500\nDodge Ram 2500\nDodge Ram 3500\nDodge Ram C/V\nDodge Sprinter\nDodge Stealth\nFerrari 458 Italia\nFerrari 458 Spider\nFerrari California\nFerrari FF\nFiat 500\nFiat 500 Abarth\nFiat 500C\nFisker Karma\nFord E-Series\nFord E-Series Van\nFord Econoline\nFord Edge\nFord Expedition\nFord F-150\nFord F-350\nFord Festiva\nFord Fiesta\nFord Fiesta Sedan\nFord Focus\nFord Freestar\nFord GT\nFord Mustang\nFord Mustang GT\nFord Ranger\nFord Taurus Wagon\nFord Transit\nFord Windstar\nGMC Acadia\nGMC Canyon\nGMC Savana\nGMC Terrain\nGMC Yukon\nHonda Accord\nHonda Accord Coupe\nHonda Odyssey\nHonda Santa Fe\nHummer H1\nHummer H2\nHummer H2 SUT\nHummer H3\nHummer H3T\nHyundai Accent\nHyundai Azera\nHyundai Elantra\nHyundai Elantra GT\nHyundai Elantra Touring\nHyundai Genesis\nHyundai Genesis Coupe\nHyundai Santa Fe\nHyundai Sonata\nHyundai Tucson\nHyundai Tucson ix\nHyundai Veloster\nHyundai Veracruz\nHyundai i20\nHyundai i30\nInfiniti G37 Coupe\nInfiniti QX56\nInfiniti QX80\nIsuzu Ascender\nJaguar F-Type\nJaguar XK\nJaguar XKR\nJeep Compass\nJeep Grand Cherokee\nJeep Liberty\nJeep Patriot\nJeep Wrangler\nLamborghini Aventador\nLamborghini Diablo\nLamborghini Estoque\nLamborghini Gallardo\nLamborghini Murcielago\nLamborghini Reventon\nLand Rover Freelander\nLand Rover LR2\nLand Rover Range Rover\nLincoln Town Car\nMINI Cooper S Convertible\nMaybach 57\nMaybach Exelero\nMazda CX-9\nMazda RX-7\nMazda Tribute\nMcLaren MP4-12C\nMercedes-Benz 300CE Cabriolet\nMercedes-Benz C-Class\nMercedes-Benz E-Class\nMercedes-Benz E-Class Cabriolet\nMercedes-Benz E63 AMG\nMercedes-Benz S-Class\nMercedes-Benz SL-Class\nMercedes-Benz SL65 AMG Black Series\nMercedes-Benz Sprinter\nMercury Grand Marquis\nMini Cooper S Convertible\nMini Roadster\nMitsubishi Eclipse\nMitsubishi Lancer\nMitsubishi Lancer Evolution\nNissan 240SX\nNissan Altima\nNissan Juke\nNissan Juke-R\nNissan Leaf\nNissan NV\nNissan NV Passenger Van\nNissan NV2500\nNissan Silvia\nPontiac Sunfire\nPorsche Cayenne\nPorsche Panamera\nPorsche Panamera Turbo\nRange Rover\nRolls-Royce Ghost\nRolls-Royce Phantom\nRolls-Royce Phantom Coupe\nRolls-Royce Phantom Drophead Coupe\nScion xD\nSmart Fortwo\nSmart Fortwo Cabrio\nSpyker C8\nSpyker C8 Aileron\nSpyker C8 Spyder\nSuzuki Aerio\nSuzuki Kizashi\nSuzuki SX4\nSuzuki Swift\nTesla Model S\nToyota 4Runner\nToyota Camry\nToyota Corolla\nToyota Echo\nToyota MR2\nToyota RAV4\nToyota Scion xB\nToyota Sequoia\nVolkswagen Beetle\nVolkswagen Golf\nVolkswagen Golf MK1\nVolkswagen Golf MK2\nVolkswagen Jetta\nVolkswagen Passat\nVolvo 240\nVolvo 740\nVolvo C30\nVolvo C70\nVolvo XC90",
+  "response": {
+    "raw_text": "```json\n{\n  \"groups\": [\n    [\"Acura Integra\", \"Acura Integra Type R\"],\n    [\"Aston Martin V8 Vantage\", \"Aston Martin V8 Vantage Roadster\"],\n    [\"Aston Martin Vanquish\", \"Aston Martin Vanquish Volante\"],\n    [\"Aston Martin Virage\", \"Aston Martin Virage Volante\"],\n    [\"Audi A4\", \"Audi A4 Avant\", \"Audi A4 Cabriolet\"],\n    [\"Audi A5\", \"Audi A5 Cabriolet\"],\n    [\"Audi S5 Cabriolet\", \"Audi RS5\"],\n    [\"Audi TT\", \"Audi TT RS\", \"Audi TT RS Plus\", \"Audi TT Roadster\"],\n    [\"BMW 1 Series\", \"BMW 1 Series Convertible\", \"BMW 1 Series M Coupe\"],\n    [\"BMW 3 Series\", \"BMW 3 Series Touring\"],\n    [\"BMW X3\", \"BMW X5\", \"BMW X6\"],\n    [\"Bentley Continental GT\", \"Bentley Continental Flying Spur\", \"Bentley Continental Supersports Convertible\"],\n    [\"Chevrolet Camaro\", \"Chevrolet Camaro Convertible\"],\n    [\"Chevrolet Cobalt\", \"Chevrolet Cobalt SS\"],\n    [\"Chevrolet Corvette\", \"Chevrolet Corvette C3\", \"Chevrolet Corvette C6\", \"Chevrolet Corvette Z06\"],\n    [\"Chevrolet HHR\", \"Chevrolet HHR SS\"],\n    [\"Chevrolet Monte Carlo\", \"Chevrolet Monte Carlo SS\"],\n    [\"Chevrolet Silverado\", \"Chevrolet Silverado 1500\", \"Chevrolet Silverado 2500HD\"],\n    [\"Chrysler 300C\", \"Chrysler 300C SRT-8\"],\n    [\"Chrysler PT Cruiser\", \"Chrysler PT Cruiser Convertible\"],\n    [\"Dodge Challenger\", \"Dodge Challenger SRT8\"],\n    [\"Dodge Charger\", \"Dodge Charger SRT8\"],\n    [\"Dodge Ram\", \"Dodge Ram 1500\", \"Dodge Ram 2500\", \"Dodge Ram 3500\", \"Dodge Ram C/V\"],\n    [\"Ferrari 458 Italia\", \"Ferrari 458 Spider\"],\n    [\"Ford Fiesta\", \"Ford Fiesta Sedan\"],\n    [\"Ford Taurus Wagon\", \"Ford Freestar\"],\n    [\"GMC Yukon\", \"GMC Savana\"],\n    [\"Hyundai Elantra\", \"Hyundai Elantra GT\", \"Hyundai Elantra Touring\"],\n    [\"Hyundai Santa Fe\", \"Hyundai Santa Fe ix\"],\n    [\"Infiniti QX56\", \"Infiniti QX80\"],\n    [\"Jaguar XK\", \"Jaguar XKR\"],\n    [\"Jeep Grand Cherokee\", \"Jeep Compass\", \"Jeep Liberty\", \"Jeep Patriot\", \"Jeep Wrangler\"],\n    [\"Lamborghini Gallardo\", \"Lamborghini Murcielago\"],\n    [\"Land Rover Freelander\", \"Land Rover LR2\"],\n    [\"Mercedes-Benz E-Class\", \"Mercedes-Benz E-Class Cabriolet\", \"Mercedes-Benz E63 AMG\"],\n    [\"Mercedes-Benz SL-Class\", \"Mercedes-Benz SL65 AMG Black Series\"],\n    [\"Mini Cooper S Convertible\", \"MINI Cooper S Convertible\"],\n    [\"Nissan 240SX\", \"Nissan Silvia\"],\n    [\"Nissan NV\", \"Nissan NV Passenger Van\", \"Nissan NV2500\"],\n    [\"Porsche Panamera\", \"Porsche Panamera Turbo\"],\n    [\"Rolls-Royce Phantom\", \"Rolls-Royce Phantom Coupe\", \"Rolls-Royce Phantom Drophead Coupe\"],\n    [\"Smart Fortwo\", \"Smart Fortwo Cabrio\"],\n    [\"Spyker C8\", \"Spyker C8 Aileron\", \"Spyker C8 Spyder\"],\n    [\"Toyota Scion xB\", \"Scion xD\"],\n    [\"Volkswagen Golf\", \"Volkswagen Golf MK1\", \"Volkswagen Golf MK2\"]\n  ]\n}\n```",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 1656,
+      "completion_tokens": 881,
+      "total_tokens": 2537,
+      "cost": 0.0022058,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0022058,
+        "upstream_inference_prompt_cost": 0.0013248,
+        "upstream_inference_completions_cost": 0.000881
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1797508912-iJaW7eCSV1TmFaAwY5B8",
+    "seconds": 27.19571876525879,
+    "sent_at_unix": 1797508911.2603595
+  },
+  "groups": [
+    [
+      "Acura Integra",
+      "Acura Integra Type R"
+    ],
+    [
+      "Aston Martin V8 Vantage",
+      "Aston Martin V8 Vantage Roadster"
+    ],
+    [
+      "Aston Martin Vanquish",
+      "Aston Martin Vanquish Volante"
+    ],
+    [
+      "Aston Martin Virage",
+      "Aston Martin Virage Volante"
+    ],
+    [
+      "Audi A4",
+      "Audi A4 Avant",
+      "Audi A4 Cabriolet"
+    ],
+    [
+      "Audi A5",
+      "Audi A5 Cabriolet"
+    ],
+    [
+      "Audi S5 Cabriolet",
+      "Audi RS5"
+    ],
+    [
+      "Audi TT",
+      "Audi TT RS",
+      "Audi TT RS Plus",
+      "Audi TT Roadster"
+    ],
+    [
+      "BMW 1 Series",
+      "BMW 1 Series Convertible",
+      "BMW 1 Series M Coupe"
+    ],
+    [
+      "BMW 3 Series",
+      "BMW 3 Series Touring"
+    ],
+    [
+      "BMW X3",
+      "BMW X5",
+      "BMW X6"
+    ],
+    [
+      "Bentley Continental GT",
+      "Bentley Continental Flying Spur",
+      "Bentley Continental Supersports Convertible"
+    ],
+    [
+      "Chevrolet Camaro",
+      "Chevrolet Camaro Convertible"
+    ],
+    [
+      "Chevrolet Cobalt",
+      "Chevrolet Cobalt SS"
+    ],
+    [
+      "Chevrolet Corvette",
+      "Chevrolet Corvette C3",
+      "Chevrolet Corvette C6",
+      "Chevrolet Corvette Z06"
+    ],
+    [
+      "Chevrolet HHR",
+      "Chevrolet HHR SS"
+    ],
+    [
+      "Chevrolet Monte Carlo",
+      "Chevrolet Monte Carlo SS"
+    ],
+    [
+      "Chevrolet Silverado",
+      "Chevrolet Silverado 1500",
+      "Chevrolet Silverado 2500HD"
+    ],
+    [
+      "Chrysler 300C",
+      "Chrysler 300C SRT-8"
+    ],
+    [
+      "Chrysler PT Cruiser",
+      "Chrysler PT Cruiser Convertible"
+    ],
+    [
+      "Dodge Challenger",
+      "Dodge Challenger SRT8"
+    ],
+    [
+      "Dodge Charger",
+      "Dodge Charger SRT8"
+    ],
+    [
+      "Dodge Ram",
+      "Dodge Ram 1500",
+      "Dodge Ram 2500",
+      "Dodge Ram 3500",
+      "Dodge Ram C/V"
+    ],
+    [
+      "Ferrari 458 Italia",
+      "Ferrari 458 Spider"
+    ],
+    [
+      "Ford Fiesta",
+      "Ford Fiesta Sedan"
+    ],
+    [
+      "Ford Taurus Wagon",
+      "Ford Freestar"
+    ],
+    [
+      "GMC Yukon",
+      "GMC Savana"
+    ],
+    [
+      "Hyundai Elantra",
+      "Hyundai Elantra GT",
+      "Hyundai Elantra Touring"
+    ],
+    [
+      "Hyundai Santa Fe",
+      "Hyundai Santa Fe ix"
+    ],
+    [
+      "Infiniti QX56",
+      "Infiniti QX80"
+    ],
+    [
+      "Jaguar XK",
+      "Jaguar XKR"
+    ],
+    [
+      "Jeep Grand Cherokee",
+      "Jeep Compass",
+      "Jeep Liberty",
+      "Jeep Patriot",
+      "Jeep Wrangler"
+    ],
+    [
+      "Lamborghini Gallardo",
+      "Lamborghini Murcielago"
+    ],
+    [
+      "Land Rover Freelander",
+      "Land Rover LR2"
+    ],
+    [
+      "Mercedes-Benz E-Class",
+      "Mercedes-Benz E-Class Cabriolet",
+      "Mercedes-Benz E63 AMG"
+    ],
+    [
+      "Mercedes-Benz SL-Class",
+      "Mercedes-Benz SL65 AMG Black Series"
+    ],
+    [
+      "Mini Cooper S Convertible",
+      "MINI Cooper S Convertible"
+    ],
+    [
+      "Nissan 240SX",
+      "Nissan Silvia"
+    ],
+    [
+      "Nissan NV",
+      "Nissan NV Passenger Van",
+      "Nissan NV2500"
+    ],
+    [
+      "Porsche Panamera",
+      "Porsche Panamera Turbo"
+    ],
+    [
+      "Rolls-Royce Phantom",
+      "Rolls-Royce Phantom Coupe",
+      "Rolls-Royce Phantom Drophead Coupe"
+    ],
+    [
+      "Smart Fortwo",
+      "Smart Fortwo Cabrio"
+    ],
+    [
+      "Spyker C8",
+      "Spyker C8 Aileron",
+      "Spyker C8 Spyder"
+    ],
+    [
+      "Toyota Scion xB",
+      "Scion xD"
+    ],
+    [
+      "Volkswagen Golf",
+      "Volkswagen Golf MK1",
+      "Volkswagen Golf MK2"
+    ]
+  ],
+  "unknown_names_ignored": [
+    "Hyundai Santa Fe ix"
+  ]
+}

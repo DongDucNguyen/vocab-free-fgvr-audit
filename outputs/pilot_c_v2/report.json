@@ -1,0 +1,266 @@
+{
+  "protocol_sha256": "027d0c734656ce5974ab671a9b361367b7a1b2f37e214f1447cab32d5cee912e",
+  "cells": {
+    "pets/longtail": {
+      "v1": {
+        "cACC": 75.91441809757426,
+        "sACC": 81.49493455886841,
+        "gain_cACC": 0.0,
+        "selected_after_merge": 60
+      },
+      "lexical": {
+        "cACC": 77.89588443717635,
+        "sACC": 81.8884414434433,
+        "gain_cACC": 1.9814663396020933,
+        "selected_after_merge": 58
+      },
+      "llm": {
+        "cACC": 77.24175524666123,
+        "sACC": 81.90074622631073,
+        "gain_cACC": 1.327337149086972,
+        "selected_after_merge": 58
+      },
+      "lexical_llm": {
+        "cACC": 77.98037612428455,
+        "sACC": 81.97034001350403,
+        "gain_cACC": 2.065958026710291,
+        "selected_after_merge": 57
+      },
+      "full": {
+        "cACC": 77.98037612428455,
+        "sACC": 81.97034001350403,
+        "gain_cACC": 2.065958026710291,
+        "selected_after_merge": 57
+      }
+    },
+    "pets/longtail_missing20": {
+      "v1": {
+        "cACC": 66.53856636685745,
+        "sACC": 75.54513096809387,
+        "gain_cACC": 0.0,
+        "selected_after_merge": 49
+      },
+      "lexical": {
+        "cACC": 68.50913055328428,
+        "sACC": 75.95228672027588,
+        "gain_cACC": 1.9705641864268273,
+        "selected_after_merge": 47
+      },
+      "llm": {
+        "cACC": 67.98310166257838,
+        "sACC": 76.05116248130798,
+        "gain_cACC": 1.4445352957209252,
+        "selected_after_merge": 47
+      },
+      "lexical_llm": {
+        "cACC": 68.74625238484602,
+        "sACC": 76.13430261611938,
+        "gain_cACC": 2.2076860179885642,
+        "selected_after_merge": 46
+      },
+      "full": {
+        "cACC": 68.74625238484602,
+        "sACC": 76.13430261611938,
+        "gain_cACC": 2.2076860179885642,
+        "selected_after_merge": 46
+      }
+    },
+    "birds/longtail": {
+      "v1": {
+        "cACC": 57.141870900932,
+        "sACC": 76.87807500362396,
+        "gain_cACC": 0.0,
+        "selected_after_merge": 196
+      },
+      "lexical": {
+        "cACC": 57.286848463928195,
+        "sACC": 76.94299817085266,
+        "gain_cACC": 0.14497756299619624,
+        "selected_after_merge": 195
+      },
+      "llm": {
+        "cACC": 57.34898170521228,
+        "sACC": 76.86465919017792,
+        "gain_cACC": 0.2071108042802834,
+        "selected_after_merge": 195
+      },
+      "lexical_llm": {
+        "cACC": 57.493959268208485,
+        "sACC": 76.92957997322083,
+        "gain_cACC": 0.35208836727648674,
+        "selected_after_merge": 194
+      },
+      "full": {
+        "cACC": 57.493959268208485,
+        "sACC": 76.92957997322083,
+        "gain_cACC": 0.35208836727648674,
+        "selected_after_merge": 194
+      }
+    },
+    "birds/longtail_missing20": {
+      "v1": {
+        "cACC": 51.468760787021054,
+        "sACC": 73.71149718761444,
+        "gain_cACC": 0.0,
+        "selected_after_merge": 172
+      },
+      "lexical": {
+        "cACC": 51.60856057991025,
+        "sACC": 73.78746926784515,
+        "gain_cACC": 0.13979979288919253,
+        "selected_after_merge": 171
+      },
+      "llm": {
+        "cACC": 51.69313082499137,
+        "sACC": 73.70382070541382,
+        "gain_cACC": 0.22437003797031707,
+        "selected_after_merge": 171
+      },
+      "lexical_llm": {
+        "cACC": 51.83638246461858,
+        "sACC": 73.77966403961182,
+        "gain_cACC": 0.3676216775975263,
+        "selected_after_merge": 170
+      },
+      "full": {
+        "cACC": 51.83638246461858,
+        "sACC": 73.77966403961182,
+        "gain_cACC": 0.3676216775975263,
+        "selected_after_merge": 170
+      }
+    },
+    "plantnet/balanced3": {
+      "v1": {
+        "cACC": 42.748249935182784,
+        "sACC": 52.57807016372681,
+        "gain_cACC": 0.0,
+        "selected_after_merge": 119
+      },
+      "lexical": {
+        "cACC": 42.748249935182784,
+        "sACC": 52.57807016372681,
+        "gain_cACC": 0.0,
+        "selected_after_merge": 119
+      },
+      "llm": {
+        "cACC": 42.86492092299714,
+        "sACC": 52.64630436897278,
+        "gain_cACC": 0.11667098781435925,
+        "selected_after_merge": 118
+      },
+      "lexical_llm": {
+        "cACC": 42.86492092299714,
+        "sACC": 52.64630436897278,
+        "gain_cACC": 0.11667098781435925,
+        "selected_after_merge": 118
+      },
+      "full": {
+        "cACC": 42.86492092299714,
+        "sACC": 52.64630436897278,
+        "gain_cACC": 0.11667098781435925,
+        "selected_after_merge": 118
+      }
+    },
+    "plantnet/longtail": {
+      "v1": {
+        "cACC": 46.12652320456313,
+        "sACC": 54.96938467025757,
+        "gain_cACC": 0.0,
+        "selected_after_merge": 161
+      },
+      "lexical": {
+        "cACC": 46.1524500907441,
+        "sACC": 55.10679483413696,
+        "gain_cACC": 0.025926886180968722,
+        "selected_after_merge": 159
+      },
+      "llm": {
+        "cACC": 46.12652320456313,
+        "sACC": 54.96938467025757,
+        "gain_cACC": 0.0,
+        "selected_after_merge": 161
+      },
+      "lexical_llm": {
+        "cACC": 46.1524500907441,
+        "sACC": 55.10679483413696,
+        "gain_cACC": 0.025926886180968722,
+        "selected_after_merge": 159
+      },
+      "full": {
+        "cACC": 46.1524500907441,
+        "sACC": 55.10679483413696,
+        "gain_cACC": 0.025926886180968722,
+        "selected_after_merge": 159
+      }
+    },
+    "vnmed/balanced3": {
+      "v1": {
+        "cACC": 27.74524797902556,
+        "sACC": 43.510436713695526,
+        "gain_cACC": 0.0,
+        "selected_after_merge": 116
+      },
+      "lexical": {
+        "cACC": 27.719029932270047,
+        "sACC": 43.49185198545456,
+        "gain_cACC": -0.026218046755513313,
+        "selected_after_merge": 115
+      },
+      "llm": {
+        "cACC": 27.08542713567839,
+        "sACC": 43.18506300449371,
+        "gain_cACC": -0.6598208433471697,
+        "selected_after_merge": 105
+      },
+      "lexical_llm": {
+        "cACC": 27.14878741533756,
+        "sACC": 43.179965019226074,
+        "gain_cACC": -0.5964605636880016,
+        "selected_after_merge": 104
+      },
+      "full": {
+        "cACC": 27.14878741533756,
+        "sACC": 43.179965019226074,
+        "gain_cACC": -0.5964605636880016,
+        "selected_after_merge": 104
+      }
+    },
+    "vnmed/longtail": {
+      "v1": {
+        "cACC": 28.57548612628359,
+        "sACC": 44.26288425922394,
+        "gain_cACC": 0.0,
+        "selected_after_merge": 176
+      },
+      "lexical": {
+        "cACC": 28.634476731483506,
+        "sACC": 44.2872878909111,
+        "gain_cACC": 0.0589906051999165,
+        "selected_after_merge": 174
+      },
+      "llm": {
+        "cACC": 28.45095040419489,
+        "sACC": 43.28029811382294,
+        "gain_cACC": -0.12453572208869801,
+        "selected_after_merge": 156
+      },
+      "lexical_llm": {
+        "cACC": 28.45095040419489,
+        "sACC": 43.28029811382294,
+        "gain_cACC": -0.12453572208869801,
+        "selected_after_merge": 156
+      },
+      "full": {
+        "cACC": 28.45095040419489,
+        "sACC": 43.28029811382294,
+        "gain_cACC": -0.12453572208869801,
+        "selected_after_merge": 156
+      }
+    }
+  },
+  "primary_mean_gain_lexical": 0.7202875622158658,
+  "primary_mean_gain_lexical_llm": 0.8157908756108565,
+  "primary_mean_gain_full": 0.8157908756108565,
+  "pilot_c_pass": false,
+  "api_cost_usd": 0.037610199999999996
+}

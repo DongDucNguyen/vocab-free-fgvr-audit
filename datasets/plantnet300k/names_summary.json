@@ -1,0 +1,9 @@
+{
+  "species": 100,
+  "gbif_matched": 100,
+  "name_is_gbif_synonym": 16,
+  "with_english_name": 93,
+  "mean_english_names": 5.27,
+  "with_latin_synonyms": 97,
+  "protocol_sha256": "f8e43ddeb5e0b6b694b23095821e0d30351647f80f9a73abc165eea976dbe086"
+}

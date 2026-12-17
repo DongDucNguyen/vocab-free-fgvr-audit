@@ -1,0 +1,216 @@
+﻿finer flowers: 700 names
+{'run': 1, 'seed': 1, 'selected_names': 168, 'cACC': 62.09, 'sACC': 51.29, 'sACC_multi_v1': 60.69, 'name_accept_v1': 22.1, 'sACC_multi_v2': 59.87, 'name_accept_v2': 20.93, 'NMI': 79.77, 'ARI': 60.04}
+{'run': 2, 'seed': 2, 'selected_names': 168, 'cACC': 62.24, 'sACC': 51.05, 'sACC_multi_v1': 60.67, 'name_accept_v1': 21.24, 'sACC_multi_v2': 59.86, 'name_accept_v2': 20.0, 'NMI': 79.64, 'ARI': 60.44}
+{'run': 3, 'seed': 3, 'selected_names': 168, 'cACC': 61.78, 'sACC': 50.93, 'sACC_multi_v1': 60.71, 'name_accept_v1': 21.55, 'sACC_multi_v2': 59.91, 'name_accept_v2': 20.28, 'NMI': 79.86, 'ARI': 60.02}
+{'run': 4, 'seed': 4, 'selected_names': 168, 'cACC': 60.9, 'sACC': 50.98, 'sACC_multi_v1': 60.5, 'name_accept_v1': 21.17, 'sACC_multi_v2': 59.69, 'name_accept_v2': 19.92, 'NMI': 79.74, 'ARI': 59.04}
+{'run': 5, 'seed': 5, 'selected_names': 168, 'cACC': 62.11, 'sACC': 51.03, 'sACC_multi_v1': 60.81, 'name_accept_v1': 21.45, 'sACC_multi_v2': 59.99, 'name_accept_v2': 20.3, 'NMI': 80.0, 'ARI': 60.53}
+{'run': 6, 'seed': 6, 'selected_names': 168, 'cACC': 62.94, 'sACC': 51.3, 'sACC_multi_v1': 60.9, 'name_accept_v1': 21.95, 'sACC_multi_v2': 60.08, 'name_accept_v2': 20.74, 'NMI': 80.14, 'ARI': 60.92}
+{'run': 7, 'seed': 7, 'selected_names': 168, 'cACC': 62.24, 'sACC': 51.34, 'sACC_multi_v1': 60.91, 'name_accept_v1': 21.81, 'sACC_multi_v2': 60.11, 'name_accept_v2': 20.57, 'NMI': 79.89, 'ARI': 61.21}
+{'run': 8, 'seed': 8, 'selected_names': 168, 'cACC': 62.37, 'sACC': 51.17, 'sACC_multi_v1': 60.84, 'name_accept_v1': 21.74, 'sACC_multi_v2': 60.02, 'name_accept_v2': 20.51, 'NMI': 80.01, 'ARI': 60.17}
+{'run': 9, 'seed': 9, 'selected_names': 168, 'cACC': 62.5, 'sACC': 51.07, 'sACC_multi_v1': 60.82, 'name_accept_v1': 22.21, 'sACC_multi_v2': 59.99, 'name_accept_v2': 21.06, 'NMI': 80.02, 'ARI': 60.4}
+{'run': 10, 'seed': 10, 'selected_names': 168, 'cACC': 61.47, 'sACC': 51.28, 'sACC_multi_v1': 60.93, 'name_accept_v1': 22.1, 'sACC_multi_v2': 60.12, 'name_accept_v2': 20.82, 'NMI': 79.65, 'ARI': 58.75}
+{
+ "metrics": {
+  "cACC": {
+   "mean": 62.063750203285096,
+   "std_sample": 0.5656013168866366
+  },
+  "sACC": {
+   "mean": 51.14489674568176,
+   "std_sample": 0.15056208581569125
+  },
+  "sACC_multi_v1": {
+   "mean": 60.7774416702848,
+   "std_sample": 0.13469483620174752
+  },
+  "name_accept_v1": {
+   "mean": 21.733615221987314,
+   "std_sample": 0.3694358699125288
+  },
+  "sACC_multi_v2": {
+   "mean": 59.963106410939886,
+   "std_sample": 0.13319177175159796
+  },
+  "name_accept_v2": {
+   "mean": 20.512278419255164,
+   "std_sample": 0.38431719396649405
+  },
+  "NMI": {
+   "mean": 79.87175998339647,
+   "std_sample": 0.17279276525612366
+  },
+  "ARI": {
+   "mean": 60.15356860773676,
+   "std_sample": 0.7623700974801049
+  }
+ },
+ "reference_table1": {
+  "cACC": 63.8,
+  "sACC": 51.3
+ },
+ "within_1_5_points": false
+}
+finer cars: 1586 names
+{'run': 1, 'seed': 1, 'selected_names': 389, 'cACC': 51.32, 'sACC': 80.02, 'sACC_multi_v1': 80.78, 'name_accept_v1': 22.52, 'sACC_multi_v2': 80.78, 'name_accept_v2': 22.52, 'sACC_upstream_label_minus1': 63.04, 'NMI': 78.46, 'ARI': 39.85}
+{'run': 2, 'seed': 2, 'selected_names': 389, 'cACC': 50.55, 'sACC': 80.08, 'sACC_multi_v1': 80.84, 'name_accept_v1': 22.82, 'sACC_multi_v2': 80.84, 'name_accept_v2': 22.82, 'sACC_upstream_label_minus1': 62.96, 'NMI': 78.48, 'ARI': 39.88}
+{'run': 3, 'seed': 3, 'selected_names': 389, 'cACC': 50.89, 'sACC': 79.95, 'sACC_multi_v1': 80.7, 'name_accept_v1': 22.7, 'sACC_multi_v2': 80.7, 'name_accept_v2': 22.7, 'sACC_upstream_label_minus1': 62.9, 'NMI': 78.52, 'ARI': 39.82}
+{'run': 4, 'seed': 4, 'selected_names': 389, 'cACC': 49.87, 'sACC': 80.09, 'sACC_multi_v1': 80.85, 'name_accept_v1': 23.27, 'sACC_multi_v2': 80.85, 'name_accept_v2': 23.27, 'sACC_upstream_label_minus1': 62.99, 'NMI': 78.09, 'ARI': 38.99}
+{'run': 5, 'seed': 5, 'selected_names': 389, 'cACC': 50.85, 'sACC': 79.87, 'sACC_multi_v1': 80.66, 'name_accept_v1': 22.04, 'sACC_multi_v2': 80.66, 'name_accept_v2': 22.04, 'sACC_upstream_label_minus1': 62.87, 'NMI': 78.41, 'ARI': 39.83}
+{'run': 6, 'seed': 6, 'selected_names': 389, 'cACC': 50.35, 'sACC': 79.97, 'sACC_multi_v1': 80.75, 'name_accept_v1': 22.45, 'sACC_multi_v2': 80.75, 'name_accept_v2': 22.45, 'sACC_upstream_label_minus1': 62.99, 'NMI': 78.22, 'ARI': 39.54}
+{'run': 7, 'seed': 7, 'selected_names': 389, 'cACC': 50.81, 'sACC': 80.14, 'sACC_multi_v1': 80.89, 'name_accept_v1': 22.8, 'sACC_multi_v2': 80.89, 'name_accept_v2': 22.8, 'sACC_upstream_label_minus1': 63.0, 'NMI': 78.63, 'ARI': 39.21}
+{'run': 8, 'seed': 8, 'selected_names': 389, 'cACC': 50.54, 'sACC': 79.91, 'sACC_multi_v1': 80.67, 'name_accept_v1': 22.11, 'sACC_multi_v2': 80.67, 'name_accept_v2': 22.11, 'sACC_upstream_label_minus1': 62.93, 'NMI': 78.3, 'ARI': 39.73}
+{'run': 9, 'seed': 9, 'selected_names': 389, 'cACC': 50.06, 'sACC': 80.01, 'sACC_multi_v1': 80.74, 'name_accept_v1': 22.41, 'sACC_multi_v2': 80.74, 'name_accept_v2': 22.41, 'sACC_upstream_label_minus1': 62.88, 'NMI': 78.39, 'ARI': 39.69}
+{'run': 10, 'seed': 10, 'selected_names': 389, 'cACC': 50.99, 'sACC': 80.24, 'sACC_multi_v1': 81.01, 'name_accept_v1': 22.58, 'sACC_multi_v2': 81.01, 'name_accept_v2': 22.58, 'sACC_upstream_label_minus1': 63.12, 'NMI': 78.57, 'ARI': 39.59}
+{
+ "metrics": {
+  "cACC": {
+   "mean": 50.624300460141775,
+   "std_sample": 0.44206793832516517
+  },
+  "sACC": {
+   "mean": 80.02700388431549,
+   "std_sample": 0.1101536216951608
+  },
+  "sACC_multi_v1": {
+   "mean": 80.78992505472938,
+   "std_sample": 0.1106575581317521
+  },
+  "name_accept_v1": {
+   "mean": 22.569332172615344,
+   "std_sample": 0.3581317799242724
+  },
+  "sACC_multi_v2": {
+   "mean": 80.78992505472938,
+   "std_sample": 0.1106575581317521
+  },
+  "name_accept_v2": {
+   "mean": 22.569332172615344,
+   "std_sample": 0.3581317799242724
+  },
+  "sACC_upstream_label_minus1": {
+   "mean": 62.968565225601196,
+   "std_sample": 0.07644907879023795
+  },
+  "NMI": {
+   "mean": 78.40755124449308,
+   "std_sample": 0.16538953183915275
+  },
+  "ARI": {
+   "mean": 39.61255399697647,
+   "std_sample": 0.29702419826035126
+  }
+ },
+ "reference_table1": {
+  "cACC": 49.2,
+  "sACC": 63.5
+ },
+ "within_1_5_points": true
+}
+efiner flowers: 700 names
+{'run': 1, 'seed': 1, 'selected_names': 166, 'cACC': 64.6, 'sACC': 53.81, 'sACC_multi_v1': 62.96, 'name_accept_v1': 25.32, 'sACC_multi_v2': 62.19, 'name_accept_v2': 24.05, 'NMI': 81.63, 'ARI': 63.87}
+{'run': 2, 'seed': 2, 'selected_names': 166, 'cACC': 64.81, 'sACC': 53.86, 'sACC_multi_v1': 62.94, 'name_accept_v1': 25.26, 'sACC_multi_v2': 62.16, 'name_accept_v2': 23.99, 'NMI': 81.54, 'ARI': 63.92}
+{'run': 3, 'seed': 3, 'selected_names': 166, 'cACC': 65.03, 'sACC': 53.92, 'sACC_multi_v1': 62.94, 'name_accept_v1': 25.45, 'sACC_multi_v2': 62.17, 'name_accept_v2': 24.22, 'NMI': 81.66, 'ARI': 64.14}
+{'run': 4, 'seed': 4, 'selected_names': 166, 'cACC': 65.23, 'sACC': 53.97, 'sACC_multi_v1': 63.03, 'name_accept_v1': 25.52, 'sACC_multi_v2': 62.25, 'name_accept_v2': 24.26, 'NMI': 81.7, 'ARI': 64.62}
+{'run': 5, 'seed': 5, 'selected_names': 166, 'cACC': 65.51, 'sACC': 53.77, 'sACC_multi_v1': 62.86, 'name_accept_v1': 25.26, 'sACC_multi_v2': 62.07, 'name_accept_v2': 23.99, 'NMI': 81.8, 'ARI': 64.08}
+{'run': 6, 'seed': 6, 'selected_names': 166, 'cACC': 64.92, 'sACC': 53.95, 'sACC_multi_v1': 62.99, 'name_accept_v1': 25.57, 'sACC_multi_v2': 62.22, 'name_accept_v2': 24.3, 'NMI': 81.7, 'ARI': 64.38}
+{'run': 7, 'seed': 7, 'selected_names': 166, 'cACC': 64.79, 'sACC': 53.77, 'sACC_multi_v1': 63.0, 'name_accept_v1': 25.57, 'sACC_multi_v2': 62.22, 'name_accept_v2': 24.3, 'NMI': 81.6, 'ARI': 64.17}
+{'run': 8, 'seed': 8, 'selected_names': 166, 'cACC': 64.89, 'sACC': 53.89, 'sACC_multi_v1': 62.96, 'name_accept_v1': 25.44, 'sACC_multi_v2': 62.18, 'name_accept_v2': 24.17, 'NMI': 81.57, 'ARI': 64.14}
+{'run': 9, 'seed': 9, 'selected_names': 166, 'cACC': 64.84, 'sACC': 53.9, 'sACC_multi_v1': 62.99, 'name_accept_v1': 25.26, 'sACC_multi_v2': 62.22, 'name_accept_v2': 24.02, 'NMI': 81.51, 'ARI': 63.9}
+{'run': 10, 'seed': 10, 'selected_names': 166, 'cACC': 65.31, 'sACC': 53.84, 'sACC_multi_v1': 62.89, 'name_accept_v1': 25.22, 'sACC_multi_v2': 62.12, 'name_accept_v2': 23.97, 'NMI': 81.84, 'ARI': 64.89}
+{
+ "metrics": {
+  "cACC": {
+   "mean": 64.99268173686778,
+   "std_sample": 0.27802583270688425
+  },
+  "sACC": {
+   "mean": 53.86887788772583,
+   "std_sample": 0.07178490853356276
+  },
+  "sACC_multi_v1": {
+   "mean": 62.95547734159031,
+   "std_sample": 0.05168430830157085
+  },
+  "name_accept_v1": {
+   "mean": 25.384615384615383,
+   "std_sample": 0.13702212431673164
+  },
+  "sACC_multi_v2": {
+   "mean": 62.1790483002644,
+   "std_sample": 0.05398128630477786
+  },
+  "name_accept_v2": {
+   "mean": 24.125874125874127,
+   "std_sample": 0.13568592194702425
+  },
+  "NMI": {
+   "mean": 81.65503146264426,
+   "std_sample": 0.10790703844717305
+  },
+  "ARI": {
+   "mean": 64.21106651688167,
+   "std_sample": 0.33180702273800056
+  }
+ },
+ "reference_table1": {
+  "cACC": 64.8,
+  "sACC": 54.0
+ },
+ "within_1_5_points": true
+}
+efiner cars: 1586 names
+{'run': 1, 'seed': 1, 'selected_names': 375, 'cACC': 51.27, 'sACC': 80.7, 'sACC_multi_v1': 81.57, 'name_accept_v1': 28.26, 'sACC_multi_v2': 81.57, 'name_accept_v2': 28.26, 'sACC_upstream_label_minus1': 63.86, 'NMI': 78.93, 'ARI': 41.3}
+{'run': 2, 'seed': 2, 'selected_names': 375, 'cACC': 51.18, 'sACC': 80.68, 'sACC_multi_v1': 81.56, 'name_accept_v1': 28.16, 'sACC_multi_v2': 81.56, 'name_accept_v2': 28.16, 'sACC_upstream_label_minus1': 63.89, 'NMI': 79.0, 'ARI': 41.29}
+{'run': 3, 'seed': 3, 'selected_names': 375, 'cACC': 51.76, 'sACC': 80.69, 'sACC_multi_v1': 81.57, 'name_accept_v1': 28.3, 'sACC_multi_v2': 81.57, 'name_accept_v2': 28.3, 'sACC_upstream_label_minus1': 63.89, 'NMI': 79.07, 'ARI': 42.05}
+{'run': 4, 'seed': 4, 'selected_names': 375, 'cACC': 51.44, 'sACC': 80.73, 'sACC_multi_v1': 81.59, 'name_accept_v1': 28.32, 'sACC_multi_v2': 81.59, 'name_accept_v2': 28.32, 'sACC_upstream_label_minus1': 63.9, 'NMI': 78.94, 'ARI': 41.46}
+{'run': 5, 'seed': 5, 'selected_names': 375, 'cACC': 51.29, 'sACC': 80.68, 'sACC_multi_v1': 81.54, 'name_accept_v1': 27.89, 'sACC_multi_v2': 81.54, 'name_accept_v2': 27.89, 'sACC_upstream_label_minus1': 63.9, 'NMI': 78.93, 'ARI': 41.4}
+{'run': 6, 'seed': 6, 'selected_names': 375, 'cACC': 51.09, 'sACC': 80.71, 'sACC_multi_v1': 81.58, 'name_accept_v1': 28.02, 'sACC_multi_v2': 81.58, 'name_accept_v2': 28.02, 'sACC_upstream_label_minus1': 63.97, 'NMI': 78.99, 'ARI': 41.42}
+{'run': 7, 'seed': 7, 'selected_names': 375, 'cACC': 51.41, 'sACC': 80.76, 'sACC_multi_v1': 81.61, 'name_accept_v1': 28.16, 'sACC_multi_v2': 81.61, 'name_accept_v2': 28.16, 'sACC_upstream_label_minus1': 63.91, 'NMI': 79.13, 'ARI': 41.74}
+{'run': 8, 'seed': 8, 'selected_names': 375, 'cACC': 50.74, 'sACC': 80.71, 'sACC_multi_v1': 81.56, 'name_accept_v1': 28.02, 'sACC_multi_v2': 81.56, 'name_accept_v2': 28.02, 'sACC_upstream_label_minus1': 63.89, 'NMI': 78.88, 'ARI': 40.98}
+{'run': 9, 'seed': 9, 'selected_names': 375, 'cACC': 51.54, 'sACC': 80.76, 'sACC_multi_v1': 81.63, 'name_accept_v1': 28.19, 'sACC_multi_v2': 81.63, 'name_accept_v2': 28.19, 'sACC_upstream_label_minus1': 63.91, 'NMI': 79.0, 'ARI': 41.7}
+{'run': 10, 'seed': 10, 'selected_names': 375, 'cACC': 51.22, 'sACC': 80.79, 'sACC_multi_v1': 81.67, 'name_accept_v1': 28.21, 'sACC_multi_v2': 81.67, 'name_accept_v2': 28.21, 'sACC_upstream_label_minus1': 63.9, 'NMI': 79.06, 'ARI': 41.63}
+{
+ "metrics": {
+  "cACC": {
+   "mean": 51.29337147121006,
+   "std_sample": 0.27449138616432167
+  },
+  "sACC": {
+   "mean": 80.7208526134491,
+   "std_sample": 0.03893661108939136
+  },
+  "sACC_multi_v1": {
+   "mean": 81.58747512051721,
+   "std_sample": 0.03835125714011053
+  },
+  "name_accept_v1": {
+   "mean": 28.15197114786718,
+   "std_sample": 0.13649079249319757
+  },
+  "sACC_multi_v2": {
+   "mean": 81.58747512051721,
+   "std_sample": 0.03835125714011053
+  },
+  "name_accept_v2": {
+   "mean": 28.15197114786718,
+   "std_sample": 0.13649079249319757
+  },
+  "sACC_upstream_label_minus1": {
+   "mean": 63.90094578266144,
+   "std_sample": 0.026895181979610265
+  },
+  "NMI": {
+   "mean": 78.99181037277995,
+   "std_sample": 0.07655506537589508
+  },
+  "ARI": {
+   "mean": 41.49702813008828,
+   "std_sample": 0.29579491193110985
+  }
+ },
+ "reference_table1": {
+  "cACC": 51.2,
+  "sACC": 64.0
+ },
+ "within_1_5_points": true
+}

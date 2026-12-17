@@ -1,0 +1,73 @@
+train-00000-of-00051-3f3a65374b495167.parquet: 75/11357 files found
+train-00001-of-00051-a45fb5f5fc382b81.parquet: 75/11357 files found
+train-00002-of-00051-42bf3a2d20f7aca1.parquet: 90/11357 files found
+train-00003-of-00051-fb1369ff3958ce37.parquet: 150/11357 files found
+train-00004-of-00051-02a003835697f660.parquet: 375/11357 files found
+train-00005-of-00051-ce31e0c9591979b2.parquet: 600/11357 files found
+train-00006-of-00051-84767c98bb2ddc46.parquet: 607/11357 files found
+train-00007-of-00051-f12bb710db2f3c41.parquet: 836/11357 files found
+train-00008-of-00051-1ea48daa7086eef4.parquet: 1049/11357 files found
+train-00009-of-00051-028c0512a07de83d.parquet: 1125/11357 files found
+train-00010-of-00051-739402bb867e9547.parquet: 1125/11357 files found
+train-00011-of-00051-5d453256ae8b19ec.parquet: 1275/11357 files found
+train-00012-of-00051-70a393c24bedc468.parquet: 1344/11357 files found
+train-00013-of-00051-1724f8bb50650258.parquet: 1425/11357 files found
+train-00014-of-00051-2ffc47c87784571b.parquet: 1500/11357 files found
+train-00015-of-00051-bdbf0b62568eb9e1.parquet: 1725/11357 files found
+train-00016-of-00051-4bd60334a26a9390.parquet: 1855/11357 files found
+train-00017-of-00051-b95148c554896e1e.parquet: 1875/11357 files found
+train-00018-of-00051-a9b1c46f0b0e3a46.parquet: 2100/11357 files found
+train-00019-of-00051-4fa9faa0dd5c794c.parquet: 2217/11357 files found
+train-00020-of-00051-f769e4eb080f7013.parquet: 2327/11357 files found
+train-00021-of-00051-db7b3342824db711.parquet: 2377/11357 files found
+train-00022-of-00051-b4eb64df280692f4.parquet: 2625/11357 files found
+train-00023-of-00051-c0b9d91fdf2b76d2.parquet: 2700/11357 files found
+train-00024-of-00051-e6294bbc3b8ad4fd.parquet: 2897/11357 files found
+train-00025-of-00051-352d32db64af31fd.parquet: 2925/11357 files found
+train-00026-of-00051-556554be55ee56b7.parquet: 3000/11357 files found
+train-00027-of-00051-2f77f9835e9ede9f.parquet: 3067/11357 files found
+train-00028-of-00051-e11367e5e68e3f5e.parquet: 3149/11357 files found
+train-00029-of-00051-033014a87563b3c9.parquet: 3391/11357 files found
+train-00030-of-00051-fd403cf85295d6d1.parquet: 3602/11357 files found
+train-00031-of-00051-59b16d86bc5b9260.parquet: 3749/11357 files found
+train-00032-of-00051-c93546ae85d61778.parquet: 4160/11357 files found
+train-00033-of-00051-3ff8873679d86675.parquet: 4200/11357 files found
+train-00034-of-00051-863871ba0e25136f.parquet: 4331/11357 files found
+train-00035-of-00051-08c78684af4b449e.parquet: 4350/11357 files found
+train-00036-of-00051-75ccc37b041f4ee1.parquet: 4650/11357 files found
+train-00037-of-00051-4898328815481d6a.parquet: 4950/11357 files found
+train-00038-of-00051-b609bb257b30c5a6.parquet: 5100/11357 files found
+train-00039-of-00051-aeff2223e437a01f.parquet: 5250/11357 files found
+train-00040-of-00051-17afffdd436d1e7c.parquet: 5250/11357 files found
+train-00041-of-00051-ff9c2456dca3d65e.parquet: 5612/11357 files found
+train-00042-of-00051-46773e30eb61e085.parquet: 5850/11357 files found
+train-00043-of-00051-f73c862421c178a4.parquet: 6150/11357 files found
+train-00044-of-00051-aafea68466da1432.parquet: 6450/11357 files found
+train-00045-of-00051-ab2369876043a650.parquet: 6675/11357 files found
+train-00046-of-00051-e21509d85e6a1795.parquet: 6900/11357 files found
+train-00047-of-00051-8d41ba98d8332373.parquet: 7050/11357 files found
+train-00048-of-00051-e89fb24d2d4cfcdf.parquet: 7275/11357 files found
+train-00049-of-00051-d23010f833543a12.parquet: 7350/11357 files found
+train-00050-of-00051-0a92f89910f0012c.parquet: 7500/11357 files found
+test-00000-of-00008-ccdf9a8395f11a02.parquet: 7887/11357 files found
+test-00001-of-00008-4cc7b1523923ba5e.parquet: 8263/11357 files found
+test-00002-of-00008-952e223123a49903.parquet: 8641/11357 files found
+test-00003-of-00008-4e3b69c54dfa5948.parquet: 9088/11357 files found
+test-00004-of-00008-6882acfdcab0bbdd.parquet: 9536/11357 files found
+test-00005-of-00008-f6f2fd539fae591e.parquet: 10195/11357 files found
+test-00006-of-00008-5932eb3f032283e1.parquet: 10899/11357 files found
+test-00007-of-00008-8caa262cecd65437.parquet: 11357/11357 files found
+{
+ "images_kept": 11357,
+ "train_pool": 7500,
+ "test": 3857,
+ "missing_in_parquet": 0,
+ "dropped": {
+  "undecodable": 0,
+  "duplicate_in_species": 0,
+  "shared_between_species": 0,
+  "train_equal_to_test": 0
+ },
+ "min_train_per_class": 75,
+ "min_test_per_class": 16
+}

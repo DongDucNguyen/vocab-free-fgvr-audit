@@ -1,0 +1,84 @@
+aircraft: 368 images, 0 saved, 368 to send
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  aircraft 25/368; last '{"class_name":"Boeing 737-800"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  aircraft 50/368; last '{"class_name":"Boeing 747-200F"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  aircraft 75/368; last '{"class_name":"Boeing 777-200"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  aircraft 100/368; last '{"class_name":"Airbus A330-200"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  aircraft 125/368; last '{\n    "class_name": "ATR 72"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  aircraft 150/368; last '{"class_name": "McDonnell Douglas MD-87"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  aircraft 175/368; last '{"class_name": "Bombardier Challenger 604"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  aircraft 200/368; last '{"class_name":"PZL TS-11 Iskra"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  aircraft 225/368; last '{"class_name":"Embraer ERJ-190"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  aircraft 250/368; last '{"class_name":"Dassault Falcon 20"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  aircraft 275/368; last '{"class_name":"Fokker 70"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  aircraft 300/368; last '{"class_name":"BAe Hawk"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  aircraft 325/368; last '{"class_name":"Piper PA-28 Cherokee"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  aircraft 350/368; last '{"class_name":"McDonnell Douglas MD-82"}'
+  aircraft 368/368; last '{"class_name":"Yakovlev Yak-42"}'

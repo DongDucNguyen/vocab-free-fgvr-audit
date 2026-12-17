@@ -1,0 +1,251 @@
+﻿latin_gt,english_gt,genus_gt,family_gt,prediction,images,gbif_match,gbif_confidence,gbif_name,gbif_species,gbif_genus,gbif_family,auto
+Acacia retinodes,Water Wattle,Acacia,Fabaceae,Salix babylonica,1,EXACT,100,Salix babylonica,Salix babylonica,Salix,Salicaceae,sai_auto
+Acalypha wilkesiana,Match Me If You Can,Acalypha,Euphorbiaceae,Aucuba japonica Variegata,1,EXACT,88,Aucuba japonica,Aucuba japonica,Aucuba,Garryaceae,can_duyet
+Acalypha wilkesiana,Match Me If You Can,Acalypha,Euphorbiaceae,Begonia,1,EXACT,96,Begonia,,Begonia,Begoniaceae,sai_auto
+Acalypha wilkesiana,Match Me If You Can,Acalypha,Euphorbiaceae,Cercidiphyllum japonicum,1,EXACT,99,Cercidiphyllum japonicum,Cercidiphyllum japonicum,Cercidiphyllum,Cercidiphyllaceae,sai_auto
+Acalypha wilkesiana,Match Me If You Can,Acalypha,Euphorbiaceae,Copper Beech,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Acalypha wilkesiana,Match Me If You Can,Acalypha,Euphorbiaceae,Fittonia,1,HIGHERRANK,95,Tracheophyta,,,,can_duyet
+Acalypha wilkesiana,Match Me If You Can,Acalypha,Euphorbiaceae,Rubus saxatilis,1,EXACT,99,Rubus saxatilis,Rubus saxatilis,Rubus,Rosaceae,sai_auto
+Adenostyles alliariae,hedge-leaved adenostyle,Adenostyles,Asteraceae,Eupatorium cannabinum,1,EXACT,100,Eupatorium cannabinum,Eupatorium cannabinum,Eupatorium,Asteraceae,sai_auto
+Adenostyles alliariae,hedge-leaved adenostyle,Adenostyles,Asteraceae,Eutrochium purpureum,1,EXACT,100,Eutrochium purpureum,Eutrochium purpureum,Eutrochium,Asteraceae,sai_auto
+Adenostyles alliariae,hedge-leaved adenostyle,Adenostyles,Asteraceae,Ligularia dentata,1,EXACT,100,Ligularia dentata,Ligularia dentata,Ligularia,Asteraceae,sai_auto
+Adenostyles alliariae,hedge-leaved adenostyle,Adenostyles,Asteraceae,Petasites hybridus,1,EXACT,100,Petasites hybridus,Petasites hybridus,Petasites,Asteraceae,sai_auto
+Adenostyles alliariae,hedge-leaved adenostyle,Adenostyles,Asteraceae,Senecio smithii,1,EXACT,100,Senecio smithii,Senecio smithii,Senecio,Asteraceae,sai_auto
+Adenostyles alliariae,hedge-leaved adenostyle,Adenostyles,Asteraceae,Verbena bonariensis,1,EXACT,99,Verbena bonariensis,Verbena bonariensis,Verbena,Verbenaceae,sai_auto
+Adenostyles alpina,,Adenostyles,Asteraceae,Actaea simplex,1,EXACT,99,Actaea simplex,Actaea simplex,Actaea,Ranunculaceae,sai_auto
+Adenostyles alpina,,Adenostyles,Asteraceae,Eutrochium purpureum,1,EXACT,100,Eutrochium purpureum,Eutrochium purpureum,Eutrochium,Asteraceae,sai_auto
+Adenostyles alpina,,Adenostyles,Asteraceae,Ligularia dentata,1,EXACT,100,Ligularia dentata,Ligularia dentata,Ligularia,Asteraceae,sai_auto
+Adenostyles alpina,,Adenostyles,Asteraceae,Petasites hybridus,2,EXACT,100,Petasites hybridus,Petasites hybridus,Petasites,Asteraceae,sai_auto
+Adenostyles alpina,,Adenostyles,Asteraceae,Valeriana officinalis,1,EXACT,100,Valeriana officinalis,Valeriana officinalis,Valeriana,Caprifoliaceae,sai_auto
+Adenostyles alpina,,Adenostyles,Asteraceae,Veratrum nigrum,1,EXACT,100,Veratrum nigrum,Veratrum nigrum,Veratrum,Melanthiaceae,sai_auto
+Adenostyles alpina,,Adenostyles,Asteraceae,Veronica longifolia,1,EXACT,99,Veronica longifolia,Veronica longifolia,Veronica,Plantaginaceae,sai_auto
+Aegopodium podagraria,Ground-elder,Aegopodium,Apiaceae,Angelica archangelica,2,EXACT,100,Angelica archangelica,Angelica archangelica,Angelica,Apiaceae,sai_auto
+Aegopodium podagraria,Ground-elder,Aegopodium,Apiaceae,Cow parsley,2,HIGHERRANK,99,Plantae,,,,can_duyet
+Aegopodium podagraria,Ground-elder,Aegopodium,Apiaceae,Oenanthe javanica,1,EXACT,100,Oenanthe javanica,Oenanthe javanica,Oenanthe,Apiaceae,sai_auto
+Althaea cannabina,Palmleaf Marshmallow,Althaea,Malvaceae,Alcea rosea,1,EXACT,99,Alcea rosea,Alcea rosea,Alcea,Malvaceae,sai_auto
+Althaea cannabina,Palmleaf Marshmallow,Althaea,Malvaceae,Cannabis sativa,1,EXACT,100,Cannabis sativa,Cannabis sativa,Cannabis,Cannabaceae,sai_auto
+Althaea cannabina,Palmleaf Marshmallow,Althaea,Malvaceae,Geranium,1,EXACT,96,Geranium,,Geranium,Geraniaceae,sai_auto
+Althaea cannabina,Palmleaf Marshmallow,Althaea,Malvaceae,Geranium palustre,1,EXACT,100,Geranium palustre,Geranium palustre,Geranium,Geraniaceae,sai_auto
+Althaea cannabina,Palmleaf Marshmallow,Althaea,Malvaceae,Malva moschata,1,EXACT,99,Malva moschata,Malva moschata,Malva,Malvaceae,sai_auto
+Althaea cannabina,Palmleaf Marshmallow,Althaea,Malvaceae,Malva sylvestris,6,EXACT,100,Malva sylvestris,Malva sylvestris,Malva,Malvaceae,sai_auto
+Althaea cannabina,Palmleaf Marshmallow,Althaea,Malvaceae,Verbena bonariensis,1,EXACT,99,Verbena bonariensis,Verbena bonariensis,Verbena,Verbenaceae,sai_auto
+Anemone hupehensis,Hubei Anemone,Anemone,Ranunculaceae,Japanese Anemone,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Anemone pulsatilla,Meadow Pasqueflower,Anemone,Ranunculaceae,Artemisia absinthium,1,EXACT,100,Artemisia absinthium,Artemisia absinthium,Artemisia,Asteraceae,sai_auto
+Anemone pulsatilla,Meadow Pasqueflower,Anemone,Ranunculaceae,Pasqueflower,3,HIGHERRANK,99,Plantae,,,,can_duyet
+Anemone pulsatilla,Meadow Pasqueflower,Anemone,Ranunculaceae,Pulsatilla vulgaris,5,EXACT,100,Pulsatilla vulgaris,Pulsatilla vulgaris,Pulsatilla,Ranunculaceae,sai_auto
+Anemone vernalis,Spring Pasque Flower,Anemone,Ranunculaceae,Pasqueflower,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Anemone vernalis,Spring Pasque Flower,Anemone,Ranunculaceae,Pulsatilla vulgaris,4,EXACT,100,Pulsatilla vulgaris,Pulsatilla vulgaris,Pulsatilla,Ranunculaceae,sai_auto
+Angelica archangelica,Garden Angelica,Angelica,Apiaceae,Aegopodium podagraria,1,EXACT,100,Aegopodium podagraria,Aegopodium podagraria,Aegopodium,Apiaceae,sai_auto
+Angelica archangelica,Garden Angelica,Angelica,Apiaceae,Cow parsley,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Anthericum liliago,St Bernard's Lily,Anthericum,Asparagaceae,Asphodelus tenuifolius,1,EXACT,100,Asphodelus tenuifolius,Asphodelus tenuifolius,Asphodelus,Asphodelaceae,sai_auto
+Anthericum liliago,St Bernard's Lily,Anthericum,Asparagaceae,Liriope muscari,1,EXACT,100,Liriope muscari,Liriope muscari,Liriope,Asparagaceae,sai_auto
+Anthericum liliago,St Bernard's Lily,Anthericum,Asparagaceae,Ornithogalum narbonense,1,EXACT,99,Ornithogalum narbonense,Ornithogalum narbonense,Ornithogalum,Asparagaceae,sai_auto
+Anthericum liliago,St Bernard's Lily,Anthericum,Asparagaceae,Ornithogalum umbellatum,1,EXACT,100,Ornithogalum umbellatum,Ornithogalum umbellatum,Ornithogalum,Asparagaceae,sai_auto
+Anthericum liliago,St Bernard's Lily,Anthericum,Asparagaceae,Pancratium illyricum,1,EXACT,99,Pancratium illyricum,Pancratium illyricum,Pancratium,Amaryllidaceae,sai_auto
+Anthericum liliago,St Bernard's Lily,Anthericum,Asparagaceae,Zephyranthes candida,1,EXACT,100,Zephyranthes candida,Zephyranthes candida,Zephyranthes,Amaryllidaceae,sai_auto
+Anthurium andraeanum,Flamingo-Lily,Anthurium,Araceae,Peace Lily,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Aphelandra squarrosa,saffron spike,Aphelandra,Acanthaceae,Maranta leuconeura,6,EXACT,100,Maranta leuconeura,Maranta leuconeura,Maranta,Marantaceae,sai_auto
+Aralia nudicaulis,Wild Sarsaparilla,Aralia,Araliaceae,Actaea racemosa,1,EXACT,99,Actaea racemosa,Actaea racemosa,Actaea,Ranunculaceae,sai_auto
+Aralia nudicaulis,Wild Sarsaparilla,Aralia,Araliaceae,Aronia melanocarpa,1,EXACT,99,Aronia melanocarpa,Aronia melanocarpa,Aronia,Rosaceae,sai_auto
+Aralia nudicaulis,Wild Sarsaparilla,Aralia,Araliaceae,Carya glabra,1,EXACT,100,Carya glabra,Carya glabra,Carya,Juglandaceae,sai_auto
+Aralia nudicaulis,Wild Sarsaparilla,Aralia,Araliaceae,Queen Annes lace,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Aralia nudicaulis,Wild Sarsaparilla,Aralia,Araliaceae,Sambucus racemosa,1,EXACT,99,Sambucus racemosa,Sambucus racemosa,Sambucus,Viburnaceae,sai_auto
+Barbarea verna,American Winter-cress,Barbarea,Brassicaceae,Begonia semperflorens,1,EXACT,99,Begonia semperflorens,Begonia semperflorens,Begonia,Begoniaceae,sai_auto
+Barbarea verna,American Winter-cress,Barbarea,Brassicaceae,Sisymbrium loeselii,1,EXACT,99,Sisymbrium loeselii,Sisymbrium loeselii,Sisymbrium,Brassicaceae,sai_auto
+Breynia disticha,Snowbush,Breynia,Phyllanthaceae,Cotinus coggygria,1,EXACT,100,Cotinus coggygria,Cotinus coggygria,Cotinus,Anacardiaceae,sai_auto
+Breynia disticha,Snowbush,Breynia,Phyllanthaceae,Eucalyptus,1,EXACT,95,Eucalyptus,,Eucalyptus,Myrtaceae,sai_auto
+Breynia disticha,Snowbush,Breynia,Phyllanthaceae,Euonymus fortunei,1,EXACT,99,Euonymus fortunei,Euonymus fortunei,Euonymus,Celastraceae,sai_auto
+Breynia disticha,Snowbush,Breynia,Phyllanthaceae,Euphorbia milii,1,EXACT,99,Euphorbia milii,Euphorbia milii,Euphorbia,Euphorbiaceae,sai_auto
+Breynia disticha,Snowbush,Breynia,Phyllanthaceae,Lagerstroemia indica,1,EXACT,100,Lagerstroemia indica,Lagerstroemia indica,Lagerstroemia,Lythraceae,sai_auto
+Breynia disticha,Snowbush,Breynia,Phyllanthaceae,Pilea cadierei,1,EXACT,100,Pilea cadierei,Pilea cadierei,Pilea,Urticaceae,sai_auto
+Calycanthus floridus,Carolina-allspice,Calycanthus,Calycanthaceae,Balsam Apple,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Calycanthus floridus,Carolina-allspice,Calycanthus,Calycanthaceae,Carissa carandas,1,EXACT,99,Carissa carandas,Carissa carandas,Carissa,Apocynaceae,sai_auto
+Calycanthus floridus,Carolina-allspice,Calycanthus,Calycanthaceae,Liriodendron tulipifera,1,EXACT,99,Liriodendron tulipifera,Liriodendron tulipifera,Liriodendron,Magnoliaceae,sai_auto
+Calycanthus floridus,Carolina-allspice,Calycanthus,Calycanthaceae,Lonicera involucrata,1,EXACT,99,Lonicera involucrata,Lonicera involucrata,Lonicera,Caprifoliaceae,sai_auto
+Calycanthus floridus,Carolina-allspice,Calycanthus,Calycanthaceae,Lonicera japonica,1,EXACT,99,Lonicera japonica,Lonicera japonica,Lonicera,Caprifoliaceae,sai_auto
+Calycanthus floridus,Carolina-allspice,Calycanthus,Calycanthaceae,Magnolia grandiflora,1,EXACT,100,Magnolia grandiflora,Magnolia grandiflora,Magnolia,Magnoliaceae,sai_auto
+Calycanthus floridus,Carolina-allspice,Calycanthus,Calycanthaceae,Passiflora coccinea,1,EXACT,99,Passiflora coccinea,Passiflora coccinea,Passiflora,Passifloraceae,sai_auto
+Calycanthus floridus,Carolina-allspice,Calycanthus,Calycanthaceae,Paulownia tomentosa,1,EXACT,99,Paulownia tomentosa,Paulownia tomentosa,Paulownia,Paulowniaceae,sai_auto
+Calycanthus floridus,Carolina-allspice,Calycanthus,Calycanthaceae,Vaccinium corymbosum,1,EXACT,99,Vaccinium corymbosum,Vaccinium corymbosum,Vaccinium,Ericaceae,sai_auto
+Carthamus lanatus,Downy Safflower,Carthamus,Asteraceae,Cirsium horridulum,1,EXACT,99,Cirsium horridulum,Cirsium horridulum,Cirsium,Asteraceae,sai_auto
+Carthamus lanatus,Downy Safflower,Carthamus,Asteraceae,Safflower,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Carthamus lanatus,Downy Safflower,Carthamus,Asteraceae,Scolymus hispanicus,2,EXACT,100,Scolymus hispanicus,Scolymus hispanicus,Scolymus,Asteraceae,sai_auto
+Carthamus lanatus,Downy Safflower,Carthamus,Asteraceae,Silybum marianum,1,EXACT,100,Silybum marianum,Silybum marianum,Silybum,Asteraceae,sai_auto
+Centranthus angustifolius,,Centranthus,Caprifoliaceae,Clerodendrum trichotomum,1,EXACT,99,Clerodendrum trichotomum,Clerodendrum trichotomum,Clerodendrum,Lamiaceae,sai_auto
+Centranthus angustifolius,,Centranthus,Caprifoliaceae,Ferula communis,1,EXACT,99,Ferula communis,Ferula communis,Ferula,Apiaceae,sai_auto
+Centranthus angustifolius,,Centranthus,Caprifoliaceae,Pentas lanceolata,1,EXACT,99,Pentas lanceolata,Pentas lanceolata,Pentas,Rubiaceae,sai_auto
+Centranthus angustifolius,,Centranthus,Caprifoliaceae,Valeriana officinalis,3,EXACT,100,Valeriana officinalis,Valeriana officinalis,Valeriana,Caprifoliaceae,sai_auto
+Cirsium acaulon,Dwarf Thistle,Cirsium,Asteraceae,Carduus nutans,1,EXACT,99,Carduus nutans,Carduus nutans,Carduus,Asteraceae,sai_auto
+Cirsium acaulon,Dwarf Thistle,Cirsium,Asteraceae,Centaurea calcitrapa,1,EXACT,99,Centaurea calcitrapa,Centaurea calcitrapa,Centaurea,Asteraceae,sai_auto
+Cirsium acaulon,Dwarf Thistle,Cirsium,Asteraceae,Creeping Thistle,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Cirsium eriophorum,Woolly Thistle,Cirsium,Asteraceae,Carduus nutans,3,EXACT,99,Carduus nutans,Carduus nutans,Carduus,Asteraceae,sai_auto
+Cirsium eriophorum,Woolly Thistle,Cirsium,Asteraceae,Milk Thistle,2,HIGHERRANK,99,Plantae,,,,can_duyet
+Conoclinium coelestinum,blue mistflower,Conoclinium,Asteraceae,Ageratum houstonianum,6,EXACT,100,Ageratum houstonianum,Ageratum houstonianum,Ageratum,Asteraceae,sai_auto
+Couroupita guianensis,Cannonball Tree,Couroupita,Lecythidaceae,Bombax ceiba,3,EXACT,99,Bombax ceiba,Bombax ceiba,Bombax,Malvaceae,sai_auto
+Couroupita guianensis,Cannonball Tree,Couroupita,Lecythidaceae,Terminalia catappa,2,EXACT,100,Terminalia catappa,Terminalia catappa,Terminalia,Combretaceae,sai_auto
+Cucurbita moschata,Calabaza,Cucurbita,Cucurbitaceae,Cotyledon tomentosa,1,EXACT,99,Cotyledon tomentosa,Cotyledon tomentosa,Cotyledon,Crassulaceae,sai_auto
+Cucurbita moschata,Calabaza,Cucurbita,Cucurbitaceae,Cucumis melo,1,EXACT,99,Cucumis melo,Cucumis melo,Cucumis,Cucurbitaceae,sai_auto
+Cucurbita moschata,Calabaza,Cucurbita,Cucurbitaceae,Zucchini,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Cytinus hypocistis,Yellow Cytinus,Cytinus,Cytinaceae,Sarcodes sanguinea,2,EXACT,100,Sarcodes sanguinea,Sarcodes sanguinea,Sarcodes,Ericaceae,sai_auto
+Cytinus hypocistis,Yellow Cytinus,Cytinus,Cytinaceae,Strawberry,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Daphne cneorum,garland-flower,Daphne,Thymelaeaceae,Dianthus deltoides,1,EXACT,99,Dianthus deltoides,Dianthus deltoides,Dianthus,Caryophyllaceae,sai_auto
+Daphne mezereum,Mezereon,Daphne,Thymelaeaceae,Cercis canadensis,1,EXACT,99,Cercis canadensis,Cercis canadensis,Cercis,Fabaceae,sai_auto
+Daphne mezereum,Mezereon,Daphne,Thymelaeaceae,Cornus mas,1,EXACT,100,Cornus mas,Cornus mas,Cornus,Cornaceae,sai_auto
+Daucus carota,Queen Anne's Lace,Daucus,Apiaceae,Carum carvi,1,EXACT,100,Carum carvi,Carum carvi,Carum,Apiaceae,sai_auto
+Dryas octopetala,Mountain Avens,Dryas,Rosaceae,Betula pendula,1,EXACT,100,Betula pendula,Betula pendula,Betula,Betulaceae,sai_auto
+Dryas octopetala,Mountain Avens,Dryas,Rosaceae,Potentilla sterilis,1,EXACT,99,Potentilla sterilis,Potentilla sterilis,Potentilla,Rosaceae,sai_auto
+Dryas octopetala,Mountain Avens,Dryas,Rosaceae,Rosa roxburghii,1,EXACT,99,Rosa roxburghii,Rosa roxburghii,Rosa,Rosaceae,sai_auto
+Dryas octopetala,Mountain Avens,Dryas,Rosaceae,Saxifraga granulata,1,EXACT,99,Saxifraga granulata,Saxifraga granulata,Saxifraga,Saxifragaceae,sai_auto
+Epipactis helleborine,Broad-leaved Helleborine,Epipactis,Orchidaceae,Maianthemum bifolium,1,EXACT,99,Maianthemum bifolium,Maianthemum bifolium,Maianthemum,Asparagaceae,sai_auto
+Epipactis helleborine,Broad-leaved Helleborine,Epipactis,Orchidaceae,Maianthemum racemosum,1,EXACT,100,Maianthemum racemosum,Maianthemum racemosum,Maianthemum,Asparagaceae,sai_auto
+Epipactis helleborine,Broad-leaved Helleborine,Epipactis,Orchidaceae,Verbascum nigrum,1,EXACT,99,Verbascum nigrum,Verbascum nigrum,Verbascum,Scrophulariaceae,sai_auto
+Erucastrum incanum,Hoary Mustard,Erucastrum,Brassicaceae,Brassica nigra,2,EXACT,99,Brassica nigra,Brassica nigra,Brassica,Brassicaceae,sai_auto
+Erucastrum incanum,Hoary Mustard,Erucastrum,Brassicaceae,Brassica rapa,3,EXACT,99,Brassica rapa,Brassica rapa,Brassica,Brassicaceae,sai_auto
+Erucastrum incanum,Hoary Mustard,Erucastrum,Brassicaceae,Sisymbrium irio,1,EXACT,99,Sisymbrium irio,Sisymbrium irio,Sisymbrium,Brassicaceae,sai_auto
+Erucastrum incanum,Hoary Mustard,Erucastrum,Brassicaceae,Sisymbrium loeselii,3,EXACT,99,Sisymbrium loeselii,Sisymbrium loeselii,Sisymbrium,Brassicaceae,sai_auto
+Falcaria vulgaris,Longleaf,Falcaria,Apiaceae,Allium tuberosum,1,EXACT,99,Allium tuberosum,Allium tuberosum,Allium,Amaryllidaceae,sai_auto
+Falcaria vulgaris,Longleaf,Falcaria,Apiaceae,Babingtonia stricta,1,HIGHERRANK,96,Babingtonia,,Babingtonia,Myrtaceae,can_duyet
+Falcaria vulgaris,Longleaf,Falcaria,Apiaceae,Chamaemelum nobile,1,EXACT,99,Chamaemelum nobile,Chamaemelum nobile,Chamaemelum,Asteraceae,sai_auto
+Falcaria vulgaris,Longleaf,Falcaria,Apiaceae,Coriandrum sativum,1,EXACT,100,Coriandrum sativum,Coriandrum sativum,Coriandrum,Apiaceae,sai_auto
+Falcaria vulgaris,Longleaf,Falcaria,Apiaceae,Cow parsley,2,HIGHERRANK,99,Plantae,,,,can_duyet
+Falcaria vulgaris,Longleaf,Falcaria,Apiaceae,Queen Annes Lace,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Falcaria vulgaris,Longleaf,Falcaria,Apiaceae,Queen Annes lace,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Fragaria vesca,Wild Strawberry,Fragaria,Rosaceae,Duchesnea indica,1,EXACT,99,Duchesnea indica,Potentilla indica,Potentilla,Rosaceae,sai_auto
+Fragaria viridis,green strawberry,Fragaria,Rosaceae,Potentilla sterilis,1,EXACT,99,Potentilla sterilis,Potentilla sterilis,Potentilla,Rosaceae,sai_auto
+Fragaria viridis,green strawberry,Fragaria,Rosaceae,Strawberry,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Galega officinalis,Goat's-rue,Galega,Fabaceae,Astragalus sinicus,3,EXACT,99,Astragalus sinicus,Astragalus sinicus,Astragalus,Fabaceae,sai_auto
+Galega officinalis,Goat's-rue,Galega,Fabaceae,Lupinus polyphyllus,1,EXACT,99,Lupinus polyphyllus,Lupinus polyphyllus,Lupinus,Fabaceae,sai_auto
+Hebe salicifolia,Koromiko,Hebe,Plantaginaceae,Agonis flexuosa,1,EXACT,99,Agonis flexuosa,Agonis flexuosa,Agonis,Myrtaceae,sai_auto
+Hebe salicifolia,Koromiko,Hebe,Plantaginaceae,Lavender,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Hebe salicifolia,Koromiko,Hebe,Plantaginaceae,Myrica gale,1,EXACT,100,Myrica gale,Myrica gale,Myrica,Myricaceae,sai_auto
+Hebe salicifolia,Koromiko,Hebe,Plantaginaceae,Veronica longifolia,1,EXACT,99,Veronica longifolia,Veronica longifolia,Veronica,Plantaginaceae,sai_auto
+Hebe salicifolia,Koromiko,Hebe,Plantaginaceae,Vitex agnus-castus,1,EXACT,99,Vitex agnus-castus,Vitex agnus-castus,Vitex,Lamiaceae,sai_auto
+Helminthotheca echioides,Bristly Oxtongue,Helminthotheca,Asteraceae,Crepis alpina,1,EXACT,100,Crepis alpina,Crepis alpina,Crepis,Asteraceae,sai_auto
+Helminthotheca echioides,Bristly Oxtongue,Helminthotheca,Asteraceae,Greater burdock,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Helminthotheca echioides,Bristly Oxtongue,Helminthotheca,Asteraceae,Hawkweed,3,HIGHERRANK,99,Plantae,,,,can_duyet
+Helminthotheca echioides,Bristly Oxtongue,Helminthotheca,Asteraceae,Taraxacum officinale,1,EXACT,99,Taraxacum officinale,Taraxacum officinale,Taraxacum,Asteraceae,sai_auto
+Humulus lupulus,Hop,Humulus,Cannabaceae,Hydrangea arborescens,1,EXACT,99,Hydrangea arborescens,Hydrangea arborescens,Hydrangea,Hydrangeaceae,sai_auto
+Humulus lupulus,Hop,Humulus,Cannabaceae,Ipomoea purpurea,1,EXACT,99,Ipomoea purpurea,Ipomoea purpurea,Ipomoea,Convolvulaceae,sai_auto
+Humulus lupulus,Hop,Humulus,Cannabaceae,Rubus saxatilis,1,EXACT,99,Rubus saxatilis,Rubus saxatilis,Rubus,Rosaceae,sai_auto
+Hyoscyamus albus,White Henbane,Hyoscyamus,Solanaceae,Phlomis fruticosa,1,EXACT,99,Phlomis fruticosa,Phlomis fruticosa,Phlomis,Lamiaceae,sai_auto
+Hyoscyamus niger,Henbane,Hyoscyamus,Solanaceae,Aconitum napellus,2,EXACT,99,Aconitum napellus,Aconitum napellus,Aconitum,Ranunculaceae,sai_auto
+Hyoscyamus niger,Henbane,Hyoscyamus,Solanaceae,Atropa belladonna,5,EXACT,100,Atropa belladonna,Atropa belladonna,Atropa,Solanaceae,sai_auto
+Hyoscyamus niger,Henbane,Hyoscyamus,Solanaceae,Brugmansia sanguinea,1,EXACT,100,Brugmansia sanguinea,Brugmansia sanguinea,Brugmansia,Solanaceae,sai_auto
+Hyoscyamus niger,Henbane,Hyoscyamus,Solanaceae,Digitalis purpurea,1,EXACT,100,Digitalis purpurea,Digitalis purpurea,Digitalis,Plantaginaceae,sai_auto
+Hyoscyamus niger,Henbane,Hyoscyamus,Solanaceae,Hibiscus trionum,1,EXACT,100,Hibiscus trionum,Hibiscus trionum,Hibiscus,Malvaceae,sai_auto
+Hyoscyamus niger,Henbane,Hyoscyamus,Solanaceae,Lamium purpureum,1,EXACT,100,Lamium purpureum,Lamium purpureum,Lamium,Lamiaceae,sai_auto
+Hyoscyamus niger,Henbane,Hyoscyamus,Solanaceae,Solanum nigrum,1,EXACT,99,Solanum nigrum,Solanum nigrum,Solanum,Solanaceae,sai_auto
+Hyoseris radiata,,Hyoseris,Asteraceae,Dandelion,2,HIGHERRANK,99,Plantae,,,,can_duyet
+Hyoseris radiata,,Hyoseris,Asteraceae,Hawkbit,3,HIGHERRANK,99,Plantae,,,,can_duyet
+Hyoseris radiata,,Hyoseris,Asteraceae,Taraxacum officinale,2,EXACT,99,Taraxacum officinale,Taraxacum officinale,Taraxacum,Asteraceae,sai_auto
+Hypericum perforatum,Perforate St John's-wort,Hypericum,Hypericaceae,Polygonum aviculare,1,EXACT,99,Polygonum aviculare,Polygonum aviculare,Polygonum,Polygonaceae,sai_auto
+Hypericum tetrapterum,Square-stalked St John's-Wort,Hypericum,Hypericaceae,Mentha spicata,1,EXACT,99,Mentha spicata,Mentha spicata,Mentha,Lamiaceae,sai_auto
+Lactuca perennis,Mountain Lettuce,Lactuca,Asteraceae,Arugula,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Lactuca perennis,Mountain Lettuce,Lactuca,Asteraceae,Chicory,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Lactuca perennis,Mountain Lettuce,Lactuca,Asteraceae,Cichorium intybus,1,EXACT,100,Cichorium intybus,Cichorium intybus,Cichorium,Asteraceae,sai_auto
+Lactuca serriola,Prickly Lettuce,Lactuca,Asteraceae,Plantago major,1,EXACT,99,Plantago major,Plantago major,Plantago,Plantaginaceae,sai_auto
+Lactuca serriola,Prickly Lettuce,Lactuca,Asteraceae,Taraxacum officinale,1,EXACT,99,Taraxacum officinale,Taraxacum officinale,Taraxacum,Asteraceae,sai_auto
+Lamium amplexicaule,Henbit Dead-nettle,Lamium,Lamiaceae,Red dead-nettle,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Lathraea squamaria,Toothwort,Lathraea,Orobanchaceae,Conopholis americana,1,EXACT,99,Conopholis americana,Conopholis americana,Conopholis,Orobanchaceae,sai_auto
+Lathraea squamaria,Toothwort,Lathraea,Orobanchaceae,Helleborus niger,1,EXACT,100,Helleborus niger,Helleborus niger,Helleborus,Ranunculaceae,sai_auto
+Lathraea squamaria,Toothwort,Lathraea,Orobanchaceae,Listera cordata,1,EXACT,100,Listera cordata,Neottia cordata,Neottia,Orchidaceae,sai_auto
+Lathraea squamaria,Toothwort,Lathraea,Orobanchaceae,Listera ovata,1,EXACT,100,Listera ovata,Neottia ovata,Neottia,Orchidaceae,sai_auto
+Lavandula dentata,French lavender,Lavandula,Lamiaceae,Artemisia arborescens,1,EXACT,100,Artemisia arborescens,Artemisia arborescens,Artemisia,Asteraceae,sai_auto
+Lavandula dentata,French lavender,Lavandula,Lamiaceae,Unknown,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Lavandula latifolia,Broad-leaved Lavender,Lavandula,Lamiaceae,Artemisia absinthium,1,EXACT,100,Artemisia absinthium,Artemisia absinthium,Artemisia,Asteraceae,sai_auto
+Lavandula latifolia,Broad-leaved Lavender,Lavandula,Lamiaceae,Artemisia ludoviciana,2,EXACT,99,Artemisia ludoviciana,Artemisia ludoviciana,Artemisia,Asteraceae,sai_auto
+Lavandula latifolia,Broad-leaved Lavender,Lavandula,Lamiaceae,Artemisia tridentata,1,EXACT,99,Artemisia tridentata,Artemisia tridentata,Artemisia,Asteraceae,sai_auto
+Lithodora fruticosa,Shrubby gromwell,Lithodora,Boraginaceae,Echium plantagineum,4,EXACT,99,Echium plantagineum,Echium plantagineum,Echium,Boraginaceae,sai_auto
+Lithodora fruticosa,Shrubby gromwell,Lithodora,Boraginaceae,Lobelia erinus,1,EXACT,99,Lobelia erinus,Lobelia erinus,Lobelia,Campanulaceae,sai_auto
+Lithodora fruticosa,Shrubby gromwell,Lithodora,Boraginaceae,Lupinus sp.,1,HIGHERRANK,95,Lupinus,,Lupinus,Fabaceae,can_duyet
+Lithodora fruticosa,Shrubby gromwell,Lithodora,Boraginaceae,Pulmonaria officinalis,1,EXACT,99,Pulmonaria officinalis,Pulmonaria officinalis,Pulmonaria,Boraginaceae,sai_auto
+Lithodora fruticosa,Shrubby gromwell,Lithodora,Boraginaceae,Satureja montana,1,EXACT,100,Satureja montana,Satureja montana,Satureja,Lamiaceae,sai_auto
+Maianthemum bifolium,May Lily,Maianthemum,Asparagaceae,Convallaria majalis,1,EXACT,100,Convallaria majalis,Convallaria majalis,Convallaria,Asparagaceae,sai_auto
+Moehringia ciliata,Ciliate Sandwort,Moehringia,Caryophyllaceae,Cerastium fontanum,1,EXACT,100,Cerastium fontanum,Cerastium fontanum,Cerastium,Caryophyllaceae,sai_auto
+Moehringia ciliata,Ciliate Sandwort,Moehringia,Caryophyllaceae,Chamaemelum nobile,1,EXACT,99,Chamaemelum nobile,Chamaemelum nobile,Chamaemelum,Asteraceae,sai_auto
+Moehringia ciliata,Ciliate Sandwort,Moehringia,Caryophyllaceae,Stellaria media,4,EXACT,99,Stellaria media,Stellaria media,Stellaria,Caryophyllaceae,sai_auto
+Morinda citrifolia,Indian Mulberry,Morinda,Rubiaceae,Coffea arabica,1,EXACT,99,Coffea arabica,Coffea arabica,Coffea,Rubiaceae,sai_auto
+Morinda citrifolia,Indian Mulberry,Morinda,Rubiaceae,Ficus carica,1,EXACT,100,Ficus carica,Ficus carica,Ficus,Moraceae,sai_auto
+Morinda citrifolia,Indian Mulberry,Morinda,Rubiaceae,Stephanotis floribunda,1,EXACT,99,Stephanotis floribunda,Stephanotis floribunda,Stephanotis,Apocynaceae,sai_auto
+Neotinea tridentata,Three-toothed orchid,Neotinea,Orchidaceae,Anacamptis pyramidalis,2,EXACT,100,Anacamptis pyramidalis,Anacamptis pyramidalis,Anacamptis,Orchidaceae,sai_auto
+Neotinea tridentata,Three-toothed orchid,Neotinea,Orchidaceae,Dactylorhiza fuchsii,1,EXACT,100,Dactylorhiza fuchsii,Dactylorhiza maculata,Dactylorhiza,Orchidaceae,sai_auto
+Neotinea tridentata,Three-toothed orchid,Neotinea,Orchidaceae,Orchis italica,1,EXACT,100,Orchis italica,Orchis italica,Orchis,Orchidaceae,sai_auto
+Neotinea tridentata,Three-toothed orchid,Neotinea,Orchidaceae,Orchis militaris,6,EXACT,99,Orchis militaris,Orchis militaris,Orchis,Orchidaceae,sai_auto
+Neotinea tridentata,Three-toothed orchid,Neotinea,Orchidaceae,Pyramidal Orchid,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Neotinea ustulata,Burnt Orchid,Neotinea,Orchidaceae,Listera cordata,1,EXACT,100,Listera cordata,Neottia cordata,Neottia,Orchidaceae,sai_auto
+Neotinea ustulata,Burnt Orchid,Neotinea,Orchidaceae,Ophrys apifera,1,EXACT,100,Ophrys apifera,Ophrys apifera,Ophrys,Orchidaceae,sai_auto
+Neotinea ustulata,Burnt Orchid,Neotinea,Orchidaceae,Orchis mascula,1,EXACT,99,Orchis mascula,Orchis mascula,Orchis,Orchidaceae,sai_auto
+Neotinea ustulata,Burnt Orchid,Neotinea,Orchidaceae,Orchis papilionacea,1,EXACT,100,Orchis papilionacea,Anacamptis papilionacea,Anacamptis,Orchidaceae,sai_auto
+Neotinea ustulata,Burnt Orchid,Neotinea,Orchidaceae,Orchis purpurea,1,EXACT,99,Orchis purpurea,Orchis purpurea,Orchis,Orchidaceae,sai_auto
+Ophrys fuciflora,Late Spider-orchid,Ophrys,Orchidaceae,Fuchsia magellanica,1,EXACT,100,Fuchsia magellanica,Fuchsia magellanica,Fuchsia,Onagraceae,sai_auto
+Papaver argemone,Prickly Poppy,Papaver,Papaveraceae,Ambrosia artemisiifolia,1,EXACT,99,Ambrosia artemisiifolia,Ambrosia artemisiifolia,Ambrosia,Asteraceae,sai_auto
+Papaver argemone,Prickly Poppy,Papaver,Papaveraceae,Dianthus barbatus,1,EXACT,99,Dianthus barbatus,Dianthus barbatus,Dianthus,Caryophyllaceae,sai_auto
+Papaver rhoeas,Common Poppy,Papaver,Papaveraceae,Sonchus asper,1,EXACT,99,Sonchus asper,Sonchus asper,Sonchus,Asteraceae,sai_auto
+Papaver somniferum,Opium Poppy,Papaver,Papaveraceae,Lactuca sativa,1,EXACT,100,Lactuca sativa,Lactuca sativa,Lactuca,Asteraceae,sai_auto
+Peperomia magnoliifolia,Spoonleaf Peperomia,Peperomia,Piperaceae,Cotyledon tomentosa,1,EXACT,99,Cotyledon tomentosa,Cotyledon tomentosa,Cotyledon,Crassulaceae,sai_auto
+Peperomia magnoliifolia,Spoonleaf Peperomia,Peperomia,Piperaceae,Hoya kerrii,1,EXACT,100,Hoya kerrii,Hoya kerrii,Hoya,Apocynaceae,sai_auto
+Perovskia atriplicifolia,Russian Sage,Perovskia,Lamiaceae,Artemisia absinthium,1,EXACT,100,Artemisia absinthium,Artemisia absinthium,Artemisia,Asteraceae,sai_auto
+Perovskia atriplicifolia,Russian Sage,Perovskia,Lamiaceae,Artemisia arborescens,2,EXACT,100,Artemisia arborescens,Artemisia arborescens,Artemisia,Asteraceae,sai_auto
+Perovskia atriplicifolia,Russian Sage,Perovskia,Lamiaceae,Artemisia schmidtiana,1,EXACT,100,Artemisia schmidtiana,Artemisia schmidtiana,Artemisia,Asteraceae,sai_auto
+Perovskia atriplicifolia,Russian Sage,Perovskia,Lamiaceae,Lavandula angustifolia,1,EXACT,99,Lavandula angustifolia,Lavandula angustifolia,Lavandula,Lamiaceae,sai_auto
+Perovskia atriplicifolia,Russian Sage,Perovskia,Lamiaceae,Salvia leucantha,1,EXACT,100,Salvia leucantha,Salvia leucantha,Salvia,Lamiaceae,sai_auto
+Phalaris arundinacea,Reed Canary-grass,Phalaris,Poaceae,Carex oshimensis Evergold,1,EXACT,88,Carex oshimensis,Carex oshimensis,Carex,Cyperaceae,can_duyet
+Phalaris arundinacea,Reed Canary-grass,Phalaris,Poaceae,Dracaena reflexa Song of India,2,EXACT,87,Dracaena reflexa,Dracaena reflexa,Dracaena,Asparagaceae,can_duyet
+Phalaris arundinacea,Reed Canary-grass,Phalaris,Poaceae,Liriope muscari Variegata,1,EXACT,88,Liriope muscari,Liriope muscari,Liriope,Asparagaceae,can_duyet
+Phalaris arundinacea,Reed Canary-grass,Phalaris,Poaceae,Miscanthus sinensis,1,EXACT,99,Miscanthus sinensis,Miscanthus sinensis,Miscanthus,Poaceae,sai_auto
+Phalaris arundinacea,Reed Canary-grass,Phalaris,Poaceae,Miscanthus sinensis Variegatus,2,EXACT,87,Miscanthus sinensis,Miscanthus sinensis,Miscanthus,Poaceae,can_duyet
+Phedimus spurius,Caucasian-stonecrop,Phedimus,Crassulaceae,Sedum album,1,EXACT,99,Sedum album,Sedum album,Sedum,Crassulaceae,sai_auto
+Phedimus spurius,Caucasian-stonecrop,Phedimus,Crassulaceae,Sedum morganianum,2,EXACT,100,Sedum morganianum,Sedum morganianum,Sedum,Crassulaceae,sai_auto
+Phedimus spurius,Caucasian-stonecrop,Phedimus,Crassulaceae,Sedum spathulifolium,1,EXACT,100,Sedum spathulifolium,Sedum spathulifolium,Sedum,Crassulaceae,sai_auto
+Phedimus spurius,Caucasian-stonecrop,Phedimus,Crassulaceae,Sedum spectabile,2,EXACT,100,Sedum spectabile,Hylotelephium spectabile,Hylotelephium,Crassulaceae,sai_auto
+Phedimus spurius,Caucasian-stonecrop,Phedimus,Crassulaceae,Sedum spurium,1,EXACT,99,Sedum spurium,Sedum spurium,Sedum,Crassulaceae,sai_auto
+Schefflera arboricola,,Schefflera,Araliaceae,Glycine max,1,EXACT,100,Glycine max,Glycine max,Glycine,Fabaceae,sai_auto
+Schefflera arboricola,,Schefflera,Araliaceae,Shepherdia argentea,1,EXACT,99,Shepherdia argentea,Shepherdia argentea,Shepherdia,Elaeagnaceae,sai_auto
+Secale cereale,Rye,Secale,Poaceae,Equisetum hyemale,1,EXACT,100,Equisetum hyemale,Equisetum hyemale,Equisetum,Equisetaceae,sai_auto
+Secale cereale,Rye,Secale,Poaceae,Hordeum vulgare,5,EXACT,100,Hordeum vulgare,Hordeum vulgare,Hordeum,Poaceae,sai_auto
+Secale cereale,Rye,Secale,Poaceae,Triticum aestivum,2,EXACT,99,Triticum aestivum,Triticum aestivum,Triticum,Poaceae,sai_auto
+Sedum album,White Stonecrop,Sedum,Crassulaceae,String of Bananas,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Sedum album,White Stonecrop,Sedum,Crassulaceae,String of Pearls,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Sedum forsterianum,Rock Stonecrop,Sedum,Crassulaceae,Delosperma cooperi,1,EXACT,99,Delosperma cooperi,Delosperma cooperi,Delosperma,Aizoaceae,sai_auto
+Sedum hispanicum,Spanish Stonecrop,Sedum,Crassulaceae,Rumex crispus,1,EXACT,99,Rumex crispus,Rumex crispus,Rumex,Polygonaceae,sai_auto
+Sedum morganianum,burro's-tail,Sedum,Crassulaceae,Senecio rowleyanus,1,EXACT,99,Senecio rowleyanus,Senecio rowleyanus,Senecio,Asteraceae,sai_auto
+Sedum morganianum,burro's-tail,Sedum,Crassulaceae,String of Pearls,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Sedum nussbaumerianum,Coppertone Stonecrop,Sedum,Crassulaceae,Bryophyllum daigremontianum,1,EXACT,100,Bryophyllum daigremontianum,Kalanchoe daigremontiana,Kalanchoe,Crassulaceae,sai_auto
+Sedum nussbaumerianum,Coppertone Stonecrop,Sedum,Crassulaceae,Echeveria agavoides,1,EXACT,100,Echeveria agavoides,Echeveria agavoides,Echeveria,Crassulaceae,sai_auto
+Sedum nussbaumerianum,Coppertone Stonecrop,Sedum,Crassulaceae,Kalanchoe blossfeldiana,2,EXACT,100,Kalanchoe blossfeldiana,Kalanchoe blossfeldiana,Kalanchoe,Crassulaceae,sai_auto
+Sedum nussbaumerianum,Coppertone Stonecrop,Sedum,Crassulaceae,Kalanchoe fedtschenkoi,2,EXACT,100,Kalanchoe fedtschenkoi,Kalanchoe fedtschenkoi,Kalanchoe,Crassulaceae,sai_auto
+Sedum sediforme,,Sedum,Crassulaceae,Sempervivum tectorum,1,EXACT,99,Sempervivum tectorum,Sempervivum tectorum,Sempervivum,Crassulaceae,sai_auto
+Sedum spathulifolium,Colorado stonecrop,Sedum,Crassulaceae,Crassula ovata,1,EXACT,99,Crassula ovata,Crassula ovata,Crassula,Crassulaceae,sai_auto
+Tagetes patula,African Marigold,Tagetes,Asteraceae,Parsley,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Tagetes patula,African Marigold,Tagetes,Asteraceae,Rudbeckia laciniata,1,EXACT,100,Rudbeckia laciniata,Rudbeckia laciniata,Rudbeckia,Asteraceae,sai_auto
+Trachelospermum jasminoides,Confederate Jasmine,Trachelospermum,Apocynaceae,Carissa carandas,1,EXACT,99,Carissa carandas,Carissa carandas,Carissa,Apocynaceae,sai_auto
+Trachelospermum jasminoides,Confederate Jasmine,Trachelospermum,Apocynaceae,English ivy,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Trachelospermum jasminoides,Confederate Jasmine,Trachelospermum,Apocynaceae,Ficus benjamini,1,FUZZY,96,Ficus benjamina,Ficus benjamina,Ficus,Moraceae,sai_auto
+Trachelospermum jasminoides,Confederate Jasmine,Trachelospermum,Apocynaceae,Photinia frascatiensis,1,HIGHERRANK,95,Photinia,,Photinia,Rosaceae,can_duyet
+Trachelospermum jasminoides,Confederate Jasmine,Trachelospermum,Apocynaceae,Vinca minor,1,EXACT,99,Vinca minor,Vinca minor,Vinca,Apocynaceae,sai_auto
+Tradescantia fluminensis,Wandering-Jew,Tradescantia,Commelinaceae,Chlorophytum comosum Vittatum,1,EXACT,87,Chlorophytum comosum,Chlorophytum comosum,Chlorophytum,Asparagaceae,can_duyet
+Tradescantia fluminensis,Wandering-Jew,Tradescantia,Commelinaceae,Epipremnum aureum,1,EXACT,100,Epipremnum aureum,Epipremnum aureum,Epipremnum,Araceae,sai_auto
+Tradescantia fluminensis,Wandering-Jew,Tradescantia,Commelinaceae,Sansevieria trifasciata,1,EXACT,100,Sansevieria trifasciata,Dracaena trifasciata,Dracaena,Asparagaceae,sai_auto
+Tradescantia sillamontana,Wooly Spiderwort,Tradescantia,Commelinaceae,Kalanchoe tomentosa,2,EXACT,100,Kalanchoe tomentosa,Kalanchoe tomentosa,Kalanchoe,Crassulaceae,sai_auto
+Tradescantia sillamontana,Wooly Spiderwort,Tradescantia,Commelinaceae,Lamium tomentosum,1,EXACT,99,Lamium tomentosum,Lamium tomentosum,Lamium,Lamiaceae,sai_auto
+Tradescantia sillamontana,Wooly Spiderwort,Tradescantia,Commelinaceae,Senecio rowleyanus,2,EXACT,99,Senecio rowleyanus,Senecio rowleyanus,Senecio,Asteraceae,sai_auto
+Tradescantia sillamontana,Wooly Spiderwort,Tradescantia,Commelinaceae,Stachys byzantina,1,EXACT,99,Stachys byzantina,Stachys byzantina,Stachys,Lamiaceae,sai_auto
+Trifolium alpestre,Owl-Head Clover,Trifolium,Fabaceae,Astragalus danicus,1,EXACT,100,Astragalus danicus,Astragalus danicus,Astragalus,Fabaceae,sai_auto
+Trifolium alpestre,Owl-Head Clover,Trifolium,Fabaceae,Red Clover,9,HIGHERRANK,99,Plantae,,,,can_duyet
+Trifolium alpinum,Alpine Clover,Trifolium,Fabaceae,Astragalus sempervirens,1,EXACT,100,Astragalus sempervirens,Astragalus sempervirens,Astragalus,Fabaceae,sai_auto
+Trifolium campestre,Hop Trefoil,Trifolium,Fabaceae,Black Medick,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Trifolium dubium,Lesser Trefoil,Trifolium,Fabaceae,Black Medick,2,HIGHERRANK,99,Plantae,,,,can_duyet
+Trifolium dubium,Lesser Trefoil,Trifolium,Fabaceae,Clover,2,HIGHERRANK,99,Plantae,,,,can_duyet
+Trifolium stellatum,Starry Clover,Trifolium,Fabaceae,Claytonia parviflora,1,EXACT,99,Claytonia parviflora,Claytonia parviflora,Claytonia,Montiaceae,sai_auto
+Trifolium stellatum,Starry Clover,Trifolium,Fabaceae,Medicago polymorpha,1,EXACT,99,Medicago polymorpha,Medicago polymorpha,Medicago,Fabaceae,sai_auto
+Vaccaria hispanica,Cowherb,Vaccaria,Caryophyllaceae,Dianthus barbatus,1,EXACT,99,Dianthus barbatus,Dianthus barbatus,Dianthus,Caryophyllaceae,sai_auto
+Vaccaria hispanica,Cowherb,Vaccaria,Caryophyllaceae,Gentiana scabra,1,EXACT,100,Gentiana scabra,Gentiana scabra,Gentiana,Gentianaceae,sai_auto
+Vaccaria hispanica,Cowherb,Vaccaria,Caryophyllaceae,Limonium sinuatum,1,EXACT,100,Limonium sinuatum,Limonium sinuatum,Limonium,Plumbaginaceae,sai_auto
+Vaccaria hispanica,Cowherb,Vaccaria,Caryophyllaceae,Linum usitatissimum,1,EXACT,99,Linum usitatissimum,Linum usitatissimum,Linum,Linaceae,sai_auto
+Vaccaria hispanica,Cowherb,Vaccaria,Caryophyllaceae,Silene dioica,2,EXACT,99,Silene dioica,Silene dioica,Silene,Caryophyllaceae,sai_auto
+Viscaria vulgaris,Sticky Catchfly,Viscaria,Caryophyllaceae,Anacamptis pyramidalis,1,EXACT,100,Anacamptis pyramidalis,Anacamptis pyramidalis,Anacamptis,Orchidaceae,sai_auto
+Viscaria vulgaris,Sticky Catchfly,Viscaria,Caryophyllaceae,Lychnis flos-cuculi,1,EXACT,100,Lychnis flos-cuculi,Silene flos-cuculi,Silene,Caryophyllaceae,sai_auto
+Viscaria vulgaris,Sticky Catchfly,Viscaria,Caryophyllaceae,Red Campion,1,HIGHERRANK,99,Plantae,,,,can_duyet
+Viscaria vulgaris,Sticky Catchfly,Viscaria,Caryophyllaceae,Silene flos-cuculi,1,EXACT,99,Silene flos-cuculi,Silene flos-cuculi,Silene,Caryophyllaceae,sai_auto
+Viscaria vulgaris,Sticky Catchfly,Viscaria,Caryophyllaceae,Silene gallica,1,EXACT,99,Silene gallica,Silene gallica,Silene,Caryophyllaceae,sai_auto
+Viscaria vulgaris,Sticky Catchfly,Viscaria,Caryophyllaceae,Vipers-bugloss,1,HIGHERRANK,99,Plantae,,,,can_duyet

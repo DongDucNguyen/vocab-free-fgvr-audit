@@ -1,0 +1,83 @@
+{
+  "dataset": "flowers",
+  "method": "efiner",
+  "runs": 10,
+  "api_calls_made": 0,
+  "network_disabled": true,
+  "names_source": "upstream/FineR/experiments/flower102/guess/flower_llm_gussed_names_3.json",
+  "names_sha256": "87c1a669f296fa36bc758edfb411c92b280fe3e4f64ce6cb7ad3257635fb2f67",
+  "sentences_source": "upstream/E-FineR/data/incontext_sentences/flowers/flowers_guessed_100.json",
+  "sentences_sha256": "c0acc76cb6f145b2395fc85fb29070fce6d394dbe040e83dee9c24dac8ee45e8",
+  "upstream_commits": {
+    "FineR": "6a98db0a487726f1b2ccb2fdc982af0882e766d5",
+    "E-FineR": "341559586366d4cde59dc4b7331b92e1208675aa"
+  },
+  "metrics": {
+    "cACC": {
+      "mean": 64.99268173686778,
+      "std_sample": 0.27802583270688425
+    },
+    "sACC": {
+      "mean": 53.86887788772583,
+      "std_sample": 0.07178490853356276
+    },
+    "sACC_multi_v1": {
+      "mean": 62.95547734159031,
+      "std_sample": 0.05168430830157085
+    },
+    "name_accept_v1": {
+      "mean": 25.384615384615383,
+      "std_sample": 0.13702212431673164
+    },
+    "sACC_multi_v2": {
+      "mean": 62.1790483002644,
+      "std_sample": 0.05398128630477786
+    },
+    "name_accept_v2": {
+      "mean": 24.125874125874127,
+      "std_sample": 0.13568592194702425
+    },
+    "NMI": {
+      "mean": 81.65503146264426,
+      "std_sample": 0.10790703844717305
+    },
+    "ARI": {
+      "mean": 64.21106651688167,
+      "std_sample": 0.33180702273800056
+    }
+  },
+  "reference_table1": {
+    "cACC": 64.8,
+    "sACC": 54.0
+  },
+  "cACC_absolute_difference": 0.19268173686778312,
+  "within_1_5_points": true,
+  "candidate_names": 700,
+  "selected_names": [
+    166,
+    166,
+    166,
+    166,
+    166,
+    166,
+    166,
+    166,
+    166,
+    166
+  ],
+  "test_images": 6149,
+  "features_reused_from": "outputs/features/pilot_b/flowers/5a87062342f7da1b",
+  "elapsed_seconds": 44.875030517578125,
+  "python": "3.12.10",
+  "torch": "2.7.1+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "code_sha256": {
+    "pilot_b/replay_baselines.py": "5f8a40aaabcf97b80c3d9b303205764d8078c266e7de9a9aa5069c93b0eb6e51",
+    "pilot_b/replay.py": "b99882abc12baf44b5bf7015ac543ea2469187ba6fe2d9acd4462f4c50a118ac",
+    "pilot_a/run_local.py": "e90a6e9809491c355517120d5231974dbe44daced586528cdba0ae4b16f06995"
+  },
+  "limitations": [
+    "Discovery images: the FiNDR authors set (FineR describe keys are class_index, not file names, so identity with the FineR discovery set cannot be checked directly).",
+    "Stable seeds differ from upstream RNG stream."
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "names": [
+    "Abutilon hybridum",
+    "Abutilon megapotamicum",
+    "Aconitum napellus",
+    "Adenium obesum",
+    "Adonis ramosa",
+    "African Daisy",
+    "African Marigold",
+    "Alpinia purpurata",
+    "Alstroemeria",
+    "Anemone hupehensis",
+    "Anthurium andraeanum",
+    "Aquilegia canadensis",
+    "Aquilegia vulgaris",
+    "Artichoke",
+    "Astrantia major",
+    "Azalea",
+    "Barberton daisy",
+    "Bellis perennis",
+    "Bird of Paradise",
+    "Black-eyed Susan",
+    "Blackberry Lily",
+    "Blackberry lily",
+    "Blanket Flower",
+    "Bougainvillea",
+    "Bull Thistle",
+    "Buttercup",
+    "Calendula officinalis",
+    "California Poppy",
+    "California poppy",
+    "Calla Lily",
+    "Calla lily",
+    "Camellia japonica",
+    "Campanula",
+    "Campanula medium",
+    "Canna indica",
+    "Cardoon",
+    "Cattleya",
+    "Celosia argentea",
+    "Celosia cristata",
+    "Chamomile",
+    "Clematis",
+    "Coltsfoot",
+    "Columbine",
+    "Convolvulus arvensis",
+    "Convolvulus sabatius",
+    "Cosmos bipinnatus",
+    "Costus woodsonii",
+    "Crocus sativus",
+    "Crocus vernus",
+    "Curcuma zedoaria",
+    "Cyclamen persicum",
+    "Dahlia",
+    "Dahlia pinnata",
+    "Dandelion",
+    "Datura wrightii",
+    "Dendrobium",
+    "Dianthus barbatus",
+    "Dianthus caryophyllus",
+    "Digitalis purpurea",
+    "Echinacea purpurea",
+    "Echinops ritro",
+    "Eryngium maritimum",
+    "Eryngium planum",
+    "Erysimum",
+    "Eustoma",
+    "Eustoma grandiflorum",
+    "Evening Primrose",
+    "Fritillaria meleagris",
+    "Gaillardia aristata",
+    "Gaillardia pulchella",
+    "Gaura lindheimeri",
+    "Gazania rigens",
+    "Gentiana",
+    "Gentiana acaulis",
+    "Gentiana scabra",
+    "Gladiolus",
+    "Globe Thistle",
+    "Globeflower",
+    "Glory Lily",
+    "Grape Hyacinth",
+    "Guzmania lingulata",
+    "Helianthus annuus",
+    "Helleborus orientalis",
+    "Hemerocallis",
+    "Hibiscus",
+    "Hibiscus rosa-sinensis",
+    "Hibiscus trionum",
+    "Hippeastrum",
+    "Hollyhock",
+    "Ipomoea obscura",
+    "Iris germanica",
+    "Iris pseudacorus",
+    "Japanese Anemone",
+    "King Protea",
+    "Ladys Slipper Orchid",
+    "Lathyrus odoratus",
+    "Love-in-a-mist",
+    "Magnolia denudata",
+    "Magnolia stellata",
+    "Malva sylvestris",
+    "Matilija poppy",
+    "Mexican sunflower",
+    "Monarda didyma",
+    "Moonflower",
+    "Morning Glory",
+    "Narcissus cyclamineus",
+    "Narcissus pseudonarcissus",
+    "Nasturtium",
+    "Nelumbo nucifera",
+    "Neoregelia",
+    "Nerine bowdenii",
+    "Nerine sarniensis",
+    "Nymphaea",
+    "Nymphaea odorata",
+    "Papaver rhoeas",
+    "Paphiopedilum",
+    "Paphiopedilum rothschildianum",
+    "Passiflora caerulea",
+    "Passiflora edulis",
+    "Passionflower",
+    "Pelargonium",
+    "Petunia",
+    "Phalaenopsis",
+    "Phalaenopsis amabilis",
+    "Phlox paniculata",
+    "Platycodon grandiflorus",
+    "Plumeria",
+    "Poinsettia",
+    "Primula veris",
+    "Primula vulgaris",
+    "Protea cynaroides",
+    "Ranunculus aquatilis",
+    "Rhododendron",
+    "Rhododendron calendulaceum",
+    "Rosa",
+    "Rosa Iceberg",
+    "Ruellia simplex",
+    "Scabiosa columbaria",
+    "Siam Tulip",
+    "Snakes Head Fritillary",
+    "Snapdragon",
+    "Sweet Pea",
+    "Sweet Scabious",
+    "Tagetes erecta",
+    "Thorn Apple",
+    "Tiger Lily",
+    "Tillandsia cyanea",
+    "Tricyrtis hirta",
+    "Trollius europaeus",
+    "Trumpet creeper",
+    "Trumpetbush",
+    "Viola cornuta",
+    "Viola tricolor",
+    "Wallflower",
+    "White Poinsettia",
+    "Wood Anemone",
+    "Yellow Flag Iris",
+    "Zantedeschia aethiopica"
+  ],
+  "prompt": "Below is a list of names of flower species, produced by an automatic system. Some entries may be different names for the same species: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same species. Do not group names of different species, even very similar or closely related ones.\n\nReturn only a JSON object {\"groups\": [[\"name\", \"name\"], ...]} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\nAbutilon hybridum\nAbutilon megapotamicum\nAconitum napellus\nAdenium obesum\nAdonis ramosa\nAfrican Daisy\nAfrican Marigold\nAlpinia purpurata\nAlstroemeria\nAnemone hupehensis\nAnthurium andraeanum\nAquilegia canadensis\nAquilegia vulgaris\nArtichoke\nAstrantia major\nAzalea\nBarberton daisy\nBellis perennis\nBird of Paradise\nBlack-eyed Susan\nBlackberry Lily\nBlackberry lily\nBlanket Flower\nBougainvillea\nBull Thistle\nButtercup\nCalendula officinalis\nCalifornia Poppy\nCalifornia poppy\nCalla Lily\nCalla lily\nCamellia japonica\nCampanula\nCampanula medium\nCanna indica\nCardoon\nCattleya\nCelosia argentea\nCelosia cristata\nChamomile\nClematis\nColtsfoot\nColumbine\nConvolvulus arvensis\nConvolvulus sabatius\nCosmos bipinnatus\nCostus woodsonii\nCrocus sativus\nCrocus vernus\nCurcuma zedoaria\nCyclamen persicum\nDahlia\nDahlia pinnata\nDandelion\nDatura wrightii\nDendrobium\nDianthus barbatus\nDianthus caryophyllus\nDigitalis purpurea\nEchinacea purpurea\nEchinops ritro\nEryngium maritimum\nEryngium planum\nErysimum\nEustoma\nEustoma grandiflorum\nEvening Primrose\nFritillaria meleagris\nGaillardia aristata\nGaillardia pulchella\nGaura lindheimeri\nGazania rigens\nGentiana\nGentiana acaulis\nGentiana scabra\nGladiolus\nGlobe Thistle\nGlobeflower\nGlory Lily\nGrape Hyacinth\nGuzmania lingulata\nHelianthus annuus\nHelleborus orientalis\nHemerocallis\nHibiscus\nHibiscus rosa-sinensis\nHibiscus trionum\nHippeastrum\nHollyhock\nIpomoea obscura\nIris germanica\nIris pseudacorus\nJapanese Anemone\nKing Protea\nLadys Slipper Orchid\nLathyrus odoratus\nLove-in-a-mist\nMagnolia denudata\nMagnolia stellata\nMalva sylvestris\nMatilija poppy\nMexican sunflower\nMonarda didyma\nMoonflower\nMorning Glory\nNarcissus cyclamineus\nNarcissus pseudonarcissus\nNasturtium\nNelumbo nucifera\nNeoregelia\nNerine bowdenii\nNerine sarniensis\nNymphaea\nNymphaea odorata\nPapaver rhoeas\nPaphiopedilum\nPaphiopedilum rothschildianum\nPassiflora caerulea\nPassiflora edulis\nPassionflower\nPelargonium\nPetunia\nPhalaenopsis\nPhalaenopsis amabilis\nPhlox paniculata\nPlatycodon grandiflorus\nPlumeria\nPoinsettia\nPrimula veris\nPrimula vulgaris\nProtea cynaroides\nRanunculus aquatilis\nRhododendron\nRhododendron calendulaceum\nRosa\nRosa Iceberg\nRuellia simplex\nScabiosa columbaria\nSiam Tulip\nSnakes Head Fritillary\nSnapdragon\nSweet Pea\nSweet Scabious\nTagetes erecta\nThorn Apple\nTiger Lily\nTillandsia cyanea\nTricyrtis hirta\nTrollius europaeus\nTrumpet creeper\nTrumpetbush\nViola cornuta\nViola tricolor\nWallflower\nWhite Poinsettia\nWood Anemone\nYellow Flag Iris\nZantedeschia aethiopica",
+  "response": {
+    "raw_text": "```json\n{\n  \"groups\": [\n    [\"African Daisy\", \"Barberton daisy\"],\n    [\"Blackberry Lily\", \"Blackberry lily\"],\n    [\"Calla Lily\", \"Calla lily\"],\n    [\"California Poppy\", \"California poppy\"],\n    [\"Dahlia\", \"Dahlia pinnata\"],\n    [\"Eustoma\", \"Eustoma grandiflorum\"],\n    [\"Gentiana\", \"Gentiana acaulis\", \"Gentiana scabra\"],\n    [\"Hibiscus\", \"Hibiscus rosa-sinensis\", \"Hibiscus trionum\"],\n    [\"Hippeastrum\", \"King Protea\"],\n    [\"Ladys Slipper Orchid\", \"Paphiopedilum\", \"Paphiopedilum rothschildianum\"],\n    [\"Magnolia denudata\", \"Magnolia stellata\"],\n    [\"Narcissus cyclamineus\", \"Narcissus pseudonarcissus\"],\n    [\"Passiflora caerulea\", \"Passionflower\"],\n    [\"Pelargonium\", \"Geranium\"],\n    [\"Phalaenopsis\", \"Phalaenopsis amabilis\"],\n    [\"Primula veris\", \"Primula vulgaris\"],\n    [\"Protea cynaroides\", \"King Protea\"],\n    [\"Rosa\", \"Rosa Iceberg\"],\n    [\"Snapdragon\", \"Antirrhinum majus\"],\n    [\"Tagetes erecta\", \"African Marigold\"],\n    [\"Tillandsia cyanea\", \"Pink Quill\"],\n    [\"Viola cornuta\", \"Viola tricolor\"],\n    [\"Wallflower\", \"Cheiranthus cheiri\"],\n    [\"White Poinsettia\", \"Poinsettia\"]\n  ]\n}\n```",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 1062,
+      "completion_tokens": 379,
+      "total_tokens": 1441,
+      "cost": 0.0012286,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0012286,
+        "upstream_inference_prompt_cost": 0.0008496,
+        "upstream_inference_completions_cost": 0.000379
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1797508912-wcsn8xYnp6sZU7wAjEj3",
+    "seconds": 14.173126935958862,
+    "sent_at_unix": 1797508911.2673607
+  },
+  "groups": [
+    [
+      "African Daisy",
+      "Barberton daisy"
+    ],
+    [
+      "Blackberry Lily",
+      "Blackberry lily"
+    ],
+    [
+      "Calla Lily",
+      "Calla lily"
+    ],
+    [
+      "California Poppy",
+      "California poppy"
+    ],
+    [
+      "Dahlia",
+      "Dahlia pinnata"
+    ],
+    [
+      "Eustoma",
+      "Eustoma grandiflorum"
+    ],
+    [
+      "Gentiana",
+      "Gentiana acaulis",
+      "Gentiana scabra"
+    ],
+    [
+      "Hibiscus",
+      "Hibiscus rosa-sinensis",
+      "Hibiscus trionum"
+    ],
+    [
+      "Hippeastrum",
+      "King Protea"
+    ],
+    [
+      "Ladys Slipper Orchid",
+      "Paphiopedilum",
+      "Paphiopedilum rothschildianum"
+    ],
+    [
+      "Magnolia denudata",
+      "Magnolia stellata"
+    ],
+    [
+      "Narcissus cyclamineus",
+      "Narcissus pseudonarcissus"
+    ],
+    [
+      "Passiflora caerulea",
+      "Passionflower"
+    ],
+    [
+      "Pelargonium",
+      "Geranium"
+    ],
+    [
+      "Phalaenopsis",
+      "Phalaenopsis amabilis"
+    ],
+    [
+      "Primula veris",
+      "Primula vulgaris"
+    ],
+    [
+      "Protea cynaroides",
+      "King Protea"
+    ],
+    [
+      "Rosa",
+      "Rosa Iceberg"
+    ],
+    [
+      "Snapdragon",
+      "Antirrhinum majus"
+    ],
+    [
+      "Tagetes erecta",
+      "African Marigold"
+    ],
+    [
+      "Tillandsia cyanea",
+      "Pink Quill"
+    ],
+    [
+      "Viola cornuta",
+      "Viola tricolor"
+    ],
+    [
+      "Wallflower",
+      "Cheiranthus cheiri"
+    ],
+    [
+      "White Poinsettia",
+      "Poinsettia"
+    ]
+  ],
+  "unknown_names_ignored": [
+    "Antirrhinum majus",
+    "Cheiranthus cheiri",
+    "Geranium",
+    "Pink Quill"
+  ]
+}

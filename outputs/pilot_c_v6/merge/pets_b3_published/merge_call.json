@@ -1,0 +1,135 @@
+{
+  "names": [
+    "Abyssinian Cat",
+    "American Staffordshire Terrier",
+    "Basset Hound",
+    "Beagle",
+    "Bengal Cat",
+    "Bombay Cat",
+    "Boxer",
+    "Boxer Dog",
+    "British Shorthair",
+    "British Shorthair Cat",
+    "Chihuahua",
+    "Cocker Spaniel",
+    "Dachshund",
+    "Dalmatian",
+    "Dog",
+    "Domestic Cat",
+    "Egyptian Mau",
+    "English Bulldog",
+    "English Cocker Spaniel",
+    "English Setter",
+    "Flat Coated Retriever",
+    "German Shorthaired Pointer",
+    "Goldendoodle",
+    "Great Pyrenees",
+    "Havanese",
+    "Jack Russell Terrier",
+    "Japanese Chin",
+    "Keeshond",
+    "Komondor",
+    "Labrador Retriever",
+    "Leonberger",
+    "Maine Coon",
+    "Miniature Pinscher",
+    "Newfoundland Dog",
+    "Persian Cat",
+    "Pomeranian",
+    "Pomeranian Dog",
+    "Pug",
+    "Ragdoll Cat",
+    "Ragdoll Kitten",
+    "Russian Blue",
+    "Saint Bernard",
+    "Samoyed",
+    "Samoyed Dog",
+    "Scottish Terrier",
+    "Shiba Inu",
+    "Siamese",
+    "Siamese Cat",
+    "Soft Coated Wheaten Terrier",
+    "Somali Cat",
+    "Sphynx Cat",
+    "St. Bernard",
+    "Staffordshire Bull Terrier",
+    "Vizsla",
+    "West Highland White Terrier",
+    "Yorkshire Terrier"
+  ],
+  "prompt": "Below is a list of names of pet breeds, produced by an automatic system. Some entries may be different names for the same breed: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same breed. Do not group names of different breeds, even very similar or closely related ones.\n\nReturn only a JSON object {\"groups\": [[\"name\", \"name\"], ...]} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\nAbyssinian Cat\nAmerican Staffordshire Terrier\nBasset Hound\nBeagle\nBengal Cat\nBombay Cat\nBoxer\nBoxer Dog\nBritish Shorthair\nBritish Shorthair Cat\nChihuahua\nCocker Spaniel\nDachshund\nDalmatian\nDog\nDomestic Cat\nEgyptian Mau\nEnglish Bulldog\nEnglish Cocker Spaniel\nEnglish Setter\nFlat Coated Retriever\nGerman Shorthaired Pointer\nGoldendoodle\nGreat Pyrenees\nHavanese\nJack Russell Terrier\nJapanese Chin\nKeeshond\nKomondor\nLabrador Retriever\nLeonberger\nMaine Coon\nMiniature Pinscher\nNewfoundland Dog\nPersian Cat\nPomeranian\nPomeranian Dog\nPug\nRagdoll Cat\nRagdoll Kitten\nRussian Blue\nSaint Bernard\nSamoyed\nSamoyed Dog\nScottish Terrier\nShiba Inu\nSiamese\nSiamese Cat\nSoft Coated Wheaten Terrier\nSomali Cat\nSphynx Cat\nSt. Bernard\nStaffordshire Bull Terrier\nVizsla\nWest Highland White Terrier\nYorkshire Terrier",
+  "response": {
+    "raw_text": "```json\n{\n  \"groups\": [\n    [\"Boxer\", \"Boxer Dog\"],\n    [\"British Shorthair\", \"British Shorthair Cat\"],\n    [\"Dog\", \"Domestic Cat\"],\n    [\"English Cocker Spaniel\", \"Cocker Spaniel\"],\n    [\"Pomeranian\", \"Pomeranian Dog\"],\n    [\"Samoyed\", \"Samoyed Dog\"],\n    [\"Saint Bernard\", \"St. Bernard\"],\n    [\"Staffordshire Bull Terrier\", \"American Staffordshire Terrier\"],\n    [\"Ragdoll Cat\", \"Ragdoll Kitten\"],\n    [\"Siamese\", \"Siamese Cat\"]\n  ]\n}\n```",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 397,
+      "completion_tokens": 137,
+      "total_tokens": 534,
+      "cost": 0.0004034,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004034,
+        "upstream_inference_prompt_cost": 0.0002664,
+        "upstream_inference_completions_cost": 0.000137
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1797505987-S7G5xJG7S7FDEet0A1Rf",
+    "seconds": 5.324692726135254,
+    "sent_at_unix": 1797505987.5452929
+  },
+  "groups": [
+    [
+      "Boxer",
+      "Boxer Dog"
+    ],
+    [
+      "British Shorthair",
+      "British Shorthair Cat"
+    ],
+    [
+      "Dog",
+      "Domestic Cat"
+    ],
+    [
+      "English Cocker Spaniel",
+      "Cocker Spaniel"
+    ],
+    [
+      "Pomeranian",
+      "Pomeranian Dog"
+    ],
+    [
+      "Samoyed",
+      "Samoyed Dog"
+    ],
+    [
+      "Saint Bernard",
+      "St. Bernard"
+    ],
+    [
+      "Staffordshire Bull Terrier",
+      "American Staffordshire Terrier"
+    ],
+    [
+      "Ragdoll Cat",
+      "Ragdoll Kitten"
+    ],
+    [
+      "Siamese",
+      "Siamese Cat"
+    ]
+  ],
+  "unknown_names_ignored": []
+}

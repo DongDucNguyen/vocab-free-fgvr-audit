@@ -1,0 +1,112 @@
+{
+  "baseline_test": {
+    "cACC": {
+      "mean": 57.69926838659992,
+      "std_sample": 0.1958070458026292
+    },
+    "sACC": {
+      "mean": 76.56731009483337,
+      "std_sample": 0.08629554738923467
+    },
+    "NMI": {
+      "mean": 79.4959319765467,
+      "std_sample": 0.12184595771457621
+    },
+    "ARI": {
+      "mean": 42.59375444619806,
+      "std_sample": 0.3192533786490706
+    }
+  },
+  "baseline_validation": {
+    "cACC_mean": 58.685,
+    "cACC_std": 0.21864481598143576,
+    "sACC_mean": 75.68454146385193,
+    "sACC_std": 0.09880804947331212
+  },
+  "selected": {
+    "B16": "B16_clip_raw_all_cos_a0.5",
+    "overall": "L14_clip_ensemble_all_cos_a0.7",
+    "pets_B16": "B16_clip_raw_all_dot_a0.9",
+    "pets_overall": "L14_clip_raw_voted_cos_a1.0"
+  },
+  "test": {
+    "B16": {
+      "id": "B16_clip_raw_all_cos_a0.5",
+      "cACC_mean": 57.42010011551789,
+      "sACC_mean": 76.10976934432983,
+      "cACC_gain": -0.27916827108202824,
+      "sACC_gain": -0.45754075050354004,
+      "bootstrap_cACC_gain": {
+        "replicates": 500,
+        "seed": 20261113,
+        "percentile_95_interval": [
+          -0.9886888717751227,
+          0.5942433577204448
+        ],
+        "unit": "paired test image, averaged over 10 fixed augmentation seeds; Hungarian recomputed",
+        "limitation": "Conditional on this split, vocabulary and selected configurations; not a correction for validation selection or dataset shift."
+      },
+      "classes_improved": 93,
+      "classes_worse": 91
+    },
+    "overall": {
+      "id": "L14_clip_ensemble_all_cos_a0.7",
+      "cACC_mean": 63.46361185983828,
+      "sACC_mean": 78.87989699840546,
+      "cACC_gain": 5.7643434732383625,
+      "sACC_gain": 2.3125869035720825,
+      "bootstrap_cACC_gain": {
+        "replicates": 500,
+        "seed": 20261113,
+        "percentile_95_interval": [
+          4.540094339622643,
+          6.937331536388139
+        ],
+        "unit": "paired test image, averaged over 10 fixed augmentation seeds; Hungarian recomputed",
+        "limitation": "Conditional on this split, vocabulary and selected configurations; not a correction for validation selection or dataset shift."
+      },
+      "classes_improved": 117,
+      "classes_worse": 69
+    },
+    "pets_B16": {
+      "id": "B16_clip_raw_all_dot_a0.9",
+      "cACC_mean": 56.93299961494032,
+      "sACC_mean": 76.33169829845428,
+      "cACC_gain": -0.7662687716595968,
+      "sACC_gain": -0.23561179637908936,
+      "bootstrap_cACC_gain": {
+        "replicates": 500,
+        "seed": 20261113,
+        "percentile_95_interval": [
+          -1.4757893723527147,
+          0.009722757027338793
+        ],
+        "unit": "paired test image, averaged over 10 fixed augmentation seeds; Hungarian recomputed",
+        "limitation": "Conditional on this split, vocabulary and selected configurations; not a correction for validation selection or dataset shift."
+      },
+      "classes_improved": 78,
+      "classes_worse": 96
+    },
+    "pets_overall": {
+      "id": "L14_clip_raw_voted_cos_a1.0",
+      "cACC_mean": 61.85983827493261,
+      "sACC_mean": 79.2020857334137,
+      "cACC_gain": 4.160569888332695,
+      "sACC_gain": 2.6347756385803223,
+      "bootstrap_cACC_gain": {
+        "replicates": 500,
+        "seed": 20261113,
+        "percentile_95_interval": [
+          2.8599345398536817,
+          5.188149788217173
+        ],
+        "unit": "paired test image, averaged over 10 fixed augmentation seeds; Hungarian recomputed",
+        "limitation": "Conditional on this split, vocabulary and selected configurations; not a correction for validation selection or dataset shift."
+      },
+      "classes_improved": 116,
+      "classes_worse": 70
+    }
+  },
+  "api_calls": 0,
+  "comparable_to_table1": false
+}

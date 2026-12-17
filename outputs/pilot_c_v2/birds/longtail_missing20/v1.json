@@ -1,0 +1,96 @@
+{
+  "dataset": "birds",
+  "scenario": "longtail_missing20",
+  "candidate_names": 217,
+  "selected_before_merge": 172,
+  "selected_after_merge": 172,
+  "merged_selected_names": [],
+  "runs": [
+    {
+      "seed": 1,
+      "cACC": 51.605108733172244,
+      "sACC": 73.76871109008789,
+      "NMI": 77.6881663097929,
+      "selected_names": 172
+    },
+    {
+      "seed": 2,
+      "cACC": 51.34622022782188,
+      "sACC": 73.74164462089539,
+      "NMI": 77.6563549345764,
+      "selected_names": 172
+    },
+    {
+      "seed": 3,
+      "cACC": 51.328960994131855,
+      "sACC": 73.586106300354,
+      "NMI": 77.70098047788966,
+      "selected_names": 172
+    },
+    {
+      "seed": 4,
+      "cACC": 51.57059026579219,
+      "sACC": 73.65476489067078,
+      "NMI": 77.73071438579193,
+      "selected_names": 172
+    },
+    {
+      "seed": 5,
+      "cACC": 51.55333103210218,
+      "sACC": 73.76333475112915,
+      "NMI": 77.79971218896364,
+      "selected_names": 172
+    },
+    {
+      "seed": 6,
+      "cACC": 51.27718329306179,
+      "sACC": 73.62208366394043,
+      "NMI": 77.61638050379696,
+      "selected_names": 172
+    },
+    {
+      "seed": 7,
+      "cACC": 51.43251639627201,
+      "sACC": 73.73496890068054,
+      "NMI": 77.6770429323546,
+      "selected_names": 172
+    },
+    {
+      "seed": 8,
+      "cACC": 51.518812564722126,
+      "sACC": 73.79763722419739,
+      "NMI": 77.63912705650989,
+      "selected_names": 172
+    },
+    {
+      "seed": 9,
+      "cACC": 51.69140490162237,
+      "sACC": 73.76992702484131,
+      "NMI": 77.82368068636937,
+      "selected_names": 172
+    },
+    {
+      "seed": 10,
+      "cACC": 51.36347946151191,
+      "sACC": 73.67579340934753,
+      "NMI": 77.5950311200482,
+      "selected_names": 172
+    }
+  ],
+  "metrics": {
+    "cACC": {
+      "mean": 51.468760787021054,
+      "std_sample": 0.13818169762684282
+    },
+    "sACC": {
+      "mean": 73.71149718761444,
+      "std_sample": 0.07185283616047623
+    },
+    "NMI": {
+      "mean": 77.69271905960936,
+      "std_sample": 0.07449220897205248
+    }
+  },
+  "records_sha256": "d435d15de3ced6125207a411b49ab7a184260a0cd4b5e256f098e1011daabec3",
+  "manifest_sha256": "b0cb18fe442852dcd8b0a7992f42b6e1d065f28e53e925fe97416c34a152f61b"
+}

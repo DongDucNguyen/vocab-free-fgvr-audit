@@ -1,0 +1,8 @@
+{
+  "model": "qwen/qwen2.5-vl-72b-instruct",
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "system": "You are a professional ornithologist and an expert in bird classification.\n    ",
+  "prompt": "What is the exact bird species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+  "protocol_sha256": "046d04c6825ae3dc7df7ba7e4ff25ab1fb00b033be105268176ff22eb827433d",
+  "meta_sha256": "c45a6ce855cee384f209f7ec50a425a6d0e03ae34163eb42de7a70f670e29781"
+}

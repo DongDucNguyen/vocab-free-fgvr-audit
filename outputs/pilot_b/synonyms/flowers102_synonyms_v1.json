@@ -1,0 +1,2033 @@
+{
+  "dataset": "flowers",
+  "version": "v1",
+  "classes": 102,
+  "source_class_order": "upstream data_stats.py FLOWER_STATS",
+  "author": "Claude (AI), chưa đối chiếu Wikidata/chuyên gia",
+  "entries": [
+    {
+      "class": "Pink Primrose",
+      "rank": "species",
+      "scientific": [
+        "Oenothera speciosa"
+      ],
+      "common": [
+        "pink evening primrose",
+        "showy evening primrose",
+        "pinkladies",
+        "pink ladies",
+        "Mexican evening primrose"
+      ],
+      "broader": [
+        "evening primrose",
+        "Oenothera"
+      ],
+      "genus": "Oenothera",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hard-leaved Pocket Orchid",
+      "rank": "species",
+      "scientific": [
+        "Paphiopedilum micranthum"
+      ],
+      "common": [
+        "silver slipper orchid"
+      ],
+      "broader": [
+        "slipper orchid",
+        "lady's slipper orchid",
+        "lady slipper orchid",
+        "Paphiopedilum",
+        "paphiopedilum orchid"
+      ],
+      "genus": "Paphiopedilum",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Canterbury Bells",
+      "rank": "species",
+      "scientific": [
+        "Campanula medium"
+      ],
+      "common": [
+        "cup and saucer"
+      ],
+      "broader": [
+        "bellflower",
+        "Campanula"
+      ],
+      "genus": "Campanula",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Sweet Pea",
+      "rank": "species",
+      "scientific": [
+        "Lathyrus odoratus"
+      ],
+      "common": [],
+      "broader": [
+        "Lathyrus"
+      ],
+      "genus": "Lathyrus",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "English Marigold",
+      "rank": "species",
+      "scientific": [
+        "Calendula officinalis"
+      ],
+      "common": [
+        "pot marigold",
+        "common marigold",
+        "Scotch marigold",
+        "calendula",
+        "ruddles"
+      ],
+      "broader": [
+        "Calendula"
+      ],
+      "genus": "Calendula",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [
+        "marigold"
+      ],
+      "note": "\"marigold\" cũng là tên lớp Tagetes",
+      "confidence": "high"
+    },
+    {
+      "class": "Tiger Lily",
+      "rank": "species",
+      "scientific": [
+        "Lilium lancifolium",
+        "Lilium tigrinum"
+      ],
+      "common": [],
+      "broader": [
+        "lily",
+        "Lilium"
+      ],
+      "genus": "Lilium",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Moon Orchid",
+      "rank": "species",
+      "scientific": [
+        "Phalaenopsis amabilis"
+      ],
+      "common": [],
+      "broader": [
+        "moth orchid",
+        "Phalaenopsis",
+        "phalaenopsis orchid"
+      ],
+      "genus": "Phalaenopsis",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bird Of Paradise",
+      "rank": "species",
+      "scientific": [
+        "Strelitzia reginae"
+      ],
+      "common": [
+        "bird of paradise flower",
+        "crane flower"
+      ],
+      "broader": [
+        "Strelitzia"
+      ],
+      "genus": "Strelitzia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Monkshood",
+      "rank": "genus",
+      "scientific": [
+        "Aconitum"
+      ],
+      "common": [
+        "monk's hood",
+        "aconite",
+        "wolfsbane",
+        "wolf's bane"
+      ],
+      "broader": [],
+      "genus": "Aconitum",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Globe Thistle",
+      "rank": "genus",
+      "scientific": [
+        "Echinops"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Echinops",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Snapdragon",
+      "rank": "species",
+      "scientific": [
+        "Antirrhinum majus"
+      ],
+      "common": [
+        "common snapdragon",
+        "dragon flower",
+        "antirrhinum"
+      ],
+      "broader": [],
+      "genus": "Antirrhinum",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Colt'S Foot",
+      "rank": "species",
+      "scientific": [
+        "Tussilago farfara"
+      ],
+      "common": [
+        "coltsfoot",
+        "colt's foot"
+      ],
+      "broader": [],
+      "genus": "Tussilago",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "King Protea",
+      "rank": "species",
+      "scientific": [
+        "Protea cynaroides"
+      ],
+      "common": [
+        "giant protea",
+        "honeypot sugarbush"
+      ],
+      "broader": [
+        "protea",
+        "Protea"
+      ],
+      "genus": "Protea",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Spear Thistle",
+      "rank": "species",
+      "scientific": [
+        "Cirsium vulgare"
+      ],
+      "common": [
+        "bull thistle",
+        "common thistle"
+      ],
+      "broader": [
+        "thistle",
+        "Cirsium"
+      ],
+      "genus": "Cirsium",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Yellow Iris",
+      "rank": "species",
+      "scientific": [
+        "Iris pseudacorus"
+      ],
+      "common": [
+        "yellow flag",
+        "yellow flag iris",
+        "yellow water iris"
+      ],
+      "broader": [
+        "iris"
+      ],
+      "genus": "Iris",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Globe-Flower",
+      "rank": "species",
+      "scientific": [
+        "Trollius europaeus"
+      ],
+      "common": [
+        "globeflower",
+        "globe flower",
+        "European globeflower",
+        "European globe flower"
+      ],
+      "broader": [
+        "Trollius"
+      ],
+      "genus": "Trollius",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Purple Coneflower",
+      "rank": "species",
+      "scientific": [
+        "Echinacea purpurea"
+      ],
+      "common": [
+        "eastern purple coneflower",
+        "echinacea"
+      ],
+      "broader": [
+        "coneflower"
+      ],
+      "genus": "Echinacea",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Peruvian Lily",
+      "rank": "genus",
+      "scientific": [
+        "Alstroemeria"
+      ],
+      "common": [
+        "lily of the Incas"
+      ],
+      "broader": [],
+      "genus": "Alstroemeria",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Balloon Flower",
+      "rank": "species",
+      "scientific": [
+        "Platycodon grandiflorus",
+        "Platycodon grandiflorum"
+      ],
+      "common": [
+        "Chinese bellflower",
+        "balloonflower"
+      ],
+      "broader": [],
+      "genus": "Platycodon",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Giant White Arum Lily",
+      "rank": "species",
+      "scientific": [
+        "Zantedeschia aethiopica"
+      ],
+      "common": [
+        "arum lily",
+        "calla lily",
+        "white arum lily",
+        "white calla",
+        "calla",
+        "lily of the Nile"
+      ],
+      "broader": [
+        "Zantedeschia"
+      ],
+      "genus": "Zantedeschia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Fire Lily",
+      "rank": "species",
+      "scientific": [
+        "Gloriosa superba",
+        "Gloriosa rothschildiana"
+      ],
+      "common": [
+        "flame lily",
+        "glory lily",
+        "gloriosa lily",
+        "climbing lily",
+        "gloriosa"
+      ],
+      "broader": [],
+      "genus": "Gloriosa",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "\"fire lily\" cũng dùng cho Lilium bulbiferum/Cyrtanthus",
+      "confidence": "medium"
+    },
+    {
+      "class": "Pincushion Flower",
+      "rank": "genus",
+      "scientific": [
+        "Scabiosa"
+      ],
+      "common": [
+        "scabious"
+      ],
+      "broader": [],
+      "genus": "Scabiosa",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Fritillary",
+      "rank": "genus",
+      "scientific": [
+        "Fritillaria"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Fritillaria",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "ảnh Oxford chủ yếu là Fritillaria meleagris (snake's head fritillary)",
+      "confidence": "high"
+    },
+    {
+      "class": "Red Ginger",
+      "rank": "species",
+      "scientific": [
+        "Alpinia purpurata"
+      ],
+      "common": [
+        "ostrich plume ginger",
+        "pink cone ginger",
+        "red ginger lily",
+        "jungle king"
+      ],
+      "broader": [
+        "Alpinia",
+        "ginger"
+      ],
+      "genus": "Alpinia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Grape Hyacinth",
+      "rank": "genus",
+      "scientific": [
+        "Muscari"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Muscari",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Corn Poppy",
+      "rank": "species",
+      "scientific": [
+        "Papaver rhoeas"
+      ],
+      "common": [
+        "common poppy",
+        "field poppy",
+        "Flanders poppy",
+        "red poppy",
+        "corn rose"
+      ],
+      "broader": [
+        "poppy",
+        "Papaver"
+      ],
+      "genus": "Papaver",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Prince Of Wales Feathers",
+      "rank": "species",
+      "scientific": [
+        "Amaranthus hypochondriacus"
+      ],
+      "common": [
+        "prince's feather"
+      ],
+      "broader": [
+        "Amaranthus",
+        "amaranth"
+      ],
+      "genus": "Amaranthus",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [
+        "Celosia",
+        "Celosia argentea",
+        "Celosia cristata",
+        "Celosia plumosa",
+        "plumed celosia"
+      ],
+      "note": "tên thông dụng không thống nhất, một số nguồn dùng cho Celosia; cần xem ảnh",
+      "confidence": "low"
+    },
+    {
+      "class": "Stemless Gentian",
+      "rank": "species",
+      "scientific": [
+        "Gentiana acaulis"
+      ],
+      "common": [
+        "trumpet gentian"
+      ],
+      "broader": [
+        "gentian",
+        "Gentiana"
+      ],
+      "genus": "Gentiana",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Artichoke",
+      "rank": "species",
+      "scientific": [
+        "Cynara cardunculus var. scolymus",
+        "Cynara scolymus"
+      ],
+      "common": [
+        "globe artichoke",
+        "French artichoke"
+      ],
+      "broader": [
+        "Cynara cardunculus",
+        "Cynara"
+      ],
+      "genus": "Cynara",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Sweet William",
+      "rank": "species",
+      "scientific": [
+        "Dianthus barbatus"
+      ],
+      "common": [],
+      "broader": [
+        "Dianthus",
+        "pinks"
+      ],
+      "genus": "Dianthus",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Carnation",
+      "rank": "species",
+      "scientific": [
+        "Dianthus caryophyllus"
+      ],
+      "common": [
+        "clove pink",
+        "gillyflower"
+      ],
+      "broader": [
+        "Dianthus",
+        "pink"
+      ],
+      "genus": "Dianthus",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Garden Phlox",
+      "rank": "species",
+      "scientific": [
+        "Phlox paniculata"
+      ],
+      "common": [
+        "summer phlox",
+        "fall phlox",
+        "perennial phlox",
+        "tall phlox"
+      ],
+      "broader": [
+        "phlox"
+      ],
+      "genus": "Phlox",
+      "narrower": [],
+      "same_genus": [
+        "eastern phlox",
+        "creeping phlox",
+        "moss phlox"
+      ],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Love In The Mist",
+      "rank": "species",
+      "scientific": [
+        "Nigella damascena"
+      ],
+      "common": [
+        "love in a mist",
+        "ragged lady",
+        "devil in the bush"
+      ],
+      "broader": [
+        "Nigella"
+      ],
+      "genus": "Nigella",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Mexican Aster",
+      "rank": "species",
+      "scientific": [
+        "Cosmos bipinnatus"
+      ],
+      "common": [
+        "garden cosmos",
+        "cosmos"
+      ],
+      "broader": [],
+      "genus": "Cosmos",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Alpine Sea Holly",
+      "rank": "species",
+      "scientific": [
+        "Eryngium alpinum"
+      ],
+      "common": [
+        "queen of the Alps",
+        "alpine eryngo"
+      ],
+      "broader": [
+        "sea holly",
+        "Eryngium",
+        "eryngo"
+      ],
+      "genus": "Eryngium",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ruby-lipped Cattleya",
+      "rank": "species",
+      "scientific": [],
+      "common": [],
+      "broader": [
+        "Cattleya",
+        "cattleya orchid"
+      ],
+      "genus": "Cattleya",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "không rõ loài Cattleya cụ thể",
+      "confidence": "medium"
+    },
+    {
+      "class": "Cape Flower",
+      "rank": "species",
+      "scientific": [
+        "Nerine bowdenii"
+      ],
+      "common": [
+        "Cornish lily",
+        "Bowden lily"
+      ],
+      "broader": [
+        "Nerine"
+      ],
+      "genus": "Nerine",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [
+        "spider lily"
+      ],
+      "note": "tên thông dụng mơ hồ; theo ảnh Oxford thường là Nerine",
+      "confidence": "low"
+    },
+    {
+      "class": "Great Masterwort",
+      "rank": "species",
+      "scientific": [
+        "Astrantia major"
+      ],
+      "common": [],
+      "broader": [
+        "masterwort",
+        "Astrantia"
+      ],
+      "genus": "Astrantia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Siam Tulip",
+      "rank": "species",
+      "scientific": [
+        "Curcuma alismatifolia"
+      ],
+      "common": [
+        "summer tulip"
+      ],
+      "broader": [
+        "Curcuma"
+      ],
+      "genus": "Curcuma",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Lenten Rose",
+      "rank": "species",
+      "scientific": [
+        "Helleborus orientalis",
+        "Helleborus x hybridus",
+        "Helleborus hybridus"
+      ],
+      "common": [
+        "oriental hellebore"
+      ],
+      "broader": [
+        "hellebore",
+        "Helleborus"
+      ],
+      "genus": "Helleborus",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Barbeton Daisy",
+      "rank": "species",
+      "scientific": [
+        "Gerbera jamesonii"
+      ],
+      "common": [
+        "Barberton daisy",
+        "Transvaal daisy",
+        "gerbera",
+        "gerbera daisy"
+      ],
+      "broader": [],
+      "genus": "Gerbera",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Daffodil",
+      "rank": "genus",
+      "scientific": [
+        "Narcissus"
+      ],
+      "common": [
+        "narcissus"
+      ],
+      "broader": [],
+      "genus": "Narcissus",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Sword Lily",
+      "rank": "genus",
+      "scientific": [
+        "Gladiolus"
+      ],
+      "common": [
+        "gladioli",
+        "glads"
+      ],
+      "broader": [],
+      "genus": "Gladiolus",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Poinsettia",
+      "rank": "species",
+      "scientific": [
+        "Euphorbia pulcherrima"
+      ],
+      "common": [
+        "Christmas star",
+        "Christmas flower",
+        "lobster flower"
+      ],
+      "broader": [
+        "Euphorbia"
+      ],
+      "genus": "Euphorbia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bolero Deep Blue",
+      "rank": "unknown",
+      "scientific": [],
+      "common": [],
+      "broader": [],
+      "genus": null,
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "tên giống trồng; chưa xác định được loài gốc, mọi tên đều để \"chưa rõ\" cho đến khi tra cứu",
+      "confidence": "low"
+    },
+    {
+      "class": "Wallflower",
+      "rank": "species",
+      "scientific": [
+        "Erysimum cheiri",
+        "Cheiranthus cheiri"
+      ],
+      "common": [
+        "English wallflower",
+        "common wallflower"
+      ],
+      "broader": [
+        "Erysimum"
+      ],
+      "genus": "Erysimum",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Marigold",
+      "rank": "genus",
+      "scientific": [
+        "Tagetes"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Tagetes",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "\"marigold\" cũng dùng cho Calendula (lớp English Marigold)",
+      "confidence": "high"
+    },
+    {
+      "class": "Buttercup",
+      "rank": "genus",
+      "scientific": [
+        "Ranunculus"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Ranunculus",
+      "narrower": [
+        "greater spearwort",
+        "lesser spearwort",
+        "lesser celandine",
+        "meadow buttercup",
+        "creeping buttercup"
+      ],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Oxeye Daisy",
+      "rank": "species",
+      "scientific": [
+        "Leucanthemum vulgare",
+        "Chrysanthemum leucanthemum"
+      ],
+      "common": [
+        "ox-eye daisy",
+        "moon daisy",
+        "dog daisy",
+        "marguerite"
+      ],
+      "broader": [
+        "Leucanthemum"
+      ],
+      "genus": "Leucanthemum",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Common Dandelion",
+      "rank": "species",
+      "scientific": [
+        "Taraxacum officinale"
+      ],
+      "common": [
+        "dandelion"
+      ],
+      "broader": [
+        "Taraxacum"
+      ],
+      "genus": "Taraxacum",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Petunia",
+      "rank": "genus",
+      "scientific": [
+        "Petunia"
+      ],
+      "common": [
+        "garden petunia"
+      ],
+      "broader": [],
+      "genus": "Petunia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Wild Pansy",
+      "rank": "species",
+      "scientific": [
+        "Viola tricolor"
+      ],
+      "common": [
+        "heartsease",
+        "heart's ease",
+        "Johnny jump up"
+      ],
+      "broader": [
+        "Viola",
+        "violet"
+      ],
+      "genus": "Viola",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [
+        "pansy",
+        "garden pansy"
+      ],
+      "note": "pansy vườn (Viola x wittrockiana) lai từ V. tricolor",
+      "confidence": "high"
+    },
+    {
+      "class": "Primula",
+      "rank": "genus",
+      "scientific": [
+        "Primula"
+      ],
+      "common": [
+        "primrose"
+      ],
+      "broader": [],
+      "genus": "Primula",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Sunflower",
+      "rank": "species",
+      "scientific": [
+        "Helianthus annuus"
+      ],
+      "common": [
+        "common sunflower"
+      ],
+      "broader": [
+        "Helianthus"
+      ],
+      "genus": "Helianthus",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Pelargonium",
+      "rank": "genus",
+      "scientific": [
+        "Pelargonium"
+      ],
+      "common": [
+        "storksbill"
+      ],
+      "broader": [],
+      "genus": "Pelargonium",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [
+        "geranium",
+        "zonal geranium",
+        "ivy geranium",
+        "regal geranium"
+      ],
+      "note": "\"geranium\" thường dùng cho Pelargonium",
+      "confidence": "high"
+    },
+    {
+      "class": "Bishop of Llandaff",
+      "rank": "cultivar",
+      "scientific": [
+        "Dahlia 'Bishop of Llandaff'",
+        "Dahlia Bishop of Llandaff"
+      ],
+      "common": [
+        "bishop of llandaff dahlia"
+      ],
+      "broader": [
+        "dahlia",
+        "Dahlia pinnata",
+        "red dahlia",
+        "Dahlia hybrida"
+      ],
+      "genus": "Dahlia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Gaura",
+      "rank": "species",
+      "scientific": [
+        "Oenothera lindheimeri",
+        "Gaura lindheimeri"
+      ],
+      "common": [
+        "whirling butterflies",
+        "Lindheimer's beeblossom",
+        "white gaura"
+      ],
+      "broader": [],
+      "genus": "Gaura",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Geranium",
+      "rank": "genus",
+      "scientific": [
+        "Geranium"
+      ],
+      "common": [
+        "cranesbill",
+        "crane's bill",
+        "hardy geranium"
+      ],
+      "broader": [],
+      "genus": "Geranium",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [
+        "zonal geranium",
+        "Pelargonium",
+        "Pelargonium zonale"
+      ],
+      "note": "\"geranium\" thường dùng cho Pelargonium; ảnh Oxford cần xem lại",
+      "confidence": "medium"
+    },
+    {
+      "class": "Orange Dahlia",
+      "rank": "cultivar",
+      "scientific": [],
+      "common": [],
+      "broader": [
+        "dahlia",
+        "Dahlia"
+      ],
+      "genus": "Dahlia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "lớp theo màu hoa, không phải loài",
+      "confidence": "high"
+    },
+    {
+      "class": "Pink-yellow Dahlia",
+      "rank": "cultivar",
+      "scientific": [],
+      "common": [
+        "pink and yellow dahlia"
+      ],
+      "broader": [
+        "dahlia",
+        "Dahlia",
+        "decorative dahlia"
+      ],
+      "genus": "Dahlia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "lớp theo màu hoa, không phải loài",
+      "confidence": "high"
+    },
+    {
+      "class": "Cautleya Spicata",
+      "rank": "species",
+      "scientific": [
+        "Cautleya spicata"
+      ],
+      "common": [],
+      "broader": [
+        "Cautleya"
+      ],
+      "genus": "Cautleya",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Japanese Anemone",
+      "rank": "species",
+      "scientific": [
+        "Anemone hupehensis",
+        "Anemone x hybrida",
+        "Anemone hybrida",
+        "Eriocapitella hupehensis"
+      ],
+      "common": [
+        "Japanese thimbleweed"
+      ],
+      "broader": [
+        "anemone",
+        "Anemone"
+      ],
+      "genus": "Anemone",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Black-eyed Susan",
+      "rank": "species",
+      "scientific": [
+        "Rudbeckia hirta"
+      ],
+      "common": [
+        "brown-eyed susan",
+        "gloriosa daisy"
+      ],
+      "broader": [
+        "Rudbeckia",
+        "coneflower"
+      ],
+      "genus": "Rudbeckia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Silverbush",
+      "rank": "species",
+      "scientific": [
+        "Convolvulus cneorum"
+      ],
+      "common": [
+        "silver bush",
+        "shrubby bindweed"
+      ],
+      "broader": [
+        "Convolvulus",
+        "bindweed"
+      ],
+      "genus": "Convolvulus",
+      "narrower": [],
+      "same_genus": [
+        "field bindweed",
+        "ground morning glory"
+      ],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Californian Poppy",
+      "rank": "species",
+      "scientific": [
+        "Eschscholzia californica"
+      ],
+      "common": [
+        "California poppy",
+        "golden poppy",
+        "cup of gold"
+      ],
+      "broader": [
+        "Eschscholzia",
+        "poppy"
+      ],
+      "genus": "Eschscholzia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Osteospermum",
+      "rank": "genus",
+      "scientific": [
+        "Osteospermum"
+      ],
+      "common": [
+        "African daisy",
+        "Cape daisy",
+        "daisybush",
+        "African daisies osteospermum"
+      ],
+      "broader": [],
+      "genus": "Osteospermum",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Spring Crocus",
+      "rank": "species",
+      "scientific": [
+        "Crocus vernus"
+      ],
+      "common": [
+        "giant crocus",
+        "Dutch crocus"
+      ],
+      "broader": [
+        "crocus",
+        "Crocus"
+      ],
+      "genus": "Crocus",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bearded Iris",
+      "rank": "species",
+      "scientific": [
+        "Iris germanica",
+        "Iris x germanica"
+      ],
+      "common": [
+        "German iris"
+      ],
+      "broader": [
+        "iris",
+        "Iris"
+      ],
+      "genus": "Iris",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Windflower",
+      "rank": "genus",
+      "scientific": [
+        "Anemone"
+      ],
+      "common": [
+        "anemone"
+      ],
+      "broader": [],
+      "genus": "Anemone",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "ảnh Oxford thường là Anemone blanda / A. coronaria",
+      "confidence": "high"
+    },
+    {
+      "class": "Tree Poppy",
+      "rank": "species",
+      "scientific": [
+        "Dendromecon rigida",
+        "Romneya coulteri"
+      ],
+      "common": [
+        "bush poppy",
+        "Matilija poppy",
+        "California tree poppy",
+        "matilija"
+      ],
+      "broader": [
+        "poppy"
+      ],
+      "genus": null,
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "\"tree poppy\" dùng cho cả Dendromecon rigida và Romneya coulteri",
+      "confidence": "medium"
+    },
+    {
+      "class": "Gazania",
+      "rank": "genus",
+      "scientific": [
+        "Gazania"
+      ],
+      "common": [
+        "treasure flower"
+      ],
+      "broader": [],
+      "genus": "Gazania",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Azalea",
+      "rank": "group",
+      "scientific": [
+        "Rhododendron"
+      ],
+      "common": [],
+      "broader": [
+        "rhododendron"
+      ],
+      "genus": "Rhododendron",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "azalea là một nhóm trong chi Rhododendron",
+      "confidence": "high"
+    },
+    {
+      "class": "Water Lily",
+      "rank": "genus",
+      "scientific": [
+        "Nymphaea"
+      ],
+      "common": [
+        "waterlily"
+      ],
+      "broader": [],
+      "genus": "Nymphaea",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Rose",
+      "rank": "genus",
+      "scientific": [
+        "Rosa"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Rosa",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Thorn Apple",
+      "rank": "species",
+      "scientific": [
+        "Datura stramonium"
+      ],
+      "common": [
+        "thornapple",
+        "jimsonweed",
+        "jimson weed",
+        "devil's snare",
+        "devil's trumpet"
+      ],
+      "broader": [
+        "Datura"
+      ],
+      "genus": "Datura",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [
+        "angel trumpet",
+        "angel's trumpet",
+        "white angel trumpet"
+      ],
+      "note": "\"angel trumpet\" thường chỉ Brugmansia, đôi khi dùng cho Datura",
+      "confidence": "high"
+    },
+    {
+      "class": "Morning Glory",
+      "rank": "genus",
+      "scientific": [
+        "Ipomoea"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Ipomoea",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Passion Flower",
+      "rank": "genus",
+      "scientific": [
+        "Passiflora"
+      ],
+      "common": [
+        "passionflower",
+        "passion vine"
+      ],
+      "broader": [],
+      "genus": "Passiflora",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Lotus",
+      "rank": "species",
+      "scientific": [
+        "Nelumbo nucifera"
+      ],
+      "common": [
+        "sacred lotus",
+        "Indian lotus"
+      ],
+      "broader": [
+        "Nelumbo"
+      ],
+      "genus": "Nelumbo",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Toad Lily",
+      "rank": "genus",
+      "scientific": [
+        "Tricyrtis"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Tricyrtis",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Anthurium",
+      "rank": "genus",
+      "scientific": [
+        "Anthurium"
+      ],
+      "common": [
+        "flamingo flower",
+        "laceleaf",
+        "tailflower"
+      ],
+      "broader": [],
+      "genus": "Anthurium",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Frangipani",
+      "rank": "genus",
+      "scientific": [
+        "Plumeria"
+      ],
+      "common": [
+        "plumeria",
+        "temple tree"
+      ],
+      "broader": [],
+      "genus": "Plumeria",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Clematis",
+      "rank": "genus",
+      "scientific": [
+        "Clematis"
+      ],
+      "common": [
+        "leather flower",
+        "virgin's bower"
+      ],
+      "broader": [],
+      "genus": "Clematis",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hibiscus",
+      "rank": "genus",
+      "scientific": [
+        "Hibiscus"
+      ],
+      "common": [
+        "rose mallow"
+      ],
+      "broader": [],
+      "genus": "Hibiscus",
+      "narrower": [
+        "Chinese hibiscus",
+        "rose of sharon",
+        "tropical hibiscus"
+      ],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Columbine",
+      "rank": "genus",
+      "scientific": [
+        "Aquilegia"
+      ],
+      "common": [
+        "granny's bonnet"
+      ],
+      "broader": [],
+      "genus": "Aquilegia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Desert Rose",
+      "rank": "species",
+      "scientific": [
+        "Adenium obesum"
+      ],
+      "common": [
+        "impala lily",
+        "mock azalea",
+        "Sabi star",
+        "adenium"
+      ],
+      "broader": [],
+      "genus": "Adenium",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Tree Mallow",
+      "rank": "species",
+      "scientific": [
+        "Malva arborea",
+        "Lavatera arborea"
+      ],
+      "common": [
+        "tree lavatera",
+        "sea mallow",
+        "lavatera"
+      ],
+      "broader": [
+        "mallow",
+        "Malva"
+      ],
+      "genus": "Malva",
+      "narrower": [],
+      "same_genus": [
+        "common mallow",
+        "musk mallow"
+      ],
+      "ambiguous": [],
+      "note": "\"tree mallow\" cũng dùng cho các Lavatera/Malva dạng bụi khác",
+      "confidence": "medium"
+    },
+    {
+      "class": "Magnolia",
+      "rank": "genus",
+      "scientific": [
+        "Magnolia"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Magnolia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Cyclamen",
+      "rank": "genus",
+      "scientific": [
+        "Cyclamen"
+      ],
+      "common": [
+        "sowbread"
+      ],
+      "broader": [],
+      "genus": "Cyclamen",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Watercress",
+      "rank": "species",
+      "scientific": [
+        "Nasturtium officinale",
+        "Rorippa nasturtium-aquaticum"
+      ],
+      "common": [
+        "water cress"
+      ],
+      "broader": [],
+      "genus": "Nasturtium",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [
+        "nasturtium",
+        "Nasturtium majus",
+        "Tropaeolum majus",
+        "garden nasturtium"
+      ],
+      "note": "ảnh lớp này trong Oxford 102 được biết phần lớn là sen cạn (Tropaeolum, \"nasturtium\"); \"Nasturtium\" vừa là chi cải xoong vừa là tên thường của sen cạn",
+      "confidence": "medium"
+    },
+    {
+      "class": "Canna Lily",
+      "rank": "genus",
+      "scientific": [
+        "Canna"
+      ],
+      "common": [
+        "canna",
+        "Indian shot"
+      ],
+      "broader": [],
+      "genus": "Canna",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hippeastrum",
+      "rank": "genus",
+      "scientific": [
+        "Hippeastrum"
+      ],
+      "common": [
+        "amaryllis"
+      ],
+      "broader": [],
+      "genus": "Hippeastrum",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "\"amaryllis\" thường dùng cho Hippeastrum; Amaryllis belladonna là chi khác",
+      "confidence": "high"
+    },
+    {
+      "class": "Bee Balm",
+      "rank": "genus",
+      "scientific": [
+        "Monarda"
+      ],
+      "common": [
+        "bergamot",
+        "wild bergamot",
+        "Oswego tea",
+        "horsemint"
+      ],
+      "broader": [],
+      "genus": "Monarda",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ball Moss",
+      "rank": "species",
+      "scientific": [
+        "Tillandsia recurvata"
+      ],
+      "common": [
+        "ballmoss"
+      ],
+      "broader": [
+        "Tillandsia",
+        "air plant",
+        "bromeliad"
+      ],
+      "genus": "Tillandsia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "ảnh Oxford của lớp này có thể gồm nhiều loại dứa cảnh; cần xem ảnh",
+      "confidence": "medium"
+    },
+    {
+      "class": "Foxglove",
+      "rank": "species",
+      "scientific": [
+        "Digitalis purpurea"
+      ],
+      "common": [
+        "common foxglove",
+        "purple foxglove"
+      ],
+      "broader": [
+        "Digitalis"
+      ],
+      "genus": "Digitalis",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bougainvillea",
+      "rank": "genus",
+      "scientific": [
+        "Bougainvillea"
+      ],
+      "common": [
+        "paper flower",
+        "paperflower"
+      ],
+      "broader": [],
+      "genus": "Bougainvillea",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Camellia",
+      "rank": "genus",
+      "scientific": [
+        "Camellia"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Camellia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Mallow",
+      "rank": "genus",
+      "scientific": [
+        "Malva"
+      ],
+      "common": [],
+      "broader": [],
+      "genus": "Malva",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [
+        "Abutilon",
+        "flowering maple",
+        "Chinese lantern flower",
+        "Abutilon megapotamicum"
+      ],
+      "note": "\"mallow\" cũng dùng cho cả họ Malvaceae; ảnh Oxford cần xem lại",
+      "confidence": "low"
+    },
+    {
+      "class": "Mexican Petunia",
+      "rank": "species",
+      "scientific": [
+        "Ruellia simplex",
+        "Ruellia brittoniana",
+        "Ruellia tweediana"
+      ],
+      "common": [
+        "Britton's wild petunia",
+        "purple showers",
+        "Mexican bluebell"
+      ],
+      "broader": [
+        "Ruellia",
+        "wild petunia"
+      ],
+      "genus": "Ruellia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bromelia",
+      "rank": "genus",
+      "scientific": [
+        "Bromelia"
+      ],
+      "common": [],
+      "broader": [
+        "bromeliad",
+        "Bromeliaceae"
+      ],
+      "genus": "Bromelia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [
+        "Guzmania",
+        "Guzmania lingulata",
+        "Neoregelia",
+        "Aechmea",
+        "Vriesea"
+      ],
+      "note": "\"Bromelia\" trong Oxford 102 nhiều khả năng chỉ chung cây họ dứa; tên chi khác cần xem ảnh",
+      "confidence": "low"
+    },
+    {
+      "class": "Blanket Flower",
+      "rank": "genus",
+      "scientific": [
+        "Gaillardia"
+      ],
+      "common": [
+        "blanketflower",
+        "Indian blanket",
+        "firewheel",
+        "gaillardia"
+      ],
+      "broader": [],
+      "genus": "Gaillardia",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Trumpet Creeper",
+      "rank": "species",
+      "scientific": [
+        "Campsis radicans"
+      ],
+      "common": [
+        "trumpet vine",
+        "cow itch vine",
+        "hummingbird vine"
+      ],
+      "broader": [
+        "Campsis"
+      ],
+      "genus": "Campsis",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Blackberry Lily",
+      "rank": "species",
+      "scientific": [
+        "Iris domestica",
+        "Belamcanda chinensis"
+      ],
+      "common": [
+        "leopard lily",
+        "leopard flower"
+      ],
+      "broader": [
+        "Iris",
+        "Belamcanda"
+      ],
+      "genus": "Iris",
+      "narrower": [],
+      "same_genus": [],
+      "ambiguous": [],
+      "note": "",
+      "confidence": "high"
+    }
+  ]
+}

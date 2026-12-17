@@ -1,0 +1,14 @@
+{
+  "chosen": {
+    "category_singular": "bird",
+    "category_plural": "birds",
+    "unit_singular": "species",
+    "unit_plural": "species",
+    "expert_name": "ornithologist"
+  },
+  "votes": {
+    "bird / species": 3
+  },
+  "same_as_v1": true,
+  "rerun_main": false
+}

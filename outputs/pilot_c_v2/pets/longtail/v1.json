@@ -1,0 +1,96 @@
+{
+  "dataset": "pets",
+  "scenario": "longtail",
+  "candidate_names": 75,
+  "selected_before_merge": 60,
+  "selected_after_merge": 60,
+  "merged_selected_names": [],
+  "runs": [
+    {
+      "seed": 1,
+      "cACC": 75.55192150449714,
+      "sACC": 81.58624768257141,
+      "NMI": 85.76552469432023,
+      "selected_names": 60
+    },
+    {
+      "seed": 2,
+      "cACC": 75.90624148269282,
+      "sACC": 81.58122897148132,
+      "NMI": 85.87952874492669,
+      "selected_names": 60
+    },
+    {
+      "seed": 3,
+      "cACC": 76.09702916325975,
+      "sACC": 81.67250752449036,
+      "NMI": 86.08376674854942,
+      "selected_names": 60
+    },
+    {
+      "seed": 4,
+      "cACC": 75.8789860997547,
+      "sACC": 81.34406805038452,
+      "NMI": 85.74342438325496,
+      "selected_names": 60
+    },
+    {
+      "seed": 5,
+      "cACC": 76.04251839738349,
+      "sACC": 81.67759776115417,
+      "NMI": 85.88594544112354,
+      "selected_names": 60
+    },
+    {
+      "seed": 6,
+      "cACC": 75.49741073862087,
+      "sACC": 81.57681226730347,
+      "NMI": 85.81912959014394,
+      "selected_names": 60
+    },
+    {
+      "seed": 7,
+      "cACC": 75.90624148269282,
+      "sACC": 81.34830594062805,
+      "NMI": 85.76598498667994,
+      "selected_names": 60
+    },
+    {
+      "seed": 8,
+      "cACC": 75.85173071681656,
+      "sACC": 81.21102452278137,
+      "NMI": 85.73061475977866,
+      "selected_names": 60
+    },
+    {
+      "seed": 9,
+      "cACC": 76.20605069501227,
+      "sACC": 81.39921426773071,
+      "NMI": 85.85332794831969,
+      "selected_names": 60
+    },
+    {
+      "seed": 10,
+      "cACC": 76.20605069501227,
+      "sACC": 81.55233860015869,
+      "NMI": 85.9253190716755,
+      "selected_names": 60
+    }
+  ],
+  "metrics": {
+    "cACC": {
+      "mean": 75.91441809757426,
+      "std_sample": 0.2427786823769658
+    },
+    "sACC": {
+      "mean": 81.49493455886841,
+      "std_sample": 0.15801193228091198
+    },
+    "NMI": {
+      "mean": 85.84525663687727,
+      "std_sample": 0.1069936325767147
+    }
+  },
+  "records_sha256": "c49645e0c5c9ee0a59abd74a19e05eb316d03b07f84b807cdab6d8adecd271cc",
+  "manifest_sha256": "002415fe271c063b711cda0af87dc014664589087d2f78e629be4b6a08f4d4b8"
+}

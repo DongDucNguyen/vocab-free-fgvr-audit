@@ -1,0 +1,17 @@
+{
+  "images_completed": 600,
+  "images_required": 600,
+  "complete": true,
+  "remote_inference_calls": 0,
+  "main_seconds_total": 139.15318520041183,
+  "main_seconds_mean": 0.2319219753340197,
+  "main_seconds_median": 0.23084565001772717,
+  "meta": {
+    "category_plural": "birds",
+    "category_singular": "bird",
+    "expert_name": "ornithologist",
+    "unit_plural": "species",
+    "unit_singular": "species"
+  },
+  "unique_names": 293
+}

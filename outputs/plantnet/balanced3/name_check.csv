@@ -1,0 +1,301 @@
+﻿image_key,latin_gt,english_gt,prediction,category
+plantnet/1363778/train/2975063a6c56415b179676b63c1114d0bd466e28.jpg,Acacia retinodes,Water Wattle,Acacia pycnantha,dung_chi
+plantnet/1363778/train/767f4befa56eacf23766edad15525a20da66fb2b.jpg,Acacia retinodes,Water Wattle,Salix babylonica,khac
+plantnet/1363778/train/e5c95b5ffd79df2b9af4fcceb2f64c5eff2ecbce.jpg,Acacia retinodes,Water Wattle,Acacia melanoxylon,dung_chi
+plantnet/1405685/train/24fa17456f0cfa2a4cccc89d51b19f41aa87eadf.jpg,Acalypha wilkesiana,Match Me If You Can,Cercidiphyllum japonicum,khac
+plantnet/1405685/train/3c499917cb8319dc5ba1d14781999ae678025cd8.jpg,Acalypha wilkesiana,Match Me If You Can,Copper Beech,khac
+plantnet/1405685/train/9dfd6d004df4d8430cc64749b045f17e6e4934ee.jpg,Acalypha wilkesiana,Match Me If You Can,Fittonia,khac
+plantnet/1398111/train/7583ef0244344e99bba5e220115b077a69425090.jpg,Adenostyles alliariae,hedge-leaved adenostyle,Eutrochium purpureum,khac
+plantnet/1398111/train/c7e9d2a0dfad280e812f88e0c9a0d2cf3762108c.jpg,Adenostyles alliariae,hedge-leaved adenostyle,Ligularia dentata,khac
+plantnet/1398111/train/ff08fda9e27a26dcd3be49bb9115a83f51b659db.jpg,Adenostyles alliariae,hedge-leaved adenostyle,Verbena bonariensis,khac
+plantnet/1397303/train/5493bfed5a4334de48ea6d2530e97745903ab196.jpg,Adenostyles alpina,,Actaea simplex,khac
+plantnet/1397303/train/82722f8d547a5d5cc933b4a6a9a25c54ebf4a703.jpg,Adenostyles alpina,,Petasites hybridus,khac
+plantnet/1397303/train/d45bdf1edffdae0ff4cf5ecc78c66401eccdc036.jpg,Adenostyles alpina,,Veronica longifolia,khac
+plantnet/1389510/train/12050277186d0d1dbf0e1c987bc7d9b456588bba.jpg,Aegopodium podagraria,Ground-elder,Aegopodium podagraria,dung_latin
+plantnet/1389510/train/767e36f41297644f97dd2a909b1f0d8f32b501e4.jpg,Aegopodium podagraria,Ground-elder,Cow parsley,khac
+plantnet/1389510/train/8bf6f9be10c649730522f2604e90f003fc5a520a.jpg,Aegopodium podagraria,Ground-elder,Aegopodium podagraria,dung_latin
+plantnet/1420795/train/33ca834f3fa4e61772887865bc36295b4ff29253.jpg,Alocasia sanderiana,sander's alocasia,Alocasia amazonica,dung_chi
+plantnet/1420795/train/71291344e77bad4323cb9a7e268d719cefd5ec8e.jpg,Alocasia sanderiana,sander's alocasia,Alocasia amazonica,dung_chi
+plantnet/1420795/train/8c868843c4f66570f949417a4ba4e6d4dfe32d0d.jpg,Alocasia sanderiana,sander's alocasia,Alocasia amazonica,dung_chi
+plantnet/1359622/train/a68c395b8ead7feaa5e1ab9f6d91d61705d3d7dd.jpg,Althaea cannabina,Palmleaf Marshmallow,Geranium,khac
+plantnet/1359622/train/ef8714d94c1ca519e7f1dc50623af1147c8268d3.jpg,Althaea cannabina,Palmleaf Marshmallow,Malva sylvestris,khac
+plantnet/1359622/train/fee83387be16b8ed746e586890a637dc422e6f3e.jpg,Althaea cannabina,Palmleaf Marshmallow,Cannabis sativa,khac
+plantnet/1394394/train/92b36658f93c65adf9f98509ede16cae6a72ff8c.jpg,Anemone apennina,Blue Anemone,Anemone hepatica,dung_chi
+plantnet/1394394/train/b785ae06cdcd1b88c7d7f6a4b0e7ccd3b6c52c82.jpg,Anemone apennina,Blue Anemone,Anemone blanda,dung_chi
+plantnet/1394394/train/e2e15dcf308127b3b74ec5e4e934498feda93e9c.jpg,Anemone apennina,Blue Anemone,Anemone blanda,dung_chi
+plantnet/1360153/train/5f5c8a4c10f3d9ebc2234a5f80bbc98d2e8f975d.jpg,Anemone coronaria,Poppy Anemone,Anemone coronaria,dung_latin
+plantnet/1360153/train/ab2bccdec4f78250d4c27cbfc9dc43229c78849d.jpg,Anemone coronaria,Poppy Anemone,Anemone coronaria,dung_latin
+plantnet/1360153/train/d0719bc7646928bcca4e4c51f85c78af86211095.jpg,Anemone coronaria,Poppy Anemone,Anemone coronaria,dung_latin
+plantnet/1394420/train/7046d49cb30c127db39a75feb3d81f73a4cfcbe0.jpg,Anemone hepatica,Liverleaf,Hepatica americana,dung_ten_dong_nghia_latin
+plantnet/1394420/train/cc899ae76351ef14998e88ad036fb888894942db.jpg,Anemone hepatica,Liverleaf,Hepatica nobilis,dung_ten_dong_nghia_latin
+plantnet/1394420/train/cd936070db461dbab1552d959363ee2e2aeccd09.jpg,Anemone hepatica,Liverleaf,Hepatica nobilis,dung_ten_dong_nghia_latin
+plantnet/1397268/train/4ee6c2d5e12295dc3ba311a16f43dab81f1d91b5.jpg,Anemone hupehensis,Hubei Anemone,Anemone hupehensis,dung_latin
+plantnet/1397268/train/55a2621300d61f9590183d226c8fc6d0087e2beb.jpg,Anemone hupehensis,Hubei Anemone,Anemone hupehensis,dung_latin
+plantnet/1397268/train/9fd42a12804f33fb6713c0234db95ced6e141929.jpg,Anemone hupehensis,Hubei Anemone,Anemone hupehensis,dung_latin
+plantnet/1394489/train/3918818b4874a3453c337483fd98e68e203b6a5b.jpg,Anemone pulsatilla,Meadow Pasqueflower,Pulsatilla vulgaris,khac
+plantnet/1394489/train/6b4a2c486b4d5b116ea11b47027a37e97219da39.jpg,Anemone pulsatilla,Meadow Pasqueflower,Pulsatilla vulgaris,khac
+plantnet/1394489/train/b86e2a2ecc7903b298621c2b67c9d077673120cb.jpg,Anemone pulsatilla,Meadow Pasqueflower,Pasqueflower,khac
+plantnet/1394513/train/851992ccfe1e303492856e3a2b4acaef3cd9750a.jpg,Anemone vernalis,Spring Pasque Flower,Anemone patens,dung_chi
+plantnet/1394513/train/ca95ec8bcf01895222f6fa344b2a8fda9b070bb6.jpg,Anemone vernalis,Spring Pasque Flower,Pasqueflower,khac
+plantnet/1394513/train/cda740eea73b8b25ae9ac29547fe60ed3a1c4ed2.jpg,Anemone vernalis,Spring Pasque Flower,Pulsatilla vulgaris,khac
+plantnet/1397313/train/3cab4b1ef1b47853af88b784afa9da318e86d9e5.jpg,Angelica archangelica,Garden Angelica,Aegopodium podagraria,khac
+plantnet/1397313/train/7a6ca1cb7b0ec381aa824749270e2f9737ea00fb.jpg,Angelica archangelica,Garden Angelica,Angelica archangelica,dung_latin
+plantnet/1397313/train/aa2799a50e0bc3d7c67ddfb7ecfb719b24d7386d.jpg,Angelica archangelica,Garden Angelica,Angelica archangelica,dung_latin
+plantnet/1360998/train/50ef5e6e49fa244a7977c2a4e1e11e230895e388.jpg,Anthericum liliago,St Bernard's Lily,Ornithogalum narbonense,khac
+plantnet/1360998/train/aa8371c12d54f854756862b764f3276cfa73fbd7.jpg,Anthericum liliago,St Bernard's Lily,Liriope muscari,khac
+plantnet/1360998/train/efc836ce8132a37a83fe2251e69432e390a45d84.jpg,Anthericum liliago,St Bernard's Lily,Pancratium illyricum,khac
+plantnet/1409238/train/43b324ea7cdb11d220f7a4423e659139841810fa.jpg,Anthurium andraeanum,Flamingo-Lily,Anthurium andraeanum,dung_latin
+plantnet/1409238/train/7434156ada38c5e8d6dfd97ccfb9566ae9ceb0c8.jpg,Anthurium andraeanum,Flamingo-Lily,Anthurium andraeanum,dung_latin
+plantnet/1409238/train/c3171a6d8317d753434ee951cebd18685261bf7e.jpg,Anthurium andraeanum,Flamingo-Lily,Anthurium andraeanum,dung_latin
+plantnet/1409185/train/4fec6b47adb549e8f8bfdbf623b0ea992dbf0af7.jpg,Aphelandra squarrosa,saffron spike,Maranta leuconeura,khac
+plantnet/1409185/train/9ccb9d5597203e00c04bc35b73bc69a55150d841.jpg,Aphelandra squarrosa,saffron spike,Maranta leuconeura,khac
+plantnet/1409185/train/9effc82f1b03341bcf0a37332d694c30e401ea55.jpg,Aphelandra squarrosa,saffron spike,Maranta leuconeura,khac
+plantnet/1413002/train/6885d3331b69c02913bfe09649179663cc0e0cad.jpg,Aralia nudicaulis,Wild Sarsaparilla,Sambucus racemosa,khac
+plantnet/1413002/train/84510bce3ad5aec473ab230c6d00b6d4702f3c67.jpg,Aralia nudicaulis,Wild Sarsaparilla,Aralia nudicaulis,dung_latin
+plantnet/1413002/train/dba98026d2f9f1879e135a1d572bb3d46c4128b4.jpg,Aralia nudicaulis,Wild Sarsaparilla,Aralia nudicaulis,dung_latin
+plantnet/1363871/train/2ef478aa4fc082dd5e1655ffb49d01ee0b217b3f.jpg,Barbarea verna,American Winter-cress,Barbarea vulgaris,dung_chi
+plantnet/1363871/train/5382089a62cb713f19993e9073d98d27e5c1666f.jpg,Barbarea verna,American Winter-cress,Sisymbrium loeselii,khac
+plantnet/1363871/train/967ff6ce9bbf59bbcd422079ae8cd0a7ee6308b0.jpg,Barbarea verna,American Winter-cress,Begonia semperflorens,khac
+plantnet/1405686/train/266237cdf652ed775838541a285acb07953fa1ac.jpg,Breynia disticha,Snowbush,Eucalyptus,khac
+plantnet/1405686/train/79a9448808035ac312e9e93f191fa4553a12d286.jpg,Breynia disticha,Snowbush,Euphorbia milii,khac
+plantnet/1405686/train/f0d6b8b93cdf764ae5b26ab42d6232c13eb0ca7b.jpg,Breynia disticha,Snowbush,Pilea cadierei,khac
+plantnet/1398326/train/237e35a29aeb1d393f42b881e3fa83085f2c38d4.jpg,Calycanthus floridus,Carolina-allspice,Calycanthus floridus,dung_latin
+plantnet/1398326/train/6cfb3838b38fa877eadd2d9380588fdde004dbee.jpg,Calycanthus floridus,Carolina-allspice,Calycanthus floridus,dung_latin
+plantnet/1398326/train/7dfbddfdd015def01789cdf46dd89d1e04def971.jpg,Calycanthus floridus,Carolina-allspice,Calycanthus floridus,dung_latin
+plantnet/1357379/train/804668e0da4f0e93188fdb86f6efae81918f178d.jpg,Carthamus lanatus,Downy Safflower,Carthamus lanatus,dung_latin
+plantnet/1357379/train/80d1d6ac7ed8d43f41e1d8e9e583eab49df45d67.jpg,Carthamus lanatus,Downy Safflower,Safflower,khac
+plantnet/1357379/train/a9c1c2f3b47abb327f3f8aac632c968ec81e16a4.jpg,Carthamus lanatus,Downy Safflower,Scolymus hispanicus,khac
+plantnet/1362434/train/0189550b1854ceb69efd19fba3b8d0b04157ba4b.jpg,Centranthus angustifolius,,Valeriana officinalis,khac
+plantnet/1362434/train/08faea989ee1d7f303041ae978ff0a52ea87aaf1.jpg,Centranthus angustifolius,,Centranthus ruber,dung_chi
+plantnet/1362434/train/2bc76b0b1a6c0ec26a8694108876cf95a05dce51.jpg,Centranthus angustifolius,,Centranthus ruber,dung_chi
+plantnet/1397351/train/5ef122bbf1843d735e41cbc0569f975d0d0acdf8.jpg,Cirsium acaulon,Dwarf Thistle,Creeping Thistle,khac
+plantnet/1397351/train/a8454215aecebe73c37b6a51ccbf7e780ff9bc60.jpg,Cirsium acaulon,Dwarf Thistle,Cirsium rivulare,dung_chi
+plantnet/1397351/train/c5725eafd44d9dab5362e3d9424bc57dfe9af4d2.jpg,Cirsium acaulon,Dwarf Thistle,Cirsium acaule,dung_ten_dong_nghia_latin
+plantnet/1391192/train/1272307236651b9b7169dae61ae9802cfb5720af.jpg,Cirsium eriophorum,Woolly Thistle,Milk Thistle,khac
+plantnet/1391192/train/2190ec9d8baca7e468fed1d4830f5a2c0232005a.jpg,Cirsium eriophorum,Woolly Thistle,Carduus nutans,khac
+plantnet/1391192/train/77825b9b84bb972ce92b95b82d8637edea3c0b58.jpg,Cirsium eriophorum,Woolly Thistle,Milk Thistle,khac
+plantnet/1411524/train/6d77f3daa16dd8e60858a4a2a5193f11afa299c5.jpg,Conoclinium coelestinum,blue mistflower,Ageratum houstonianum,khac
+plantnet/1411524/train/aadc5f3fd109fe4d865ee0964f0ccc3e7760dfb3.jpg,Conoclinium coelestinum,blue mistflower,Ageratum houstonianum,khac
+plantnet/1411524/train/fac111bfe71410ab8f5a2c76ddfd0ef64d8d074f.jpg,Conoclinium coelestinum,blue mistflower,Ageratum houstonianum,khac
+plantnet/1385701/train/711b423523a32b9758a99409f15df37566a0438c.jpg,Couroupita guianensis,Cannonball Tree,Cannonball tree,dung_ten_anh
+plantnet/1385701/train/ab1d0fc7f1d577445692dde42f12a8a181efe45c.jpg,Couroupita guianensis,Cannonball Tree,Bombax ceiba,khac
+plantnet/1385701/train/b224840706003e6b7bab99997f3c9d158f5560b9.jpg,Couroupita guianensis,Cannonball Tree,Terminalia catappa,khac
+plantnet/1391483/train/a853c384471a7d9e2a0a68e8156e8e880ac7d157.jpg,Cucurbita maxima,Pumkin,Cucurbita pepo,dung_chi
+plantnet/1391483/train/d509466fa330182757751e862727d4dc94f4b7b0.jpg,Cucurbita maxima,Pumkin,Cucurbita pepo,dung_chi
+plantnet/1391483/train/eb9421b0f203fa874b3df7d61b17130a909bc710.jpg,Cucurbita maxima,Pumkin,Cucurbita pepo,dung_chi
+plantnet/1399145/train/6de049aa3beb3db3b72ca39bf19f8257dfb317d6.jpg,Cucurbita moschata,Calabaza,Cucurbita pepo,dung_ten_dong_nghia_latin
+plantnet/1399145/train/8a8b29b182a7f91d6245157dc96e877df191b987.jpg,Cucurbita moschata,Calabaza,Cucumis melo,khac
+plantnet/1399145/train/9049dbd0e6d13d986e2a4b44a42bbd98a7bfd3c1.jpg,Cucurbita moschata,Calabaza,Cotyledon tomentosa,khac
+plantnet/1384485/train/0d8a01f6b7c31a8f11c0d5ce6de0c1257f6ea40f.jpg,Cucurbita pepo,Marrow,Cucurbita pepo,dung_latin
+plantnet/1384485/train/1198012a810e7481bd74638db6022b63ed1341e8.jpg,Cucurbita pepo,Marrow,Cucurbita pepo,dung_latin
+plantnet/1384485/train/1bcf58b81fa144fa486719c7ce3e6b9d317324db.jpg,Cucurbita pepo,Marrow,Cucurbita pepo,dung_latin
+plantnet/1391529/train/27a1267eff54f36389570bfb50d7c67db5f3d2a7.jpg,Cytinus hypocistis,Yellow Cytinus,Sarcodes sanguinea,khac
+plantnet/1391529/train/89c77324438731f13c0dd1526f286955663de8c4.jpg,Cytinus hypocistis,Yellow Cytinus,Cytinus hypocistis,dung_latin
+plantnet/1391529/train/dcf8b6aa89496eaecca77ca4d0a215819ea6229e.jpg,Cytinus hypocistis,Yellow Cytinus,Sarcodes sanguinea,khac
+plantnet/1391649/train/3661bb8c6abc67e6035c081633e0362cd68b7675.jpg,Daphne cneorum,garland-flower,Daphne cneorum,dung_latin
+plantnet/1391649/train/5e8860af793cde0521688de77addf825852c8ca0.jpg,Daphne cneorum,garland-flower,Daphne cneorum,dung_latin
+plantnet/1391649/train/8fb773a0733ec893365ca76b88bfdac341f4aaa0.jpg,Daphne cneorum,garland-flower,Daphne cneorum,dung_latin
+plantnet/1391652/train/3b99c8569846e65a2ab95e62ff1ba2d164d3fff5.jpg,Daphne mezereum,Mezereon,Cornus mas,khac
+plantnet/1391652/train/56d597922ad10d3f315b2a61b9b63477af6311bd.jpg,Daphne mezereum,Mezereon,Daphne mezereum,dung_latin
+plantnet/1391652/train/61d97437abb0b46d15e0754ba68020efecaac89d.jpg,Daphne mezereum,Mezereon,Cercis canadensis,khac
+plantnet/1363227/train/0320e6dbc2398fd3100a3f707682942b4fca147d.jpg,Daucus carota,Queen Anne's Lace,Daucus carota,dung_latin
+plantnet/1363227/train/75a45c602c0274c2697b1361bd5480a9a27fc1ac.jpg,Daucus carota,Queen Anne's Lace,Daucus carota,dung_latin
+plantnet/1363227/train/b18c1107a55305ba7258631beb8a520995d79524.jpg,Daucus carota,Queen Anne's Lace,Queen Annes Lace,dung_ten_anh
+plantnet/1391797/train/30ebaeaabeff25c704ec0787761d17a1035d99aa.jpg,Dryas octopetala,Mountain Avens,Dryas octopetala,dung_latin
+plantnet/1391797/train/43207979ab2b088b28f990417d3819bac90580b7.jpg,Dryas octopetala,Mountain Avens,Dryas octopetala,dung_latin
+plantnet/1391797/train/e376d5f2224af10d86ae5d4286fa3123bbc81795.jpg,Dryas octopetala,Mountain Avens,Dryas octopetala,dung_latin
+plantnet/1362294/train/03f01da6310c7c8ea5605af3dbbfaf418b7a03df.jpg,Epipactis helleborine,Broad-leaved Helleborine,Epipactis palustris,dung_chi
+plantnet/1362294/train/2c3f5409ff7ad67b122bf031cde5dbd940a4fd17.jpg,Epipactis helleborine,Broad-leaved Helleborine,Maianthemum racemosum,khac
+plantnet/1362294/train/ee2a1aeab45afbc25692414b83a44c57d6c18227.jpg,Epipactis helleborine,Broad-leaved Helleborine,Epipactis palustris,dung_chi
+plantnet/1392094/train/3b8e1d7cc9b671e2d8f3f5a845c91a57ef0956e2.jpg,Erucastrum incanum,Hoary Mustard,Brassica rapa,khac
+plantnet/1392094/train/b365b328ff7a72a0a3f8defa87590f50c4ceb7bf.jpg,Erucastrum incanum,Hoary Mustard,Brassica nigra,khac
+plantnet/1392094/train/d9020ccb11c8243ccbf2a8013749a7534b417835.jpg,Erucastrum incanum,Hoary Mustard,Brassica rapa,khac
+plantnet/1361891/train/47c28478838f3ead7b9fe0282f537eaee3f6f521.jpg,Falcaria vulgaris,Longleaf,Queen Annes Lace,khac
+plantnet/1361891/train/664e376c2d802c5e8cad3330cb74b817325188df.jpg,Falcaria vulgaris,Longleaf,Coriandrum sativum,khac
+plantnet/1361891/train/706700b77df6184ba692dfa2758bee033bd1efb5.jpg,Falcaria vulgaris,Longleaf,Queen Annes lace,khac
+plantnet/1363991/train/04d475e8cc061e9f378b5c729718452091daede9.jpg,Fragaria vesca,Wild Strawberry,Fragaria vesca,dung_latin
+plantnet/1363991/train/25a66284bc78adcb29ac41971462dfa38dfd230c.jpg,Fragaria vesca,Wild Strawberry,Fragaria vesca,dung_latin
+plantnet/1363991/train/51c9f0a6069f6cc9de8c0cb51d3cc68dbf71778a.jpg,Fragaria vesca,Wild Strawberry,Duchesnea indica,khac
+plantnet/1397387/train/221ef2269e9027b9cf51c694018585dde297cf6d.jpg,Fragaria viridis,green strawberry,Fragaria vesca,dung_chi
+plantnet/1397387/train/56f6ff387bfe6916b02e2e2702e66d71841ca118.jpg,Fragaria viridis,green strawberry,Fragaria vesca,dung_chi
+plantnet/1397387/train/9f1b8a77aa7aa6703fdb789cd824400432d7279e.jpg,Fragaria viridis,green strawberry,Potentilla sterilis,khac
+plantnet/1359197/train/6e242ece48ab659e050e068f7a737b7897f6399c.jpg,Galega officinalis,Goat's-rue,Astragalus sinicus,khac
+plantnet/1359197/train/77710635fcd0bd565a8f479c5e54d61d43b9b89d.jpg,Galega officinalis,Goat's-rue,Galega officinalis,dung_latin
+plantnet/1359197/train/bde0f0a7fc6248444979dd8edcbe6f950bee7b1b.jpg,Galega officinalis,Goat's-rue,Astragalus sinicus,khac
+plantnet/1392695/train/5a1399b7c98774e7bec728a9ab8571fd21ae6ad4.jpg,Hebe salicifolia,Koromiko,Veronica longifolia,khac
+plantnet/1392695/train/84503c251d16682fbf7300d21f2c00b815fd69c3.jpg,Hebe salicifolia,Koromiko,Agonis flexuosa,khac
+plantnet/1392695/train/ad5f7f4a64a4d33bc70f2be3a58e7f914364de99.jpg,Hebe salicifolia,Koromiko,Vitex agnus-castus,khac
+plantnet/1357635/train/1a2ba765ae6cb3fa78da1d1f00eeaa60f2cbf956.jpg,Helminthotheca echioides,Bristly Oxtongue,Greater burdock,khac
+plantnet/1357635/train/81822a9c30145b15ad87bd81b0d66db63dc45960.jpg,Helminthotheca echioides,Bristly Oxtongue,Hawkweed,khac
+plantnet/1357635/train/a7a450c4cd7dc6478bb1d4cab643ae456d270ba1.jpg,Helminthotheca echioides,Bristly Oxtongue,Hawkweed,khac
+plantnet/1356781/train/1469948a10a5ff9d3cf568fafa86aa651fa8333f.jpg,Humulus lupulus,Hop,Rubus saxatilis,khac
+plantnet/1356781/train/51c832b931332e1bde17f2b7a91bdc2275f7a794.jpg,Humulus lupulus,Hop,Ipomoea purpurea,khac
+plantnet/1356781/train/99f9f520816cd197f5b24070ceaa350f5412f6bc.jpg,Humulus lupulus,Hop,Hydrangea arborescens,khac
+plantnet/1360550/train/11c78efa90f5c8a0637110026d73e7d15fd6bc84.jpg,Hyoscyamus albus,White Henbane,Phlomis fruticosa,khac
+plantnet/1360550/train/7fbdbfcf03b648482ce0f9a75967dab2f2f532c2.jpg,Hyoscyamus albus,White Henbane,Hyoscyamus albus,dung_latin
+plantnet/1360550/train/dd7fb7b56902b21fd61686a8383a77011000ac5f.jpg,Hyoscyamus albus,White Henbane,Hyoscyamus niger,dung_chi
+plantnet/1360555/train/190936b8dd1e27d445920d672bf6bd344ffe1432.jpg,Hyoscyamus niger,Henbane,Hyoscyamus niger,dung_latin
+plantnet/1360555/train/26067429ab4e3c67088c209565680341614338b9.jpg,Hyoscyamus niger,Henbane,Hyoscyamus niger,dung_latin
+plantnet/1360555/train/9144d1bfb467c1513f67402c6b1371fbaca314b5.jpg,Hyoscyamus niger,Henbane,Aconitum napellus,khac
+plantnet/1357652/train/14fc016f0a328a3cb6f173d35e7f43bae5ba6155.jpg,Hyoseris radiata,,Hawkbit,khac
+plantnet/1357652/train/603c82e8956a27689961b2c5639adf4a57c8e5b2.jpg,Hyoseris radiata,,Dandelion,khac
+plantnet/1357652/train/a5d48d10edc90a872d1699bc1208396f408d88cd.jpg,Hyoseris radiata,,Hawkbit,khac
+plantnet/1393241/train/02075e4edddc29c5d9e3624fde662edc3bd295c2.jpg,Hypericum calycinum,Rose-of-Sharon,Hypericum perforatum,dung_chi
+plantnet/1393241/train/29c0fb1e698971250fef49110621748aec3f644a.jpg,Hypericum calycinum,Rose-of-Sharon,Hypericum calycinum,dung_latin
+plantnet/1393241/train/2bf0861c3e81b5a938a6338c822e0641d87ea5e0.jpg,Hypericum calycinum,Rose-of-Sharon,Hypericum perforatum,dung_chi
+plantnet/1356022/train/36d288802f2bde802c4dec5708e685e2571f1de4.jpg,Hypericum perforatum,Perforate St John's-wort,Polygonum aviculare,khac
+plantnet/1356022/train/6a5d7f5f4b731ae2450c673ec7060ef455c515f7.jpg,Hypericum perforatum,Perforate St John's-wort,Hypericum perforatum,dung_latin
+plantnet/1356022/train/ec71a694471d673ad8d8918265836105c00c150b.jpg,Hypericum perforatum,Perforate St John's-wort,St. Johns wort,dung_ten_anh_khac
+plantnet/1358710/train/02577d990f9b1a387b0625002f8a34c08c3366a3.jpg,Hypericum tetrapterum,Square-stalked St John's-Wort,Hypericum perforatum,dung_chi
+plantnet/1358710/train/1d3c7264e1690b0d42b4f9c007da17b2da914f89.jpg,Hypericum tetrapterum,Square-stalked St John's-Wort,Hypericum perforatum,dung_chi
+plantnet/1358710/train/428c006afc91d30d3b4e3cf76ecdf51651c7fd00.jpg,Hypericum tetrapterum,Square-stalked St John's-Wort,Hypericum perforatum,dung_chi
+plantnet/1398515/train/28b0d56acfeeff91f991cc80b9c52d8f9e54c30d.jpg,Hypericum x hidcoteense,,Hypericum calycinum,dung_chi
+plantnet/1398515/train/981deb05943086d5caadac1597514c45aafd25c9.jpg,Hypericum x hidcoteense,,Hypericum calycinum,dung_chi
+plantnet/1398515/train/d24ebf387c97e1ef8a187532a9e7480a26e593cb.jpg,Hypericum x hidcoteense,,Hypericum calycinum,dung_chi
+plantnet/1397420/train/17362d8af1f96e2a6df5bcf95ea407af06e1f8a3.jpg,Lactuca perennis,Mountain Lettuce,Lactuca serriola,dung_chi
+plantnet/1397420/train/2fc1c1c02a14f48edbc83b00040f4adbab2fa594.jpg,Lactuca perennis,Mountain Lettuce,Lactuca perennis,dung_latin
+plantnet/1397420/train/de8de85ca0216de67f9c9fd8b5d8c736b12a4624.jpg,Lactuca perennis,Mountain Lettuce,Lactuca tatarica,dung_chi
+plantnet/1364173/train/8cfca3cfb9289cda72bb9161bc616d43456b3eeb.jpg,Lactuca serriola,Prickly Lettuce,Lactuca serriola,dung_latin
+plantnet/1364173/train/af02d27871e70fe5cc0cf96e3ba6fed0bcf295b6.jpg,Lactuca serriola,Prickly Lettuce,Lactuca serriola,dung_latin
+plantnet/1364173/train/c108f18e43386d5a252ffc9e0c10221182ed35e5.jpg,Lactuca serriola,Prickly Lettuce,Lactuca serriola,dung_latin
+plantnet/1356111/train/06b14b4f44f358ebe72989c6318076358bd2e37c.jpg,Lamium amplexicaule,Henbit Dead-nettle,Lamium amplexicaule,dung_latin
+plantnet/1356111/train/a0c796ee6c2d382f952cf5193f62772b0055a5b2.jpg,Lamium amplexicaule,Henbit Dead-nettle,Henbit,dung_ten_anh_khac
+plantnet/1356111/train/c22f66f2b9569f68ffbb9f0c10f93dc40897bc2a.jpg,Lamium amplexicaule,Henbit Dead-nettle,Red dead-nettle,khac
+plantnet/1393449/train/39020d37e34a2b0af57bac352d8f42d4ff13a4e4.jpg,Lathraea clandestina,Purple Toothwort,Lathraea clandestina,dung_latin
+plantnet/1393449/train/a281b1d8013a43d72223e96a148d75f4e3d628ac.jpg,Lathraea clandestina,Purple Toothwort,Lathraea squamaria,dung_chi
+plantnet/1393449/train/b384e945b487a37ad9fd6f5d46d4651426810584.jpg,Lathraea clandestina,Purple Toothwort,Lathraea clandestina,dung_latin
+plantnet/1393450/train/44a88ee2ae9b253dddb07d4ccdafbfdea096a122.jpg,Lathraea squamaria,Toothwort,Listera ovata,khac
+plantnet/1393450/train/e704c019f2e9bf752e441bfbe547c9d63359f2b3.jpg,Lathraea squamaria,Toothwort,Lathraea squamaria,dung_latin
+plantnet/1393450/train/ee6bc09bdc0c69511f9a6da3aa02d281152205d9.jpg,Lathraea squamaria,Toothwort,Helleborus niger,khac
+plantnet/1356126/train/47225a8534f9f978f5ddc2949c5db3b1b2ee1670.jpg,Lavandula dentata,French lavender,Lavandula angustifolia,dung_chi
+plantnet/1356126/train/7f4ebd90e077568bbf6fa412b41011e07c14a8c3.jpg,Lavandula dentata,French lavender,Lavandula angustifolia,dung_chi
+plantnet/1356126/train/c92a4a3ce618e96ec07f424f92f903409a84fe86.jpg,Lavandula dentata,French lavender,Artemisia arborescens,khac
+plantnet/1393466/train/12f21f64607a6b67c3258ffb08f007b914e1165c.jpg,Lavandula latifolia,Broad-leaved Lavender,Artemisia ludoviciana,khac
+plantnet/1393466/train/13c038ce5247b42f6b9b1241f501643c4138a4ec.jpg,Lavandula latifolia,Broad-leaved Lavender,Lavandula angustifolia,dung_ten_dong_nghia_latin
+plantnet/1393466/train/b693035684c5a9dbea0fea13727b69779ecdceaa.jpg,Lavandula latifolia,Broad-leaved Lavender,Artemisia ludoviciana,khac
+plantnet/1356692/train/43bf35deb7101183cc7827bec66567d3aa21324b.jpg,Lithodora fruticosa,Shrubby gromwell,Lupinus sp.,khac
+plantnet/1356692/train/67cadef18e582b273c04eccab0104a0373e22492.jpg,Lithodora fruticosa,Shrubby gromwell,Satureja montana,khac
+plantnet/1356692/train/e50190f40d0e02c39551668a86c9914ad98b99ed.jpg,Lithodora fruticosa,Shrubby gromwell,Lobelia erinus,khac
+plantnet/1393725/train/12c4e17ab240a183b555b95252ff697d5a5eb9ad.jpg,Maianthemum bifolium,May Lily,Convallaria majalis,khac
+plantnet/1393725/train/26bb053dd236842817771cf4b8ab17837e366890.jpg,Maianthemum bifolium,May Lily,Maianthemum bifolium,dung_latin
+plantnet/1393725/train/52689c2cdc39aff8ede19ed759e48f7ff76dd5e3.jpg,Maianthemum bifolium,May Lily,Maianthemum bifolium,dung_latin
+plantnet/1393846/train/0a6e52e3e74bc3e35de0f6a283e8ba13241a2187.jpg,Moehringia ciliata,Ciliate Sandwort,Chamaemelum nobile,khac
+plantnet/1393846/train/e42d7d1c95c00fef39bd204da19df7e1d92b797b.jpg,Moehringia ciliata,Ciliate Sandwort,Stellaria media,khac
+plantnet/1393846/train/eb75f451e3ac0781a4719ae056ef2c2471e823ae.jpg,Moehringia ciliata,Ciliate Sandwort,Stellaria media,khac
+plantnet/1372016/train/5ca2d2ff03946145bac9d3d798b6d1f302402628.jpg,Morinda citrifolia,Indian Mulberry,Noni,dung_ten_anh_khac
+plantnet/1372016/train/c6bcca326177dd8aa5398b90133374ab48e06a3f.jpg,Morinda citrifolia,Indian Mulberry,Coffea arabica,khac
+plantnet/1372016/train/d4912b03333297a987791c5d7fe9a6666c6a39dd.jpg,Morinda citrifolia,Indian Mulberry,Stephanotis floribunda,khac
+plantnet/1398041/train/242e15c270d8d147be4bfbe21e772d94233abbcb.jpg,Neotinea tridentata,Three-toothed orchid,Orchis militaris,khac
+plantnet/1398041/train/5f1e78e007c44084308297834999e913d60bc1a9.jpg,Neotinea tridentata,Three-toothed orchid,Orchis militaris,khac
+plantnet/1398041/train/f8f1c1834b42edef0adb13705223a29eec701223.jpg,Neotinea tridentata,Three-toothed orchid,Neotinea tridentata,dung_latin
+plantnet/1393946/train/02d876729d2863779e8017f9c9a1853632c55e62.jpg,Neotinea ustulata,Burnt Orchid,Listera cordata,khac
+plantnet/1393946/train/eba3983905b2e97089be97fddf6dd9b2ac4a2046.jpg,Neotinea ustulata,Burnt Orchid,Orchis mascula,khac
+plantnet/1393946/train/f5d404a295fa3da3a73a7833ffee84ee3eab1eaa.jpg,Neotinea ustulata,Burnt Orchid,Ophrys apifera,khac
+plantnet/1394120/train/390dc847a74b40503738abc2b53576886bbabcc1.jpg,Ophrys fuciflora,Late Spider-orchid,Ophrys tenthredinifera,dung_chi
+plantnet/1394120/train/5ffd22ce1b808141084e08561f680738866b209d.jpg,Ophrys fuciflora,Late Spider-orchid,Ophrys apifera,dung_chi
+plantnet/1394120/train/a9bc08ad5d11bbfcc2c4004c647bbb05c3014bef.jpg,Ophrys fuciflora,Late Spider-orchid,Ophrys apifera,dung_chi
+plantnet/1361666/train/34f951dd0bef78d9a133c2d6e7f14f8725324b6b.jpg,Ophrys scolopax,,Ophrys apifera,dung_chi
+plantnet/1361666/train/382c159e4937b8523bdd21be319a957539b3dafe.jpg,Ophrys scolopax,,Ophrys apifera,dung_chi
+plantnet/1361666/train/f7daf60f0cfd280bbefb0cf16e1c03827550fe37.jpg,Ophrys scolopax,,Ophrys apifera,dung_chi
+plantnet/1363126/train/1b43e8ae3cdfd30ce464ceff486688c5cb538d5c.jpg,Papaver argemone,Prickly Poppy,Ambrosia artemisiifolia,khac
+plantnet/1363126/train/61540664fae1d8468f0bc2ec7359117de916fc1a.jpg,Papaver argemone,Prickly Poppy,Dianthus barbatus,khac
+plantnet/1363126/train/71047a6ac530e4008c30202c422c3c53c3ba2ff5.jpg,Papaver argemone,Prickly Poppy,Papaver rhoeas,dung_chi
+plantnet/1363128/train/3aa720eabda93a1a80eafa690f504f32c4c26d3a.jpg,Papaver rhoeas,Common Poppy,Papaver rhoeas,dung_latin
+plantnet/1363128/train/5de602f180e5bf77ed9a4b42e9c418a3a358f77a.jpg,Papaver rhoeas,Common Poppy,Sonchus asper,khac
+plantnet/1363128/train/9b60e889c273753e08f2d4762e4a38d8e90021eb.jpg,Papaver rhoeas,Common Poppy,Papaver rhoeas,dung_latin
+plantnet/1363130/train/5ae8bb187eb803ef6d3fd764cf5b05966c879f73.jpg,Papaver somniferum,Opium Poppy,Papaver somniferum,dung_latin
+plantnet/1363130/train/6c0770611e35a528649401a5785b5637e3fd9af6.jpg,Papaver somniferum,Opium Poppy,Papaver somniferum,dung_latin
+plantnet/1363130/train/89c6c55517417a8e60cec7be95617fcec4100927.jpg,Papaver somniferum,Opium Poppy,Papaver somniferum,dung_latin
+plantnet/1355932/train/495e02f190600869492fbbcb3cb54d7b7518430d.jpg,Pelargonium graveolens,Sweet Scented Geranium,Pelargonium,dung_chi
+plantnet/1355932/train/a13e07044b39dfddb3bca96069290c85388dfbaf.jpg,Pelargonium graveolens,Sweet Scented Geranium,Pelargonium,dung_chi
+plantnet/1355932/train/f4093047983257f3c06b52f58a3f1abd5aa7bfb6.jpg,Pelargonium graveolens,Sweet Scented Geranium,Pelargonium citronellum,dung_chi
+plantnet/1394454/train/328c32f55ca25fe90d6126bd6a4330875e0b3174.jpg,Pelargonium inquinans,Scarlet Geranium,Pelargonium,dung_chi
+plantnet/1394454/train/67a246a6805cab508cb1dc11a113fd27239eea05.jpg,Pelargonium inquinans,Scarlet Geranium,Pelargonium,dung_chi
+plantnet/1394454/train/ed179f1f02ab46a6d49b4bb81308b4a07001a1f3.jpg,Pelargonium inquinans,Scarlet Geranium,Pelargonium,dung_chi
+plantnet/1409215/train/1c37ec7064aab2d079f88a0094f5c09f851ecab4.jpg,Peperomia caperata,green-ripple pepper,Peperomia caperata,dung_latin
+plantnet/1409215/train/1fcf11352f3816b3add7a1a1a78abd1cc905d199.jpg,Peperomia caperata,green-ripple pepper,Peperomia caperata,dung_latin
+plantnet/1409215/train/7196febcca5e840a9060280eb86d43999b817779.jpg,Peperomia caperata,green-ripple pepper,Peperomia caperata,dung_latin
+plantnet/1402920/train/0623434faad84b34b20f0d82e725c815eeaf9a8d.jpg,Peperomia magnoliifolia,Spoonleaf Peperomia,Hoya kerrii,khac
+plantnet/1402920/train/70dcb1f59a31639c9d5dfc5efcbca5bba49b91b4.jpg,Peperomia magnoliifolia,Spoonleaf Peperomia,Peperomia obtusifolia,dung_chi
+plantnet/1402920/train/96b16dc111553618193b98215b6b33d33941850e.jpg,Peperomia magnoliifolia,Spoonleaf Peperomia,Peperomia obtusifolia,dung_chi
+plantnet/1376726/train/19e6540b2c163bef3ef7869100ed682857ad6fee.jpg,Peperomia pellucida,Man To Man,Peperomia polybotrya,dung_chi
+plantnet/1376726/train/7ef5efc15b8303a4de1168e76f823d0cf9001ff8.jpg,Peperomia pellucida,Man To Man,Peperomia pellucida,dung_latin
+plantnet/1376726/train/e59ee64e5ee042d2008fe0fb4590c65de2419402.jpg,Peperomia pellucida,Man To Man,Peperomia polybotrya,dung_chi
+plantnet/1398592/train/51236c529a5bdde5b617390d96b0aa208ad0f7cd.jpg,Perovskia atriplicifolia,Russian Sage,Lavandula angustifolia,khac
+plantnet/1398592/train/767e05ddf6489679e030367e8aeaf71b5c99a15e.jpg,Perovskia atriplicifolia,Russian Sage,Artemisia arborescens,khac
+plantnet/1398592/train/ddd97598d8230dd24409bed16af028cb21faff84.jpg,Perovskia atriplicifolia,Russian Sage,Artemisia arborescens,khac
+plantnet/1363490/train/3dee33c03cbb714802493d3581d66c3e66969831.jpg,Phalaris arundinacea,Reed Canary-grass,Phalaris arundinacea,dung_latin
+plantnet/1363490/train/67df5262b67b478b8ad98e552f50f7ae0431000f.jpg,Phalaris arundinacea,Reed Canary-grass,Miscanthus sinensis Variegatus,khac
+plantnet/1363490/train/c2767e8ac852e1b3790e9b3f3aa9eed1d372b923.jpg,Phalaris arundinacea,Reed Canary-grass,Carex oshimensis Evergold,khac
+plantnet/1389231/train/b6976e72a84d6d23b5fb31da4e92813c7ff7f4c3.jpg,Phedimus spurius,Caucasian-stonecrop,Sedum spathulifolium,khac
+plantnet/1389231/train/d89bec29dd0b26c8766fe74690f912dad9bd73b5.jpg,Phedimus spurius,Caucasian-stonecrop,Sedum morganianum,khac
+plantnet/1389231/train/dd5ee65a9042c3b8bc74476092a372752fb4f403.jpg,Phedimus spurius,Caucasian-stonecrop,Sedum album,khac
+plantnet/1408961/train/333aab7d5ad129e03b3c3e7e1229dd7ba6860aec.jpg,Schefflera arboricola,,Shepherdia argentea,khac
+plantnet/1408961/train/6136c8827a271edcf513f4a06a9f0e874362dffd.jpg,Schefflera arboricola,,Glycine max,khac
+plantnet/1408961/train/8e4092e9a8099d677eeac82332db2bab650ffa1a.jpg,Schefflera arboricola,,Schefflera actinophylla,dung_chi
+plantnet/1363451/train/3e986063f537424ab481f94a05298065ca372bf1.jpg,Secale cereale,Rye,Hordeum vulgare,khac
+plantnet/1363451/train/70eedbeafc591d53333486936b999ed4a2348801.jpg,Secale cereale,Rye,Triticum aestivum,khac
+plantnet/1363451/train/d466fbfcede0c73abf48a2201ce85658d3d0dc6f.jpg,Secale cereale,Rye,Hordeum vulgare,khac
+plantnet/1358095/train/3369190a58a291b7937a2aab4d9aee1ee35522e9.jpg,Sedum album,White Stonecrop,String of Pearls,khac
+plantnet/1358095/train/8bed6f6feaf80610189ab4e54dcfca570b8792cb.jpg,Sedum album,White Stonecrop,Sedum album,dung_latin
+plantnet/1358095/train/b603ae7c0b035432dec1ceefafa2873546507d2c.jpg,Sedum album,White Stonecrop,String of Bananas,khac
+plantnet/1358108/train/15925462a8cfb3add955a0d5acc8159b238de5e9.jpg,Sedum forsterianum,Rock Stonecrop,Delosperma cooperi,khac
+plantnet/1358108/train/c726e4e6f24245711e7bc2f4090f9fe77310fd6c.jpg,Sedum forsterianum,Rock Stonecrop,Sedum rupestre,dung_chi
+plantnet/1358108/train/d82ed35a222a020431f5f444c9672f3ec26fb78c.jpg,Sedum forsterianum,Rock Stonecrop,Sedum morganianum,dung_chi
+plantnet/1363613/train/19bdad13334dcb86df588cd3120b2b6fa00b6ba8.jpg,Sedum hispanicum,Spanish Stonecrop,Sedum acre,dung_chi
+plantnet/1363613/train/20b9853c2d208dc8a4510a53cbf8e28d66d43212.jpg,Sedum hispanicum,Spanish Stonecrop,Sedum album,dung_chi
+plantnet/1363613/train/ca5785e6707cdce8330829ae2db2e4ff1976eba4.jpg,Sedum hispanicum,Spanish Stonecrop,Sedum album,dung_chi
+plantnet/1418547/train/60766a3f2507ead76554cebc9e7d40143abb566e.jpg,Sedum morganianum,burro's-tail,Sedum morganianum,dung_latin
+plantnet/1418547/train/6cbfbd899e9dda97c402b0dd91dcece8b6b9e1ed.jpg,Sedum morganianum,burro's-tail,Sedum morganianum,dung_latin
+plantnet/1418547/train/8c784706898c0b38b21ba2f88cf2a4639040a882.jpg,Sedum morganianum,burro's-tail,Sedum morganianum,dung_latin
+plantnet/1529265/train/2e1c87ceea196ccbb030b55e5d8dcd55df774a23.jpg,Sedum nussbaumerianum,Coppertone Stonecrop,Kalanchoe fedtschenkoi,khac
+plantnet/1529265/train/3c9df988d57062a30b132a31921def57c081024d.jpg,Sedum nussbaumerianum,Coppertone Stonecrop,Sedum rubrotinctum,dung_chi
+plantnet/1529265/train/cb036e60caee1ff6deefb94539b46693aa8ba6f5.jpg,Sedum nussbaumerianum,Coppertone Stonecrop,Echeveria agavoides,khac
+plantnet/1358133/train/85f5b851b83a8b645c5f69e7bffc60b0abc25bf4.jpg,Sedum sediforme,,Sempervivum tectorum,khac
+plantnet/1358133/train/c779a0bcf99061316553e2741bf570ea91fc4be4.jpg,Sedum sediforme,,Sedum morganianum,dung_chi
+plantnet/1358133/train/dc95b13af48d3d8392995a2907e4e6729b97ef6f.jpg,Sedum sediforme,,Sedum acre,dung_chi
+plantnet/1396165/train/0ddc4ac4e6e10dc7bcd1ea0b75339900ab39390c.jpg,Sedum sexangulare,Tasteless Stonecrop,Sedum morganianum,dung_chi
+plantnet/1396165/train/f1d8d61ec8f210cff8b0f2f500ffefdf9163fe30.jpg,Sedum sexangulare,Tasteless Stonecrop,Sedum acre,dung_chi
+plantnet/1396165/train/f459bead814bf35a712ec68cff1138042e90cd22.jpg,Sedum sexangulare,Tasteless Stonecrop,Sedum morganianum,dung_chi
+plantnet/1413755/train/044fc7fc5a26e205e61342d8660a1460af8cfbc7.jpg,Sedum spathulifolium,Colorado stonecrop,Sedum palmeri,dung_chi
+plantnet/1413755/train/c3ca283e31c211dbcdd4e8e7fd687293bc1f8772.jpg,Sedum spathulifolium,Colorado stonecrop,Sedum spathulifolium,dung_latin
+plantnet/1413755/train/d330e5a1f09c2dbb303921850c36e7b47fb70856.jpg,Sedum spathulifolium,Colorado stonecrop,Sedum acre,dung_chi
+plantnet/1374048/train/05872823b5cd3ceba9acf915d0a06a263f77edda.jpg,Tagetes erecta,African Marigold,Tagetes erecta,dung_latin
+plantnet/1374048/train/0e3751a98c462e5c5b8312008e9c10a913dd81c5.jpg,Tagetes erecta,African Marigold,Tagetes erecta,dung_latin
+plantnet/1374048/train/5e38b3f201ec20706be12eb177d4da9bee8c499b.jpg,Tagetes erecta,African Marigold,Tagetes erecta,dung_latin
+plantnet/1364159/train/11b899a4fedbb3f90f5e1588678efc1de923846f.jpg,Tagetes patula,African Marigold,Tagetes patula,dung_latin
+plantnet/1364159/train/9083a96aeabc559a340bcdc3aefa924bcc14aa47.jpg,Tagetes patula,African Marigold,Tagetes erecta,dung_ten_dong_nghia_latin
+plantnet/1364159/train/d0987f6c2ba1bf9e28313fe1b713484c79b484f9.jpg,Tagetes patula,African Marigold,Tagetes patula,dung_latin
+plantnet/1369887/train/2d9bec17cf2564e16e27711bfffaf54e4efb91be.jpg,Trachelospermum jasminoides,Confederate Jasmine,Photinia frascatiensis,khac
+plantnet/1369887/train/75663a374ec197cd66ebced6b19fcda8fa585270.jpg,Trachelospermum jasminoides,Confederate Jasmine,English ivy,khac
+plantnet/1369887/train/765d4fc72dba3b1e19e2ed93abc271ba6661a125.jpg,Trachelospermum jasminoides,Confederate Jasmine,Vinca minor,khac
+plantnet/1356075/train/3a2d953ca6f8de2bda93d877296ea91f7ff5093f.jpg,Tradescantia fluminensis,Wandering-Jew,Tradescantia zebrina,dung_chi
+plantnet/1356075/train/87f55ed96f357f48c5c28124f21466fa80187e99.jpg,Tradescantia fluminensis,Wandering-Jew,Epipremnum aureum,khac
+plantnet/1356075/train/d188e4e3ae410dddfb9ed0a20e50822c67d8519b.jpg,Tradescantia fluminensis,Wandering-Jew,Tradescantia pallida,dung_chi
+plantnet/1497667/train/3ef82a3f18656fd2a96ac182ad993ef6b4274983.jpg,Tradescantia sillamontana,Wooly Spiderwort,Lamium tomentosum,khac
+plantnet/1497667/train/d1c43797084d66528bbf1dcf31d18b5bbb28f090.jpg,Tradescantia sillamontana,Wooly Spiderwort,Kalanchoe tomentosa,khac
+plantnet/1497667/train/fa38c647bad4d44d500ad09877f7cc525dd3eccf.jpg,Tradescantia sillamontana,Wooly Spiderwort,Senecio rowleyanus,khac
+plantnet/1396842/train/62b6f1d77792d5eb68604d5647f11adb7aa9b7b9.jpg,Trifolium alpestre,Owl-Head Clover,Trifolium pratense,dung_chi
+plantnet/1396842/train/ab73f9a3d602a43bb6807e8e3feb7dbdabb86198.jpg,Trifolium alpestre,Owl-Head Clover,Trifolium pratense,dung_chi
+plantnet/1396842/train/ce54dbefd3d30de4341a3a12bef086143129880b.jpg,Trifolium alpestre,Owl-Head Clover,Trifolium pratense,dung_chi
+plantnet/1396843/train/760571e3144d6454e1ad39868944560a08eaf1a0.jpg,Trifolium alpinum,Alpine Clover,Trifolium incarnatum,dung_chi
+plantnet/1396843/train/945d1870743a6d9d9a59b5f9180aad794d268b1b.jpg,Trifolium alpinum,Alpine Clover,Trifolium pratense,dung_chi
+plantnet/1396843/train/e359d3c65d208fc47b9344742585806f1596722d.jpg,Trifolium alpinum,Alpine Clover,Trifolium alpinum,dung_latin
+plantnet/1359488/train/62ddf4cd0d24fb62da665cb7048d855bcdf1cef1.jpg,Trifolium campestre,Hop Trefoil,Trifolium campestre,dung_latin
+plantnet/1359488/train/c0053251318849670c6f8e9c0e25802931728c84.jpg,Trifolium campestre,Hop Trefoil,Black Medick,khac
+plantnet/1359488/train/c3039a7d3bc57fe625693c55edc05e06ade8b3a4.jpg,Trifolium campestre,Hop Trefoil,Trifolium campestre,dung_latin
+plantnet/1363737/train/671e5c85e11a19ace5500a5eec3f0f0fc32743a9.jpg,Trifolium dubium,Lesser Trefoil,Trifolium dubium,dung_latin
+plantnet/1363737/train/855862224118016d704469782f22a4bdb5d1134c.jpg,Trifolium dubium,Lesser Trefoil,Clover,khac
+plantnet/1363737/train/ae5a64ea29900f71715a5f2582cd63c123ea2520.jpg,Trifolium dubium,Lesser Trefoil,Black Medick,khac
+plantnet/1359517/train/019ea331f1ec9a91aacc8f83255db0d935ffc4b8.jpg,Trifolium pratense,Red Clover,Red Clover,dung_ten_anh
+plantnet/1359517/train/25d6c8c9db0be87dda8905a244233c762c520471.jpg,Trifolium pratense,Red Clover,Red Clover,dung_ten_anh
+plantnet/1359517/train/4d473bd957babf7ceaac72f075c9f0a00bb33dfb.jpg,Trifolium pratense,Red Clover,Red Clover,dung_ten_anh
+plantnet/1359525/train/443ac0847949c31819c355955776a7f45a2d066f.jpg,Trifolium stellatum,Starry Clover,Claytonia parviflora,khac
+plantnet/1359525/train/c38e09c212ad7fcbcbaec406d2c9bd5b58631a4c.jpg,Trifolium stellatum,Starry Clover,Trifolium stellatum,dung_latin
+plantnet/1359525/train/fe51bb4d32f63e684d3a949ae5076618bf0c4db4.jpg,Trifolium stellatum,Starry Clover,Trifolium stellatum,dung_latin
+plantnet/1356816/train/174de34257f19ac077c4ab86d192a0393cf1ffc2.jpg,Vaccaria hispanica,Cowherb,Dianthus barbatus,khac
+plantnet/1356816/train/18b10bb81d74a2fd769c3ea1e70ef53954461e05.jpg,Vaccaria hispanica,Cowherb,Linum usitatissimum,khac
+plantnet/1356816/train/83a7357987abfe22546af83e98eaef579c108f9b.jpg,Vaccaria hispanica,Cowherb,Silene dioica,khac
+plantnet/1397209/train/889352cc8cace010a9bce7353eb8eba0caf19196.jpg,Viscaria vulgaris,Sticky Catchfly,Vipers-bugloss,khac
+plantnet/1397209/train/aaa57ac6fd263cf48e4f912017b375594e018e9c.jpg,Viscaria vulgaris,Sticky Catchfly,Anacamptis pyramidalis,khac
+plantnet/1397209/train/c1b42929f383537d0e14567dcf96f4084a1b1a82.jpg,Viscaria vulgaris,Sticky Catchfly,Red Campion,khac

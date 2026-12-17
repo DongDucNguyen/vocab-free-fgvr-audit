@@ -1,0 +1,65 @@
+{
+  "vnmed": {
+    "balanced3": {
+      "images": 300,
+      "counts": {
+        "sai": 206,
+        "dung_latin": 39,
+        "dung_chi": 43,
+        "dung_ten_anh": 7,
+        "dung_ten_dong_nghia_latin": 2,
+        "dung_ho": 1,
+        "chung_chung": 1,
+        "dung_ten_thuong": 1
+      },
+      "correct_pct": 16.333333333333332,
+      "genus_only_pct": 14.333333333333334,
+      "unresolved": 0
+    },
+    "longtail": {
+      "images": 554,
+      "counts": {
+        "sai": 386,
+        "dung_latin": 72,
+        "dung_chi": 83,
+        "dung_ten_anh": 12,
+        "dung_ten_dong_nghia_latin": 1
+      },
+      "correct_pct": 15.342960288808664,
+      "genus_only_pct": 14.981949458483754,
+      "unresolved": 0
+    }
+  },
+  "plantnet": {
+    "balanced3": {
+      "images": 300,
+      "counts": {
+        "dung_chi": 77,
+        "sai": 130,
+        "dung_latin": 77,
+        "dung_ten_dong_nghia_latin": 7,
+        "dung_ten_thuong": 1,
+        "dung_ten_anh": 5,
+        "dung_ten_anh_khac": 3
+      },
+      "correct_pct": 31.0,
+      "genus_only_pct": 25.666666666666668,
+      "unresolved": 0
+    },
+    "longtail": {
+      "images": 554,
+      "counts": {
+        "dung_chi": 173,
+        "sai": 193,
+        "dung_latin": 148,
+        "dung_ten_dong_nghia_latin": 18,
+        "dung_ten_thuong": 3,
+        "dung_ten_anh_khac": 4,
+        "dung_ten_anh": 15
+      },
+      "correct_pct": 33.935018050541515,
+      "genus_only_pct": 31.227436823104693,
+      "unresolved": 0
+    }
+  }
+}

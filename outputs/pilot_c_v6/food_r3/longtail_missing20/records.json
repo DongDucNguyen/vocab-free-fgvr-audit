@@ -1,0 +1,2624 @@
+{
+  "food_v5/apple_pie/257378": {
+    "guessed_classnames": {
+      "1": "Focaccia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Focaccia\"}"
+  },
+  "food_v5/apple_pie/3443899": {
+    "guessed_classnames": {
+      "1": "Apple Tart"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Apple Tart\"}"
+  },
+  "food_v5/apple_pie/456190": {
+    "guessed_classnames": {
+      "1": "Apple Pie"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Apple Pie\"}"
+  },
+  "food_v5/beef_carpaccio/1205693": {
+    "guessed_classnames": {
+      "1": "Carpaccio"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Carpaccio\"}"
+  },
+  "food_v5/beef_carpaccio/1222478": {
+    "guessed_classnames": {
+      "1": "Beef Carpaccio"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beef Carpaccio\"}"
+  },
+  "food_v5/beef_tartare/1312408": {
+    "guessed_classnames": {
+      "1": "Beef Tartare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beef Tartare\"}"
+  },
+  "food_v5/beef_tartare/2425516": {
+    "guessed_classnames": {
+      "1": "Beef Tartare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beef Tartare\"}"
+  },
+  "food_v5/beef_tartare/411627": {
+    "guessed_classnames": {
+      "1": "Tapenade"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tapenade\"}"
+  },
+  "food_v5/beet_salad/1021189": {
+    "guessed_classnames": {
+      "1": "Roasted Beet Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Roasted Beet Salad\"}"
+  },
+  "food_v5/beet_salad/228551": {
+    "guessed_classnames": {
+      "1": "Mango Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mango Salad\"}"
+  },
+  "food_v5/beet_salad/3178099": {
+    "guessed_classnames": {
+      "1": "Beet Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beet Salad\"}"
+  },
+  "food_v5/beignets/1050353": {
+    "guessed_classnames": {
+      "1": "Beignets"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Beignets\"\n}"
+  },
+  "food_v5/beignets/1260507": {
+    "guessed_classnames": {
+      "1": "Beignets"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Beignets\"}"
+  },
+  "food_v5/beignets/2339240": {
+    "guessed_classnames": {
+      "1": "Fried Dough"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fried Dough\"}"
+  },
+  "food_v5/beignets/2541549": {
+    "guessed_classnames": {
+      "1": "Tea Set"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tea Set\"}"
+  },
+  "food_v5/beignets/2806510": {
+    "guessed_classnames": {
+      "1": "Beignet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beignet\"}"
+  },
+  "food_v5/bibimbap/2399561": {
+    "guessed_classnames": {
+      "1": "Bibimbap"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bibimbap\"}"
+  },
+  "food_v5/bibimbap/2402615": {
+    "guessed_classnames": {
+      "1": "Bibimbap"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bibimbap\"}"
+  },
+  "food_v5/bibimbap/918751": {
+    "guessed_classnames": {
+      "1": "Bibimbap"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bibimbap\"}"
+  },
+  "food_v5/bread_pudding/1018769": {
+    "guessed_classnames": {
+      "1": "stuffing"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"stuffing\"}"
+  },
+  "food_v5/bread_pudding/2051812": {
+    "guessed_classnames": {
+      "1": "French Toast Casserole"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"French Toast Casserole\"}"
+  },
+  "food_v5/bread_pudding/27005": {
+    "guessed_classnames": {
+      "1": "Popovers"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Popovers\"}"
+  },
+  "food_v5/bread_pudding/3357696": {
+    "guessed_classnames": {
+      "1": "Blueberry Danish"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Blueberry Danish\"}"
+  },
+  "food_v5/bread_pudding/372979": {
+    "guessed_classnames": {
+      "1": "Bread Pudding"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bread Pudding\"}"
+  },
+  "food_v5/breakfast_burrito/1033240": {
+    "guessed_classnames": {
+      "1": "breakfast burrito"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"breakfast burrito\"}"
+  },
+  "food_v5/breakfast_burrito/1053966": {
+    "guessed_classnames": {
+      "1": "Breakfast Burrito"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Breakfast Burrito\"}"
+  },
+  "food_v5/breakfast_burrito/1223474": {
+    "guessed_classnames": {
+      "1": "Burrito"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Burrito\"}"
+  },
+  "food_v5/breakfast_burrito/1386823": {
+    "guessed_classnames": {
+      "1": "Vegetable Burrito"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Vegetable Burrito\"}"
+  },
+  "food_v5/breakfast_burrito/1692581": {
+    "guessed_classnames": {
+      "1": "Chicken Wrap"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chicken Wrap\"}"
+  },
+  "food_v5/breakfast_burrito/1979202": {
+    "guessed_classnames": {
+      "1": "Breakfast Burrito"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Breakfast Burrito\"}"
+  },
+  "food_v5/breakfast_burrito/3118451": {
+    "guessed_classnames": {
+      "1": "Breakfast Burrito"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Breakfast Burrito\"}"
+  },
+  "food_v5/breakfast_burrito/3801366": {
+    "guessed_classnames": {
+      "1": "Cheesy Egg Soup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cheesy Egg Soup\"}"
+  },
+  "food_v5/breakfast_burrito/398005": {
+    "guessed_classnames": {
+      "1": "Sarma"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sarma\"}"
+  },
+  "food_v5/bruschetta/2309794": {
+    "guessed_classnames": {
+      "1": "Bruschetta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bruschetta\"}"
+  },
+  "food_v5/bruschetta/82635": {
+    "guessed_classnames": {
+      "1": "Bruschetta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bruschetta\"}"
+  },
+  "food_v5/bruschetta/995484": {
+    "guessed_classnames": {
+      "1": "Bruschetta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bruschetta\"}"
+  },
+  "food_v5/caesar_salad/1534900": {
+    "guessed_classnames": {
+      "1": "Caesar Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Caesar Salad\"}"
+  },
+  "food_v5/caesar_salad/1570847": {
+    "guessed_classnames": {
+      "1": "Waldorf Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Waldorf Salad\"}"
+  },
+  "food_v5/caesar_salad/3794897": {
+    "guessed_classnames": {
+      "1": "Avocado Bacon Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Avocado Bacon Salad\"}"
+  },
+  "food_v5/cannoli/1359779": {
+    "guessed_classnames": {
+      "1": "Cannoli"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cannoli\"}"
+  },
+  "food_v5/cannoli/348294": {
+    "guessed_classnames": {
+      "1": "Cannoli"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cannoli\"}"
+  },
+  "food_v5/cannoli/89755": {
+    "guessed_classnames": {
+      "1": "Cannoli"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cannoli\"\n}"
+  },
+  "food_v5/caprese_salad/1714893": {
+    "guessed_classnames": {
+      "1": "Caprese Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Caprese Salad\"}"
+  },
+  "food_v5/caprese_salad/298903": {
+    "guessed_classnames": {
+      "1": "Caprese Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Caprese Salad\"}"
+  },
+  "food_v5/caprese_salad/3524597": {
+    "guessed_classnames": {
+      "1": "Caprese Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Caprese Salad\"}"
+  },
+  "food_v5/caprese_salad/602617": {
+    "guessed_classnames": {
+      "1": "Caprese Salad with Prosciutto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Caprese Salad with Prosciutto\"}"
+  },
+  "food_v5/caprese_salad/698949": {
+    "guessed_classnames": {
+      "1": "Arugula Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Arugula Salad\"}"
+  },
+  "food_v5/caprese_salad/740351": {
+    "guessed_classnames": {
+      "1": "Caprese Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Caprese Salad\"}"
+  },
+  "food_v5/caprese_salad/781477": {
+    "guessed_classnames": {
+      "1": "Caprese Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Caprese Salad\"}"
+  },
+  "food_v5/carrot_cake/1912921": {
+    "guessed_classnames": {
+      "1": "Carrot Cake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Carrot Cake\"}"
+  },
+  "food_v5/carrot_cake/530938": {
+    "guessed_classnames": {
+      "1": "Carrot Cake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Carrot Cake\"}"
+  },
+  "food_v5/carrot_cake/661664": {
+    "guessed_classnames": {
+      "1": "cheesecake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"cheesecake\"}"
+  },
+  "food_v5/ceviche/2437824": {
+    "guessed_classnames": {
+      "1": "Ceviche"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ceviche\"}"
+  },
+  "food_v5/ceviche/3108995": {
+    "guessed_classnames": {
+      "1": "Ceviche"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ceviche\"}"
+  },
+  "food_v5/ceviche/3553161": {
+    "guessed_classnames": {
+      "1": "Ceviche"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ceviche\"\n}"
+  },
+  "food_v5/cheesecake/1389466": {
+    "guessed_classnames": {
+      "1": "Cheesecake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cheesecake\"}"
+  },
+  "food_v5/cheesecake/2408238": {
+    "guessed_classnames": {
+      "1": "Blueberry Cheesecake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Blueberry Cheesecake\"}"
+  },
+  "food_v5/cheese_plate/1587932": {
+    "guessed_classnames": {
+      "1": "Cheese Plate"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cheese Plate\"}"
+  },
+  "food_v5/cheese_plate/656323": {
+    "guessed_classnames": {
+      "1": "Cheese Platter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cheese Platter\"}"
+  },
+  "food_v5/cheese_plate/806123": {
+    "guessed_classnames": {
+      "1": "Cheese Platter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Cheese Platter\"\n}"
+  },
+  "food_v5/cheese_plate/976140": {
+    "guessed_classnames": {
+      "1": "Cheese Platter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cheese Platter\"}"
+  },
+  "food_v5/chicken_quesadilla/1532306": {
+    "guessed_classnames": {
+      "1": "Quesadilla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Quesadilla\"}"
+  },
+  "food_v5/chicken_quesadilla/3004818": {
+    "guessed_classnames": {
+      "1": "Chicken Quesadilla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chicken Quesadilla\"}"
+  },
+  "food_v5/chicken_quesadilla/857610": {
+    "guessed_classnames": {
+      "1": "Quesadilla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Quesadilla\"}"
+  },
+  "food_v5/chicken_quesadilla/928600": {
+    "guessed_classnames": {
+      "1": "Quesadilla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Quesadilla\"}"
+  },
+  "food_v5/chicken_wings/2157839": {
+    "guessed_classnames": {
+      "1": "Buffalo wings"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buffalo wings\"}"
+  },
+  "food_v5/chicken_wings/2919671": {
+    "guessed_classnames": {
+      "1": "Fried Chicken Wings"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fried Chicken Wings\"}"
+  },
+  "food_v5/chicken_wings/356193": {
+    "guessed_classnames": {
+      "1": "Fried Oysters"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fried Oysters\"}"
+  },
+  "food_v5/chocolate_cake/1374962": {
+    "guessed_classnames": {
+      "1": "Chocolate Cake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chocolate Cake\"}"
+  },
+  "food_v5/chocolate_cake/1847512": {
+    "guessed_classnames": {
+      "1": "Chocolate Cake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chocolate Cake\"}"
+  },
+  "food_v5/chocolate_cake/298665": {
+    "guessed_classnames": {
+      "1": "Chocolate Lava Cake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chocolate Lava Cake\"}"
+  },
+  "food_v5/chocolate_cake/804819": {
+    "guessed_classnames": {
+      "1": "Chocolate Mousse with Cherry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chocolate Mousse with Cherry\"}"
+  },
+  "food_v5/chocolate_mousse/3057195": {
+    "guessed_classnames": {
+      "1": "Affogato"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Affogato\"}"
+  },
+  "food_v5/chocolate_mousse/819670": {
+    "guessed_classnames": {
+      "1": "Turkish coffee"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Turkish coffee\"}"
+  },
+  "food_v5/club_sandwich/1017761": {
+    "guessed_classnames": {
+      "1": "Club Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Club Sandwich\"\n}"
+  },
+  "food_v5/club_sandwich/401969": {
+    "guessed_classnames": {
+      "1": "BLT sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"BLT sandwich\"\n}"
+  },
+  "food_v5/crab_cakes/1472947": {
+    "guessed_classnames": {
+      "1": "Fish Cakes with Tartar Sauce"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Fish Cakes with Tartar Sauce\"\n}"
+  },
+  "food_v5/crab_cakes/2485973": {
+    "guessed_classnames": {
+      "1": "Crab Cake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Crab Cake\"}"
+  },
+  "food_v5/crab_cakes/3209348": {
+    "guessed_classnames": {
+      "1": "Crab Cakes"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Crab Cakes\"\n}"
+  },
+  "food_v5/creme_brulee/1616196": {
+    "guessed_classnames": {
+      "1": "Crème Brûlée"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Crème Brûlée\"}"
+  },
+  "food_v5/creme_brulee/2321735": {
+    "guessed_classnames": {
+      "1": "Crème Brûlée"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Crème Brûlée\"}"
+  },
+  "food_v5/creme_brulee/2626091": {
+    "guessed_classnames": {
+      "1": "Crème Brûlée"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Crème Brûlée\"}"
+  },
+  "food_v5/croque_madame/2202589": {
+    "guessed_classnames": {
+      "1": "Croque Madame"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Croque Madame\"}"
+  },
+  "food_v5/croque_madame/2941627": {
+    "guessed_classnames": {
+      "1": "Croque Madame"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Croque Madame\"}"
+  },
+  "food_v5/croque_madame/3049769": {
+    "guessed_classnames": {
+      "1": "Croque-Monsieur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Croque-Monsieur\"}"
+  },
+  "food_v5/cup_cakes/2458548": {
+    "guessed_classnames": {
+      "1": "cupcakes"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"cupcakes\"}"
+  },
+  "food_v5/cup_cakes/3161410": {
+    "guessed_classnames": {
+      "1": "cupcakes"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"cupcakes\"}"
+  },
+  "food_v5/cup_cakes/3209445": {
+    "guessed_classnames": {
+      "1": "cupcakes"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"cupcakes\"\n}"
+  },
+  "food_v5/deviled_eggs/1385008": {
+    "guessed_classnames": {
+      "1": "Deviled eggs"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Deviled eggs\"}"
+  },
+  "food_v5/deviled_eggs/2825485": {
+    "guessed_classnames": {
+      "1": "Beet Carpaccio"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beet Carpaccio\"}"
+  },
+  "food_v5/donuts/1313900": {
+    "guessed_classnames": {
+      "1": "sugar-coated donut holes"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"sugar-coated donut holes\"\n}"
+  },
+  "food_v5/donuts/1503725": {
+    "guessed_classnames": {
+      "1": "sugar-coated donut holes"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"sugar-coated donut holes\"\n}"
+  },
+  "food_v5/donuts/2276532": {
+    "guessed_classnames": {
+      "1": "Assorted Donuts"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Assorted Donuts\"}"
+  },
+  "food_v5/donuts/2380041": {
+    "guessed_classnames": {
+      "1": "glazed donut"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"glazed donut\"\n}"
+  },
+  "food_v5/donuts/2603183": {
+    "guessed_classnames": {
+      "1": "Assorted Donuts"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Assorted Donuts\"}"
+  },
+  "food_v5/donuts/3129294": {
+    "guessed_classnames": {
+      "1": "Fried Chicken Drumsticks"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fried Chicken Drumsticks\"}"
+  },
+  "food_v5/donuts/3846229": {
+    "guessed_classnames": {
+      "1": "Strawberry Glazed Donut"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Strawberry Glazed Donut\"}"
+  },
+  "food_v5/donuts/817584": {
+    "guessed_classnames": {
+      "1": "Donuts"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Donuts\"}"
+  },
+  "food_v5/dumplings/100410": {
+    "guessed_classnames": {
+      "1": "Wontons"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Wontons\"}"
+  },
+  "food_v5/dumplings/1483996": {
+    "guessed_classnames": {
+      "1": "Xiao Long Bao"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Xiao Long Bao\"}"
+  },
+  "food_v5/dumplings/1948609": {
+    "guessed_classnames": {
+      "1": "Xiao Long Bao"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Xiao Long Bao\"}"
+  },
+  "food_v5/escargots/1025950": {
+    "guessed_classnames": {
+      "1": "Bread Bowl"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bread Bowl\"}"
+  },
+  "food_v5/escargots/1346065": {
+    "guessed_classnames": {
+      "1": "Escargots"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Escargots\"}"
+  },
+  "food_v5/escargots/1608570": {
+    "guessed_classnames": {
+      "1": "Escargots"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Escargots\"}"
+  },
+  "food_v5/escargots/178602": {
+    "guessed_classnames": {
+      "1": "Escargots"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Escargots\"}"
+  },
+  "food_v5/escargots/1851983": {
+    "guessed_classnames": {
+      "1": "Deep-dish pizza"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Deep-dish pizza\"}"
+  },
+  "food_v5/escargots/2437574": {
+    "guessed_classnames": {
+      "1": "Coq au Vin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Coq au Vin\"}"
+  },
+  "food_v5/escargots/3051488": {
+    "guessed_classnames": {
+      "1": "Escargot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Escargot\"}"
+  },
+  "food_v5/escargots/3105393": {
+    "guessed_classnames": {
+      "1": "Phyllo Pastry with Tomato Sauce"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Phyllo Pastry with Tomato Sauce\"}"
+  },
+  "food_v5/escargots/3252602": {
+    "guessed_classnames": {
+      "1": "Escargots"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Escargots\"}"
+  },
+  "food_v5/escargots/3346568": {
+    "guessed_classnames": {
+      "1": "Escargots"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Escargots\"}"
+  },
+  "food_v5/escargots/3368116": {
+    "guessed_classnames": {
+      "1": "Full English Breakfast"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Full English Breakfast\"}"
+  },
+  "food_v5/escargots/3527695": {
+    "guessed_classnames": {
+      "1": "Grilled Portobello Mushroom"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Portobello Mushroom\"}"
+  },
+  "food_v5/escargots/51543": {
+    "guessed_classnames": {
+      "1": "Cream of Mushroom Soup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cream of Mushroom Soup\"}"
+  },
+  "food_v5/escargots/704627": {
+    "guessed_classnames": {
+      "1": "Deviled Eggs"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Deviled Eggs\"}"
+  },
+  "food_v5/filet_mignon/1102803": {
+    "guessed_classnames": {
+      "1": "Grilled Cheese Steak with Vegetables"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Cheese Steak with Vegetables\"}"
+  },
+  "food_v5/filet_mignon/1270745": {
+    "guessed_classnames": {
+      "1": "Grilled Steak"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Steak\"}"
+  },
+  "food_v5/filet_mignon/138785": {
+    "guessed_classnames": {
+      "1": "Short Ribs with Macaroni and Cheese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Short Ribs with Macaroni and Cheese\"}"
+  },
+  "food_v5/french_onion_soup/1730910": {
+    "guessed_classnames": {
+      "1": "Braised Bamboo Shoots"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Braised Bamboo Shoots\"}"
+  },
+  "food_v5/french_onion_soup/3057337": {
+    "guessed_classnames": {
+      "1": "French Onion Soup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"French Onion Soup\"}"
+  },
+  "food_v5/french_onion_soup/755592": {
+    "guessed_classnames": {
+      "1": "Potato Gratin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Potato Gratin\"}"
+  },
+  "food_v5/french_toast/1913308": {
+    "guessed_classnames": {
+      "1": "French Toast"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"French Toast\"}"
+  },
+  "food_v5/french_toast/3090043": {
+    "guessed_classnames": {
+      "1": "French Toast"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"French Toast\"}"
+  },
+  "food_v5/french_toast/660695": {
+    "guessed_classnames": {
+      "1": "French toast"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"French toast\"}"
+  },
+  "food_v5/fried_calamari/2673974": {
+    "guessed_classnames": {
+      "1": "Calamari"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Calamari\"}"
+  },
+  "food_v5/fried_calamari/3444599": {
+    "guessed_classnames": {
+      "1": "Fried Calamari"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fried Calamari\"}"
+  },
+  "food_v5/fried_calamari/509403": {
+    "guessed_classnames": {
+      "1": "Calamari"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Calamari\"}"
+  },
+  "food_v5/fried_calamari/591091": {
+    "guessed_classnames": {
+      "1": "Calamari"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Calamari\"\n}"
+  },
+  "food_v5/fried_rice/1746972": {
+    "guessed_classnames": {
+      "1": "Fried Rice"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fried Rice\"}"
+  },
+  "food_v5/fried_rice/3738502": {
+    "guessed_classnames": {
+      "1": "Shrimp Fried Rice"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shrimp Fried Rice\"}"
+  },
+  "food_v5/frozen_yogurt/1123309": {
+    "guessed_classnames": {
+      "1": "Frozen Yogurt"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Frozen Yogurt\"}"
+  },
+  "food_v5/frozen_yogurt/416871": {
+    "guessed_classnames": {
+      "1": "Frozen Yogurt with Toppings"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Frozen Yogurt with Toppings\"\n}"
+  },
+  "food_v5/frozen_yogurt/538702": {
+    "guessed_classnames": {
+      "1": "Frozen Yogurt Bowl"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Frozen Yogurt Bowl\"}"
+  },
+  "food_v5/garlic_bread/1867368": {
+    "guessed_classnames": {
+      "1": "Garlic Bread"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Garlic Bread\"}"
+  },
+  "food_v5/garlic_bread/23036": {
+    "guessed_classnames": {
+      "1": "Focaccia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Focaccia\"}"
+  },
+  "food_v5/garlic_bread/34878": {
+    "guessed_classnames": {
+      "1": "Garlic Bread"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Garlic Bread\"}"
+  },
+  "food_v5/gnocchi/2106858": {
+    "guessed_classnames": {
+      "1": "Seafood Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Seafood Salad\"}"
+  },
+  "food_v5/gnocchi/2265138": {
+    "guessed_classnames": {
+      "1": "Tomato Stew"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tomato Stew\"}"
+  },
+  "food_v5/gnocchi/2330741": {
+    "guessed_classnames": {
+      "1": "Gnocchi with Cherry Tomatoes and Corn"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Gnocchi with Cherry Tomatoes and Corn\"}"
+  },
+  "food_v5/gnocchi/3335738": {
+    "guessed_classnames": {
+      "1": "Ravioli"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ravioli\"}"
+  },
+  "food_v5/gnocchi/811528": {
+    "guessed_classnames": {
+      "1": "Green Bean Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Green Bean Salad\"}"
+  },
+  "food_v5/greek_salad/1378088": {
+    "guessed_classnames": {
+      "1": "Greek Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Greek Salad\"}"
+  },
+  "food_v5/greek_salad/2353576": {
+    "guessed_classnames": {
+      "1": "Greek Salad Pita"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Greek Salad Pita\"}"
+  },
+  "food_v5/greek_salad/3036431": {
+    "guessed_classnames": {
+      "1": "Greek Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Greek Salad\"}"
+  },
+  "food_v5/greek_salad/369473": {
+    "guessed_classnames": {
+      "1": "Greek Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Greek Salad\"}"
+  },
+  "food_v5/grilled_cheese_sandwich/483009": {
+    "guessed_classnames": {
+      "1": "Grilled Cheese Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Cheese Sandwich\"}"
+  },
+  "food_v5/grilled_cheese_sandwich/490095": {
+    "guessed_classnames": {
+      "1": "Grilled Cheese Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Cheese Sandwich\"}"
+  },
+  "food_v5/grilled_salmon/1310368": {
+    "guessed_classnames": {
+      "1": "Seafood Platter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Seafood Platter\"}"
+  },
+  "food_v5/grilled_salmon/260905": {
+    "guessed_classnames": {
+      "1": "Grilled Salmon Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Salmon Salad\"}"
+  },
+  "food_v5/grilled_salmon/2695839": {
+    "guessed_classnames": {
+      "1": "Grilled Salmon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Salmon\"}"
+  },
+  "food_v5/grilled_salmon/640739": {
+    "guessed_classnames": {
+      "1": "Pan-Seared Salmon with Asparagus and Pea Puree"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pan-Seared Salmon with Asparagus and Pea Puree\"}"
+  },
+  "food_v5/grilled_salmon/905077": {
+    "guessed_classnames": {
+      "1": "Grilled Mackerel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Mackerel\"}"
+  },
+  "food_v5/guacamole/3746486": {
+    "guessed_classnames": {
+      "1": "Avocado toast"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Avocado toast\"}"
+  },
+  "food_v5/guacamole/947826": {
+    "guessed_classnames": {
+      "1": "Steamed Lettuce"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Steamed Lettuce\"}"
+  },
+  "food_v5/gyoza/1114490": {
+    "guessed_classnames": {
+      "1": "Gyoza"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Gyoza\"}"
+  },
+  "food_v5/gyoza/3924575": {
+    "guessed_classnames": {
+      "1": "Gyoza"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Gyoza\"\n}"
+  },
+  "food_v5/hamburger/1343040": {
+    "guessed_classnames": {
+      "1": "Whopper"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Whopper\"}"
+  },
+  "food_v5/hamburger/177861": {
+    "guessed_classnames": {
+      "1": "Breakfast Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Breakfast Sandwich\"\n}"
+  },
+  "food_v5/hamburger/3317888": {
+    "guessed_classnames": {
+      "1": "French Dip Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"French Dip Sandwich\"}"
+  },
+  "food_v5/hamburger/3670065": {
+    "guessed_classnames": {
+      "1": "Burger with fries"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Burger with fries\"}"
+  },
+  "food_v5/hot_dog/2081342": {
+    "guessed_classnames": {
+      "1": "Hot Dog with French Fries"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hot Dog with French Fries\"}"
+  },
+  "food_v5/hot_dog/445366": {
+    "guessed_classnames": {
+      "1": "Hot Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hot Dog\"}"
+  },
+  "food_v5/hot_dog/951103": {
+    "guessed_classnames": {
+      "1": "Grilled Sausage Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Sausage Sandwich\"}"
+  },
+  "food_v5/huevos_rancheros/1806590": {
+    "guessed_classnames": {
+      "1": "Shawarma"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shawarma\"}"
+  },
+  "food_v5/huevos_rancheros/2100562": {
+    "guessed_classnames": {
+      "1": "Huevos Rancheros"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Huevos Rancheros\"}"
+  },
+  "food_v5/huevos_rancheros/2928252": {
+    "guessed_classnames": {
+      "1": "Hamburger Steak with Egg"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hamburger Steak with Egg\"}"
+  },
+  "food_v5/huevos_rancheros/439360": {
+    "guessed_classnames": {
+      "1": "Enchiladas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Enchiladas\"}"
+  },
+  "food_v5/huevos_rancheros/710715": {
+    "guessed_classnames": {
+      "1": "Taco Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Taco Salad\"}"
+  },
+  "food_v5/hummus/1248253": {
+    "guessed_classnames": {
+      "1": "Hummus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hummus\"}"
+  },
+  "food_v5/hummus/2663031": {
+    "guessed_classnames": {
+      "1": "Hummus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hummus\"}"
+  },
+  "food_v5/hummus/2958814": {
+    "guessed_classnames": {
+      "1": "Hummus with Pita"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hummus with Pita\"}"
+  },
+  "food_v5/hummus/917579": {
+    "guessed_classnames": {
+      "1": "Hummus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummus\"}"
+  },
+  "food_v5/lasagna/108223": {
+    "guessed_classnames": {
+      "1": "Vegetable Tartine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Vegetable Tartine\"}"
+  },
+  "food_v5/lasagna/2876355": {
+    "guessed_classnames": {
+      "1": "Lasagna"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lasagna\"}"
+  },
+  "food_v5/lasagna/3383555": {
+    "guessed_classnames": {
+      "1": "Lasagna"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lasagna\"}"
+  },
+  "food_v5/lobster_bisque/1262942": {
+    "guessed_classnames": {
+      "1": "Creamy Tomato Soup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Creamy Tomato Soup\"}"
+  },
+  "food_v5/lobster_bisque/3384019": {
+    "guessed_classnames": {
+      "1": "New England clam chowder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"New England clam chowder\"}"
+  },
+  "food_v5/lobster_bisque/3801201": {
+    "guessed_classnames": {
+      "1": "Creamy Pea Soup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Creamy Pea Soup\"}"
+  },
+  "food_v5/lobster_roll_sandwich/2575053": {
+    "guessed_classnames": {
+      "1": "Lobster Roll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lobster Roll\"}"
+  },
+  "food_v5/lobster_roll_sandwich/3901621": {
+    "guessed_classnames": {
+      "1": "Lobster Roll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lobster Roll\"}"
+  },
+  "food_v5/miso_soup/2894635": {
+    "guessed_classnames": {
+      "1": "Miso Soup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Miso Soup\"}"
+  },
+  "food_v5/miso_soup/3214490": {
+    "guessed_classnames": {
+      "1": "Miso Soup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Miso Soup\"}"
+  },
+  "food_v5/miso_soup/3924511": {
+    "guessed_classnames": {
+      "1": "Miso Soup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Miso Soup\"}"
+  },
+  "food_v5/miso_soup/705856": {
+    "guessed_classnames": {
+      "1": "Miso Soup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Miso Soup\"}"
+  },
+  "food_v5/miso_soup/79229": {
+    "guessed_classnames": {
+      "1": "Miso Soup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Miso Soup\"}"
+  },
+  "food_v5/mussels/2644656": {
+    "guessed_classnames": {
+      "1": "Mussels"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mussels\"}"
+  },
+  "food_v5/mussels/3013695": {
+    "guessed_classnames": {
+      "1": "Mussels"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mussels\"}"
+  },
+  "food_v5/nachos/2267291": {
+    "guessed_classnames": {
+      "1": "Nachos"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nachos\"}"
+  },
+  "food_v5/nachos/3614230": {
+    "guessed_classnames": {
+      "1": "Nachos"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nachos\"}"
+  },
+  "food_v5/nachos/917044": {
+    "guessed_classnames": {
+      "1": "Nachos"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nachos\"}"
+  },
+  "food_v5/nachos/947693": {
+    "guessed_classnames": {
+      "1": "Nachos"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nachos\"}"
+  },
+  "food_v5/omelette/22850": {
+    "guessed_classnames": {
+      "1": "Western Omelette"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Western Omelette\"}"
+  },
+  "food_v5/omelette/260924": {
+    "guessed_classnames": {
+      "1": "American breakfast platter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"American breakfast platter\"\n}"
+  },
+  "food_v5/omelette/2669582": {
+    "guessed_classnames": {
+      "1": "Tomato Omelette with French Fries"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tomato Omelette with French Fries\"}"
+  },
+  "food_v5/omelette/2804675": {
+    "guessed_classnames": {
+      "1": "Omelette"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Omelette\"}"
+  },
+  "food_v5/onion_rings/1164655": {
+    "guessed_classnames": {
+      "1": "Onion Rings"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Onion Rings\"\n}"
+  },
+  "food_v5/onion_rings/1166846": {
+    "guessed_classnames": {
+      "1": "Onion Rings"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Onion Rings\"\n}"
+  },
+  "food_v5/onion_rings/1344808": {
+    "guessed_classnames": {
+      "1": "Onion Rings"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Onion Rings\"}"
+  },
+  "food_v5/onion_rings/1717844": {
+    "guessed_classnames": {
+      "1": "onion rings"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"onion rings\"}"
+  },
+  "food_v5/onion_rings/3347938": {
+    "guessed_classnames": {
+      "1": "Chicken Schnitzel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chicken Schnitzel\"}"
+  },
+  "food_v5/onion_rings/98200": {
+    "guessed_classnames": {
+      "1": "Onion Rings"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Onion Rings\"}"
+  },
+  "food_v5/pad_thai/2977820": {
+    "guessed_classnames": {
+      "1": "Pad Thai"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pad Thai\"}"
+  },
+  "food_v5/pad_thai/3442087": {
+    "guessed_classnames": {
+      "1": "Pad Thai"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pad Thai\"}"
+  },
+  "food_v5/pad_thai/868919": {
+    "guessed_classnames": {
+      "1": "Pad Thai"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pad Thai\"}"
+  },
+  "food_v5/paella/312136": {
+    "guessed_classnames": {
+      "1": "Seafood Paella"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Seafood Paella\"\n}"
+  },
+  "food_v5/paella/619047": {
+    "guessed_classnames": {
+      "1": "Seafood Paella"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Seafood Paella\"\n}"
+  },
+  "food_v5/pancakes/3200661": {
+    "guessed_classnames": {
+      "1": "Fruit-Topped Pancakes"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fruit-Topped Pancakes\"}"
+  },
+  "food_v5/pancakes/3676653": {
+    "guessed_classnames": {
+      "1": "Blueberry Pancakes"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Blueberry Pancakes\"}"
+  },
+  "food_v5/pancakes/712194": {
+    "guessed_classnames": {
+      "1": "Blueberry Pancakes"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Blueberry Pancakes\"}"
+  },
+  "food_v5/panna_cotta/2174805": {
+    "guessed_classnames": {
+      "1": "Flan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Flan\"}"
+  },
+  "food_v5/panna_cotta/232767": {
+    "guessed_classnames": {
+      "1": "Panna cotta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Panna cotta\"}"
+  },
+  "food_v5/peking_duck/1237345": {
+    "guessed_classnames": {
+      "1": "Peking Duck"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peking Duck\"}"
+  },
+  "food_v5/peking_duck/2417783": {
+    "guessed_classnames": {
+      "1": "Peking Duck"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peking Duck\"}"
+  },
+  "food_v5/peking_duck/2485997": {
+    "guessed_classnames": {
+      "1": "Peking Duck"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peking Duck\"}"
+  },
+  "food_v5/peking_duck/2649318": {
+    "guessed_classnames": {
+      "1": "Peking Duck"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peking Duck\"}"
+  },
+  "food_v5/peking_duck/2716505": {
+    "guessed_classnames": {
+      "1": "Spring Rolls"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spring Rolls\"}"
+  },
+  "food_v5/peking_duck/3832273": {
+    "guessed_classnames": {
+      "1": "Peking Duck"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peking Duck\"}"
+  },
+  "food_v5/peking_duck/388951": {
+    "guessed_classnames": {},
+    "model_main_success": false,
+    "model_service_success": false,
+    "model_main_response": "{\n    \"class_name\": \"\"\n}"
+  },
+  "food_v5/peking_duck/499238": {
+    "guessed_classnames": {
+      "1": "Peking Duck"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peking Duck\"}"
+  },
+  "food_v5/peking_duck/524708": {
+    "guessed_classnames": {
+      "1": "Peking Duck"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Peking Duck\"\n}"
+  },
+  "food_v5/peking_duck/547474": {
+    "guessed_classnames": {
+      "1": "Peking Duck"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peking Duck\"}"
+  },
+  "food_v5/peking_duck/5925": {
+    "guessed_classnames": {
+      "1": "Cantonese Roast Duck"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cantonese Roast Duck\"}"
+  },
+  "food_v5/peking_duck/974680": {
+    "guessed_classnames": {
+      "1": "Peking Duck"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Peking Duck\"\n}"
+  },
+  "food_v5/pork_chop/149344": {
+    "guessed_classnames": {
+      "1": "Grilled Ribs with Baked Potato and Green Beans"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Ribs with Baked Potato and Green Beans\"}"
+  },
+  "food_v5/pork_chop/1633908": {
+    "guessed_classnames": {
+      "1": "Grilled Ham Steak"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Ham Steak\"}"
+  },
+  "food_v5/pork_chop/2121610": {
+    "guessed_classnames": {
+      "1": "Steak Dinner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Steak Dinner\"}"
+  },
+  "food_v5/pork_chop/2237383": {
+    "guessed_classnames": {
+      "1": "Pork Chop"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pork Chop\"}"
+  },
+  "food_v5/pork_chop/3105792": {
+    "guessed_classnames": {
+      "1": "Filet Mignon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Filet Mignon\"}"
+  },
+  "food_v5/pork_chop/3355081": {
+    "guessed_classnames": {
+      "1": "Grilled Pork Chop with Rice and Coleslaw"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grilled Pork Chop with Rice and Coleslaw\"}"
+  },
+  "food_v5/poutine/1322884": {
+    "guessed_classnames": {
+      "1": "Poutine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Poutine\"}"
+  },
+  "food_v5/poutine/1346998": {
+    "guessed_classnames": {
+      "1": "Poutine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Poutine\"}"
+  },
+  "food_v5/poutine/1381549": {
+    "guessed_classnames": {
+      "1": "poutine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"poutine\"}"
+  },
+  "food_v5/poutine/1439854": {
+    "guessed_classnames": {
+      "1": "Poutine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Poutine\"}"
+  },
+  "food_v5/poutine/2375425": {
+    "guessed_classnames": {
+      "1": "Poutine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Poutine\"}"
+  },
+  "food_v5/poutine/2766499": {
+    "guessed_classnames": {
+      "1": "Chicken Chop Suey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chicken Chop Suey\"}"
+  },
+  "food_v5/poutine/2838741": {
+    "guessed_classnames": {
+      "1": "Poutine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Poutine\"}"
+  },
+  "food_v5/poutine/348782": {
+    "guessed_classnames": {
+      "1": "Poutine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Poutine\"}"
+  },
+  "food_v5/poutine/732457": {
+    "guessed_classnames": {
+      "1": "Poutine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Poutine\"\n}"
+  },
+  "food_v5/poutine/968771": {
+    "guessed_classnames": {
+      "1": "Poutine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Poutine\"}"
+  },
+  "food_v5/pulled_pork_sandwich/1069944": {
+    "guessed_classnames": {
+      "1": "Vegetarian Burger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Vegetarian Burger\"}"
+  },
+  "food_v5/pulled_pork_sandwich/108218": {
+    "guessed_classnames": {
+      "1": "Barbecue Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Barbecue Sandwich\"\n}"
+  },
+  "food_v5/pulled_pork_sandwich/202161": {
+    "guessed_classnames": {
+      "1": "BLT Sandwich with Side Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BLT Sandwich with Side Salad\"}"
+  },
+  "food_v5/pulled_pork_sandwich/2098241": {
+    "guessed_classnames": {
+      "1": "Pulled Pork Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pulled Pork Sandwich\"}"
+  },
+  "food_v5/pulled_pork_sandwich/2650827": {
+    "guessed_classnames": {
+      "1": "Pulled Pork Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pulled Pork Sandwich\"}"
+  },
+  "food_v5/pulled_pork_sandwich/2932843": {
+    "guessed_classnames": {
+      "1": "Pulled Pork Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pulled Pork Sandwich\"}"
+  },
+  "food_v5/pulled_pork_sandwich/3254972": {
+    "guessed_classnames": {
+      "1": "Pulled Pork Sandwich"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pulled Pork Sandwich\"}"
+  },
+  "food_v5/ramen/121525": {
+    "guessed_classnames": {
+      "1": "Tonkotsu Ramen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tonkotsu Ramen\"}"
+  },
+  "food_v5/ramen/1627350": {
+    "guessed_classnames": {
+      "1": "Jajangmyeon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Jajangmyeon\"\n}"
+  },
+  "food_v5/ramen/2536859": {
+    "guessed_classnames": {
+      "1": "Tonkotsu Ramen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tonkotsu Ramen\"}"
+  },
+  "food_v5/ramen/2818546": {
+    "guessed_classnames": {
+      "1": "Miso Ramen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Miso Ramen\"}"
+  },
+  "food_v5/ramen/3747954": {
+    "guessed_classnames": {
+      "1": "Tonkotsu Ramen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tonkotsu Ramen\"}"
+  },
+  "food_v5/ramen/443484": {
+    "guessed_classnames": {
+      "1": "Ramen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ramen\"}"
+  },
+  "food_v5/ramen/63127": {
+    "guessed_classnames": {
+      "1": "Tonkotsu Ramen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tonkotsu Ramen\"}"
+  },
+  "food_v5/ramen/85641": {
+    "guessed_classnames": {
+      "1": "Tonkotsu Ramen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tonkotsu Ramen\"}"
+  },
+  "food_v5/ravioli/1494319": {
+    "guessed_classnames": {
+      "1": "Chicken Parmesan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chicken Parmesan\"}"
+  },
+  "food_v5/ravioli/2087725": {
+    "guessed_classnames": {
+      "1": "Spinach Ravioli"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spinach Ravioli\"}"
+  },
+  "food_v5/ravioli/674117": {
+    "guessed_classnames": {
+      "1": "Chicken Cacciatore"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chicken Cacciatore\"}"
+  },
+  "food_v5/ravioli/716121": {
+    "guessed_classnames": {
+      "1": "Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Risotto\"}"
+  },
+  "food_v5/red_velvet_cake/1325566": {
+    "guessed_classnames": {
+      "1": "Frosted Cake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Frosted Cake\"}"
+  },
+  "food_v5/red_velvet_cake/2052915": {
+    "guessed_classnames": {
+      "1": "Chocolate Layer Cake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chocolate Layer Cake\"}"
+  },
+  "food_v5/red_velvet_cake/2667410": {
+    "guessed_classnames": {
+      "1": "Red Velvet Cake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Red Velvet Cake\"}"
+  },
+  "food_v5/risotto/1026426": {
+    "guessed_classnames": {
+      "1": "Mushroom Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mushroom Risotto\"}"
+  },
+  "food_v5/risotto/115775": {
+    "guessed_classnames": {
+      "1": "Saffron Risotto with Grilled Sausage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Saffron Risotto with Grilled Sausage\"}"
+  },
+  "food_v5/risotto/1747763": {
+    "guessed_classnames": {
+      "1": "Seafood Paella"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Seafood Paella\"}"
+  },
+  "food_v5/risotto/2006431": {
+    "guessed_classnames": {
+      "1": "Asparagus Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Asparagus Risotto\"}"
+  },
+  "food_v5/risotto/2015171": {
+    "guessed_classnames": {
+      "1": "Chicken Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chicken Risotto\"}"
+  },
+  "food_v5/risotto/2117439": {
+    "guessed_classnames": {
+      "1": "Pilaf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pilaf\"}"
+  },
+  "food_v5/risotto/2469956": {
+    "guessed_classnames": {
+      "1": "Mushroom Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mushroom Risotto\"}"
+  },
+  "food_v5/risotto/2485187": {
+    "guessed_classnames": {
+      "1": "Beef Bourguignon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beef Bourguignon\"}"
+  },
+  "food_v5/risotto/2722129": {
+    "guessed_classnames": {
+      "1": "Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Risotto\"}"
+  },
+  "food_v5/risotto/2738628": {
+    "guessed_classnames": {
+      "1": "Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Risotto\"}"
+  },
+  "food_v5/risotto/2795232": {
+    "guessed_classnames": {
+      "1": "Mushroom Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mushroom Risotto\"}"
+  },
+  "food_v5/risotto/2909351": {
+    "guessed_classnames": {
+      "1": "Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Risotto\"}"
+  },
+  "food_v5/risotto/309900": {
+    "guessed_classnames": {
+      "1": "Potato Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Potato Salad\"\n}"
+  },
+  "food_v5/risotto/3285230": {
+    "guessed_classnames": {
+      "1": "Risotto with Ragù"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Risotto with Ragù\"}"
+  },
+  "food_v5/risotto/3397285": {
+    "guessed_classnames": {
+      "1": "Mushroom Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mushroom Risotto\"}"
+  },
+  "food_v5/risotto/350283": {
+    "guessed_classnames": {
+      "1": "Stir-fried Rice with Mushrooms and Greens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Stir-fried Rice with Mushrooms and Greens\"}"
+  },
+  "food_v5/risotto/624892": {
+    "guessed_classnames": {
+      "1": "Seafood Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Seafood Risotto\"}"
+  },
+  "food_v5/risotto/635458": {
+    "guessed_classnames": {
+      "1": "Mushroom Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mushroom Risotto\"}"
+  },
+  "food_v5/risotto/691147": {
+    "guessed_classnames": {
+      "1": "Risotto"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Risotto\"}"
+  },
+  "food_v5/risotto/944109": {
+    "guessed_classnames": {
+      "1": "Seafood Paella"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Seafood Paella\"}"
+  },
+  "food_v5/samosa/1818788": {
+    "guessed_classnames": {
+      "1": "Samosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samosa\"}"
+  },
+  "food_v5/samosa/3036663": {
+    "guessed_classnames": {
+      "1": "Samosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samosa\"}"
+  },
+  "food_v5/sashimi/3120152": {
+    "guessed_classnames": {
+      "1": "Sashimi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sashimi\"}"
+  },
+  "food_v5/sashimi/3502521": {
+    "guessed_classnames": {
+      "1": "Salmon Sashimi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Salmon Sashimi\"}"
+  },
+  "food_v5/sashimi/480776": {
+    "guessed_classnames": {
+      "1": "Sashimi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sashimi\"}"
+  },
+  "food_v5/scallops/2829837": {
+    "guessed_classnames": {
+      "1": "Seared Scallops with Brussels Sprouts"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Seared Scallops with Brussels Sprouts\"}"
+  },
+  "food_v5/scallops/556084": {
+    "guessed_classnames": {
+      "1": "Seared Scallops with Vegetables"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Seared Scallops with Vegetables\"}"
+  },
+  "food_v5/seaweed_salad/1332464": {
+    "guessed_classnames": {
+      "1": "Seaweed Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Seaweed Salad\"}"
+  },
+  "food_v5/seaweed_salad/3144272": {
+    "guessed_classnames": {
+      "1": "Ceviche"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ceviche\"}"
+  },
+  "food_v5/seaweed_salad/852275": {
+    "guessed_classnames": {
+      "1": "Seaweed Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Seaweed Salad\"}"
+  },
+  "food_v5/shrimp_and_grits/1709417": {
+    "guessed_classnames": {
+      "1": "Lamb Chops"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamb Chops\"}"
+  },
+  "food_v5/shrimp_and_grits/3881348": {
+    "guessed_classnames": {
+      "1": "Shrimp and Sausage Gumbo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Shrimp and Sausage Gumbo\"}"
+  },
+  "food_v5/shrimp_and_grits/619761": {
+    "guessed_classnames": {
+      "1": "Shrimp and Grits"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Shrimp and Grits\"}"
+  },
+  "food_v5/spaghetti_bolognese/1992154": {
+    "guessed_classnames": {
+      "1": "Spaghetti Bolognese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spaghetti Bolognese\"}"
+  },
+  "food_v5/spaghetti_bolognese/2367125": {
+    "guessed_classnames": {
+      "1": "Spaghetti Carbonara"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Spaghetti Carbonara\"}"
+  },
+  "food_v5/spaghetti_bolognese/2479703": {
+    "guessed_classnames": {
+      "1": "Spaghetti Bolognese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spaghetti Bolognese\"}"
+  },
+  "food_v5/spaghetti_carbonara/1287118": {
+    "guessed_classnames": {
+      "1": "Spaghetti Carbonara"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spaghetti Carbonara\"}"
+  },
+  "food_v5/spaghetti_carbonara/2447105": {
+    "guessed_classnames": {
+      "1": "Spaghetti Carbonara"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spaghetti Carbonara\"}"
+  },
+  "food_v5/spaghetti_carbonara/277899": {
+    "guessed_classnames": {
+      "1": "Fettuccine Alfredo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fettuccine Alfredo\"}"
+  },
+  "food_v5/spaghetti_carbonara/3724017": {
+    "guessed_classnames": {
+      "1": "Spaghetti Carbonara"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Spaghetti Carbonara\"\n}"
+  },
+  "food_v5/spring_rolls/2904609": {
+    "guessed_classnames": {
+      "1": "Spring Rolls"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Spring Rolls\"}"
+  },
+  "food_v5/spring_rolls/3164849": {
+    "guessed_classnames": {
+      "1": "Spring Rolls"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spring Rolls\"}"
+  },
+  "food_v5/steak/1849463": {
+    "guessed_classnames": {
+      "1": "Prime Rib"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Prime Rib\"}"
+  },
+  "food_v5/steak/3099645": {
+    "guessed_classnames": {
+      "1": "Steak Frites"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Steak Frites\"}"
+  },
+  "food_v5/strawberry_shortcake/1223506": {
+    "guessed_classnames": {
+      "1": "Strawberry Shortcake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Strawberry Shortcake\"}"
+  },
+  "food_v5/strawberry_shortcake/1419864": {
+    "guessed_classnames": {
+      "1": "Strawberry Shortcake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Strawberry Shortcake\"}"
+  },
+  "food_v5/strawberry_shortcake/206174": {
+    "guessed_classnames": {
+      "1": "Strawberry Shortcake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Strawberry Shortcake\"}"
+  },
+  "food_v5/strawberry_shortcake/2317558": {
+    "guessed_classnames": {
+      "1": "Strawberry Shortcake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Strawberry Shortcake\"}"
+  },
+  "food_v5/strawberry_shortcake/2375229": {
+    "guessed_classnames": {
+      "1": "Strawberry Shortcake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Strawberry Shortcake\"}"
+  },
+  "food_v5/strawberry_shortcake/3469934": {
+    "guessed_classnames": {
+      "1": "Strawberry Cheesecake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Strawberry Cheesecake\"}"
+  },
+  "food_v5/sushi/36741": {
+    "guessed_classnames": {
+      "1": "Sushi Platter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sushi Platter\"}"
+  },
+  "food_v5/sushi/672863": {
+    "guessed_classnames": {
+      "1": "Sushi Plate"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sushi Plate\"}"
+  },
+  "food_v5/sushi/843894": {
+    "guessed_classnames": {
+      "1": "Salmon Sashimi with Cream Cheese and Tobiko"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Salmon Sashimi with Cream Cheese and Tobiko\"}"
+  },
+  "food_v5/sushi/950411": {
+    "guessed_classnames": {
+      "1": "Sushi Rolls"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sushi Rolls\"}"
+  },
+  "food_v5/takoyaki/1093016": {
+    "guessed_classnames": {
+      "1": "Stuffed Peppers"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Stuffed Peppers\"}"
+  },
+  "food_v5/takoyaki/159894": {
+    "guessed_classnames": {
+      "1": "Takoyaki"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Takoyaki\"}"
+  },
+  "food_v5/takoyaki/2114185": {
+    "guessed_classnames": {
+      "1": "Taiwanese Oyster Omelette"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Taiwanese Oyster Omelette\"}"
+  },
+  "food_v5/takoyaki/2322654": {
+    "guessed_classnames": {
+      "1": "Takoyaki"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Takoyaki\"\n}"
+  },
+  "food_v5/tiramisu/1816577": {
+    "guessed_classnames": {
+      "1": "Cotton Candy Ice Cream Float"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cotton Candy Ice Cream Float\"}"
+  },
+  "food_v5/tiramisu/1843618": {
+    "guessed_classnames": {
+      "1": "Tiramisu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tiramisu\"}"
+  },
+  "food_v5/tiramisu/3852671": {
+    "guessed_classnames": {
+      "1": "Tiramisu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tiramisu\"\n}"
+  },
+  "food_v5/tuna_tartare/108172": {
+    "guessed_classnames": {
+      "1": "Tomato Avocado Rice Salad"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tomato Avocado Rice Salad\"}"
+  },
+  "food_v5/tuna_tartare/2454851": {
+    "guessed_classnames": {
+      "1": "Stir-fried Beef with Red Peppers"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Stir-fried Beef with Red Peppers\"}"
+  },
+  "food_v5/tuna_tartare/2926943": {
+    "guessed_classnames": {
+      "1": "Chila"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chila\"}"
+  },
+  "food_v5/tuna_tartare/306745": {
+    "guessed_classnames": {
+      "1": "Beetroot Salad with Quinoa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beetroot Salad with Quinoa\"}"
+  },
+  "food_v5/tuna_tartare/53907": {
+    "guessed_classnames": {
+      "1": "Tuna Tartare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tuna Tartare\"}"
+  },
+  "food_v5/tuna_tartare/618258": {
+    "guessed_classnames": {
+      "1": "Layered Vegetable Tartare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Layered Vegetable Tartare\"}"
+  }
+}

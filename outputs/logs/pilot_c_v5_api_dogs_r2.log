@@ -1,0 +1,84 @@
+dogs_r2: 408 images, 0 saved, 408 to send
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  retry 4/39 after 20s: HTTP Error 429: Too Many Requests
+  retry 5/39 after 25s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 25/408; last '{"class_name":"Pekingese"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 50/408; last '{\n    "class_name": "Papillon"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 75/408; last '{"class_name": "Beagle"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 100/408; last '{\n  "class_name": "Saluki"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 125/408; last '{"class_name": "Norwich Terrier"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 150/408; last '{"class_name":"Norwich Terrier"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 175/408; last '{"class_name":"Soft Coated Wheaten Terrier"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 200/408; last '{\n    "class_name": "Golden Retriever"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 225/408; last '{"class_name": "Irish Setter"}'
+  dogs_r2 250/408; last '{"class_name":"Irish Water Spaniel"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 275/408; last '{\n    "class_name": "Komondor"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 300/408; last '{\n    "class_name": "German Shepherd"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 325/408; last '{\n    "class_name": "Tibetan Mastiff"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 350/408; last '{"class_name":"Basenji"}'
+  dogs_r2 375/408; last '{"class_name": "Keeshond"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r2 400/408; last '{\n  "class_name": "Australian Cattle Dog"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  dogs_r2 408/408; last '{"class_name": "African Wild Dog"}'

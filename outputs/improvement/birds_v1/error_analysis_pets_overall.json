@@ -1,0 +1,2860 @@
+{
+  "id": "L14_clip_raw_voted_cos_a1.0",
+  "cACC_mean": 61.85983827493261,
+  "sACC_mean": 79.2020857334137,
+  "cACC_gain": 4.160569888332695,
+  "sACC_gain": 2.6347756385803223,
+  "bootstrap_cACC_gain": {
+    "replicates": 500,
+    "seed": 20261113,
+    "percentile_95_interval": [
+      2.8599345398536817,
+      5.188149788217173
+    ],
+    "unit": "paired test image, averaged over 10 fixed augmentation seeds; Hungarian recomputed",
+    "limitation": "Conditional on this split, vocabulary and selected configurations; not a correction for validation selection or dataset shift."
+  },
+  "classes_improved": 116,
+  "classes_worse": 70,
+  "per_class": [
+    {
+      "class": "Rhinoceros Auklet",
+      "test_images": 15,
+      "baseline_cluster_recall": 47.333333333333336,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 73.72963905334473,
+      "improved_sACC": 85.10377407073975,
+      "predicted_names_seed1": {
+        "Rhinoceros Auklet": 9,
+        "Crested Auklet": 5,
+        "Sooty Shearwater": 1
+      },
+      "change": -47.333333333333336
+    },
+    {
+      "class": "Yellow-billed Cuckoo",
+      "test_images": 26,
+      "baseline_cluster_recall": 63.84615384615384,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 84.2471033334732,
+      "improved_sACC": 87.31298446655273,
+      "predicted_names_seed1": {
+        "Black Billed Cuckoo": 18,
+        "Yellow Billed Cuckoo": 7,
+        "Scissor Tailed Flycatcher": 1
+      },
+      "change": -63.84615384615384
+    },
+    {
+      "class": "Least Flycatcher",
+      "test_images": 26,
+      "baseline_cluster_recall": 24.23076923076923,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 54.86101925373077,
+      "improved_sACC": 52.29536294937134,
+      "predicted_names_seed1": {
+        "Willow Flycatcher": 14,
+        "Eastern Phoebe": 4,
+        "Western Wood-Pewee": 3,
+        "Great Crested Flycatcher": 1
+      },
+      "change": -24.23076923076923
+    },
+    {
+      "class": "Eared Grebe",
+      "test_images": 27,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 68.19364845752716,
+      "improved_sACC": 69.7324812412262,
+      "predicted_names_seed1": {
+        "Horned Grebe": 22,
+        "Western Grebe": 5
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Tropical Kingbird",
+      "test_images": 27,
+      "baseline_cluster_recall": 66.2962962962963,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 58.09890866279602,
+      "improved_sACC": 68.6895489692688,
+      "predicted_names_seed1": {
+        "CassiniS Kingbird": 25,
+        "Blue-headed Vireo": 1,
+        "Yellow Breasted Chat": 1
+      },
+      "change": -66.2962962962963
+    },
+    {
+      "class": "Baird Sparrow",
+      "test_images": 17,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 74.00525629520416,
+      "improved_sACC": 73.76934289932251,
+      "predicted_names_seed1": {
+        "Grasshopper Sparrow": 8,
+        "Vesper Sparrow": 3,
+        "Saltmarsh Sparrow": 3,
+        "Field Sparrow": 1
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Brewer Sparrow",
+      "test_images": 26,
+      "baseline_cluster_recall": 7.6923076923076925,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 68.36804449558258,
+      "improved_sACC": 69.7683334350586,
+      "predicted_names_seed1": {
+        "Saltmarsh Sparrow": 11,
+        "Vesper Sparrow": 4,
+        "Seaside Sparrow": 3,
+        "BairdS Sparrow": 2
+      },
+      "change": -7.6923076923076925
+    },
+    {
+      "class": "Clay-colored Sparrow",
+      "test_images": 26,
+      "baseline_cluster_recall": 2.307692307692308,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 67.52890646457672,
+      "improved_sACC": 70.34722566604614,
+      "predicted_names_seed1": {
+        "Saltmarsh Sparrow": 9,
+        "Grasshopper Sparrow": 8,
+        "Chipping Sparrow": 5,
+        "BairdS Sparrow": 2
+      },
+      "change": -2.307692307692308
+    },
+    {
+      "class": "Henslow Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 41.11111111111111,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 72.27000892162323,
+      "improved_sACC": 73.13005924224854,
+      "predicted_names_seed1": {
+        "Grasshopper Sparrow": 16,
+        "Savannah  Sparrow": 7,
+        "Saltmarsh Sparrow": 4
+      },
+      "change": -41.11111111111111
+    },
+    {
+      "class": "Le-Conte Sparrow",
+      "test_images": 26,
+      "baseline_cluster_recall": 11.538461538461538,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 62.39629864692689,
+      "improved_sACC": 61.27119064331055,
+      "predicted_names_seed1": {
+        "Saltmarsh Sparrow": 10,
+        "Savannah  Sparrow": 5,
+        "Grasshopper Sparrow": 4,
+        "Bobolink": 3
+      },
+      "change": -11.538461538461538
+    },
+    {
+      "class": "Lincoln Sparrow",
+      "test_images": 26,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 69.51611876487732,
+      "improved_sACC": 67.76561141014099,
+      "predicted_names_seed1": {
+        "Song Sparrow": 10,
+        "Saltmarsh Sparrow": 8,
+        "Vesper Sparrow": 5,
+        "Japanese Bush Warbler": 1
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Caspian Tern",
+      "test_images": 27,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 70.06152153015137,
+      "improved_sACC": 69.9055552482605,
+      "predicted_names_seed1": {
+        "Common Tern": 13,
+        "Royal Tern": 12,
+        "Laughing Gull": 1,
+        "Arctic Tern": 1
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Forsters Tern",
+      "test_images": 27,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 47.96345800161362,
+      "improved_sACC": 46.75291180610657,
+      "predicted_names_seed1": {
+        "Common Tern": 18,
+        "Royal Tern": 4,
+        "Laughing Gull": 2,
+        "Least Tern": 1
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Philadelphia Vireo",
+      "test_images": 26,
+      "baseline_cluster_recall": 2.6923076923076925,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 40.114359855651855,
+      "improved_sACC": 40.52766263484955,
+      "predicted_names_seed1": {
+        "Warbling Vireo": 11,
+        "Yellow Throated Vireo": 5,
+        "Connecticut Warbler": 5,
+        "Tennessee Warbler": 2
+      },
+      "change": -2.6923076923076925
+    },
+    {
+      "class": "Blue-winged Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 3.7037037037037033,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 65.84122896194458,
+      "improved_sACC": 70.92139720916748,
+      "predicted_names_seed1": {
+        "Prothonotary Warbler": 14,
+        "Golden Winged Warbler": 8,
+        "Tennessee Warbler": 3,
+        "Yellow Throated Vireo": 1
+      },
+      "change": -3.7037037037037033
+    },
+    {
+      "class": "Pine Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 6.296296296296296,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 66.46443486213684,
+      "improved_sACC": 68.25576424598694,
+      "predicted_names_seed1": {
+        "Tennessee Warbler": 7,
+        "Prairie Warbler": 6,
+        "Yellow Throated Vireo": 4,
+        "Connecticut Warbler": 3
+      },
+      "change": -6.296296296296296
+    },
+    {
+      "class": "Wilson Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 62.23539233207702,
+      "improved_sACC": 62.83036470413208,
+      "predicted_names_seed1": {
+        "Tennessee Warbler": 14,
+        "Connecticut Warbler": 4,
+        "Canada Warbler": 2,
+        "Yellow Warbler": 2
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Louisiana Waterthrush",
+      "test_images": 27,
+      "baseline_cluster_recall": 3.7037037037037033,
+      "improved_cluster_recall": 0.0,
+      "baseline_sACC": 56.86827480793,
+      "improved_sACC": 76.02581977844238,
+      "predicted_names_seed1": {
+        "Northern Waterthrush": 24,
+        "Connecticut Warbler": 1,
+        "Red Winged Blackbird": 1,
+        "Worm Eating Warbler": 1
+      },
+      "change": -3.7037037037037033
+    },
+    {
+      "class": "Bronzed Cowbird",
+      "test_images": 27,
+      "baseline_cluster_recall": 30.37037037037037,
+      "improved_cluster_recall": 3.7037037037037033,
+      "baseline_sACC": 49.263167679309845,
+      "improved_sACC": 59.689897298812866,
+      "predicted_names_seed1": {
+        "Rusty Blackbird": 11,
+        "Brown Headed Cowbird": 7,
+        "Red Winged Blackbird": 2,
+        "Common Grackle": 2
+      },
+      "change": -26.666666666666668
+    },
+    {
+      "class": "Yellow-bellied Flycatcher",
+      "test_images": 26,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 3.8461538461538463,
+      "baseline_sACC": 50.94776928424836,
+      "improved_sACC": 54.68713045120239,
+      "predicted_names_seed1": {
+        "Willow Flycatcher": 10,
+        "Warbling Vireo": 5,
+        "Great Crested Flycatcher": 3,
+        "Blue-headed Vireo": 2
+      },
+      "change": 3.8461538461538463
+    },
+    {
+      "class": "Tennessee Warbler",
+      "test_images": 26,
+      "baseline_cluster_recall": 18.846153846153847,
+      "improved_cluster_recall": 3.8461538461538463,
+      "baseline_sACC": 51.986345648765564,
+      "improved_sACC": 68.09567213058472,
+      "predicted_names_seed1": {
+        "Tennessee Warbler": 8,
+        "Yellow Throated Vireo": 5,
+        "Connecticut Warbler": 5,
+        "Red-eyed Vireo": 2
+      },
+      "change": -15.0
+    },
+    {
+      "class": "Slaty-backed Gull",
+      "test_images": 17,
+      "baseline_cluster_recall": 2.3529411764705883,
+      "improved_cluster_recall": 5.88235294117647,
+      "baseline_sACC": 74.847611784935,
+      "improved_sACC": 72.44495749473572,
+      "predicted_names_seed1": {
+        "Kelp Gull": 7,
+        "Light Footed Gull": 2,
+        "Western Gull": 2,
+        "Herring Gull": 2
+      },
+      "change": 3.529411764705882
+    },
+    {
+      "class": "American Crow",
+      "test_images": 27,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 7.4074074074074066,
+      "baseline_sACC": 70.46647429466248,
+      "improved_sACC": 82.91390538215637,
+      "predicted_names_seed1": {
+        "American Crow": 17,
+        "Common Raven": 8,
+        "Cape Raven": 2
+      },
+      "change": 7.4074074074074066
+    },
+    {
+      "class": "Pelagic Cormorant",
+      "test_images": 27,
+      "baseline_cluster_recall": 67.77777777777779,
+      "improved_cluster_recall": 11.11111111111111,
+      "baseline_sACC": 67.77606427669525,
+      "improved_sACC": 70.10207772254944,
+      "predicted_names_seed1": {
+        "Neotropic Cormorant": 13,
+        "Double Crested Cormorant": 7,
+        "Little Cormorant": 3,
+        "Red Breasted Merganser": 1
+      },
+      "change": -56.66666666666667
+    },
+    {
+      "class": "Harris Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 8.148148148148149,
+      "improved_cluster_recall": 11.11111111111111,
+      "baseline_sACC": 65.15478909015656,
+      "improved_sACC": 68.45567226409912,
+      "predicted_names_seed1": {
+        "Field Sparrow": 7,
+        "Grasshopper Sparrow": 5,
+        "Saltmarsh Sparrow": 4,
+        "White Crowned Sparrow": 3
+      },
+      "change": 2.962962962962962
+    },
+    {
+      "class": "Mourning Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 11.11111111111111,
+      "baseline_sACC": 57.98460602760315,
+      "improved_sACC": 62.82448172569275,
+      "predicted_names_seed1": {
+        "Connecticut Warbler": 8,
+        "Tennessee Warbler": 6,
+        "Nashville Warbler": 5,
+        "Grey Hooded Warbler": 3
+      },
+      "change": 11.11111111111111
+    },
+    {
+      "class": "Least Auklet",
+      "test_images": 8,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 12.5,
+      "baseline_sACC": 42.2216796875,
+      "improved_sACC": 51.89108848571777,
+      "predicted_names_seed1": {
+        "Rhinoceros Auklet": 7,
+        "Pigeon Guillemot": 1
+      },
+      "change": 12.5
+    },
+    {
+      "class": "Western-Wood Pewee",
+      "test_images": 27,
+      "baseline_cluster_recall": 3.7037037037037033,
+      "improved_cluster_recall": 18.51851851851852,
+      "baseline_sACC": 56.2608253955841,
+      "improved_sACC": 79.74633574485779,
+      "predicted_names_seed1": {
+        "Western Wood-Pewee": 16,
+        "Western Wood Pewee": 5,
+        "Eastern Phoebe": 2,
+        "Willow Flycatcher": 1
+      },
+      "change": 14.814814814814817
+    },
+    {
+      "class": "Seaside Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 11.11111111111111,
+      "improved_cluster_recall": 18.51851851851852,
+      "baseline_sACC": 72.86934971809387,
+      "improved_sACC": 80.70257902145386,
+      "predicted_names_seed1": {
+        "Saltmarsh Sparrow": 15,
+        "Seaside Sparrow": 5,
+        "White Throated Sparrow": 4,
+        "Red Winged Blackbird": 1
+      },
+      "change": 7.407407407407408
+    },
+    {
+      "class": "Black Tern",
+      "test_images": 27,
+      "baseline_cluster_recall": 7.4074074074074066,
+      "improved_cluster_recall": 18.51851851851852,
+      "baseline_sACC": 47.84807175397873,
+      "improved_sACC": 44.925591349601746,
+      "predicted_names_seed1": {
+        "Laughing Gull": 5,
+        "Franklin S Gull": 5,
+        "Common Tern": 4,
+        "Black Guillemot": 3
+      },
+      "change": 11.111111111111112
+    },
+    {
+      "class": "Anna Hummingbird",
+      "test_images": 27,
+      "baseline_cluster_recall": 55.55555555555556,
+      "improved_cluster_recall": 22.22222222222222,
+      "baseline_sACC": 82.40141153335571,
+      "improved_sACC": 72.14919328689575,
+      "predicted_names_seed1": {
+        "Ruby Throated Hummingbird": 19,
+        "AnnaS Hummingbird": 6,
+        "Rufous Hummingbird": 1,
+        "Western Wood Pewee": 1
+      },
+      "change": -33.333333333333336
+    },
+    {
+      "class": "Glaucous-winged Gull",
+      "test_images": 26,
+      "baseline_cluster_recall": 9.230769230769232,
+      "improved_cluster_recall": 23.076923076923077,
+      "baseline_sACC": 73.85665953159332,
+      "improved_sACC": 73.16611409187317,
+      "predicted_names_seed1": {
+        "Kelp Gull": 9,
+        "Herring Gull": 6,
+        "Light Footed Gull": 6,
+        "Western Gull": 2
+      },
+      "change": 13.846153846153845
+    },
+    {
+      "class": "American-Three-toed Woodpecker",
+      "test_images": 17,
+      "baseline_cluster_recall": 47.05882352941176,
+      "improved_cluster_recall": 23.52941176470588,
+      "baseline_sACC": 78.77825856208801,
+      "improved_sACC": 85.22320985794067,
+      "predicted_names_seed1": {
+        "Three Toed Woodpecker": 12,
+        "Black Backed Woodpecker": 4,
+        "Downy Woodpecker": 1
+      },
+      "change": -23.52941176470588
+    },
+    {
+      "class": "Boat-tailed Grackle",
+      "test_images": 27,
+      "baseline_cluster_recall": 24.814814814814813,
+      "improved_cluster_recall": 25.925925925925924,
+      "baseline_sACC": 74.39585268497467,
+      "improved_sACC": 79.7027587890625,
+      "predicted_names_seed1": {
+        "Common Grackle": 15,
+        "Boat Tailed Grackle": 7,
+        "Brown Headed Cowbird": 4,
+        "Rusty Blackbird": 1
+      },
+      "change": 1.1111111111111107
+    },
+    {
+      "class": "California Gull",
+      "test_images": 27,
+      "baseline_cluster_recall": 51.11111111111111,
+      "improved_cluster_recall": 25.925925925925924,
+      "baseline_sACC": 80.07365643978119,
+      "improved_sACC": 76.09649300575256,
+      "predicted_names_seed1": {
+        "Light Footed Gull": 9,
+        "Western Gull": 7,
+        "Kelp Gull": 7,
+        "Ring Billed Gull": 2
+      },
+      "change": -25.185185185185183
+    },
+    {
+      "class": "Great-Grey Shrike",
+      "test_images": 27,
+      "baseline_cluster_recall": 91.48148148148148,
+      "improved_cluster_recall": 25.925925925925924,
+      "baseline_sACC": 81.91309571266174,
+      "improved_sACC": 63.96573185920715,
+      "predicted_names_seed1": {
+        "Loggerhead Shrike": 20,
+        "Northern Shrike": 7
+      },
+      "change": -65.55555555555556
+    },
+    {
+      "class": "Sooty Albatross",
+      "test_images": 25,
+      "baseline_cluster_recall": 52.400000000000006,
+      "improved_cluster_recall": 28.000000000000004,
+      "baseline_sACC": 41.00069910287857,
+      "improved_sACC": 47.09732532501221,
+      "predicted_names_seed1": {
+        "Short Tailed Shearwater": 10,
+        "Sooty Shearwater": 7,
+        "Laysan Albatross": 4,
+        "Crested Auklet": 2
+      },
+      "change": -24.400000000000002
+    },
+    {
+      "class": "Heermann Gull",
+      "test_images": 27,
+      "baseline_cluster_recall": 31.851851851851855,
+      "improved_cluster_recall": 29.629629629629626,
+      "baseline_sACC": 57.38939583301544,
+      "improved_sACC": 57.6104462146759,
+      "predicted_names_seed1": {
+        "Kelp Gull": 19,
+        "Laughing Gull": 8
+      },
+      "change": -2.2222222222222285
+    },
+    {
+      "class": "Sage Thrasher",
+      "test_images": 27,
+      "baseline_cluster_recall": 22.22222222222222,
+      "improved_cluster_recall": 29.629629629629626,
+      "baseline_sACC": 29.593645632266995,
+      "improved_sACC": 31.42814040184021,
+      "predicted_names_seed1": {
+        "Hermit Thrush": 8,
+        "Brown Thrasher": 5,
+        "Meadow Pipit": 4,
+        "Cactus Wren": 2
+      },
+      "change": 7.407407407407405
+    },
+    {
+      "class": "White-eyed Vireo",
+      "test_images": 27,
+      "baseline_cluster_recall": 24.074074074074073,
+      "improved_cluster_recall": 29.629629629629626,
+      "baseline_sACC": 67.53282845020294,
+      "improved_sACC": 75.9837806224823,
+      "predicted_names_seed1": {
+        "Yellow Throated Vireo": 12,
+        "White-eyed Vireo": 8,
+        "Blue-headed Vireo": 3,
+        "Red-eyed Vireo": 2
+      },
+      "change": 5.555555555555554
+    },
+    {
+      "class": "Bay-breasted Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 28.14814814814815,
+      "improved_cluster_recall": 29.629629629629626,
+      "baseline_sACC": 68.57331156730652,
+      "improved_sACC": 59.72107648849487,
+      "predicted_names_seed1": {
+        "Bay Breasted Warbler": 8,
+        "Orchard Oriole": 8,
+        "Chestnut Capped Swallow": 2,
+        "Yellow Throated Vireo": 2
+      },
+      "change": 1.4814814814814774
+    },
+    {
+      "class": "House Wren",
+      "test_images": 27,
+      "baseline_cluster_recall": 32.96296296296296,
+      "improved_cluster_recall": 29.629629629629626,
+      "baseline_sACC": 73.00923883914948,
+      "improved_sACC": 76.44485235214233,
+      "predicted_names_seed1": {
+        "BewickS Wren": 14,
+        "House Wren": 8,
+        "Carolina Wren": 2,
+        "Field Sparrow": 1
+      },
+      "change": -3.3333333333333357
+    },
+    {
+      "class": "Whip-poor Will",
+      "test_images": 16,
+      "baseline_cluster_recall": 78.75,
+      "improved_cluster_recall": 31.25,
+      "baseline_sACC": 14.825788289308548,
+      "improved_sACC": 14.148519933223724,
+      "predicted_names_seed1": {
+        "Common Nightjar": 11,
+        "European Nightjar": 5
+      },
+      "change": -47.5
+    },
+    {
+      "class": "Black-footed Albatross",
+      "test_images": 27,
+      "baseline_cluster_recall": 49.25925925925926,
+      "improved_cluster_recall": 33.33333333333333,
+      "baseline_sACC": 51.886850893497474,
+      "improved_sACC": 47.096577286720276,
+      "predicted_names_seed1": {
+        "Short Tailed Shearwater": 9,
+        "Laysan Albatross": 6,
+        "Sooty Shearwater": 5,
+        "Short Tailed Albatross": 5
+      },
+      "change": -15.925925925925931
+    },
+    {
+      "class": "Ringed Kingfisher",
+      "test_images": 27,
+      "baseline_cluster_recall": 50.0,
+      "improved_cluster_recall": 33.33333333333333,
+      "baseline_sACC": 91.75417006015778,
+      "improved_sACC": 89.4474744796753,
+      "predicted_names_seed1": {
+        "Belted Kingfisher": 17,
+        "Ringed Kingfisher": 9,
+        "Banded Kingfisher": 1
+      },
+      "change": -16.66666666666667
+    },
+    {
+      "class": "Black-capped Vireo",
+      "test_images": 18,
+      "baseline_cluster_recall": 48.333333333333336,
+      "improved_cluster_recall": 33.33333333333333,
+      "baseline_sACC": 70.53781449794769,
+      "improved_sACC": 78.31122875213623,
+      "predicted_names_seed1": {
+        "White-eyed Vireo": 11,
+        "Black Capped Vireo": 6,
+        "Blue-headed Vireo": 1
+      },
+      "change": -15.000000000000007
+    },
+    {
+      "class": "Orange-crowned Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 18.14814814814815,
+      "improved_cluster_recall": 33.33333333333333,
+      "baseline_sACC": 63.73109459877014,
+      "improved_sACC": 68.0863618850708,
+      "predicted_names_seed1": {
+        "Connecticut Warbler": 9,
+        "Tennessee Warbler": 6,
+        "Palm Warbler": 2,
+        "Cape May Warbler": 2
+      },
+      "change": 15.18518518518518
+    },
+    {
+      "class": "Golden-winged Warbler",
+      "test_images": 26,
+      "baseline_cluster_recall": 28.076923076923077,
+      "improved_cluster_recall": 34.61538461538461,
+      "baseline_sACC": 76.23901188373566,
+      "improved_sACC": 79.55412268638611,
+      "predicted_names_seed1": {
+        "Tennessee Warbler": 11,
+        "Golden Winged Warbler": 9,
+        "Yellow Throated Warbler": 4,
+        "Grey Hooded Warbler": 1
+      },
+      "change": 6.5384615384615365
+    },
+    {
+      "class": "Swainson Warbler",
+      "test_images": 23,
+      "baseline_cluster_recall": 25.65217391304348,
+      "improved_cluster_recall": 34.78260869565217,
+      "baseline_sACC": 51.29647970199584,
+      "improved_sACC": 55.81015348434448,
+      "predicted_names_seed1": {
+        "Japanese Bush Warbler": 8,
+        "Warbling Vireo": 4,
+        "Connecticut Warbler": 2,
+        "Worm Eating Warbler": 2
+      },
+      "change": 9.130434782608692
+    },
+    {
+      "class": "Pomarine Jaeger",
+      "test_images": 27,
+      "baseline_cluster_recall": 40.0,
+      "improved_cluster_recall": 37.03703703703704,
+      "baseline_sACC": 25.80270186066628,
+      "improved_sACC": 21.432331204414368,
+      "predicted_names_seed1": {
+        "Short Tailed Shearwater": 10,
+        "Great Skua": 10,
+        "Light Footed Gull": 1,
+        "Sooty Shearwater": 1
+      },
+      "change": -2.962962962962962
+    },
+    {
+      "class": "Tree Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 33.33333333333333,
+      "improved_cluster_recall": 40.74074074074074,
+      "baseline_sACC": 88.26911449432373,
+      "improved_sACC": 88.2372260093689,
+      "predicted_names_seed1": {
+        "American Tree Sparrow": 11,
+        "Tree Sparrow": 6,
+        "House Sparrow": 4,
+        "BairdS Sparrow": 3
+      },
+      "change": 7.407407407407412
+    },
+    {
+      "class": "Cliff Swallow",
+      "test_images": 27,
+      "baseline_cluster_recall": 47.40740740740741,
+      "improved_cluster_recall": 40.74074074074074,
+      "baseline_sACC": 83.72754693031311,
+      "improved_sACC": 80.8319091796875,
+      "predicted_names_seed1": {
+        "Cliff Swallow": 11,
+        "Barn Swallow": 9,
+        "Chestnut Capped Swallow": 7
+      },
+      "change": -6.666666666666671
+    },
+    {
+      "class": "Canada Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 70.0,
+      "improved_cluster_recall": 40.74074074074074,
+      "baseline_sACC": 87.01973915100098,
+      "improved_sACC": 78.30376029014587,
+      "predicted_names_seed1": {
+        "Canada Warbler": 11,
+        "Nashville Warbler": 6,
+        "Tennessee Warbler": 4,
+        "Connecticut Warbler": 2
+      },
+      "change": -29.25925925925926
+    },
+    {
+      "class": "Winter Wren",
+      "test_images": 27,
+      "baseline_cluster_recall": 67.77777777777779,
+      "improved_cluster_recall": 40.74074074074074,
+      "baseline_sACC": 87.9164171218872,
+      "improved_sACC": 79.45077419281006,
+      "predicted_names_seed1": {
+        "BewickS Wren": 14,
+        "Winter Wren": 11,
+        "House Wren": 1,
+        "Rock Wren": 1
+      },
+      "change": -27.037037037037045
+    },
+    {
+      "class": "Red-faced Cormorant",
+      "test_images": 19,
+      "baseline_cluster_recall": 35.78947368421053,
+      "improved_cluster_recall": 42.10526315789473,
+      "baseline_sACC": 69.87501263618469,
+      "improved_sACC": 66.15002751350403,
+      "predicted_names_seed1": {
+        "Double Crested Cormorant": 8,
+        "Neotropic Cormorant": 6,
+        "Rhinoceros Auklet": 3,
+        "Little Cormorant": 2
+      },
+      "change": 6.315789473684205
+    },
+    {
+      "class": "Magnolia Warbler",
+      "test_images": 26,
+      "baseline_cluster_recall": 53.46153846153846,
+      "improved_cluster_recall": 42.30769230769231,
+      "baseline_sACC": 70.51128327846527,
+      "improved_sACC": 71.81313633918762,
+      "predicted_names_seed1": {
+        "Yellow Throated Warbler": 11,
+        "Tennessee Warbler": 9,
+        "Prairie Warbler": 1,
+        "Connecticut Warbler": 1
+      },
+      "change": -11.153846153846153
+    },
+    {
+      "class": "Shiny Cowbird",
+      "test_images": 27,
+      "baseline_cluster_recall": 27.40740740740741,
+      "improved_cluster_recall": 44.44444444444444,
+      "baseline_sACC": 48.7382698059082,
+      "improved_sACC": 55.53094148635864,
+      "predicted_names_seed1": {
+        "Brown Headed Cowbird": 12,
+        "Common Grackle": 7,
+        "Blue Grosbeak": 2,
+        "American Crow": 2
+      },
+      "change": 17.037037037037035
+    },
+    {
+      "class": "Ring-billed Gull",
+      "test_images": 27,
+      "baseline_cluster_recall": 76.66666666666667,
+      "improved_cluster_recall": 44.44444444444444,
+      "baseline_sACC": 91.28025770187378,
+      "improved_sACC": 84.39112305641174,
+      "predicted_names_seed1": {
+        "Ring Billed Gull": 12,
+        "Light Footed Gull": 10,
+        "Franklin S Gull": 2,
+        "Kelp Gull": 2
+      },
+      "change": -32.22222222222223
+    },
+    {
+      "class": "Long-tailed Jaeger",
+      "test_images": 27,
+      "baseline_cluster_recall": 34.44444444444444,
+      "improved_cluster_recall": 44.44444444444444,
+      "baseline_sACC": 56.576263308525085,
+      "improved_sACC": 61.18278503417969,
+      "predicted_names_seed1": {
+        "Long Tailed Jaeger": 12,
+        "Great Skua": 5,
+        "Short Tailed Shearwater": 4,
+        "Sooty Shearwater": 2
+      },
+      "change": 10.0
+    },
+    {
+      "class": "Hooded Oriole",
+      "test_images": 27,
+      "baseline_cluster_recall": 52.96296296296297,
+      "improved_cluster_recall": 44.44444444444444,
+      "baseline_sACC": 59.906790256500244,
+      "improved_sACC": 85.84163784980774,
+      "predicted_names_seed1": {
+        "Hooded Oriole": 12,
+        "Black Naped Oriole": 8,
+        "Bullocks Oriole": 4,
+        "Orchard Oriole": 2
+      },
+      "change": -8.518518518518526
+    },
+    {
+      "class": "Blue-headed Vireo",
+      "test_images": 27,
+      "baseline_cluster_recall": 20.74074074074074,
+      "improved_cluster_recall": 44.44444444444444,
+      "baseline_sACC": 67.61960625648499,
+      "improved_sACC": 77.71595120429993,
+      "predicted_names_seed1": {
+        "Blue-headed Vireo": 12,
+        "Black Capped Vireo": 5,
+        "Red-eyed Vireo": 4,
+        "Connecticut Warbler": 3
+      },
+      "change": 23.703703703703702
+    },
+    {
+      "class": "Mangrove Cuckoo",
+      "test_images": 20,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 45.0,
+      "baseline_sACC": 60.18908679485321,
+      "improved_sACC": 57.986944913864136,
+      "predicted_names_seed1": {
+        "Yellow Billed Cuckoo": 9,
+        "Black Billed Cuckoo": 5,
+        "CassiniS Kingbird": 2,
+        "Northern Fulmar": 1
+      },
+      "change": 45.0
+    },
+    {
+      "class": "Red-legged Kittiwake",
+      "test_images": 20,
+      "baseline_cluster_recall": 43.5,
+      "improved_cluster_recall": 45.0,
+      "baseline_sACC": 73.96651983261108,
+      "improved_sACC": 74.94460344314575,
+      "predicted_names_seed1": {
+        "Red Legged Kittiwake": 9,
+        "Franklin S Gull": 5,
+        "Black-legged Kittiwake": 5,
+        "Northern Fulmar": 1
+      },
+      "change": 1.5
+    },
+    {
+      "class": "Sayornis",
+      "test_images": 27,
+      "baseline_cluster_recall": 58.51851851851851,
+      "improved_cluster_recall": 48.148148148148145,
+      "baseline_sACC": 30.742390751838684,
+      "improved_sACC": 29.89370822906494,
+      "predicted_names_seed1": {
+        "Eastern Phoebe": 13,
+        "Northern Rough Winged Swallow": 4,
+        "CassiniS Kingbird": 3,
+        "Vermilion Flycatcher": 2
+      },
+      "change": -10.370370370370367
+    },
+    {
+      "class": "Brewer Blackbird",
+      "test_images": 26,
+      "baseline_cluster_recall": 21.153846153846153,
+      "improved_cluster_recall": 50.0,
+      "baseline_sACC": 40.06897419691086,
+      "improved_sACC": 46.21817767620087,
+      "predicted_names_seed1": {
+        "Common Grackle": 13,
+        "Rusty Blackbird": 6,
+        "Boat Tailed Grackle": 3,
+        "Brown Headed Cowbird": 3
+      },
+      "change": 28.846153846153847
+    },
+    {
+      "class": "Yellow-breasted Chat",
+      "test_images": 26,
+      "baseline_cluster_recall": 80.38461538461539,
+      "improved_cluster_recall": 50.0,
+      "baseline_sACC": 83.25542032718658,
+      "improved_sACC": 60.89761257171631,
+      "predicted_names_seed1": {
+        "Yellow Breasted Chat": 13,
+        "Common Yellowthroat": 3,
+        "Tennessee Warbler": 3,
+        "Nashville Warbler": 2
+      },
+      "change": -30.384615384615387
+    },
+    {
+      "class": "Artic Tern",
+      "test_images": 26,
+      "baseline_cluster_recall": 71.15384615384616,
+      "improved_cluster_recall": 50.0,
+      "baseline_sACC": 55.94850242137909,
+      "improved_sACC": 55.47098517417908,
+      "predicted_names_seed1": {
+        "Arctic Tern": 13,
+        "Common Tern": 13
+      },
+      "change": -21.15384615384616
+    },
+    {
+      "class": "Worm-eating Warbler",
+      "test_images": 26,
+      "baseline_cluster_recall": 10.384615384615385,
+      "improved_cluster_recall": 50.0,
+      "baseline_sACC": 58.21314990520477,
+      "improved_sACC": 75.78041553497314,
+      "predicted_names_seed1": {
+        "Worm Eating Warbler": 13,
+        "Bay Breasted Warbler": 5,
+        "Tennessee Warbler": 4,
+        "Black Capped Vireo": 1
+      },
+      "change": 39.61538461538461
+    },
+    {
+      "class": "Olive-sided Flycatcher",
+      "test_images": 27,
+      "baseline_cluster_recall": 62.96296296296296,
+      "improved_cluster_recall": 51.85185185185185,
+      "baseline_sACC": 38.002823293209076,
+      "improved_sACC": 35.97523272037506,
+      "predicted_names_seed1": {
+        "Western Wood-Pewee": 14,
+        "Worm Eating Warbler": 2,
+        "Western Wood Pewee": 2,
+        "Northern Rough Winged Swallow": 2
+      },
+      "change": -11.111111111111114
+    },
+    {
+      "class": "Scott Oriole",
+      "test_images": 27,
+      "baseline_cluster_recall": 29.259259259259256,
+      "improved_cluster_recall": 51.85185185185185,
+      "baseline_sACC": 39.37364459037781,
+      "improved_sACC": 51.17688775062561,
+      "predicted_names_seed1": {
+        "Bullocks Oriole": 14,
+        "Hooded Oriole": 8,
+        "Black Naped Oriole": 3,
+        "Orchard Oriole": 1
+      },
+      "change": 22.59259259259259
+    },
+    {
+      "class": "American Pipit",
+      "test_images": 27,
+      "baseline_cluster_recall": 66.66666666666666,
+      "improved_cluster_recall": 51.85185185185185,
+      "baseline_sACC": 53.17220091819763,
+      "improved_sACC": 45.810431241989136,
+      "predicted_names_seed1": {
+        "Meadow Pipit": 14,
+        "Vesper Sparrow": 2,
+        "Seaside Sparrow": 2,
+        "Worm Eating Warbler": 2
+      },
+      "change": -14.81481481481481
+    },
+    {
+      "class": "Red-eyed Vireo",
+      "test_images": 27,
+      "baseline_cluster_recall": 67.03703703703704,
+      "improved_cluster_recall": 51.85185185185185,
+      "baseline_sACC": 88.32328855991364,
+      "improved_sACC": 79.6177625656128,
+      "predicted_names_seed1": {
+        "Red-eyed Vireo": 14,
+        "Warbling Vireo": 5,
+        "Black Capped Vireo": 5,
+        "Tennessee Warbler": 1
+      },
+      "change": -15.18518518518519
+    },
+    {
+      "class": "Cerulean Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 67.4074074074074,
+      "improved_cluster_recall": 51.85185185185185,
+      "baseline_sACC": 84.48403656482697,
+      "improved_sACC": 80.61893582344055,
+      "predicted_names_seed1": {
+        "Cerulean Warbler": 14,
+        "Black Throated Blue Warbler": 12,
+        "Yellow Rumped Warbler": 1
+      },
+      "change": -15.555555555555557
+    },
+    {
+      "class": "Chestnut-sided Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 64.81481481481481,
+      "improved_cluster_recall": 51.85185185185185,
+      "baseline_sACC": 75.13795673847198,
+      "improved_sACC": 72.44331240653992,
+      "predicted_names_seed1": {
+        "Chestnut Sided Warbler": 14,
+        "Yellow Throated Vireo": 2,
+        "Tennessee Warbler": 2,
+        "Black Capped Vireo": 2
+      },
+      "change": -12.962962962962962
+    },
+    {
+      "class": "Nashville Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 80.74074074074075,
+      "improved_cluster_recall": 51.85185185185185,
+      "baseline_sACC": 90.82165241241455,
+      "improved_sACC": 80.4761528968811,
+      "predicted_names_seed1": {
+        "Nashville Warbler": 14,
+        "Connecticut Warbler": 7,
+        "Tennessee Warbler": 2,
+        "Yellow Throated Vireo": 1
+      },
+      "change": -28.8888888888889
+    },
+    {
+      "class": "Brandt Cormorant",
+      "test_images": 26,
+      "baseline_cluster_recall": 15.769230769230768,
+      "improved_cluster_recall": 53.84615384615385,
+      "baseline_sACC": 53.5624885559082,
+      "improved_sACC": 53.79241108894348,
+      "predicted_names_seed1": {
+        "Neotropic Cormorant": 14,
+        "Double Crested Cormorant": 5,
+        "Pigeon Guillemot": 3,
+        "Little Cormorant": 3
+      },
+      "change": 38.07692307692308
+    },
+    {
+      "class": "Herring Gull",
+      "test_images": 27,
+      "baseline_cluster_recall": 11.481481481481481,
+      "improved_cluster_recall": 55.55555555555556,
+      "baseline_sACC": 77.22564458847046,
+      "improved_sACC": 88.56186270713806,
+      "predicted_names_seed1": {
+        "Herring Gull": 15,
+        "Light Footed Gull": 4,
+        "Kelp Gull": 3,
+        "Ring Billed Gull": 2
+      },
+      "change": 44.074074074074076
+    },
+    {
+      "class": "Mallard",
+      "test_images": 27,
+      "baseline_cluster_recall": 61.111111111111114,
+      "improved_cluster_recall": 55.55555555555556,
+      "baseline_sACC": 66.163010597229,
+      "improved_sACC": 69.99050974845886,
+      "predicted_names_seed1": {
+        "Mallard Duck": 15,
+        "Male Mallard Duck": 6,
+        "Female Mallard Duck": 5,
+        "Gadwall Anas Stefan": 1
+      },
+      "change": -5.555555555555557
+    },
+    {
+      "class": "Vesper Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 22.962962962962962,
+      "improved_cluster_recall": 55.55555555555556,
+      "baseline_sACC": 75.09301781654358,
+      "improved_sACC": 85.38216948509216,
+      "predicted_names_seed1": {
+        "Vesper Sparrow": 15,
+        "Grasshopper Sparrow": 7,
+        "Saltmarsh Sparrow": 4,
+        "Savannah  Sparrow": 1
+      },
+      "change": 32.592592592592595
+    },
+    {
+      "class": "Hooded Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 55.55555555555556,
+      "baseline_sACC": 68.96313726902008,
+      "improved_sACC": 75.46426057815552,
+      "predicted_names_seed1": {
+        "Grey Hooded Warbler": 15,
+        "Tennessee Warbler": 6,
+        "Common Yellowthroat": 2,
+        "Yellow Breasted Chat": 2
+      },
+      "change": 55.55555555555556
+    },
+    {
+      "class": "Bohemian Waxwing",
+      "test_images": 27,
+      "baseline_cluster_recall": 47.77777777777778,
+      "improved_cluster_recall": 55.55555555555556,
+      "baseline_sACC": 89.2352420091629,
+      "improved_sACC": 86.63992285728455,
+      "predicted_names_seed1": {
+        "Eurasian Waxwing": 15,
+        "Bohemian Waxwing": 8,
+        "Cedar Waxwing": 4
+      },
+      "change": 7.777777777777779
+    },
+    {
+      "class": "Chuck-will Widow",
+      "test_images": 23,
+      "baseline_cluster_recall": 40.0,
+      "improved_cluster_recall": 56.52173913043478,
+      "baseline_sACC": 11.694570779800415,
+      "improved_sACC": 13.112124800682068,
+      "predicted_names_seed1": {
+        "Common Nightjar": 13,
+        "European Nightjar": 5,
+        "Common Nighthawk": 4,
+        "House Wren": 1
+      },
+      "change": 16.52173913043478
+    },
+    {
+      "class": "Great-Crested Flycatcher",
+      "test_images": 27,
+      "baseline_cluster_recall": 17.40740740740741,
+      "improved_cluster_recall": 59.25925925925925,
+      "baseline_sACC": 48.135875165462494,
+      "improved_sACC": 76.72105431556702,
+      "predicted_names_seed1": {
+        "Great Crested Flycatcher": 16,
+        "CassiniS Kingbird": 6,
+        "Willow Flycatcher": 1,
+        "Dickcissel": 1
+      },
+      "change": 41.85185185185185
+    },
+    {
+      "class": "Rufous Hummingbird",
+      "test_images": 27,
+      "baseline_cluster_recall": 95.92592592592592,
+      "improved_cluster_recall": 59.25925925925925,
+      "baseline_sACC": 99.37947750091553,
+      "improved_sACC": 93.79467964172363,
+      "predicted_names_seed1": {
+        "Rufous Hummingbird": 16,
+        "Ruby Throated Hummingbird": 11
+      },
+      "change": -36.66666666666667
+    },
+    {
+      "class": "White-necked Raven",
+      "test_images": 27,
+      "baseline_cluster_recall": 32.96296296296296,
+      "improved_cluster_recall": 59.25925925925925,
+      "baseline_sACC": 76.09816312789917,
+      "improved_sACC": 84.95179414749146,
+      "predicted_names_seed1": {
+        "White Necked Raven": 16,
+        "Cape Raven": 6,
+        "Common Raven": 4,
+        "Great Skua": 1
+      },
+      "change": 26.29629629629629
+    },
+    {
+      "class": "American Redstart",
+      "test_images": 27,
+      "baseline_cluster_recall": 91.11111111111111,
+      "improved_cluster_recall": 59.25925925925925,
+      "baseline_sACC": 94.08341526985168,
+      "improved_sACC": 70.02266049385071,
+      "predicted_names_seed1": {
+        "American Redstart": 16,
+        "Masked Shama": 4,
+        "Orchard Oriole": 4,
+        "Yellow Throated Vireo": 1
+      },
+      "change": -31.851851851851862
+    },
+    {
+      "class": "House Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 34.81481481481482,
+      "improved_cluster_recall": 59.25925925925925,
+      "baseline_sACC": 85.99491119384766,
+      "improved_sACC": 90.75437188148499,
+      "predicted_names_seed1": {
+        "House Sparrow": 16,
+        "Seaside Sparrow": 3,
+        "Field Sparrow": 2,
+        "Tree Sparrow": 2
+      },
+      "change": 24.444444444444436
+    },
+    {
+      "class": "Yellow-throated Vireo",
+      "test_images": 26,
+      "baseline_cluster_recall": 64.23076923076924,
+      "improved_cluster_recall": 61.53846153846154,
+      "baseline_sACC": 79.49623644351959,
+      "improved_sACC": 73.34034442901611,
+      "predicted_names_seed1": {
+        "Yellow Throated Vireo": 16,
+        "Connecticut Warbler": 4,
+        "Tennessee Warbler": 3,
+        "American Goldfinch": 1
+      },
+      "change": -2.6923076923077005
+    },
+    {
+      "class": "Kentucky Warbler",
+      "test_images": 26,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 61.53846153846154,
+      "baseline_sACC": 61.49231910705566,
+      "improved_sACC": 79.96485233306885,
+      "predicted_names_seed1": {
+        "Tennessee Warbler": 16,
+        "Canada Warbler": 3,
+        "Common Yellowthroat": 3,
+        "Connecticut Warbler": 2
+      },
+      "change": 61.53846153846154
+    },
+    {
+      "class": "Rusty Blackbird",
+      "test_images": 27,
+      "baseline_cluster_recall": 57.407407407407405,
+      "improved_cluster_recall": 62.96296296296296,
+      "baseline_sACC": 75.378857254982,
+      "improved_sACC": 81.55616521835327,
+      "predicted_names_seed1": {
+        "Rusty Blackbird": 17,
+        "Common Grackle": 5,
+        "Brown Headed Cowbird": 4,
+        "Winter Wren": 1
+      },
+      "change": 5.555555555555557
+    },
+    {
+      "class": "Fish Crow",
+      "test_images": 27,
+      "baseline_cluster_recall": 52.96296296296297,
+      "improved_cluster_recall": 62.96296296296296,
+      "baseline_sACC": 63.173558115959175,
+      "improved_sACC": 66.16069078445435,
+      "predicted_names_seed1": {
+        "American Crow": 17,
+        "Common Raven": 8,
+        "Common Grackle": 2
+      },
+      "change": 9.999999999999993
+    },
+    {
+      "class": "Green Kingfisher",
+      "test_images": 27,
+      "baseline_cluster_recall": 41.48148148148148,
+      "improved_cluster_recall": 62.96296296296296,
+      "baseline_sACC": 82.5668078660965,
+      "improved_sACC": 90.51123857498169,
+      "predicted_names_seed1": {
+        "Green Kingfisher": 17,
+        "Banded Kingfisher": 4,
+        "Belted Kingfisher": 4,
+        "Pied Kingfisher": 2
+      },
+      "change": 21.48148148148148
+    },
+    {
+      "class": "Crested Auklet",
+      "test_images": 11,
+      "baseline_cluster_recall": 66.36363636363637,
+      "improved_cluster_recall": 63.63636363636363,
+      "baseline_sACC": 91.55336797237396,
+      "improved_sACC": 89.54485058784485,
+      "predicted_names_seed1": {
+        "Crested Auklet": 7,
+        "Rhinoceros Auklet": 4
+      },
+      "change": -2.727272727272741
+    },
+    {
+      "class": "Orchard Oriole",
+      "test_images": 26,
+      "baseline_cluster_recall": 57.30769230769231,
+      "improved_cluster_recall": 65.38461538461539,
+      "baseline_sACC": 68.97732853889465,
+      "improved_sACC": 81.26918077468872,
+      "predicted_names_seed1": {
+        "Orchard Oriole": 17,
+        "Bullocks Oriole": 2,
+        "Baltimore Oriole": 2,
+        "Masked Shama": 1
+      },
+      "change": 8.07692307692308
+    },
+    {
+      "class": "Laysan Albatross",
+      "test_images": 27,
+      "baseline_cluster_recall": 72.22222222222221,
+      "improved_cluster_recall": 66.66666666666666,
+      "baseline_sACC": 88.56346666812897,
+      "improved_sACC": 86.49063110351562,
+      "predicted_names_seed1": {
+        "Laysan Albatross": 18,
+        "Short Tailed Albatross": 5,
+        "Kelp Gull": 2,
+        "Great Frigatebird": 1
+      },
+      "change": -5.555555555555557
+    },
+    {
+      "class": "Common Raven",
+      "test_images": 27,
+      "baseline_cluster_recall": 85.92592592592592,
+      "improved_cluster_recall": 66.66666666666666,
+      "baseline_sACC": 94.1168749332428,
+      "improved_sACC": 87.80525922775269,
+      "predicted_names_seed1": {
+        "Common Raven": 18,
+        "American Crow": 6,
+        "White Necked Raven": 2,
+        "Cape Raven": 1
+      },
+      "change": -19.259259259259267
+    },
+    {
+      "class": "Elegant Tern",
+      "test_images": 27,
+      "baseline_cluster_recall": 66.2962962962963,
+      "improved_cluster_recall": 66.66666666666666,
+      "baseline_sACC": 65.18171072006226,
+      "improved_sACC": 63.42853307723999,
+      "predicted_names_seed1": {
+        "Royal Tern": 18,
+        "Least Tern": 4,
+        "Common Tern": 3,
+        "Kelp Gull": 1
+      },
+      "change": 0.3703703703703525
+    },
+    {
+      "class": "Lazuli Bunting",
+      "test_images": 25,
+      "baseline_cluster_recall": 80.0,
+      "improved_cluster_recall": 68.0,
+      "baseline_sACC": 86.53377652168274,
+      "improved_sACC": 72.75016903877258,
+      "predicted_names_seed1": {
+        "Lazuli Bunting": 17,
+        "Blue Grosbeak": 7,
+        "Black Throated Blue Warbler": 1
+      },
+      "change": -12.0
+    },
+    {
+      "class": "Gray-crowned-Rosy Finch",
+      "test_images": 26,
+      "baseline_cluster_recall": 57.692307692307686,
+      "improved_cluster_recall": 69.23076923076923,
+      "baseline_sACC": 74.94885921478271,
+      "improved_sACC": 80.42662739753723,
+      "predicted_names_seed1": {
+        "Gray Crowned Rosy Finch": 18,
+        "Black Throated Sparrow": 2,
+        "Rock Wren": 1,
+        "Pine Grosbeak": 1
+      },
+      "change": 11.53846153846154
+    },
+    {
+      "class": "Northern Fulmar",
+      "test_images": 27,
+      "baseline_cluster_recall": 68.51851851851852,
+      "improved_cluster_recall": 70.37037037037037,
+      "baseline_sACC": 77.57555067539215,
+      "improved_sACC": 78.70364785194397,
+      "predicted_names_seed1": {
+        "Northern Fulmar": 19,
+        "Sooty Shearwater": 3,
+        "Black-legged Kittiwake": 2,
+        "Short Tailed Albatross": 1
+      },
+      "change": 1.8518518518518476
+    },
+    {
+      "class": "Gadwall",
+      "test_images": 27,
+      "baseline_cluster_recall": 84.07407407407408,
+      "improved_cluster_recall": 70.37037037037037,
+      "baseline_sACC": 92.13058531284332,
+      "improved_sACC": 88.86467814445496,
+      "predicted_names_seed1": {
+        "Gadwall": 19,
+        "Gadwall Anas Stefan": 7,
+        "Female Mallard Duck": 1
+      },
+      "change": -13.70370370370371
+    },
+    {
+      "class": "Western Meadowlark",
+      "test_images": 27,
+      "baseline_cluster_recall": 97.77777777777777,
+      "improved_cluster_recall": 70.37037037037037,
+      "baseline_sACC": 99.7416639328003,
+      "improved_sACC": 96.55554294586182,
+      "predicted_names_seed1": {
+        "Western Meadowlark": 19,
+        "Eastern Meadowlark": 8
+      },
+      "change": -27.407407407407405
+    },
+    {
+      "class": "Cape-Glossy Starling",
+      "test_images": 27,
+      "baseline_cluster_recall": 33.7037037037037,
+      "improved_cluster_recall": 70.37037037037037,
+      "baseline_sACC": 46.07362747192383,
+      "improved_sACC": 53.262460231781006,
+      "predicted_names_seed1": {
+        "Superb Starling": 19,
+        "Common Grackle": 6,
+        "Cape Raven": 1,
+        "Boat Tailed Grackle": 1
+      },
+      "change": 36.666666666666664
+    },
+    {
+      "class": "Prairie Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 65.92592592592592,
+      "improved_cluster_recall": 70.37037037037037,
+      "baseline_sACC": 89.91112768650055,
+      "improved_sACC": 91.06205105781555,
+      "predicted_names_seed1": {
+        "Prairie Warbler": 19,
+        "Cape May Warbler": 4,
+        "Tennessee Warbler": 3,
+        "Dickcissel": 1
+      },
+      "change": 4.444444444444443
+    },
+    {
+      "class": "Bewick Wren",
+      "test_images": 27,
+      "baseline_cluster_recall": 58.88888888888889,
+      "improved_cluster_recall": 70.37037037037037,
+      "baseline_sACC": 75.34042716026306,
+      "improved_sACC": 84.72179770469666,
+      "predicted_names_seed1": {
+        "BewickS Wren": 19,
+        "Carolina Wren": 3,
+        "House Wren": 2,
+        "Japanese Bush Warbler": 2
+      },
+      "change": 11.481481481481474
+    },
+    {
+      "class": "Carolina Wren",
+      "test_images": 27,
+      "baseline_cluster_recall": 92.5925925925926,
+      "improved_cluster_recall": 70.37037037037037,
+      "baseline_sACC": 97.13860750198364,
+      "improved_sACC": 90.42239785194397,
+      "predicted_names_seed1": {
+        "Carolina Wren": 19,
+        "BewickS Wren": 6,
+        "Brown Thornbill": 1,
+        "Winter Wren": 1
+      },
+      "change": -22.22222222222223
+    },
+    {
+      "class": "Acadian Flycatcher",
+      "test_images": 26,
+      "baseline_cluster_recall": 36.53846153846153,
+      "improved_cluster_recall": 73.07692307692307,
+      "baseline_sACC": 54.508134722709656,
+      "improved_sACC": 66.56914949417114,
+      "predicted_names_seed1": {
+        "Willow Flycatcher": 19,
+        "Great Crested Flycatcher": 2,
+        "Warbling Vireo": 1,
+        "Blue-headed Vireo": 1
+      },
+      "change": 36.53846153846153
+    },
+    {
+      "class": "Field Sparrow",
+      "test_images": 26,
+      "baseline_cluster_recall": 57.692307692307686,
+      "improved_cluster_recall": 73.07692307692307,
+      "baseline_sACC": 88.21568012237549,
+      "improved_sACC": 93.36128830909729,
+      "predicted_names_seed1": {
+        "Field Sparrow": 19,
+        "House Sparrow": 3,
+        "Chipping Sparrow": 2,
+        "Song Sparrow": 1
+      },
+      "change": 15.38461538461538
+    },
+    {
+      "class": "Purple Finch",
+      "test_images": 27,
+      "baseline_cluster_recall": 96.29629629629629,
+      "improved_cluster_recall": 74.07407407407408,
+      "baseline_sACC": 97.71369695663452,
+      "improved_sACC": 94.65113282203674,
+      "predicted_names_seed1": {
+        "Purple Finch": 20,
+        "House Finch": 7
+      },
+      "change": -22.222222222222214
+    },
+    {
+      "class": "Blue Grosbeak",
+      "test_images": 27,
+      "baseline_cluster_recall": 37.407407407407405,
+      "improved_cluster_recall": 74.07407407407408,
+      "baseline_sACC": 58.07948052883148,
+      "improved_sACC": 81.20563626289368,
+      "predicted_names_seed1": {
+        "Blue Grosbeak": 20,
+        "Indigo Bunting": 4,
+        "Lazuli Bunting": 3
+      },
+      "change": 36.66666666666667
+    },
+    {
+      "class": "Nighthawk",
+      "test_images": 27,
+      "baseline_cluster_recall": 50.74074074074074,
+      "improved_cluster_recall": 74.07407407407408,
+      "baseline_sACC": 65.56594550609589,
+      "improved_sACC": 74.47967529296875,
+      "predicted_names_seed1": {
+        "Common Nighthawk": 20,
+        "European Nightjar": 6,
+        "Common Nightjar": 1
+      },
+      "change": 23.333333333333336
+    },
+    {
+      "class": "Baltimore Oriole",
+      "test_images": 27,
+      "baseline_cluster_recall": 64.81481481481481,
+      "improved_cluster_recall": 74.07407407407408,
+      "baseline_sACC": 82.52509415149689,
+      "improved_sACC": 88.30154538154602,
+      "predicted_names_seed1": {
+        "Baltimore Oriole": 20,
+        "Bullocks Oriole": 6,
+        "Connecticut Warbler": 1
+      },
+      "change": 9.259259259259267
+    },
+    {
+      "class": "Chipping Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 45.925925925925924,
+      "improved_cluster_recall": 74.07407407407408,
+      "baseline_sACC": 80.99377930164337,
+      "improved_sACC": 92.1191930770874,
+      "predicted_names_seed1": {
+        "Chipping Sparrow": 20,
+        "American Tree Sparrow": 2,
+        "Field Sparrow": 1,
+        "Song Sparrow": 1
+      },
+      "change": 28.148148148148152
+    },
+    {
+      "class": "Fox Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 50.37037037037037,
+      "improved_cluster_recall": 74.07407407407408,
+      "baseline_sACC": 72.61437237262726,
+      "improved_sACC": 87.36616969108582,
+      "predicted_names_seed1": {
+        "Fox Sparrow": 20,
+        "Hermit Thrush": 3,
+        "Vesper Sparrow": 2,
+        "Saltmarsh Sparrow": 2
+      },
+      "change": 23.70370370370371
+    },
+    {
+      "class": "Song Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 59.25925925925925,
+      "improved_cluster_recall": 74.07407407407408,
+      "baseline_sACC": 87.93451189994812,
+      "improved_sACC": 93.5848593711853,
+      "predicted_names_seed1": {
+        "Song Sparrow": 20,
+        "Fox Sparrow": 5,
+        "Saltmarsh Sparrow": 1,
+        "Savannah  Sparrow": 1
+      },
+      "change": 14.814814814814824
+    },
+    {
+      "class": "Barn Swallow",
+      "test_images": 27,
+      "baseline_cluster_recall": 44.44444444444444,
+      "improved_cluster_recall": 74.07407407407408,
+      "baseline_sACC": 83.88171255588531,
+      "improved_sACC": 93.81210803985596,
+      "predicted_names_seed1": {
+        "Barn Swallow": 20,
+        "Northern Rough Winged Swallow": 4,
+        "Chestnut Capped Swallow": 3
+      },
+      "change": 29.629629629629633
+    },
+    {
+      "class": "Common Tern",
+      "test_images": 27,
+      "baseline_cluster_recall": 59.25925925925925,
+      "improved_cluster_recall": 74.07407407407408,
+      "baseline_sACC": 88.32098543643951,
+      "improved_sACC": 92.26489663124084,
+      "predicted_names_seed1": {
+        "Common Tern": 20,
+        "Royal Tern": 4,
+        "Arctic Tern": 2,
+        "Least Tern": 1
+      },
+      "change": 14.814814814814824
+    },
+    {
+      "class": "Pigeon Guillemot",
+      "test_images": 25,
+      "baseline_cluster_recall": 88.0,
+      "improved_cluster_recall": 76.0,
+      "baseline_sACC": 69.34124231338501,
+      "improved_sACC": 72.3431944847107,
+      "predicted_names_seed1": {
+        "Black Guillemot": 19,
+        "Pigeon Guillemot": 3,
+        "Rhinoceros Auklet": 1,
+        "Crested Auklet": 1
+      },
+      "change": -12.0
+    },
+    {
+      "class": "Western Gull",
+      "test_images": 27,
+      "baseline_cluster_recall": 25.185185185185183,
+      "improved_cluster_recall": 77.77777777777779,
+      "baseline_sACC": 91.81486010551453,
+      "improved_sACC": 76.22421979904175,
+      "predicted_names_seed1": {
+        "Kelp Gull": 21,
+        "Western Gull": 4,
+        "Great Black-backed Gull": 1,
+        "Herring Gull": 1
+      },
+      "change": 52.5925925925926
+    },
+    {
+      "class": "Pacific Loon",
+      "test_images": 27,
+      "baseline_cluster_recall": 59.62962962962963,
+      "improved_cluster_recall": 77.77777777777779,
+      "baseline_sACC": 62.69606471061706,
+      "improved_sACC": 61.91580295562744,
+      "predicted_names_seed1": {
+        "Red Throated Loon": 21,
+        "Common Loon": 4,
+        "Little Cormorant": 1,
+        "Pigeon Guillemot": 1
+      },
+      "change": 18.148148148148152
+    },
+    {
+      "class": "Savannah Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 85.18518518518519,
+      "improved_cluster_recall": 77.77777777777779,
+      "baseline_sACC": 94.29700076580048,
+      "improved_sACC": 93.96541714668274,
+      "predicted_names_seed1": {
+        "Savannah  Sparrow": 21,
+        "Saltmarsh Sparrow": 2,
+        "Grasshopper Sparrow": 2,
+        "Song Sparrow": 1
+      },
+      "change": -7.407407407407405
+    },
+    {
+      "class": "Warbling Vireo",
+      "test_images": 27,
+      "baseline_cluster_recall": 51.48148148148148,
+      "improved_cluster_recall": 77.77777777777779,
+      "baseline_sACC": 68.75287532806396,
+      "improved_sACC": 81.28927946090698,
+      "predicted_names_seed1": {
+        "Warbling Vireo": 21,
+        "Connecticut Warbler": 2,
+        "Tennessee Warbler": 1,
+        "Willow Flycatcher": 1
+      },
+      "change": 26.296296296296305
+    },
+    {
+      "class": "Palm Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 71.85185185185186,
+      "improved_cluster_recall": 77.77777777777779,
+      "baseline_sACC": 89.37688410282135,
+      "improved_sACC": 91.83951616287231,
+      "predicted_names_seed1": {
+        "Palm Warbler": 21,
+        "Cape May Warbler": 3,
+        "Savannah  Sparrow": 1,
+        "Eastern Phoebe": 1
+      },
+      "change": 5.925925925925924
+    },
+    {
+      "class": "Yellow Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 92.5925925925926,
+      "improved_cluster_recall": 77.77777777777779,
+      "baseline_sACC": 98.18971157073975,
+      "improved_sACC": 92.82172918319702,
+      "predicted_names_seed1": {
+        "Yellow Warbler": 21,
+        "Prairie Warbler": 2,
+        "Dickcissel": 1,
+        "Prothonotary Warbler": 1
+      },
+      "change": -14.81481481481481
+    },
+    {
+      "class": "Marsh Wren",
+      "test_images": 27,
+      "baseline_cluster_recall": 69.25925925925925,
+      "improved_cluster_recall": 77.77777777777779,
+      "baseline_sACC": 89.16134595870972,
+      "improved_sACC": 93.45722794532776,
+      "predicted_names_seed1": {
+        "Marsh Wren": 21,
+        "BewickS Wren": 4,
+        "Carolina Wren": 2
+      },
+      "change": 8.518518518518533
+    },
+    {
+      "class": "Parakeet Auklet",
+      "test_images": 20,
+      "baseline_cluster_recall": 34.5,
+      "improved_cluster_recall": 80.0,
+      "baseline_sACC": 63.97727370262146,
+      "improved_sACC": 66.64470434188843,
+      "predicted_names_seed1": {
+        "Rhinoceros Auklet": 16,
+        "Crested Auklet": 3,
+        "Pigeon Guillemot": 1
+      },
+      "change": 45.5
+    },
+    {
+      "class": "Groove-billed Ani",
+      "test_images": 27,
+      "baseline_cluster_recall": 96.29629629629629,
+      "improved_cluster_recall": 81.48148148148148,
+      "baseline_sACC": 73.48456680774689,
+      "improved_sACC": 65.90928435325623,
+      "predicted_names_seed1": {
+        "Smooth Billed Ani": 22,
+        "Cape Raven": 3,
+        "American Crow": 1,
+        "Common Raven": 1
+      },
+      "change": -14.81481481481481
+    },
+    {
+      "class": "Pied-billed Grebe",
+      "test_images": 27,
+      "baseline_cluster_recall": 85.18518518518519,
+      "improved_cluster_recall": 81.48148148148148,
+      "baseline_sACC": 92.9052585363388,
+      "improved_sACC": 91.5619969367981,
+      "predicted_names_seed1": {
+        "Pied Billed Grebe": 22,
+        "Horned Grebe": 4,
+        "Western Grebe": 1
+      },
+      "change": -3.7037037037037095
+    },
+    {
+      "class": "Bank Swallow",
+      "test_images": 27,
+      "baseline_cluster_recall": 75.92592592592592,
+      "improved_cluster_recall": 81.48148148148148,
+      "baseline_sACC": 48.782822489738464,
+      "improved_sACC": 50.91868042945862,
+      "predicted_names_seed1": {
+        "Northern Rough Winged Swallow": 22,
+        "Cliff Swallow": 2,
+        "CassiniS Kingbird": 2,
+        "Northern Mockingbird": 1
+      },
+      "change": 5.555555555555557
+    },
+    {
+      "class": "Rock Wren",
+      "test_images": 27,
+      "baseline_cluster_recall": 92.5925925925926,
+      "improved_cluster_recall": 81.48148148148148,
+      "baseline_sACC": 97.91117370128632,
+      "improved_sACC": 90.650075674057,
+      "predicted_names_seed1": {
+        "Rock Wren": 22,
+        "Brown Thornbill": 1,
+        "Dark-eyed Junco": 1,
+        "BewickS Wren": 1
+      },
+      "change": -11.111111111111114
+    },
+    {
+      "class": "Spotted Catbird",
+      "test_images": 12,
+      "baseline_cluster_recall": 16.666666666666664,
+      "improved_cluster_recall": 83.33333333333334,
+      "baseline_sACC": 45.45300900936127,
+      "improved_sACC": 52.51784920692444,
+      "predicted_names_seed1": {
+        "Figbird": 10,
+        "Village Weaver Starling": 1,
+        "Blue-headed Vireo": 1
+      },
+      "change": 66.66666666666669
+    },
+    {
+      "class": "Eastern Towhee",
+      "test_images": 27,
+      "baseline_cluster_recall": 96.29629629629629,
+      "improved_cluster_recall": 85.18518518518519,
+      "baseline_sACC": 97.54310846328735,
+      "improved_sACC": 88.41323256492615,
+      "predicted_names_seed1": {
+        "Eastern Towhee": 23,
+        "Masked Shama": 4
+      },
+      "change": -11.1111111111111
+    },
+    {
+      "class": "Ruby-throated Hummingbird",
+      "test_images": 27,
+      "baseline_cluster_recall": 56.666666666666664,
+      "improved_cluster_recall": 85.18518518518519,
+      "baseline_sACC": 87.87241458892822,
+      "improved_sACC": 95.96454501152039,
+      "predicted_names_seed1": {
+        "Ruby Throated Hummingbird": 23,
+        "AnnaS Hummingbird": 2,
+        "Rufous Hummingbird": 2
+      },
+      "change": 28.518518518518526
+    },
+    {
+      "class": "Black-throated Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 81.48148148148148,
+      "improved_cluster_recall": 85.18518518518519,
+      "baseline_sACC": 93.26549172401428,
+      "improved_sACC": 90.65501093864441,
+      "predicted_names_seed1": {
+        "Black Throated Sparrow": 23,
+        "Gray Crowned Yellowthroat": 1,
+        "White Crowned Sparrow": 1,
+        "Loggerhead Shrike": 1
+      },
+      "change": 3.7037037037037095
+    },
+    {
+      "class": "Grasshopper Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 3.7037037037037033,
+      "improved_cluster_recall": 85.18518518518519,
+      "baseline_sACC": 75.5077213048935,
+      "improved_sACC": 94.66407895088196,
+      "predicted_names_seed1": {
+        "Grasshopper Sparrow": 23,
+        "Vesper Sparrow": 1,
+        "White Throated Sparrow": 1,
+        "Seaside Sparrow": 1
+      },
+      "change": 81.48148148148148
+    },
+    {
+      "class": "Nelson-Sharp-tailed Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 74.81481481481481,
+      "improved_cluster_recall": 85.18518518518519,
+      "baseline_sACC": 64.40496146678925,
+      "improved_sACC": 69.0426230430603,
+      "predicted_names_seed1": {
+        "Saltmarsh Sparrow": 23,
+        "Grasshopper Sparrow": 2,
+        "Dickcissel": 1,
+        "Marsh Wren": 1
+      },
+      "change": 10.370370370370381
+    },
+    {
+      "class": "White-crowned Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 91.85185185185185,
+      "improved_cluster_recall": 85.18518518518519,
+      "baseline_sACC": 93.27293753623962,
+      "improved_sACC": 93.40431690216064,
+      "predicted_names_seed1": {
+        "White Crowned Sparrow": 23,
+        "White Throated Sparrow": 2,
+        "American Tree Sparrow": 1,
+        "Seaside Sparrow": 1
+      },
+      "change": -6.666666666666657
+    },
+    {
+      "class": "Tree Swallow",
+      "test_images": 27,
+      "baseline_cluster_recall": 85.18518518518519,
+      "improved_cluster_recall": 85.18518518518519,
+      "baseline_sACC": 92.56316423416138,
+      "improved_sACC": 92.98529624938965,
+      "predicted_names_seed1": {
+        "Tree Swallow": 23,
+        "Northern Rough Winged Swallow": 2,
+        "CassiniS Kingbird": 1,
+        "Eastern Phoebe": 1
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Cape-May Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 38.88888888888889,
+      "improved_cluster_recall": 85.18518518518519,
+      "baseline_sACC": 78.21854174137115,
+      "improved_sACC": 92.60385036468506,
+      "predicted_names_seed1": {
+        "Cape May Warbler": 23,
+        "Prairie Warbler": 3,
+        "Palm Warbler": 1
+      },
+      "change": 46.2962962962963
+    },
+    {
+      "class": "Common Yellowthroat",
+      "test_images": 27,
+      "baseline_cluster_recall": 71.48148148148148,
+      "improved_cluster_recall": 85.18518518518519,
+      "baseline_sACC": 88.00428330898285,
+      "improved_sACC": 94.23328042030334,
+      "predicted_names_seed1": {
+        "Common Yellowthroat": 23,
+        "Gray Crowned Yellowthroat": 2,
+        "Nashville Warbler": 1,
+        "Tennessee Warbler": 1
+      },
+      "change": 13.70370370370371
+    },
+    {
+      "class": "Green Jay",
+      "test_images": 24,
+      "baseline_cluster_recall": 93.75,
+      "improved_cluster_recall": 87.5,
+      "baseline_sACC": 96.491140127182,
+      "improved_sACC": 91.08030796051025,
+      "predicted_names_seed1": {
+        "Green Jay": 21,
+        "Black Naped Oriole": 1,
+        "Painted Bunting": 1,
+        "Yellow Breasted Chat": 1
+      },
+      "change": -6.25
+    },
+    {
+      "class": "Painted Bunting",
+      "test_images": 25,
+      "baseline_cluster_recall": 84.0,
+      "improved_cluster_recall": 88.0,
+      "baseline_sACC": 89.27468657493591,
+      "improved_sACC": 92.11156964302063,
+      "predicted_names_seed1": {
+        "Painted Bunting": 22,
+        "Evening Grosbeak": 1,
+        "Summer Tanager": 1,
+        "Lazuli Bunting": 1
+      },
+      "change": 4.0
+    },
+    {
+      "class": "Brown Creeper",
+      "test_images": 26,
+      "baseline_cluster_recall": 73.84615384615385,
+      "improved_cluster_recall": 88.46153846153845,
+      "baseline_sACC": 86.1452043056488,
+      "improved_sACC": 94.63374018669128,
+      "predicted_names_seed1": {
+        "Brown Creeper": 23,
+        "Eurasian Treecreeper": 2,
+        "Brown Thornbill": 1
+      },
+      "change": 14.615384615384599
+    },
+    {
+      "class": "Red-cockaded Woodpecker",
+      "test_images": 26,
+      "baseline_cluster_recall": 61.15384615384616,
+      "improved_cluster_recall": 88.46153846153845,
+      "baseline_sACC": 73.97976458072662,
+      "improved_sACC": 75.30502676963806,
+      "predicted_names_seed1": {
+        "Three Toed Woodpecker": 23,
+        "Downy Woodpecker": 2,
+        "Black Backed Woodpecker": 1
+      },
+      "change": 27.307692307692292
+    },
+    {
+      "class": "Bobolink",
+      "test_images": 27,
+      "baseline_cluster_recall": 86.29629629629629,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 89.29697751998901,
+      "improved_sACC": 91.00853204727173,
+      "predicted_names_seed1": {
+        "Bobolink": 24,
+        "Village Weaver Starling": 1,
+        "Masked Shama": 1,
+        "Orchard Oriole": 1
+      },
+      "change": 2.5925925925925952
+    },
+    {
+      "class": "Horned Grebe",
+      "test_images": 27,
+      "baseline_cluster_recall": 81.48148148148148,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 92.9005217552185,
+      "improved_sACC": 93.18416714668274,
+      "predicted_names_seed1": {
+        "Horned Grebe": 24,
+        "Common Loon": 1,
+        "Gadwall Anas Stefan": 1,
+        "Western Grebe": 1
+      },
+      "change": 7.407407407407405
+    },
+    {
+      "class": "Western Grebe",
+      "test_images": 27,
+      "baseline_cluster_recall": 90.0,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 96.05563998222351,
+      "improved_sACC": 96.61414623260498,
+      "predicted_names_seed1": {
+        "Western Grebe": 24,
+        "Horned Grebe": 3
+      },
+      "change": -1.1111111111111143
+    },
+    {
+      "class": "Dark-eyed Junco",
+      "test_images": 27,
+      "baseline_cluster_recall": 55.925925925925924,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 93.69239747524261,
+      "improved_sACC": 97.62081503868103,
+      "predicted_names_seed1": {
+        "Dark-eyed Junco": 24,
+        "Dark eyed Junco": 2,
+        "Saltmarsh Sparrow": 1
+      },
+      "change": 32.96296296296296
+    },
+    {
+      "class": "Horned Lark",
+      "test_images": 27,
+      "baseline_cluster_recall": 88.14814814814815,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 92.95156836509705,
+      "improved_sACC": 91.64113402366638,
+      "predicted_names_seed1": {
+        "Horned Lark": 24,
+        "Dickcissel": 3
+      },
+      "change": 0.7407407407407334
+    },
+    {
+      "class": "Red-breasted Merganser",
+      "test_images": 27,
+      "baseline_cluster_recall": 88.51851851851852,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 90.4352855682373,
+      "improved_sACC": 90.75061678886414,
+      "predicted_names_seed1": {
+        "Red Breasted Merganser": 24,
+        "Western Grebe": 3
+      },
+      "change": 0.3703703703703667
+    },
+    {
+      "class": "Mockingbird",
+      "test_images": 27,
+      "baseline_cluster_recall": 49.629629629629626,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 65.01747906208038,
+      "improved_sACC": 84.59510207176208,
+      "predicted_names_seed1": {
+        "Northern Mockingbird": 24,
+        "CassiniS Kingbird": 2,
+        "Seaside Sparrow": 1
+      },
+      "change": 39.25925925925926
+    },
+    {
+      "class": "Ovenbird",
+      "test_images": 27,
+      "baseline_cluster_recall": 77.77777777777779,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 86.44806027412415,
+      "improved_sACC": 92.53161549568176,
+      "predicted_names_seed1": {
+        "Ovenbird": 24,
+        "Rock Wren": 1,
+        "House Wren": 1,
+        "Brown Thrasher": 1
+      },
+      "change": 11.1111111111111
+    },
+    {
+      "class": "Summer Tanager",
+      "test_images": 27,
+      "baseline_cluster_recall": 58.51851851851851,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 86.66468024253845,
+      "improved_sACC": 93.81921291351318,
+      "predicted_names_seed1": {
+        "Summer Tanager": 24,
+        "Northern Cardinal": 1,
+        "Purple Finch": 1,
+        "Scarlet Tanager": 1
+      },
+      "change": 30.370370370370374
+    },
+    {
+      "class": "Myrtle Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 85.92592592592592,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 64.09675300121307,
+      "improved_sACC": 64.38040733337402,
+      "predicted_names_seed1": {
+        "Yellow Rumped Warbler": 24,
+        "Dickcissel": 1,
+        "Tennessee Warbler": 1,
+        "Yellow Throated Warbler": 1
+      },
+      "change": 2.962962962962962
+    },
+    {
+      "class": "Red-headed Woodpecker",
+      "test_images": 27,
+      "baseline_cluster_recall": 92.5925925925926,
+      "improved_cluster_recall": 88.88888888888889,
+      "baseline_sACC": 95.88771462440491,
+      "improved_sACC": 95.21453380584717,
+      "predicted_names_seed1": {
+        "Red Headed Woodpecker": 24,
+        "Red Bellied Woodpecker": 2,
+        "Three Toed Woodpecker": 1
+      },
+      "change": -3.7037037037037095
+    },
+    {
+      "class": "Yellow-headed Blackbird",
+      "test_images": 23,
+      "baseline_cluster_recall": 98.69565217391305,
+      "improved_cluster_recall": 91.30434782608695,
+      "baseline_sACC": 96.21819138526917,
+      "improved_sACC": 92.71497130393982,
+      "predicted_names_seed1": {
+        "Yellow Headed Blackbird": 21,
+        "Black Naped Oriole": 1,
+        "Hooded Oriole": 1
+      },
+      "change": -7.391304347826093
+    },
+    {
+      "class": "Rose-breasted Grosbeak",
+      "test_images": 27,
+      "baseline_cluster_recall": 100.0,
+      "improved_cluster_recall": 92.5925925925926,
+      "baseline_sACC": 97.29182124137878,
+      "improved_sACC": 93.03852319717407,
+      "predicted_names_seed1": {
+        "Rose Breasted Grosbeak": 25,
+        "Gray Crowned Rosy Finch": 1,
+        "Masked Shama": 1
+      },
+      "change": -7.407407407407405
+    },
+    {
+      "class": "Ivory Gull",
+      "test_images": 27,
+      "baseline_cluster_recall": 81.11111111111111,
+      "improved_cluster_recall": 92.5925925925926,
+      "baseline_sACC": 93.86909782886505,
+      "improved_sACC": 97.84066081047058,
+      "predicted_names_seed1": {
+        "Ivory Gull": 25,
+        "Franklin S Gull": 1,
+        "Ring Billed Gull": 1
+      },
+      "change": 11.481481481481481
+    },
+    {
+      "class": "Blue Jay",
+      "test_images": 27,
+      "baseline_cluster_recall": 96.29629629629629,
+      "improved_cluster_recall": 92.5925925925926,
+      "baseline_sACC": 98.92985224723816,
+      "improved_sACC": 97.85969853401184,
+      "predicted_names_seed1": {
+        "Blue Jay": 25,
+        "Florida Scrub Jay": 2
+      },
+      "change": -3.7037037037036953
+    },
+    {
+      "class": "Pied Kingfisher",
+      "test_images": 27,
+      "baseline_cluster_recall": 89.62962962962962,
+      "improved_cluster_recall": 92.5925925925926,
+      "baseline_sACC": 95.92408061027527,
+      "improved_sACC": 98.00887107849121,
+      "predicted_names_seed1": {
+        "Pied Kingfisher": 25,
+        "Belted Kingfisher": 2
+      },
+      "change": 2.962962962962976
+    },
+    {
+      "class": "Hooded Merganser",
+      "test_images": 27,
+      "baseline_cluster_recall": 88.88888888888889,
+      "improved_cluster_recall": 92.5925925925926,
+      "baseline_sACC": 94.50892865657806,
+      "improved_sACC": 97.0050573348999,
+      "predicted_names_seed1": {
+        "Hooded Merganser": 25,
+        "Red Breasted Merganser": 2
+      },
+      "change": 3.7037037037037095
+    },
+    {
+      "class": "Least Tern",
+      "test_images": 27,
+      "baseline_cluster_recall": 81.11111111111111,
+      "improved_cluster_recall": 92.5925925925926,
+      "baseline_sACC": 91.54451966285706,
+      "improved_sACC": 96.05904817581177,
+      "predicted_names_seed1": {
+        "Least Tern": 25,
+        "Light Footed Gull": 1,
+        "Royal Tern": 1
+      },
+      "change": 11.481481481481481
+    },
+    {
+      "class": "Green-tailed Towhee",
+      "test_images": 27,
+      "baseline_cluster_recall": 80.0,
+      "improved_cluster_recall": 92.5925925925926,
+      "baseline_sACC": 87.39925622940063,
+      "improved_sACC": 93.90626549720764,
+      "predicted_names_seed1": {
+        "Green Tailed Towhee": 25,
+        "Brown Thornbill": 1,
+        "Black Capped Vireo": 1
+      },
+      "change": 12.592592592592595
+    },
+    {
+      "class": "Black-and-white Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 88.88888888888889,
+      "improved_cluster_recall": 92.5925925925926,
+      "baseline_sACC": 92.28446781635284,
+      "improved_sACC": 90.88926911354065,
+      "predicted_names_seed1": {
+        "Black And White Warbler": 25,
+        "Northern Waterthrush": 1,
+        "Warbling Vireo": 1
+      },
+      "change": 3.7037037037037095
+    },
+    {
+      "class": "Brown Thrasher",
+      "test_images": 26,
+      "baseline_cluster_recall": 79.23076923076923,
+      "improved_cluster_recall": 96.15384615384616,
+      "baseline_sACC": 88.87507021427155,
+      "improved_sACC": 97.55474925041199,
+      "predicted_names_seed1": {
+        "Brown Thrasher": 25,
+        "Fox Sparrow": 1
+      },
+      "change": 16.923076923076934
+    },
+    {
+      "class": "Red-winged Blackbird",
+      "test_images": 27,
+      "baseline_cluster_recall": 88.51851851851852,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 92.48216032981873,
+      "improved_sACC": 94.77176070213318,
+      "predicted_names_seed1": {
+        "Red Winged Blackbird": 26,
+        "Yellow Headed Blackbird": 1
+      },
+      "change": 7.7777777777777715
+    },
+    {
+      "class": "Black-billed Cuckoo",
+      "test_images": 27,
+      "baseline_cluster_recall": 80.37037037037037,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 95.31881213188171,
+      "improved_sACC": 97.49164581298828,
+      "predicted_names_seed1": {
+        "Black Billed Cuckoo": 26,
+        "Yellow Billed Cuckoo": 1
+      },
+      "change": 15.925925925925924
+    },
+    {
+      "class": "Northern Flicker",
+      "test_images": 27,
+      "baseline_cluster_recall": 100.0,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 100.00002384185791,
+      "improved_sACC": 98.0891466140747,
+      "predicted_names_seed1": {
+        "Northern Flicker": 26,
+        "Three Toed Woodpecker": 1
+      },
+      "change": -3.7037037037037095
+    },
+    {
+      "class": "Scissor-tailed Flycatcher",
+      "test_images": 27,
+      "baseline_cluster_recall": 84.07407407407408,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 89.49417054653168,
+      "improved_sACC": 97.01643586158752,
+      "predicted_names_seed1": {
+        "Scissor Tailed Flycatcher": 26,
+        "CassiniS Kingbird": 1
+      },
+      "change": 12.222222222222214
+    },
+    {
+      "class": "Vermilion Flycatcher",
+      "test_images": 27,
+      "baseline_cluster_recall": 94.81481481481482,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 97.09444522857666,
+      "improved_sACC": 97.92799353599548,
+      "predicted_names_seed1": {
+        "Vermilion Flycatcher": 26,
+        "House Finch": 1
+      },
+      "change": 1.4814814814814667
+    },
+    {
+      "class": "Frigatebird",
+      "test_images": 27,
+      "baseline_cluster_recall": 95.55555555555556,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 88.52039813995361,
+      "improved_sACC": 88.78319263458252,
+      "predicted_names_seed1": {
+        "Great Frigatebird": 26,
+        "Laysan Albatross": 1
+      },
+      "change": 0.7407407407407334
+    },
+    {
+      "class": "Evening Grosbeak",
+      "test_images": 27,
+      "baseline_cluster_recall": 94.81481481481482,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 96.24804735183716,
+      "improved_sACC": 97.51288890838623,
+      "predicted_names_seed1": {
+        "Evening Grosbeak": 26,
+        "American Goldfinch": 1
+      },
+      "change": 1.4814814814814667
+    },
+    {
+      "class": "Pine Grosbeak",
+      "test_images": 27,
+      "baseline_cluster_recall": 91.85185185185185,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 94.9701452255249,
+      "improved_sACC": 97.62405753135681,
+      "predicted_names_seed1": {
+        "Pine Grosbeak": 26,
+        "House Finch": 1
+      },
+      "change": 4.444444444444443
+    },
+    {
+      "class": "White-breasted Kingfisher",
+      "test_images": 27,
+      "baseline_cluster_recall": 96.29629629629629,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 91.40293002128601,
+      "improved_sACC": 90.29784202575684,
+      "predicted_names_seed1": {
+        "White Throated Kingfisher": 26,
+        "Three Toed Woodpecker": 1
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Loggerhead Shrike",
+      "test_images": 27,
+      "baseline_cluster_recall": 22.962962962962962,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 67.47442603111267,
+      "improved_sACC": 98.50658178329468,
+      "predicted_names_seed1": {
+        "Loggerhead Shrike": 26,
+        "Northern Shrike": 1
+      },
+      "change": 73.33333333333333
+    },
+    {
+      "class": "White-throated Sparrow",
+      "test_images": 27,
+      "baseline_cluster_recall": 84.81481481481481,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 93.5322779417038,
+      "improved_sACC": 96.8274712562561,
+      "predicted_names_seed1": {
+        "White Throated Sparrow": 26,
+        "Song Sparrow": 1
+      },
+      "change": 11.481481481481481
+    },
+    {
+      "class": "Prothonotary Warbler",
+      "test_images": 27,
+      "baseline_cluster_recall": 83.7037037037037,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 95.02595782279968,
+      "improved_sACC": 98.80383610725403,
+      "predicted_names_seed1": {
+        "Prothonotary Warbler": 26,
+        "Tennessee Warbler": 1
+      },
+      "change": 12.592592592592595
+    },
+    {
+      "class": "Northern Waterthrush",
+      "test_images": 27,
+      "baseline_cluster_recall": 70.37037037037037,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 80.54596185684204,
+      "improved_sACC": 97.87937998771667,
+      "predicted_names_seed1": {
+        "Northern Waterthrush": 26,
+        "Cape May Warbler": 1
+      },
+      "change": 25.925925925925924
+    },
+    {
+      "class": "Downy Woodpecker",
+      "test_images": 27,
+      "baseline_cluster_recall": 88.88888888888889,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 97.07471132278442,
+      "improved_sACC": 99.00089502334595,
+      "predicted_names_seed1": {
+        "Downy Woodpecker": 26,
+        "Three Toed Woodpecker": 1
+      },
+      "change": 7.407407407407405
+    },
+    {
+      "class": "Cactus Wren",
+      "test_images": 27,
+      "baseline_cluster_recall": 98.88888888888889,
+      "improved_cluster_recall": 96.29629629629629,
+      "baseline_sACC": 99.12140250205994,
+      "improved_sACC": 97.07131385803223,
+      "predicted_names_seed1": {
+        "Cactus Wren": 26,
+        "Greater Roadrunner": 1
+      },
+      "change": -2.5925925925925952
+    },
+    {
+      "class": "Indigo Bunting",
+      "test_images": 27,
+      "baseline_cluster_recall": 98.88888888888889,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 99.29108679294586,
+      "improved_sACC": 100.0,
+      "predicted_names_seed1": {
+        "Indigo Bunting": 27
+      },
+      "change": 1.1111111111111143
+    },
+    {
+      "class": "Cardinal",
+      "test_images": 24,
+      "baseline_cluster_recall": 100.0,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 77.48565673828125,
+      "improved_sACC": 77.48565673828125,
+      "predicted_names_seed1": {
+        "Northern Cardinal": 24
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Gray Catbird",
+      "test_images": 26,
+      "baseline_cluster_recall": 92.6923076923077,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 95.29767096042633,
+      "improved_sACC": 100.0,
+      "predicted_names_seed1": {
+        "Gray Catbird": 26
+      },
+      "change": 7.307692307692307
+    },
+    {
+      "class": "American Goldfinch",
+      "test_images": 27,
+      "baseline_cluster_recall": 100.0,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 100.00002384185791,
+      "improved_sACC": 100.00002384185791,
+      "predicted_names_seed1": {
+        "American Goldfinch": 27
+      },
+      "change": 0.0
+    },
+    {
+      "class": "European Goldfinch",
+      "test_images": 27,
+      "baseline_cluster_recall": 100.0,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 100.00001192092896,
+      "improved_sACC": 100.00001192092896,
+      "predicted_names_seed1": {
+        "European Goldfinch": 27
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Green Violetear",
+      "test_images": 27,
+      "baseline_cluster_recall": 58.51851851851851,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 47.31402099132538,
+      "improved_sACC": 63.95652890205383,
+      "predicted_names_seed1": {
+        "Violet Sabrewing": 27
+      },
+      "change": 41.48148148148149
+    },
+    {
+      "class": "Florida Jay",
+      "test_images": 27,
+      "baseline_cluster_recall": 100.0,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 91.71529412269592,
+      "improved_sACC": 91.71529412269592,
+      "predicted_names_seed1": {
+        "Florida Scrub Jay": 27
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Gray Kingbird",
+      "test_images": 26,
+      "baseline_cluster_recall": 0.0,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 58.135589361190796,
+      "improved_sACC": 69.52756643295288,
+      "predicted_names_seed1": {
+        "CassiniS Kingbird": 26
+      },
+      "change": 100.0
+    },
+    {
+      "class": "Belted Kingfisher",
+      "test_images": 27,
+      "baseline_cluster_recall": 86.29629629629629,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 97.81849026679993,
+      "improved_sACC": 100.0,
+      "predicted_names_seed1": {
+        "Belted Kingfisher": 27
+      },
+      "change": 13.70370370370371
+    },
+    {
+      "class": "Clark Nutcracker",
+      "test_images": 27,
+      "baseline_cluster_recall": 97.4074074074074,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 85.3657341003418,
+      "improved_sACC": 86.82580590248108,
+      "predicted_names_seed1": {
+        "ClarkS Nutcracker": 27
+      },
+      "change": 2.5925925925925952
+    },
+    {
+      "class": "White-breasted Nuthatch",
+      "test_images": 27,
+      "baseline_cluster_recall": 89.25925925925927,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 91.08569622039795,
+      "improved_sACC": 96.95183634757996,
+      "predicted_names_seed1": {
+        "White Breasted Nuthatch": 27
+      },
+      "change": 10.740740740740733
+    },
+    {
+      "class": "Brown Pelican",
+      "test_images": 27,
+      "baseline_cluster_recall": 99.25925925925925,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 99.77527976036072,
+      "improved_sACC": 99.99998807907104,
+      "predicted_names_seed1": {
+        "Brown Pelican": 27
+      },
+      "change": 0.7407407407407476
+    },
+    {
+      "class": "White Pelican",
+      "test_images": 17,
+      "baseline_cluster_recall": 94.11764705882352,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 89.32533860206604,
+      "improved_sACC": 89.31286931037903,
+      "predicted_names_seed1": {
+        "American White Pelican": 17
+      },
+      "change": 5.882352941176478
+    },
+    {
+      "class": "Horned Puffin",
+      "test_images": 27,
+      "baseline_cluster_recall": 100.0,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 100.00001192092896,
+      "improved_sACC": 100.00001192092896,
+      "predicted_names_seed1": {
+        "Horned Puffin": 27
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Geococcyx",
+      "test_images": 27,
+      "baseline_cluster_recall": 97.77777777777777,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 20.006299912929535,
+      "improved_sACC": 19.52473521232605,
+      "predicted_names_seed1": {
+        "Greater Roadrunner": 27
+      },
+      "change": 2.2222222222222285
+    },
+    {
+      "class": "Scarlet Tanager",
+      "test_images": 27,
+      "baseline_cluster_recall": 96.29629629629629,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 97.4356198310852,
+      "improved_sACC": 100.00001192092896,
+      "predicted_names_seed1": {
+        "Scarlet Tanager": 27
+      },
+      "change": 3.7037037037037095
+    },
+    {
+      "class": "Black-throated-Blue Warbler",
+      "test_images": 26,
+      "baseline_cluster_recall": 81.15384615384616,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 88.39306950569153,
+      "improved_sACC": 97.3926305770874,
+      "predicted_names_seed1": {
+        "Black Throated Blue Warbler": 26
+      },
+      "change": 18.84615384615384
+    },
+    {
+      "class": "Cedar Waxwing",
+      "test_images": 27,
+      "baseline_cluster_recall": 100.0,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 100.0,
+      "improved_sACC": 100.0,
+      "predicted_names_seed1": {
+        "Cedar Waxwing": 27
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Pileated Woodpecker",
+      "test_images": 27,
+      "baseline_cluster_recall": 89.25925925925927,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 97.50881016254425,
+      "improved_sACC": 100.0,
+      "predicted_names_seed1": {
+        "Pileated Woodpecker": 27
+      },
+      "change": 10.740740740740733
+    },
+    {
+      "class": "Red-bellied Woodpecker",
+      "test_images": 27,
+      "baseline_cluster_recall": 95.92592592592592,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 96.49478495121002,
+      "improved_sACC": 98.60804677009583,
+      "predicted_names_seed1": {
+        "Red Bellied Woodpecker": 27
+      },
+      "change": 4.074074074074076
+    }
+  ]
+}

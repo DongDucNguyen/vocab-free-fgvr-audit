@@ -1,0 +1,13 @@
+{
+  "stamp": {
+    "implementation_sha256": "84b9899ced1f5dd4bd25af4751f18505e7de26fe1aa96b854baebee34a3f5f47",
+    "shared_code_sha256": "80fc586aa351a343c0d747e6fe817654264518136b2a1f5580fd45143aff2897",
+    "protocol_sha256": "9f8d8f9de7708c515cd2e2c306cdaaec923f1d99f86041eeaa65804c7efd09ea",
+    "manifest_sha256": "99b7dbbe2615cf0ef72644bec7633ea8cb52bcb096d66de95f1b380699684465",
+    "clean_manifest_sha256": "e6c28241454eec7ec8a666704207d3f4a03bb13ffbc3f08caa2e191b0250d890",
+    "reference_summary_sha256": "6c66408ba1a64e908f7675ba30fa138b97ff7d37e1f9671ed8869bb0d0c6bdae",
+    "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4"
+  },
+  "validation_images": 2000,
+  "api_calls": 0
+}

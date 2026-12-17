@@ -1,0 +1,8 @@
+{
+  "variant": "meta_upstream",
+  "declared": "2026-12-06, after seeing fresh Pets cACC; chosen from upstream code, not tuned on test",
+  "source_file": "upstream/FiNDR/data/generate_classnames.py (pets block, values used when META_INFO_AUTO=False)",
+  "source_sha256": "e77a70f1d808cc32eb08541e58577468b8fc67ee1b379bfddc03d05023a0ebdc",
+  "evidence": "Author-published Pets responses begin \"The pet in the provided image\", i.e. category \"pet\" was used.",
+  "api_calls_for_meta": 0
+}

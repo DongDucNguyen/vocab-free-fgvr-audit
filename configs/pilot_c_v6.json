@@ -1,0 +1,1032 @@
+{
+  "version": "pilot_c_v6",
+  "fixed_at_unix": 1797505871.8908024,
+  "script_sha256": "2f02765818f9d7d8c73cb1b254a04876d9d9a25ae92c84199c3e0d5731877d87",
+  "methods_sha256": "ec76a8d0b170f30d9fc14a2d941aad15e9d5f47cef9141f9e18430885cd89815",
+  "study_cells_sha256": "622fb758166ec2014e3ffa16267db630a4a16f83928cb0a17882a1de9329e3a2",
+  "v2_script_sha256": "5c1d2f0103fea17b38e45205828e3eddee270f2427ddd26ed210c1ac1d4f1b97",
+  "v4_script_sha256": "85e4e64b4eee80fa84951a9754c98cac11bfe9f32d57f908312c1ef69f8a4aab",
+  "description": "Pilot C, method v6: FiNDR names + v2 merge + text-regularised transductive inference (TransCLIP), confirmed on\nFRESH data, with LMM re-runs and the Table-1 setting (17/12/2026).\n\nWhy (exploration of 17/12/2026 on the 33 cells already scored, all development data; scripts/study_explore.py,\noutputs/study/explore_B16.json, outputs/study/tc_variants_B16.json; 3 seeds):\n  * Anchored refinement (v5, anchor 0.7) is safe but small: mean +2.87 over FiNDR, worst +0.66 (25 cells with a merge).\n  * Unregularised transduction fails: k-means on the test images (-12 to -15 mean, down to -35 on Dogs) and refinement\n    without an anchor (-2.6 mean, down to -21). Its gain tracks how well image clusters follow the classes (r = 0.91).\n  * TransCLIP (Zanella et al., NeurIPS 2024) in its zero-shot form, with FiNDR's v3 prototypes as the text\n    prototypes and its published defaults (lambda 1, 3 neighbours, 10 outer / 5 inner iterations), was positive on\n    all 33 cells: mean +3.98 (no merge), +4.47 with the v2 LLM merge, worst +0.97. Its KL term to the initial text\n    predictions plays the role of v5's anchor; adding an anchor on its means (0.3/0.5/0.7) only lowered the gain.\n  * No hyper-parameter is tuned here: v6 uses TransCLIP's published defaults.\n\nMethod v6 (frozen here): FiNDR names and votes; v2 consolidation (lexical rule + one text-only LLM merge call);\nv3 prototypes (alpha 0.7, L2-normalised rows) C0; zero-shot TransCLIP on the unit B/16 test features initialised with\nC0, K = number of prototypes (scripts/study_methods.py: transclip). Baseline FiNDR v1 with the same names.\nAlso reported: v3, v4 (anchor 0.5), v5 (anchor 0.7), v6 without the merge, k-means (K = number of prototypes).\n\nFresh confirmation (never used in this project; fixed before any of their images is opened or any request is sent):\n  * Viet Medi Species 2026, set 2: 100 species drawn (seed) from the species eligible under vnmed v1's rules, excluding\n    the 100 species of vnmed v1; same cleaning and 60/40 split; long-tail H = 30; `longtail` and `longtail_missing20`.\n  * DTD (Describable Textures, split 1, 47 classes): pool = train1 + val1, test = test1 (1,880); long-tail H = 20.\n  Long-tail as before: random class order (seed), round(H/sqrt(rank)) images, min 2; missing20 drops the last\n  ceil(20%) classes and reuses the same LMM answers.\nPrimary endpoint (both must hold): on each of the 4 fresh cells the mean (10 seeds) cACC gain of v6 over FiNDR v1 is\n  >= 0, and the mean gain over the 4 cells is >= +3.0.\nSecondary, LMM variance: two new complete naming runs for Aircraft and Food-101 (v5 cells) and one for Dogs long-tail\n  (third draw); gain of v6 per run.\nSecondary, Table-1 setting: fresh names for the Cars and Flowers balanced discovery sets (first fresh Cars/Flowers\n  reproduction), plus every balanced cell already scored; LLM merge calls for balanced cells that have none.\n\nStages: plan, prepare, meta, main, import, merge, features, report  (scoring: scripts/study_score.py).\n`meta`, `main`, `merge` need --send and OPENROUTER_API_KEY (otherwise dry run).",
+  "seed": 20261218,
+  "head": {
+    "vnmed2": 30,
+    "dtd": 20
+  },
+  "primary_cells": [
+    "vnmed2/longtail",
+    "vnmed2/longtail_missing20",
+    "dtd/longtail",
+    "dtd/longtail_missing20"
+  ],
+  "cells": {
+    "vnmed2/longtail": [
+      "vnmed2",
+      "longtail",
+      "vnmed2"
+    ],
+    "vnmed2/longtail_missing20": [
+      "vnmed2",
+      "longtail_missing20",
+      "vnmed2"
+    ],
+    "dtd/longtail": [
+      "dtd",
+      "longtail",
+      "dtd"
+    ],
+    "dtd/longtail_missing20": [
+      "dtd",
+      "longtail_missing20",
+      "dtd"
+    ],
+    "aircraft_r2/longtail": [
+      "aircraft",
+      "longtail",
+      "aircraft_r2"
+    ],
+    "aircraft_r2/longtail_missing20": [
+      "aircraft",
+      "longtail_missing20",
+      "aircraft_r2"
+    ],
+    "aircraft_r3/longtail": [
+      "aircraft",
+      "longtail",
+      "aircraft_r3"
+    ],
+    "aircraft_r3/longtail_missing20": [
+      "aircraft",
+      "longtail_missing20",
+      "aircraft_r3"
+    ],
+    "food_r2/longtail": [
+      "food",
+      "longtail",
+      "food_r2"
+    ],
+    "food_r2/longtail_missing20": [
+      "food",
+      "longtail_missing20",
+      "food_r2"
+    ],
+    "food_r3/longtail": [
+      "food",
+      "longtail",
+      "food_r3"
+    ],
+    "food_r3/longtail_missing20": [
+      "food",
+      "longtail_missing20",
+      "food_r3"
+    ],
+    "dogs_r3/longtail": [
+      "dogs",
+      "longtail",
+      "dogs_r3"
+    ],
+    "dogs_r3/longtail_missing20": [
+      "dogs",
+      "longtail_missing20",
+      "dogs_r3"
+    ],
+    "cars_b3/balanced": [
+      "cars",
+      "b3",
+      "cars_b3"
+    ],
+    "flowers_b3/balanced": [
+      "flowers",
+      "b3",
+      "flowers_b3"
+    ]
+  },
+  "runs": {
+    "vnmed2": [
+      "vnmed2",
+      "longtail"
+    ],
+    "dtd": [
+      "dtd",
+      "longtail"
+    ],
+    "aircraft_r2": [
+      "aircraft",
+      "longtail"
+    ],
+    "aircraft_r3": [
+      "aircraft",
+      "longtail"
+    ],
+    "food_r2": [
+      "food",
+      "longtail"
+    ],
+    "food_r3": [
+      "food",
+      "longtail"
+    ],
+    "dogs_r3": [
+      "dogs",
+      "longtail"
+    ],
+    "cars_b3": [
+      "cars",
+      "b3"
+    ],
+    "flowers_b3": [
+      "flowers",
+      "b3"
+    ]
+  },
+  "merge_only": {
+    "birds_b3_run1": [
+      "birds",
+      "outputs/imported/birds/fresh/records.json"
+    ],
+    "birds_b3_run2": [
+      "birds",
+      "outputs/imported/birds/fresh_repeat_r2/records.json"
+    ],
+    "birds_b3_run3": [
+      "birds",
+      "outputs/imported/birds/fresh_repeat_r3/records.json"
+    ],
+    "pets_b3_run1": [
+      "pets",
+      "outputs/imported/pets/fresh/records.json"
+    ],
+    "pets_b3_run2": [
+      "pets",
+      "outputs/imported/pets/fresh_repeat_r2/records.json"
+    ],
+    "pets_b3_run3": [
+      "pets",
+      "outputs/imported/pets/fresh_repeat_r3/records.json"
+    ],
+    "pets_b3_published": [
+      "pets",
+      "upstream:pet37/pets_qwen.json|outputs/manifests/pets.json"
+    ],
+    "flowers_b3_published": [
+      "flowers",
+      "upstream:flower102/flowers_qwen.json|outputs/manifests/flowers_published.json"
+    ]
+  },
+  "transclip": {
+    "lambda": 1.0,
+    "n_neighbors": 3,
+    "max_iter": 10,
+    "z_iter": 5
+  },
+  "endpoint": {
+    "every_primary_cell_gain_min": 0.0,
+    "mean_primary_gain_min": 3.0
+  },
+  "merge_prompt": "Below is a list of names of {category} {units}, produced by an automatic system. Some entries may be different names for the same {unit}: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same {unit}. Do not group names of different {units}, even very similar or closely related ones.\n\nReturn only a JSON object {{\"groups\": [[\"name\", \"name\"], ...]}} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\n{names}",
+  "meta_prompt": "You are given a set of images representing a specific object category. Analyze these images and provide information about the main object in the images:\n1. The category describing these specific objects (sungular and plural forms).\n2. The word typically used to describe a unit (or a sub-category) of this category, to distinct such specific similar objects (singular and plural forms).\n3. The word typically used to describe an recognized expert or professional who studied this category and is able to easily distinct its units.\n\nPlease provide this information in this specific format as a JSON object with the following fields:\n{\n    \"category_singular\": \"<category_singular>\",\n    \"category_plural\": \"<category_plural>\",\n    \"unit_singular\": \"<unit_singular>\",\n    \"unit_plural\": \"<unit_plural>\",\n    \"expert_name\": \"<expert_name>\"\n}\n\nDo not provide any additional word or information.\n",
+  "vnmed2": {
+    "eligible_species_excluding_v1": 2044,
+    "species": [
+      {
+        "speciesKey": "5415454",
+        "latin": "Acanthus ebracteatus",
+        "images_in_archive": 70
+      },
+      {
+        "speciesKey": "3721362",
+        "latin": "Aegiceras corniculatum",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2973167",
+        "latin": "Albizia procera",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "4930679",
+        "latin": "Aleurites moluccanus",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2855860",
+        "latin": "Allium schoenoprasum",
+        "images_in_archive": 114
+      },
+      {
+        "speciesKey": "5302225",
+        "latin": "Alpinia galanga",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "6109611",
+        "latin": "Amaranthus caudatus",
+        "images_in_archive": 117
+      },
+      {
+        "speciesKey": "5537546",
+        "latin": "Angelica pubescens",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3076438",
+        "latin": "Antidesma ghaesembilla",
+        "images_in_archive": 122
+      },
+      {
+        "speciesKey": "3036888",
+        "latin": "Aralia armata",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3170241",
+        "latin": "Asclepias curassavica",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2650614",
+        "latin": "Asplenium praemorsum",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "6413459",
+        "latin": "Avicennia alba",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3082727",
+        "latin": "Barringtonia racemosa",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2808791",
+        "latin": "Bletilla striata",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "7769607",
+        "latin": "Boehmeria penduliflora",
+        "images_in_archive": 83
+      },
+      {
+        "speciesKey": "5301026",
+        "latin": "Burmannia coelestis",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2795257",
+        "latin": "Calanthe lyroglossa",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2882398",
+        "latin": "Ceratophyllum demersum",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2651586",
+        "latin": "Ceratopteris thalictroides",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5392252",
+        "latin": "Cichorium intybus",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "4179952",
+        "latin": "Cinnamomum subavenium",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3039164",
+        "latin": "Cissus repens",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3774207",
+        "latin": "Codonacanthus pauciflorus",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5531399",
+        "latin": "Corydalis balansae",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3025781",
+        "latin": "Cotoneaster glaucophyllus",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3871303",
+        "latin": "Crateva unilocularis",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5415081",
+        "latin": "Crescentia cujete",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5525050",
+        "latin": "Cryptolepis buchananii",
+        "images_in_archive": 106
+      },
+      {
+        "speciesKey": "9410332",
+        "latin": "Cyperus albescens",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2714640",
+        "latin": "Cyperus compactus",
+        "images_in_archive": 94
+      },
+      {
+        "speciesKey": "2715729",
+        "latin": "Cyperus iria",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3034742",
+        "latin": "Daucus carota",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5316317",
+        "latin": "Dendrobium pulchellum",
+        "images_in_archive": 59
+      },
+      {
+        "speciesKey": "2754423",
+        "latin": "Dioscorea pentaphylla",
+        "images_in_archive": 107
+      },
+      {
+        "speciesKey": "3152230",
+        "latin": "Durio zibethinus",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "7426040",
+        "latin": "Elaeocarpus angustifolius",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3063650",
+        "latin": "Endospermum chinense",
+        "images_in_archive": 69
+      },
+      {
+        "speciesKey": "2690514",
+        "latin": "Eriocaulon truncatum",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5416458",
+        "latin": "Eugenia uniflora",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5402943",
+        "latin": "Eupatorium cannabinum",
+        "images_in_archive": 41
+      },
+      {
+        "speciesKey": "3064495",
+        "latin": "Euphorbia heterophylla",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3071716",
+        "latin": "Excoecaria cochinchinensis",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "4036310",
+        "latin": "Fagopyrum cymosum",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5571773",
+        "latin": "Ficus auriculata",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3767426",
+        "latin": "Ficus tinctoria",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2747084",
+        "latin": "Freesia refracta",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "8396756",
+        "latin": "Goniophlebium amoenum",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2840807",
+        "latin": "Goodyera procera",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "7883492",
+        "latin": "Hedychium coronarium",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3168943",
+        "latin": "Hippobroma longiflora",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3573959",
+        "latin": "Hoya kerrii",
+        "images_in_archive": 73
+      },
+      {
+        "speciesKey": "2709295",
+        "latin": "Hypolytrum nemorum",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3115579",
+        "latin": "Ixeris japonica",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "7326085",
+        "latin": "Jasminum lanceolaria",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2985930",
+        "latin": "Kalanchoe pinnata",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2970418",
+        "latin": "Leucaena leucocephala",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2873861",
+        "latin": "Linum usitatissimum",
+        "images_in_archive": 94
+      },
+      {
+        "speciesKey": "5408737",
+        "latin": "Lobelia inflata",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5274875",
+        "latin": "Marsilea quadrifolia",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "7330039",
+        "latin": "Mesua ferrea",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3617566",
+        "latin": "Ochrosia oppositifolia",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5669693",
+        "latin": "Parietaria micrantha",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5293119",
+        "latin": "Phoenix loureiroi",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5290171",
+        "latin": "Phyllostachys nigra",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5285824",
+        "latin": "Pinus kesiya",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "4183601",
+        "latin": "Piper kadsura",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3084699",
+        "latin": "Portulaca quadrifida",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5365717",
+        "latin": "Potentilla indica",
+        "images_in_archive": 64
+      },
+      {
+        "speciesKey": "8149923",
+        "latin": "Prunus persica",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2893147",
+        "latin": "Psydrax dicoccos",
+        "images_in_archive": 104
+      },
+      {
+        "speciesKey": "5614040",
+        "latin": "Pteris deltodon",
+        "images_in_archive": 49
+      },
+      {
+        "speciesKey": "3172569",
+        "latin": "Pyrostegia venusta",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5415418",
+        "latin": "Ruellia tuberosa",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "10902460",
+        "latin": "Salvia rosmarinus",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3879433",
+        "latin": "Scolopia chinensis",
+        "images_in_archive": 46
+      },
+      {
+        "speciesKey": "4940372",
+        "latin": "Selaginella involvens",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "7822515",
+        "latin": "Selaginella nipponica",
+        "images_in_archive": 110
+      },
+      {
+        "speciesKey": "5295689",
+        "latin": "Smilax riparia",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2930210",
+        "latin": "Solanum aviculare",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2929920",
+        "latin": "Solanum virginianum",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5406998",
+        "latin": "Sonneratia alba",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "4153053",
+        "latin": "Spinifex littoreus",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "7268792",
+        "latin": "Stephania japonica",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3183840",
+        "latin": "Syzygium cumini",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3088488",
+        "latin": "Tagetes erecta",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5680962",
+        "latin": "Tetracera sarmentosa",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5554574",
+        "latin": "Tetragonia tetragonoides",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "4205817",
+        "latin": "Tetrameles nudiflora",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3035275",
+        "latin": "Tetrapanax papyrifer",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "4124764",
+        "latin": "Thysanolaena latifolia",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "8298918",
+        "latin": "Tinospora crispa",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2739071",
+        "latin": "Trachycarpus fortunei",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "3172406",
+        "latin": "Utricularia bifida",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "7328793",
+        "latin": "Vaccinium delavayi",
+        "images_in_archive": 105
+      },
+      {
+        "speciesKey": "3607289",
+        "latin": "Vandenboschia auriculata",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "2982748",
+        "latin": "Vigna minima",
+        "images_in_archive": 130
+      },
+      {
+        "speciesKey": "5663504",
+        "latin": "Viola japonica",
+        "images_in_archive": 84
+      },
+      {
+        "speciesKey": "7976013",
+        "latin": "Xylia xylocarpa",
+        "images_in_archive": 129
+      },
+      {
+        "speciesKey": "5290052",
+        "latin": "Zea mays",
+        "images_in_archive": 130
+      }
+    ],
+    "class_names": [
+      "Acanthus ebracteatus",
+      "Aegiceras corniculatum",
+      "Albizia procera",
+      "Aleurites moluccanus",
+      "Allium schoenoprasum",
+      "Alpinia galanga",
+      "Amaranthus caudatus",
+      "Angelica pubescens",
+      "Antidesma ghaesembilla",
+      "Aralia armata",
+      "Asclepias curassavica",
+      "Asplenium praemorsum",
+      "Avicennia alba",
+      "Barringtonia racemosa",
+      "Bletilla striata",
+      "Boehmeria penduliflora",
+      "Burmannia coelestis",
+      "Calanthe lyroglossa",
+      "Ceratophyllum demersum",
+      "Ceratopteris thalictroides",
+      "Cichorium intybus",
+      "Cinnamomum subavenium",
+      "Cissus repens",
+      "Codonacanthus pauciflorus",
+      "Corydalis balansae",
+      "Cotoneaster glaucophyllus",
+      "Crateva unilocularis",
+      "Crescentia cujete",
+      "Cryptolepis buchananii",
+      "Cyperus albescens",
+      "Cyperus compactus",
+      "Cyperus iria",
+      "Daucus carota",
+      "Dendrobium pulchellum",
+      "Dioscorea pentaphylla",
+      "Durio zibethinus",
+      "Elaeocarpus angustifolius",
+      "Endospermum chinense",
+      "Eriocaulon truncatum",
+      "Eugenia uniflora",
+      "Eupatorium cannabinum",
+      "Euphorbia heterophylla",
+      "Excoecaria cochinchinensis",
+      "Fagopyrum cymosum",
+      "Ficus auriculata",
+      "Ficus tinctoria",
+      "Freesia refracta",
+      "Goniophlebium amoenum",
+      "Goodyera procera",
+      "Hedychium coronarium",
+      "Hippobroma longiflora",
+      "Hoya kerrii",
+      "Hypolytrum nemorum",
+      "Ixeris japonica",
+      "Jasminum lanceolaria",
+      "Kalanchoe pinnata",
+      "Leucaena leucocephala",
+      "Linum usitatissimum",
+      "Lobelia inflata",
+      "Marsilea quadrifolia",
+      "Mesua ferrea",
+      "Ochrosia oppositifolia",
+      "Parietaria micrantha",
+      "Phoenix loureiroi",
+      "Phyllostachys nigra",
+      "Pinus kesiya",
+      "Piper kadsura",
+      "Portulaca quadrifida",
+      "Potentilla indica",
+      "Prunus persica",
+      "Psydrax dicoccos",
+      "Pteris deltodon",
+      "Pyrostegia venusta",
+      "Ruellia tuberosa",
+      "Salvia rosmarinus",
+      "Scolopia chinensis",
+      "Selaginella involvens",
+      "Selaginella nipponica",
+      "Smilax riparia",
+      "Solanum aviculare",
+      "Solanum virginianum",
+      "Sonneratia alba",
+      "Spinifex littoreus",
+      "Stephania japonica",
+      "Syzygium cumini",
+      "Tagetes erecta",
+      "Tetracera sarmentosa",
+      "Tetragonia tetragonoides",
+      "Tetrameles nudiflora",
+      "Tetrapanax papyrifer",
+      "Thysanolaena latifolia",
+      "Tinospora crispa",
+      "Trachycarpus fortunei",
+      "Utricularia bifida",
+      "Vaccinium delavayi",
+      "Vandenboschia auriculata",
+      "Vigna minima",
+      "Viola japonica",
+      "Xylia xylocarpa",
+      "Zea mays"
+    ],
+    "class_order": [
+      77,
+      19,
+      67,
+      60,
+      66,
+      87,
+      46,
+      74,
+      18,
+      47,
+      93,
+      10,
+      57,
+      11,
+      43,
+      99,
+      65,
+      20,
+      91,
+      50,
+      15,
+      26,
+      23,
+      31,
+      97,
+      33,
+      95,
+      64,
+      40,
+      70,
+      14,
+      22,
+      56,
+      63,
+      36,
+      55,
+      8,
+      75,
+      90,
+      98,
+      78,
+      58,
+      38,
+      17,
+      72,
+      82,
+      39,
+      41,
+      83,
+      51,
+      13,
+      16,
+      32,
+      0,
+      96,
+      59,
+      27,
+      85,
+      86,
+      76,
+      2,
+      28,
+      94,
+      62,
+      6,
+      61,
+      81,
+      88,
+      80,
+      53,
+      7,
+      92,
+      71,
+      89,
+      45,
+      68,
+      52,
+      37,
+      79,
+      48,
+      35,
+      30,
+      12,
+      24,
+      84,
+      54,
+      49,
+      42,
+      25,
+      1,
+      44,
+      9,
+      5,
+      69,
+      4,
+      73,
+      21,
+      34,
+      29,
+      3
+    ],
+    "missing_in_longtail_missing20": [
+      1,
+      3,
+      4,
+      5,
+      9,
+      12,
+      21,
+      24,
+      25,
+      29,
+      30,
+      34,
+      35,
+      42,
+      44,
+      49,
+      54,
+      69,
+      73,
+      84
+    ]
+  },
+  "dtd": {
+    "class_names": [
+      "banded",
+      "blotchy",
+      "braided",
+      "bubbly",
+      "bumpy",
+      "chequered",
+      "cobwebbed",
+      "cracked",
+      "crosshatched",
+      "crystalline",
+      "dotted",
+      "fibrous",
+      "flecked",
+      "freckled",
+      "frilly",
+      "gauzy",
+      "grid",
+      "grooved",
+      "honeycombed",
+      "interlaced",
+      "knitted",
+      "lacelike",
+      "lined",
+      "marbled",
+      "matted",
+      "meshed",
+      "paisley",
+      "perforated",
+      "pitted",
+      "pleated",
+      "polka-dotted",
+      "porous",
+      "potholed",
+      "scaly",
+      "smeared",
+      "spiralled",
+      "sprinkled",
+      "stained",
+      "stratified",
+      "striped",
+      "studded",
+      "swirly",
+      "veined",
+      "waffled",
+      "woven",
+      "wrinkled",
+      "zigzagged"
+    ],
+    "pool": 3760,
+    "test": 1880,
+    "class_order": [
+      36,
+      42,
+      28,
+      29,
+      4,
+      8,
+      16,
+      39,
+      7,
+      22,
+      45,
+      10,
+      12,
+      2,
+      46,
+      32,
+      11,
+      18,
+      20,
+      27,
+      26,
+      44,
+      43,
+      41,
+      30,
+      19,
+      24,
+      13,
+      31,
+      35,
+      3,
+      5,
+      0,
+      37,
+      33,
+      1,
+      14,
+      34,
+      38,
+      6,
+      21,
+      17,
+      15,
+      40,
+      9,
+      23,
+      25
+    ],
+    "missing_in_longtail_missing20": [
+      6,
+      9,
+      15,
+      17,
+      21,
+      23,
+      25,
+      34,
+      38,
+      40
+    ]
+  }
+}

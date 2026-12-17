@@ -1,0 +1,1432 @@
+[
+  {
+    "scenario": "balanced_3",
+    "draw": 1,
+    "aug_seed": 1,
+    "discovery_images": 111,
+    "classes_with_images": 37,
+    "candidate_names": 56,
+    "selected_names": 43,
+    "FiNDR": {
+      "cACC": 85.09130553284272,
+      "sACC": 83.68343198638938
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_3",
+    "draw": 2,
+    "aug_seed": 2,
+    "discovery_images": 111,
+    "classes_with_images": 37,
+    "candidate_names": 56,
+    "selected_names": 43,
+    "FiNDR": {
+      "cACC": 85.5001362769147,
+      "sACC": 83.73332634653504
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_3",
+    "draw": 3,
+    "aug_seed": 3,
+    "discovery_images": 111,
+    "classes_with_images": 37,
+    "candidate_names": 56,
+    "selected_names": 43,
+    "FiNDR": {
+      "cACC": 84.87326246933769,
+      "sACC": 83.54936156530542
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_3",
+    "draw": 4,
+    "aug_seed": 4,
+    "discovery_images": 111,
+    "classes_with_images": 37,
+    "candidate_names": 56,
+    "selected_names": 43,
+    "FiNDR": {
+      "cACC": 85.09130553284272,
+      "sACC": 83.69554367457596
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_3",
+    "draw": 5,
+    "aug_seed": 5,
+    "discovery_images": 111,
+    "classes_with_images": 37,
+    "candidate_names": 56,
+    "selected_names": 43,
+    "FiNDR": {
+      "cACC": 84.92777323521395,
+      "sACC": 83.64545759346674
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_3",
+    "draw": 6,
+    "aug_seed": 6,
+    "discovery_images": 111,
+    "classes_with_images": 37,
+    "candidate_names": 56,
+    "selected_names": 43,
+    "FiNDR": {
+      "cACC": 85.20032706459526,
+      "sACC": 83.63539562031372
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_3",
+    "draw": 7,
+    "aug_seed": 7,
+    "discovery_images": 111,
+    "classes_with_images": 37,
+    "candidate_names": 56,
+    "selected_names": 43,
+    "FiNDR": {
+      "cACC": 84.46443172526574,
+      "sACC": 83.43715943491533
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_3",
+    "draw": 8,
+    "aug_seed": 8,
+    "discovery_images": 111,
+    "classes_with_images": 37,
+    "candidate_names": 56,
+    "selected_names": 43,
+    "FiNDR": {
+      "cACC": 85.11856091578088,
+      "sACC": 83.67998917402055
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_3",
+    "draw": 9,
+    "aug_seed": 9,
+    "discovery_images": 111,
+    "classes_with_images": 37,
+    "candidate_names": 56,
+    "selected_names": 43,
+    "FiNDR": {
+      "cACC": 84.92777323521395,
+      "sACC": 83.61802150440269
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_3",
+    "draw": 10,
+    "aug_seed": 10,
+    "discovery_images": 111,
+    "classes_with_images": 37,
+    "candidate_names": 56,
+    "selected_names": 43,
+    "FiNDR": {
+      "cACC": 85.09130553284272,
+      "sACC": 83.59905181975026
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_2",
+    "draw": 1,
+    "aug_seed": 1,
+    "discovery_images": 74,
+    "classes_with_images": 37,
+    "candidate_names": 50,
+    "selected_names": 37,
+    "FiNDR": {
+      "cACC": 82.58381030253476,
+      "sACC": 82.08459045531868
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_2",
+    "draw": 2,
+    "aug_seed": 2,
+    "discovery_images": 74,
+    "classes_with_images": 37,
+    "candidate_names": 49,
+    "selected_names": 38,
+    "FiNDR": {
+      "cACC": 83.18342872717362,
+      "sACC": 81.63502246393239
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_2",
+    "draw": 3,
+    "aug_seed": 3,
+    "discovery_images": 74,
+    "classes_with_images": 37,
+    "candidate_names": 52,
+    "selected_names": 39,
+    "FiNDR": {
+      "cACC": 84.518942491142,
+      "sACC": 83.27821107765543
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_2",
+    "draw": 4,
+    "aug_seed": 4,
+    "discovery_images": 74,
+    "classes_with_images": 37,
+    "candidate_names": 49,
+    "selected_names": 39,
+    "FiNDR": {
+      "cACC": 85.0640501499046,
+      "sACC": 81.62834782343236
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_2",
+    "draw": 5,
+    "aug_seed": 5,
+    "discovery_images": 74,
+    "classes_with_images": 37,
+    "candidate_names": 47,
+    "selected_names": 37,
+    "FiNDR": {
+      "cACC": 81.84791496320524,
+      "sACC": 81.27373699702954
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_2",
+    "draw": 6,
+    "aug_seed": 6,
+    "discovery_images": 74,
+    "classes_with_images": 37,
+    "candidate_names": 45,
+    "selected_names": 37,
+    "FiNDR": {
+      "cACC": 82.63832106841102,
+      "sACC": 82.64917877819272
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_2",
+    "draw": 7,
+    "aug_seed": 7,
+    "discovery_images": 74,
+    "classes_with_images": 37,
+    "candidate_names": 46,
+    "selected_names": 38,
+    "FiNDR": {
+      "cACC": 78.3047151812483,
+      "sACC": 80.22328879055713
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_2",
+    "draw": 8,
+    "aug_seed": 8,
+    "discovery_images": 74,
+    "classes_with_images": 37,
+    "candidate_names": 49,
+    "selected_names": 40,
+    "FiNDR": {
+      "cACC": 83.265194875988,
+      "sACC": 82.84458228249613
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_2",
+    "draw": 9,
+    "aug_seed": 9,
+    "discovery_images": 74,
+    "classes_with_images": 37,
+    "candidate_names": 45,
+    "selected_names": 38,
+    "FiNDR": {
+      "cACC": 83.59225947124557,
+      "sACC": 82.66465900525245
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_2",
+    "draw": 10,
+    "aug_seed": 10,
+    "discovery_images": 74,
+    "classes_with_images": 37,
+    "candidate_names": 49,
+    "selected_names": 40,
+    "FiNDR": {
+      "cACC": 81.98419187789588,
+      "sACC": 83.33990450742363
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_1",
+    "draw": 1,
+    "aug_seed": 1,
+    "discovery_images": 37,
+    "classes_with_images": 37,
+    "candidate_names": 34,
+    "selected_names": 31,
+    "FiNDR": {
+      "cACC": 70.64595257563369,
+      "sACC": 77.26483752427617
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_1",
+    "draw": 2,
+    "aug_seed": 2,
+    "discovery_images": 37,
+    "classes_with_images": 37,
+    "candidate_names": 35,
+    "selected_names": 33,
+    "FiNDR": {
+      "cACC": 76.36958299264106,
+      "sACC": 80.17989446353965
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_1",
+    "draw": 3,
+    "aug_seed": 3,
+    "discovery_images": 37,
+    "classes_with_images": 37,
+    "candidate_names": 34,
+    "selected_names": 30,
+    "FiNDR": {
+      "cACC": 73.31698010357044,
+      "sACC": 79.10799321328369
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_1",
+    "draw": 4,
+    "aug_seed": 4,
+    "discovery_images": 37,
+    "classes_with_images": 37,
+    "candidate_names": 36,
+    "selected_names": 32,
+    "FiNDR": {
+      "cACC": 71.3818479149632,
+      "sACC": 77.0866944712761
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_1",
+    "draw": 5,
+    "aug_seed": 5,
+    "discovery_images": 37,
+    "classes_with_images": 37,
+    "candidate_names": 35,
+    "selected_names": 30,
+    "FiNDR": {
+      "cACC": 74.24366312346689,
+      "sACC": 78.96409655265504
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_1",
+    "draw": 6,
+    "aug_seed": 6,
+    "discovery_images": 37,
+    "classes_with_images": 37,
+    "candidate_names": 35,
+    "selected_names": 31,
+    "FiNDR": {
+      "cACC": 70.50967566094303,
+      "sACC": 76.16597813736617
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_1",
+    "draw": 7,
+    "aug_seed": 7,
+    "discovery_images": 37,
+    "classes_with_images": 37,
+    "candidate_names": 36,
+    "selected_names": 33,
+    "FiNDR": {
+      "cACC": 75.55192150449714,
+      "sACC": 78.78489200849239
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_1",
+    "draw": 8,
+    "aug_seed": 8,
+    "discovery_images": 37,
+    "classes_with_images": 37,
+    "candidate_names": 37,
+    "selected_names": 34,
+    "FiNDR": {
+      "cACC": 76.61488143908421,
+      "sACC": 77.45186146394406
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_1",
+    "draw": 9,
+    "aug_seed": 9,
+    "discovery_images": 37,
+    "classes_with_images": 37,
+    "candidate_names": 37,
+    "selected_names": 33,
+    "FiNDR": {
+      "cACC": 72.7173616789316,
+      "sACC": 79.57589795793166
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "balanced_1",
+    "draw": 10,
+    "aug_seed": 10,
+    "discovery_images": 37,
+    "classes_with_images": 37,
+    "candidate_names": 37,
+    "selected_names": 32,
+    "FiNDR": {
+      "cACC": 71.87244480784955,
+      "sACC": 77.18036310890936
+    },
+    "CLIP_seen": {
+      "cACC": 81.65712728263831,
+      "sACC": 87.7976566784614
+    }
+  },
+  {
+    "scenario": "missing_10",
+    "draw": 1,
+    "aug_seed": 1,
+    "discovery_images": 99,
+    "classes_with_images": 33,
+    "candidate_names": 50,
+    "selected_names": 38,
+    "FiNDR": {
+      "cACC": 78.74080130825838,
+      "sACC": 80.32128709673265,
+      "sACC_seen_classes": 85.73452270374324,
+      "sACC_missing_classes": 34.54596228590331,
+      "cACC_seen_classes": 86.86376104846083
+    },
+    "CLIP_seen": {
+      "cACC": 77.10547833197057,
+      "sACC": 85.03990151855204,
+      "sACC_seen_classes": 90.83138021190005,
+      "sACC_missing_classes": 36.06608298021494,
+      "cACC_seen_classes": 85.55318500457177
+    }
+  },
+  {
+    "scenario": "missing_10",
+    "draw": 2,
+    "aug_seed": 2,
+    "discovery_images": 99,
+    "classes_with_images": 33,
+    "candidate_names": 52,
+    "selected_names": 39,
+    "FiNDR": {
+      "cACC": 78.55001362769147,
+      "sACC": 80.55782793254741,
+      "sACC_seen_classes": 84.17319562747669,
+      "sACC_missing_classes": 51.01123544573783,
+      "cACC_seen_classes": 86.75435913123279
+    },
+    "CLIP_seen": {
+      "cACC": 76.20605069501227,
+      "sACC": 84.15603780736713,
+      "sACC_seen_classes": 90.51711441098313,
+      "sACC_missing_classes": 32.17013926431537,
+      "cACC_seen_classes": 85.37779137350871
+    }
+  },
+  {
+    "scenario": "missing_10",
+    "draw": 3,
+    "aug_seed": 3,
+    "discovery_images": 99,
+    "classes_with_images": 33,
+    "candidate_names": 49,
+    "selected_names": 37,
+    "FiNDR": {
+      "cACC": 76.61488143908421,
+      "sACC": 78.94174931289129,
+      "sACC_seen_classes": 84.54143873738673,
+      "sACC_missing_classes": 33.178287491202354,
+      "cACC_seen_classes": 85.86723768736617
+    },
+    "CLIP_seen": {
+      "cACC": 73.69855546470427,
+      "sACC": 82.63832294760624,
+      "sACC_seen_classes": 88.84162923344489,
+      "sACC_missing_classes": 31.941802326589823,
+      "cACC_seen_classes": 82.71642704190883
+    }
+  },
+  {
+    "scenario": "missing_10",
+    "draw": 4,
+    "aug_seed": 4,
+    "discovery_images": 99,
+    "classes_with_images": 33,
+    "candidate_names": 51,
+    "selected_names": 38,
+    "FiNDR": {
+      "cACC": 78.46824747887707,
+      "sACC": 80.62491995838624,
+      "sACC_seen_classes": 83.5624842650098,
+      "sACC_missing_classes": 55.855740200737756,
+      "cACC_seen_classes": 87.01219512195122
+    },
+    "CLIP_seen": {
+      "cACC": 72.6355955301172,
+      "sACC": 83.39955230505208,
+      "sACC_seen_classes": 87.06631513039876,
+      "sACC_missing_classes": 52.481860615753575,
+      "cACC_seen_classes": 81.25
+    }
+  },
+  {
+    "scenario": "missing_10",
+    "draw": 5,
+    "aug_seed": 5,
+    "discovery_images": 99,
+    "classes_with_images": 33,
+    "candidate_names": 50,
+    "selected_names": 39,
+    "FiNDR": {
+      "cACC": 76.58762605614609,
+      "sACC": 79.4903947834944,
+      "sACC_seen_classes": 84.60749813078301,
+      "sACC_missing_classes": 37.670867677778006,
+      "cACC_seen_classes": 85.07188742734782
+    },
+    "CLIP_seen": {
+      "cACC": 72.82638321068411,
+      "sACC": 81.88356741405892,
+      "sACC_seen_classes": 87.75396887024961,
+      "sACC_missing_classes": 33.90771151334047,
+      "cACC_seen_classes": 81.73753441419395
+    }
+  },
+  {
+    "scenario": "missing_10",
+    "draw": 6,
+    "aug_seed": 6,
+    "discovery_images": 99,
+    "classes_with_images": 33,
+    "candidate_names": 52,
+    "selected_names": 39,
+    "FiNDR": {
+      "cACC": 77.07822294903244,
+      "sACC": 79.21045035302525,
+      "sACC_seen_classes": 83.8351639543266,
+      "sACC_missing_classes": 41.094422888395464,
+      "cACC_seen_classes": 85.20782396088019
+    },
+    "CLIP_seen": {
+      "cACC": 74.81602616516761,
+      "sACC": 83.80786215058463,
+      "sACC_seen_classes": 89.37226800170606,
+      "sACC_missing_classes": 37.947066319679436,
+      "cACC_seen_classes": 83.74083129584352
+    }
+  },
+  {
+    "scenario": "missing_10",
+    "draw": 7,
+    "aug_seed": 7,
+    "discovery_images": 99,
+    "classes_with_images": 33,
+    "candidate_names": 52,
+    "selected_names": 40,
+    "FiNDR": {
+      "cACC": 78.95884437176342,
+      "sACC": 80.86514048223503,
+      "sACC_seen_classes": 84.02937573806581,
+      "sACC_missing_classes": 54.78610331075318,
+      "cACC_seen_classes": 85.51344743276283
+    },
+    "CLIP_seen": {
+      "cACC": 74.89779231398201,
+      "sACC": 84.0377365114839,
+      "sACC_seen_classes": 88.90970597922583,
+      "sACC_missing_classes": 43.88387228364608,
+      "cACC_seen_classes": 83.98533007334963
+    }
+  },
+  {
+    "scenario": "missing_10",
+    "draw": 8,
+    "aug_seed": 8,
+    "discovery_images": 99,
+    "classes_with_images": 33,
+    "candidate_names": 50,
+    "selected_names": 39,
+    "FiNDR": {
+      "cACC": 76.28781684382666,
+      "sACC": 79.04916023787311,
+      "sACC_seen_classes": 84.26057476171323,
+      "sACC_missing_classes": 35.97602959007326,
+      "cACC_seen_classes": 84.87626031164069
+    },
+    "CLIP_seen": {
+      "cACC": 73.1807031888798,
+      "sACC": 81.67258165055836,
+      "sACC_seen_classes": 87.64847228915328,
+      "sACC_missing_classes": 32.28094008459587,
+      "cACC_seen_classes": 81.6376413076688
+    }
+  },
+  {
+    "scenario": "missing_10",
+    "draw": 9,
+    "aug_seed": 9,
+    "discovery_images": 99,
+    "classes_with_images": 33,
+    "candidate_names": 52,
+    "selected_names": 39,
+    "FiNDR": {
+      "cACC": 78.5772690106296,
+      "sACC": 77.93400604577376,
+      "sACC_seen_classes": 83.30593336089812,
+      "sACC_missing_classes": 34.031930062919855,
+      "cACC_seen_classes": 85.7448761089018
+    },
+    "CLIP_seen": {
+      "cACC": 72.60834014717906,
+      "sACC": 82.13215070269224,
+      "sACC_seen_classes": 88.06568102466107,
+      "sACC_missing_classes": 33.64037414640188,
+      "cACC_seen_classes": 81.43163046803303
+    }
+  },
+  {
+    "scenario": "missing_10",
+    "draw": 10,
+    "aug_seed": 10,
+    "discovery_images": 99,
+    "classes_with_images": 33,
+    "candidate_names": 50,
+    "selected_names": 36,
+    "FiNDR": {
+      "cACC": 80.13082583810302,
+      "sACC": 80.31429944838642,
+      "sACC_seen_classes": 83.38028119059234,
+      "sACC_missing_classes": 54.462319719760764,
+      "cACC_seen_classes": 88.17073170731707
+    },
+    "CLIP_seen": {
+      "cACC": 73.07168165712729,
+      "sACC": 83.40174133964766,
+      "sACC_seen_classes": 87.3639661232691,
+      "sACC_missing_classes": 49.992750876207275,
+      "cACC_seen_classes": 81.73780487804878
+    }
+  },
+  {
+    "scenario": "missing_25",
+    "draw": 1,
+    "aug_seed": 1,
+    "discovery_images": 84,
+    "classes_with_images": 28,
+    "candidate_names": 43,
+    "selected_names": 33,
+    "FiNDR": {
+      "cACC": 67.62060506950122,
+      "sACC": 73.00448999048481,
+      "sACC_seen_classes": 84.42733787599775,
+      "sACC_missing_classes": 37.75648164888533,
+      "cACC_seen_classes": 86.82785997834716
+    },
+    "CLIP_seen": {
+      "cACC": 64.48623603161624,
+      "sACC": 77.46241642824715,
+      "sACC_seen_classes": 89.96675074993166,
+      "sACC_missing_classes": 38.87721553137878,
+      "cACC_seen_classes": 84.40996030313967
+    }
+  },
+  {
+    "scenario": "missing_25",
+    "draw": 2,
+    "aug_seed": 2,
+    "discovery_images": 84,
+    "classes_with_images": 28,
+    "candidate_names": 42,
+    "selected_names": 33,
+    "FiNDR": {
+      "cACC": 69.88280185336603,
+      "sACC": 73.8865929595064,
+      "sACC_seen_classes": 85.70799533461137,
+      "sACC_missing_classes": 36.754580758697024,
+      "cACC_seen_classes": 87.13618397412863
+    },
+    "CLIP_seen": {
+      "cACC": 66.09430362496593,
+      "sACC": 77.26616230736184,
+      "sACC_seen_classes": 91.16424672302907,
+      "sACC_missing_classes": 33.611118369662194,
+      "cACC_seen_classes": 86.20194035213798
+    }
+  },
+  {
+    "scenario": "missing_25",
+    "draw": 3,
+    "aug_seed": 3,
+    "discovery_images": 84,
+    "classes_with_images": 28,
+    "candidate_names": 44,
+    "selected_names": 32,
+    "FiNDR": {
+      "cACC": 64.18642681929681,
+      "sACC": 71.56414350296242,
+      "sACC_seen_classes": 82.58277575497503,
+      "sACC_missing_classes": 37.51325319908401,
+      "cACC_seen_classes": 84.3073593073593
+    },
+    "CLIP_seen": {
+      "cACC": 61.43363314254565,
+      "sACC": 74.80039729608052,
+      "sACC_seen_classes": 87.1641427783825,
+      "sACC_missing_classes": 36.592702227026855,
+      "cACC_seen_classes": 81.31313131313132
+    }
+  },
+  {
+    "scenario": "missing_25",
+    "draw": 4,
+    "aug_seed": 4,
+    "discovery_images": 84,
+    "classes_with_images": 28,
+    "candidate_names": 47,
+    "selected_names": 34,
+    "FiNDR": {
+      "cACC": 67.78413736713,
+      "sACC": 74.59297300757814,
+      "sACC_seen_classes": 83.48824266761218,
+      "sACC_missing_classes": 47.18485625752883,
+      "cACC_seen_classes": 86.71480144404332
+    },
+    "CLIP_seen": {
+      "cACC": 64.54074679749252,
+      "sACC": 79.00165044853622,
+      "sACC_seen_classes": 89.86036184193425,
+      "sACC_missing_classes": 45.54377440881146,
+      "cACC_seen_classes": 85.48736462093864
+    }
+  },
+  {
+    "scenario": "missing_25",
+    "draw": 5,
+    "aug_seed": 5,
+    "discovery_images": 84,
+    "classes_with_images": 28,
+    "candidate_names": 45,
+    "selected_names": 33,
+    "FiNDR": {
+      "cACC": 68.73807576996457,
+      "sACC": 73.16441317326237,
+      "sACC_seen_classes": 83.22224224786466,
+      "sACC_missing_classes": 42.17421680324202,
+      "cACC_seen_classes": 86.7870036101083
+    },
+    "CLIP_seen": {
+      "cACC": 61.92423003543199,
+      "sACC": 76.85902753109242,
+      "sACC_seen_classes": 87.8379888864846,
+      "sACC_missing_classes": 43.030637147959666,
+      "cACC_seen_classes": 82.0216606498195
+    }
+  },
+  {
+    "scenario": "missing_25",
+    "draw": 6,
+    "aug_seed": 6,
+    "discovery_images": 84,
+    "classes_with_images": 28,
+    "candidate_names": 42,
+    "selected_names": 34,
+    "FiNDR": {
+      "cACC": 67.81139275006814,
+      "sACC": 73.91311010261036,
+      "sACC_seen_classes": 85.76640506796043,
+      "sACC_missing_classes": 36.68092061212585,
+      "cACC_seen_classes": 87.24398131512756
+    },
+    "CLIP_seen": {
+      "cACC": 66.06704824202781,
+      "sACC": 77.21330535431329,
+      "sACC_seen_classes": 91.42314862731631,
+      "sACC_missing_classes": 32.579000807171745,
+      "cACC_seen_classes": 86.7409270571326
+    }
+  },
+  {
+    "scenario": "missing_25",
+    "draw": 7,
+    "aug_seed": 7,
+    "discovery_images": 84,
+    "classes_with_images": 28,
+    "candidate_names": 44,
+    "selected_names": 33,
+    "FiNDR": {
+      "cACC": 64.75878986099755,
+      "sACC": 70.36021836985357,
+      "sACC_seen_classes": 82.27374292575212,
+      "sACC_missing_classes": 33.04995734513074,
+      "cACC_seen_classes": 82.05681409564905
+    },
+    "CLIP_seen": {
+      "cACC": 61.651676206050695,
+      "sACC": 75.56547816709784,
+      "sACC_seen_classes": 88.39655797479821,
+      "sACC_missing_classes": 35.38165728284701,
+      "cACC_seen_classes": 81.33764832793959
+    }
+  },
+  {
+    "scenario": "missing_25",
+    "draw": 8,
+    "aug_seed": 8,
+    "discovery_images": 84,
+    "classes_with_images": 28,
+    "candidate_names": 46,
+    "selected_names": 32,
+    "FiNDR": {
+      "cACC": 68.32924502589262,
+      "sACC": 75.44795071178706,
+      "sACC_seen_classes": 84.42251593624945,
+      "sACC_missing_classes": 47.3835060278664,
+      "cACC_seen_classes": 87.84172661870504
+    },
+    "CLIP_seen": {
+      "cACC": 65.00408830744072,
+      "sACC": 78.2830278553895,
+      "sACC_seen_classes": 89.94666053451222,
+      "sACC_missing_classes": 41.809575832936034,
+      "cACC_seen_classes": 85.39568345323741
+    }
+  },
+  {
+    "scenario": "missing_25",
+    "draw": 9,
+    "aug_seed": 9,
+    "discovery_images": 84,
+    "classes_with_images": 28,
+    "candidate_names": 44,
+    "selected_names": 33,
+    "FiNDR": {
+      "cACC": 69.037884982284,
+      "sACC": 73.1939627083552,
+      "sACC_seen_classes": 85.44732187251157,
+      "sACC_missing_classes": 35.383207425641054,
+      "cACC_seen_classes": 88.19920606279321
+    },
+    "CLIP_seen": {
+      "cACC": 64.8133006268738,
+      "sACC": 76.60224479484799,
+      "sACC_seen_classes": 90.2620743162922,
+      "sACC_missing_classes": 34.45147908892159,
+      "cACC_seen_classes": 85.023457235655
+    }
+  },
+  {
+    "scenario": "missing_25",
+    "draw": 10,
+    "aug_seed": 10,
+    "discovery_images": 84,
+    "classes_with_images": 28,
+    "candidate_names": 46,
+    "selected_names": 33,
+    "FiNDR": {
+      "cACC": 68.02943581357319,
+      "sACC": 73.3702119026596,
+      "sACC_seen_classes": 82.36968465526886,
+      "sACC_missing_classes": 45.1021163377482,
+      "cACC_seen_classes": 87.13618397412863
+    },
+    "CLIP_seen": {
+      "cACC": 62.551103843008995,
+      "sACC": 75.73298754728468,
+      "sACC_seen_classes": 87.65393056717015,
+      "sACC_missing_classes": 38.28830986744125,
+      "cACC_seen_classes": 82.10564139417895
+    }
+  },
+  {
+    "scenario": "missing_50",
+    "draw": 1,
+    "aug_seed": 1,
+    "discovery_images": 57,
+    "classes_with_images": 19,
+    "candidate_names": 26,
+    "selected_names": 20,
+    "FiNDR": {
+      "cACC": 49.46852003270646,
+      "sACC": 65.59833807641786,
+      "sACC_seen_classes": 85.93231955901929,
+      "sACC_missing_classes": 43.87742775537519,
+      "cACC_seen_classes": 90.92348284960423
+    },
+    "CLIP_seen": {
+      "cACC": 45.02589261379122,
+      "sACC": 65.45438237283172,
+      "sACC_seen_classes": 90.36611722217071,
+      "sACC_missing_classes": 38.84348184323902,
+      "cACC_seen_classes": 86.49076517150395
+    }
+  },
+  {
+    "scenario": "missing_50",
+    "draw": 2,
+    "aug_seed": 2,
+    "discovery_images": 57,
+    "classes_with_images": 19,
+    "candidate_names": 32,
+    "selected_names": 25,
+    "FiNDR": {
+      "cACC": 50.64050149904607,
+      "sACC": 65.40407139506384,
+      "sACC_seen_classes": 83.58055007696152,
+      "sACC_missing_classes": 46.406915582043666,
+      "cACC_seen_classes": 85.38666666666667
+    },
+    "CLIP_seen": {
+      "cACC": 44.289997274461705,
+      "sACC": 65.3224937217734,
+      "sACC_seen_classes": 87.5536324898402,
+      "sACC_missing_classes": 42.08760788558319,
+      "cACC_seen_classes": 83.94666666666667
+    }
+  },
+  {
+    "scenario": "missing_50",
+    "draw": 3,
+    "aug_seed": 3,
+    "discovery_images": 57,
+    "classes_with_images": 19,
+    "candidate_names": 29,
+    "selected_names": 21,
+    "FiNDR": {
+      "cACC": 49.52303079858272,
+      "sACC": 65.89817252933054,
+      "sACC_seen_classes": 88.7366077006496,
+      "sACC_missing_classes": 41.793067844308055,
+      "cACC_seen_classes": 94.26751592356688
+    },
+    "CLIP_seen": {
+      "cACC": 45.707277187244486,
+      "sACC": 67.03524991979583,
+      "sACC_seen_classes": 91.59328305892124,
+      "sACC_missing_classes": 41.11517460656767,
+      "cACC_seen_classes": 88.90658174097665
+    }
+  },
+  {
+    "scenario": "missing_50",
+    "draw": 4,
+    "aug_seed": 4,
+    "discovery_images": 57,
+    "classes_with_images": 19,
+    "candidate_names": 33,
+    "selected_names": 24,
+    "FiNDR": {
+      "cACC": 49.60479694739711,
+      "sACC": 63.65801336354928,
+      "sACC_seen_classes": 82.25543709870259,
+      "sACC_missing_classes": 43.72695167562101,
+      "cACC_seen_classes": 89.62065331928346
+    },
+    "CLIP_seen": {
+      "cACC": 47.86045243935677,
+      "sACC": 67.94288193669426,
+      "sACC_seen_classes": 94.16222938653416,
+      "sACC_missing_classes": 39.843321541552484,
+      "cACC_seen_classes": 91.93888303477344
+    }
+  },
+  {
+    "scenario": "missing_50",
+    "draw": 5,
+    "aug_seed": 5,
+    "discovery_images": 57,
+    "classes_with_images": 19,
+    "candidate_names": 30,
+    "selected_names": 22,
+    "FiNDR": {
+      "cACC": 46.87925865358408,
+      "sACC": 61.518976920857746,
+      "sACC_seen_classes": 81.3980069051165,
+      "sACC_missing_classes": 40.719724131973514,
+      "cACC_seen_classes": 84.22174840085287
+    },
+    "CLIP_seen": {
+      "cACC": 41.07386208776233,
+      "sACC": 62.54109139479321,
+      "sACC_seen_classes": 85.22521591405751,
+      "sACC_missing_classes": 38.806893069004126,
+      "cACC_seen_classes": 79.58422174840085
+    }
+  },
+  {
+    "scenario": "missing_50",
+    "draw": 6,
+    "aug_seed": 6,
+    "discovery_images": 57,
+    "classes_with_images": 19,
+    "candidate_names": 33,
+    "selected_names": 24,
+    "FiNDR": {
+      "cACC": 48.4328154810575,
+      "sACC": 61.831645360107345,
+      "sACC_seen_classes": 86.86981094757716,
+      "sACC_missing_classes": 35.66299403541065,
+      "cACC_seen_classes": 86.61333333333333
+    },
+    "CLIP_seen": {
+      "cACC": 44.45352957209049,
+      "sACC": 64.02237976818229,
+      "sACC_seen_classes": 91.51079551537832,
+      "sACC_missing_classes": 35.292848259825234,
+      "cACC_seen_classes": 86.56
+    }
+  },
+  {
+    "scenario": "missing_50",
+    "draw": 7,
+    "aug_seed": 7,
+    "discovery_images": 57,
+    "classes_with_images": 19,
+    "candidate_names": 31,
+    "selected_names": 21,
+    "FiNDR": {
+      "cACC": 52.684655219405826,
+      "sACC": 66.17134766159216,
+      "sACC_seen_classes": 84.84307213477534,
+      "sACC_missing_classes": 46.2260726465515,
+      "cACC_seen_classes": 94.77572559366754
+    },
+    "CLIP_seen": {
+      "cACC": 47.36985554647043,
+      "sACC": 67.18260286191595,
+      "sACC_seen_classes": 94.09576593964584,
+      "sACC_missing_classes": 38.43376180650551,
+      "cACC_seen_classes": 91.71503957783641
+    }
+  },
+  {
+    "scenario": "missing_50",
+    "draw": 8,
+    "aug_seed": 8,
+    "discovery_images": 57,
+    "classes_with_images": 19,
+    "candidate_names": 32,
+    "selected_names": 22,
+    "FiNDR": {
+      "cACC": 50.122649223221586,
+      "sACC": 65.43223425953094,
+      "sACC_seen_classes": 83.28285628142842,
+      "sACC_missing_classes": 46.877112980515776,
+      "cACC_seen_classes": 90.10695187165776
+    },
+    "CLIP_seen": {
+      "cACC": 43.281548105750886,
+      "sACC": 66.51432802202625,
+      "sACC_seen_classes": 89.00422541095931,
+      "sACC_missing_classes": 43.136836016854026,
+      "cACC_seen_classes": 84.33155080213903
+    }
+  },
+  {
+    "scenario": "missing_50",
+    "draw": 9,
+    "aug_seed": 9,
+    "discovery_images": 57,
+    "classes_with_images": 19,
+    "candidate_names": 31,
+    "selected_names": 21,
+    "FiNDR": {
+      "cACC": 48.73262469337694,
+      "sACC": 63.63335752899818,
+      "sACC_seen_classes": 85.18330546958468,
+      "sACC_missing_classes": 40.96252303445499,
+      "cACC_seen_classes": 93.67357788410419
+    },
+    "CLIP_seen": {
+      "cACC": 45.87080948487326,
+      "sACC": 65.87992940888999,
+      "sACC_seen_classes": 92.71022451804839,
+      "sACC_missing_classes": 37.654098815865964,
+      "cACC_seen_classes": 89.42052099946837
+    }
+  },
+  {
+    "scenario": "missing_50",
+    "draw": 10,
+    "aug_seed": 10,
+    "discovery_images": 57,
+    "classes_with_images": 19,
+    "candidate_names": 29,
+    "selected_names": 21,
+    "FiNDR": {
+      "cACC": 50.9403107113655,
+      "sACC": 66.99880707666834,
+      "sACC_seen_classes": 92.86081604896836,
+      "sACC_missing_classes": 39.70243458153487,
+      "cACC_seen_classes": 94.2144373673036
+    },
+    "CLIP_seen": {
+      "cACC": 50.42245843554102,
+      "sACC": 69.3208295172682,
+      "sACC_seen_classes": 98.61944326913408,
+      "sACC_missing_classes": 38.3972506329459,
+      "cACC_seen_classes": 97.34607218683652
+    }
+  },
+  {
+    "scenario": "longtail_3210",
+    "draw": 1,
+    "aug_seed": 1,
+    "discovery_images": 54,
+    "classes_with_images": 27,
+    "candidate_names": 35,
+    "selected_names": 28,
+    "FiNDR": {
+      "cACC": 61.81520850367947,
+      "sACC": 71.59334239939572,
+      "sACC_seen_classes": 82.55809691851724,
+      "sACC_missing_classes": 42.20736037823956,
+      "cACC_seen_classes": 79.45359281437125
+    },
+    "CLIP_seen": {
+      "cACC": 62.11501771599891,
+      "sACC": 76.30004056405228,
+      "sACC_seen_classes": 89.88630789705736,
+      "sACC_missing_classes": 39.8882990256475,
+      "cACC_seen_classes": 85.06736526946108
+    }
+  },
+  {
+    "scenario": "longtail_3210",
+    "draw": 2,
+    "aug_seed": 2,
+    "discovery_images": 54,
+    "classes_with_images": 27,
+    "candidate_names": 34,
+    "selected_names": 27,
+    "FiNDR": {
+      "cACC": 61.51539929136004,
+      "sACC": 71.82928297509287,
+      "sACC_seen_classes": 84.13954495814195,
+      "sACC_missing_classes": 38.97319374233484,
+      "cACC_seen_classes": 83.88909704008992
+    },
+    "CLIP_seen": {
+      "cACC": 59.82556554919597,
+      "sACC": 74.89608792290112,
+      "sACC_seen_classes": 88.33831567282353,
+      "sACC_missing_classes": 39.01878205835819,
+      "cACC_seen_classes": 82.24053952791309
+    }
+  },
+  {
+    "scenario": "longtail_3210",
+    "draw": 3,
+    "aug_seed": 3,
+    "discovery_images": 54,
+    "classes_with_images": 27,
+    "candidate_names": 36,
+    "selected_names": 29,
+    "FiNDR": {
+      "cACC": 60.28890705914418,
+      "sACC": 71.02485227508485,
+      "sACC_seen_classes": 83.00964838888974,
+      "sACC_missing_classes": 38.949310772106024,
+      "cACC_seen_classes": 82.2163983526769
+    },
+    "CLIP_seen": {
+      "cACC": 61.242845461978746,
+      "sACC": 75.47520707473342,
+      "sACC_seen_classes": 88.71144817445395,
+      "sACC_missing_classes": 40.050357398026456,
+      "cACC_seen_classes": 83.93859977536503
+    }
+  },
+  {
+    "scenario": "longtail_3210",
+    "draw": 4,
+    "aug_seed": 4,
+    "discovery_images": 54,
+    "classes_with_images": 27,
+    "candidate_names": 36,
+    "selected_names": 29,
+    "FiNDR": {
+      "cACC": 64.92232215862633,
+      "sACC": 73.63393304579652,
+      "sACC_seen_classes": 86.60061732850944,
+      "sACC_missing_classes": 38.35034893776534,
+      "cACC_seen_classes": 86.0976518822214
+    },
+    "CLIP_seen": {
+      "cACC": 64.18642681929681,
+      "sACC": 76.80989965841147,
+      "sACC_seen_classes": 91.45842489858994,
+      "sACC_missing_classes": 36.949865967337544,
+      "cACC_seen_classes": 86.91762951919493
+    }
+  },
+  {
+    "scenario": "longtail_3210",
+    "draw": 5,
+    "aug_seed": 5,
+    "discovery_images": 54,
+    "classes_with_images": 27,
+    "candidate_names": 37,
+    "selected_names": 28,
+    "FiNDR": {
+      "cACC": 65.90351594439902,
+      "sACC": 74.33496995375441,
+      "sACC_seen_classes": 81.7777547911671,
+      "sACC_missing_classes": 54.138506240087004,
+      "cACC_seen_classes": 89.18314061917195
+    },
+    "CLIP_seen": {
+      "cACC": 61.54265467429817,
+      "sACC": 76.13014855195405,
+      "sACC_seen_classes": 88.14982521927477,
+      "sACC_missing_classes": 43.5140016439714,
+      "cACC_seen_classes": 83.4763148079075
+    }
+  },
+  {
+    "scenario": "longtail_3210",
+    "draw": 6,
+    "aug_seed": 6,
+    "discovery_images": 54,
+    "classes_with_images": 27,
+    "candidate_names": 35,
+    "selected_names": 28,
+    "FiNDR": {
+      "cACC": 62.959934587080944,
+      "sACC": 71.74233273301212,
+      "sACC_seen_classes": 80.93831739058518,
+      "sACC_missing_classes": 46.753851627023266,
+      "cACC_seen_classes": 81.3571961222968
+    },
+    "CLIP_seen": {
+      "cACC": 62.08776233306078,
+      "sACC": 76.71305131696167,
+      "sACC_seen_classes": 89.15864530614648,
+      "sACC_missing_classes": 42.894324793158574,
+      "cACC_seen_classes": 84.93661446681581
+    }
+  },
+  {
+    "scenario": "longtail_3210",
+    "draw": 7,
+    "aug_seed": 7,
+    "discovery_images": 54,
+    "classes_with_images": 27,
+    "candidate_names": 36,
+    "selected_names": 29,
+    "FiNDR": {
+      "cACC": 66.47587898609976,
+      "sACC": 73.27274813675432,
+      "sACC_seen_classes": 80.26678556332692,
+      "sACC_missing_classes": 54.24130552469112,
+      "cACC_seen_classes": 84.68132687290347
+    },
+    "CLIP_seen": {
+      "cACC": 62.68738075769965,
+      "sACC": 77.4721200478665,
+      "sACC_seen_classes": 89.57614469308263,
+      "sACC_missing_classes": 44.53591505484939,
+      "cACC_seen_classes": 85.72493477450614
+    }
+  },
+  {
+    "scenario": "longtail_3210",
+    "draw": 8,
+    "aug_seed": 8,
+    "discovery_images": 54,
+    "classes_with_images": 27,
+    "candidate_names": 35,
+    "selected_names": 28,
+    "FiNDR": {
+      "cACC": 61.242845461978746,
+      "sACC": 71.49928850166218,
+      "sACC_seen_classes": 80.43056373242979,
+      "sACC_missing_classes": 47.53011310824668,
+      "cACC_seen_classes": 79.6109240553685
+    },
+    "CLIP_seen": {
+      "cACC": 59.74379940038158,
+      "sACC": 76.23768309727778,
+      "sACC_seen_classes": 87.07115344572192,
+      "sACC_missing_classes": 47.16352020431474,
+      "cACC_seen_classes": 81.89300411522635
+    }
+  },
+  {
+    "scenario": "longtail_3210",
+    "draw": 9,
+    "aug_seed": 9,
+    "discovery_images": 54,
+    "classes_with_images": 27,
+    "candidate_names": 34,
+    "selected_names": 28,
+    "FiNDR": {
+      "cACC": 63.205233033524124,
+      "sACC": 70.86364625523902,
+      "sACC_seen_classes": 81.05799848422146,
+      "sACC_missing_classes": 43.50470699010843,
+      "cACC_seen_classes": 86.53198653198653
+    },
+    "CLIP_seen": {
+      "cACC": 60.098119378577266,
+      "sACC": 76.29743341278335,
+      "sACC_seen_classes": 87.48241482136002,
+      "sACC_missing_classes": 46.27990800603087,
+      "cACC_seen_classes": 82.08005985783764
+    }
+  },
+  {
+    "scenario": "longtail_3210",
+    "draw": 10,
+    "aug_seed": 10,
+    "discovery_images": 54,
+    "classes_with_images": 27,
+    "candidate_names": 36,
+    "selected_names": 29,
+    "FiNDR": {
+      "cACC": 67.13000817661488,
+      "sACC": 73.0825408172237,
+      "sACC_seen_classes": 82.66192098811408,
+      "sACC_missing_classes": 47.303021745662576,
+      "cACC_seen_classes": 88.07476635514018
+    },
+    "CLIP_seen": {
+      "cACC": 60.07086399563914,
+      "sACC": 74.69934945447336,
+      "sACC_seen_classes": 86.83026847605393,
+      "sACC_missing_classes": 42.053264562392854,
+      "cACC_seen_classes": 81.49532710280374
+    }
+  }
+]

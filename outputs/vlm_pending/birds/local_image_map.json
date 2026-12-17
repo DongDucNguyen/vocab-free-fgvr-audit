@@ -1,0 +1,4802 @@
+{
+  "c3b8007593a454a1cd2577ac": {
+    "id": "32",
+    "path": "datasets/birds/CUB_200_2011/images/001.Black_footed_Albatross/Black_Footed_Albatross_0017_796098.jpg",
+    "label": 0,
+    "split": "train",
+    "key": "clean_birds/32",
+    "sha256": "13cc1d75e2be100802c299a957ee37b1ce078691b37a6d85d08e77bbdf1bd035"
+  },
+  "e711cd2b25edb4caaad7fbfd": {
+    "id": "21",
+    "path": "datasets/birds/CUB_200_2011/images/001.Black_footed_Albatross/Black_Footed_Albatross_0060_796076.jpg",
+    "label": 0,
+    "split": "train",
+    "key": "clean_birds/21",
+    "sha256": "c2e9a8234e603921020050fa26fcf930d0e55a4a935aa1d90a4a20c902402a99"
+  },
+  "648f0e581908c7d95a958ef7": {
+    "id": "30",
+    "path": "datasets/birds/CUB_200_2011/images/001.Black_footed_Albatross/Black_Footed_Albatross_0080_796096.jpg",
+    "label": 0,
+    "split": "train",
+    "key": "clean_birds/30",
+    "sha256": "be502bfb5adb2b05f17afb0ae640c6a2db8268eb71400789d71fff6b3b25fe3e"
+  },
+  "523e4e6ed0eac073cc6ac70d": {
+    "id": "80",
+    "path": "datasets/birds/CUB_200_2011/images/002.Laysan_Albatross/Laysan_Albatross_0092_834.jpg",
+    "label": 1,
+    "split": "train",
+    "key": "clean_birds/80",
+    "sha256": "b7024ba2ebadceef62b68ed774508059bedff8dd5ddf9ba5e2c5bb0c87739d8c"
+  },
+  "b921498b83ac6f86cdf0b597": {
+    "id": "89",
+    "path": "datasets/birds/CUB_200_2011/images/002.Laysan_Albatross/Laysan_Albatross_0088_883.jpg",
+    "label": 1,
+    "split": "train",
+    "key": "clean_birds/89",
+    "sha256": "f0c3314a2c97e2abb7d3eb7f620c3ccc5b3e8d3cc030a2a52a52cce5b6d1553d"
+  },
+  "4879b055dc3fafc6dd668722": {
+    "id": "104",
+    "path": "datasets/birds/CUB_200_2011/images/002.Laysan_Albatross/Laysan_Albatross_0006_702.jpg",
+    "label": 1,
+    "split": "train",
+    "key": "clean_birds/104",
+    "sha256": "32b6bccd9d2a05bd428f7df5ac1082283c9f194a0d962c48662e19ad207e8bd3"
+  },
+  "133e6cbdff3cea9530ef2a3a": {
+    "id": "159",
+    "path": "datasets/birds/CUB_200_2011/images/003.Sooty_Albatross/Sooty_Albatross_0025_796361.jpg",
+    "label": 2,
+    "split": "train",
+    "key": "clean_birds/159",
+    "sha256": "e310093ca0dc0442195a30f5d4513794af75700e5af7583b78668fdbb4cdc112"
+  },
+  "cc610d93fe786e5817661bfb": {
+    "id": "148",
+    "path": "datasets/birds/CUB_200_2011/images/003.Sooty_Albatross/Sooty_Albatross_0017_796349.jpg",
+    "label": 2,
+    "split": "train",
+    "key": "clean_birds/148",
+    "sha256": "1c046fec26194f877db6f5ed4453e3c29c4d565c6a78d5d9430df51379a797ad"
+  },
+  "ba2ef377425e41fda1e00329": {
+    "id": "125",
+    "path": "datasets/birds/CUB_200_2011/images/003.Sooty_Albatross/Sooty_Albatross_0043_1076.jpg",
+    "label": 2,
+    "split": "train",
+    "key": "clean_birds/125",
+    "sha256": "5c9f15308d71fcf820e62e207823a26b06cc21f6815b6ec4388d5d5e3625f6d9"
+  },
+  "4c7d241d1bbc094d927ca935": {
+    "id": "204",
+    "path": "datasets/birds/CUB_200_2011/images/004.Groove_billed_Ani/Groove_Billed_Ani_0076_1661.jpg",
+    "label": 3,
+    "split": "train",
+    "key": "clean_birds/204",
+    "sha256": "0077f4328c3a2fc5c33393e5975a1dbc749d3c51459b729861dfb155f928c5af"
+  },
+  "701ee58093ba88f0b8263bb5": {
+    "id": "213",
+    "path": "datasets/birds/CUB_200_2011/images/004.Groove_billed_Ani/Groove_Billed_Ani_0047_1706.jpg",
+    "label": 3,
+    "split": "train",
+    "key": "clean_birds/213",
+    "sha256": "9234717f3257357eb740951458297bd28ac0038cef58f58e6cc7c2cd1aabf050"
+  },
+  "524d502f9a83291078a09908": {
+    "id": "202",
+    "path": "datasets/birds/CUB_200_2011/images/004.Groove_billed_Ani/Groove_Billed_Ani_0051_1650.jpg",
+    "label": 3,
+    "split": "train",
+    "key": "clean_birds/202",
+    "sha256": "af2f85308c75cd63182be4a34c0be7cf21121f8fe3f8a506cce9d291e338efd4"
+  },
+  "38dde0b29d4277bbe53de4db": {
+    "id": "278",
+    "path": "datasets/birds/CUB_200_2011/images/005.Crested_Auklet/Crested_Auklet_0063_794901.jpg",
+    "label": 4,
+    "split": "train",
+    "key": "clean_birds/278",
+    "sha256": "40686cbc8f339aef729330c7ffa430f637022ab05581a613cc4bb74535209bc9"
+  },
+  "e09cb663f97b7bb4d2a9d60b": {
+    "id": "258",
+    "path": "datasets/birds/CUB_200_2011/images/005.Crested_Auklet/Crested_Auklet_0039_794944.jpg",
+    "label": 4,
+    "split": "train",
+    "key": "clean_birds/258",
+    "sha256": "6020779693a5a3fdd08c070e54dce50491d71a8c46714807dbd2147772b79999"
+  },
+  "a53a6e21c96f776d71e333fe": {
+    "id": "276",
+    "path": "datasets/birds/CUB_200_2011/images/005.Crested_Auklet/Crested_Auklet_0072_785260.jpg",
+    "label": 4,
+    "split": "train",
+    "key": "clean_birds/276",
+    "sha256": "d4aad089c675eaa5e2e8cda2a6ad89bef32f51834ea63f89bdc82f3d1d6e5be7"
+  },
+  "883a79f72f0bf74c49d5a9ef": {
+    "id": "287",
+    "path": "datasets/birds/CUB_200_2011/images/006.Least_Auklet/Least_Auklet_0016_1903.jpg",
+    "label": 5,
+    "split": "train",
+    "key": "clean_birds/287",
+    "sha256": "afb73d8a19cda350754329b95c84ee31aaca850daa1299781242bed3456d3177"
+  },
+  "45012916286aeb6d983b04e2": {
+    "id": "310",
+    "path": "datasets/birds/CUB_200_2011/images/006.Least_Auklet/Least_Auklet_0011_795109.jpg",
+    "label": 5,
+    "split": "train",
+    "key": "clean_birds/310",
+    "sha256": "155cc3ff75abf41dd1cf4d64596d1a916baacd60632563f53a119b0f9b62e9fc"
+  },
+  "9894cd947a3dc47a59e60f90": {
+    "id": "313",
+    "path": "datasets/birds/CUB_200_2011/images/006.Least_Auklet/Least_Auklet_0030_795116.jpg",
+    "label": 5,
+    "split": "train",
+    "key": "clean_birds/313",
+    "sha256": "ec27099a038145934bc1690dc54881f395da33cf3ce26c30c76b7f2bdd6be41b"
+  },
+  "dd08e5878f3292f16a13ba34": {
+    "id": "358",
+    "path": "datasets/birds/CUB_200_2011/images/007.Parakeet_Auklet/Parakeet_Auklet_0001_795972.jpg",
+    "label": 6,
+    "split": "train",
+    "key": "clean_birds/358",
+    "sha256": "79ee9b93736c846b234c96405407d0c466789a89b601a6e69bcbacbc75fe3213"
+  },
+  "7ed3d50a585ea1e4559a6a38": {
+    "id": "375",
+    "path": "datasets/birds/CUB_200_2011/images/007.Parakeet_Auklet/Parakeet_Auklet_0078_2004.jpg",
+    "label": 6,
+    "split": "train",
+    "key": "clean_birds/375",
+    "sha256": "f0cfa7725293dfd965634141dc0bd7d6563c1a26c4a6a861105aa5cc740c0a76"
+  },
+  "1699549631963422ae3e75d3": {
+    "id": "362",
+    "path": "datasets/birds/CUB_200_2011/images/007.Parakeet_Auklet/Parakeet_Auklet_0074_795976.jpg",
+    "label": 6,
+    "split": "train",
+    "key": "clean_birds/362",
+    "sha256": "bc8e047cc05451217edcd1a16dc0173861b5379784be4b25265a3cc5c3ec8bdd"
+  },
+  "3f7718486faa757c3c4f761f": {
+    "id": "416",
+    "path": "datasets/birds/CUB_200_2011/images/008.Rhinoceros_Auklet/Rhinoceros_Auklet_0017_2155.jpg",
+    "label": 7,
+    "split": "train",
+    "key": "clean_birds/416",
+    "sha256": "ec107daaf7a2182dcf466342c66fc3bc917d13176a043863c05faa126b212a5a"
+  },
+  "a4e5a845817a13229b86332a": {
+    "id": "396",
+    "path": "datasets/birds/CUB_200_2011/images/008.Rhinoceros_Auklet/Rhinoceros_Auklet_0018_797517.jpg",
+    "label": 7,
+    "split": "train",
+    "key": "clean_birds/396",
+    "sha256": "3fd7825341af7b50970367c20f059df2559382dd3ba551891137b8bbbc05fe63"
+  },
+  "89861152c34c1d0d03f53763": {
+    "id": "398",
+    "path": "datasets/birds/CUB_200_2011/images/008.Rhinoceros_Auklet/Rhinoceros_Auklet_0026_797519.jpg",
+    "label": 7,
+    "split": "train",
+    "key": "clean_birds/398",
+    "sha256": "aec4cb0775dc5b632ffbc8d5b3fb521c4389139ab8d1aa92ee55e07cca71f10b"
+  },
+  "88b954842769d72c9df6ff03": {
+    "id": "471",
+    "path": "datasets/birds/CUB_200_2011/images/009.Brewer_Blackbird/Brewer_Blackbird_0132_2293.jpg",
+    "label": 8,
+    "split": "train",
+    "key": "clean_birds/471",
+    "sha256": "ba5ad6d58b58454edaad8c1d5540f2703a461900d60b9b9e352e2d0958a19eb3"
+  },
+  "a6bbb39c1841321520ebdca6": {
+    "id": "466",
+    "path": "datasets/birds/CUB_200_2011/images/009.Brewer_Blackbird/Brewer_Blackbird_0002_2278.jpg",
+    "label": 8,
+    "split": "train",
+    "key": "clean_birds/466",
+    "sha256": "7e7ec7f2d77c8ea7eb53381f5e7d5e12d67775f5b64274a2925832be4c64cb17"
+  },
+  "2f94b103ad9e8427ba2f3621": {
+    "id": "479",
+    "path": "datasets/birds/CUB_200_2011/images/009.Brewer_Blackbird/Brewer_Blackbird_0116_2327.jpg",
+    "label": 8,
+    "split": "train",
+    "key": "clean_birds/479",
+    "sha256": "132d1ad57b5e0029c30c9da96e9ca03475bcdf53230adb0b5e9d841503f3d4d9"
+  },
+  "3a3f605f2afb0c3573e988e1": {
+    "id": "529",
+    "path": "datasets/birds/CUB_200_2011/images/010.Red_winged_Blackbird/Red_Winged_Blackbird_0052_5575.jpg",
+    "label": 9,
+    "split": "train",
+    "key": "clean_birds/529",
+    "sha256": "9e1ad4fd8039db207be563be97b3db1755fb2cb01c0acb780908752f4551147d"
+  },
+  "7e852f4250fd40245daaa1b5": {
+    "id": "505",
+    "path": "datasets/birds/CUB_200_2011/images/010.Red_winged_Blackbird/Red_Winged_Blackbird_0028_4709.jpg",
+    "label": 9,
+    "split": "train",
+    "key": "clean_birds/505",
+    "sha256": "7ee31e811014e15828bde0f9d599a6ca212e9d04266bfb9562254e7ec2df6828"
+  },
+  "d508f7ca8a3ba8fd0243dbfa": {
+    "id": "527",
+    "path": "datasets/birds/CUB_200_2011/images/010.Red_winged_Blackbird/Red_Winged_Blackbird_0081_6081.jpg",
+    "label": 9,
+    "split": "train",
+    "key": "clean_birds/527",
+    "sha256": "4b2910cefe6b9206bdeef474d8ad018d00ec92ec62f78b7203ad820392499c24"
+  },
+  "6cdf2a58478dbf2db7b87ecc": {
+    "id": "593",
+    "path": "datasets/birds/CUB_200_2011/images/011.Rusty_Blackbird/Rusty_Blackbird_0108_6867.jpg",
+    "label": 10,
+    "split": "train",
+    "key": "clean_birds/593",
+    "sha256": "a5b0122064b3b9f2dff395f4c5006412e87890d154641ba1a281362bb07dc706"
+  },
+  "90fd7e350015f299c5a4e917": {
+    "id": "566",
+    "path": "datasets/birds/CUB_200_2011/images/011.Rusty_Blackbird/Rusty_Blackbird_0023_6752.jpg",
+    "label": 10,
+    "split": "train",
+    "key": "clean_birds/566",
+    "sha256": "892f2959b13650913c1d8521ca956f290bb64cfa8b3e3816800774d6aa8f66dd"
+  },
+  "ffe5eb243196dd09f9743f96": {
+    "id": "544",
+    "path": "datasets/birds/CUB_200_2011/images/011.Rusty_Blackbird/Rusty_Blackbird_0086_6658.jpg",
+    "label": 10,
+    "split": "train",
+    "key": "clean_birds/544",
+    "sha256": "ae3a988441de25ce2ea1d544d18d32c1674d73c9aac6401e3004bce2bd676b56"
+  },
+  "6c81b8b774f213bd33282fb9": {
+    "id": "617",
+    "path": "datasets/birds/CUB_200_2011/images/012.Yellow_headed_Blackbird/Yellow_Headed_Blackbird_0017_8511.jpg",
+    "label": 11,
+    "split": "train",
+    "key": "clean_birds/617",
+    "sha256": "951e66769230721a7b89d97556e17c87cacc64c17b49855d7d48ab521e8cd0e8"
+  },
+  "d5f67c085a5d451b99b8998e": {
+    "id": "629",
+    "path": "datasets/birds/CUB_200_2011/images/012.Yellow_headed_Blackbird/Yellow_Headed_Blackbird_0091_8555.jpg",
+    "label": 11,
+    "split": "train",
+    "key": "clean_birds/629",
+    "sha256": "29ec757012dc08085edb135cd6722acc98d40cb5a310cc58017b4497e6550bd9"
+  },
+  "413637494894204508ebef7d": {
+    "id": "625",
+    "path": "datasets/birds/CUB_200_2011/images/012.Yellow_headed_Blackbird/Yellow_Headed_Blackbird_0040_7514.jpg",
+    "label": 11,
+    "split": "train",
+    "key": "clean_birds/625",
+    "sha256": "41bc60eed0c1f8e4d7739c9ebc98049f5523d32a78204ce83c84e69535e3e40e"
+  },
+  "6721b45fc743a5aa508ca56d": {
+    "id": "663",
+    "path": "datasets/birds/CUB_200_2011/images/013.Bobolink/Bobolink_0001_9261.jpg",
+    "label": 12,
+    "split": "train",
+    "key": "clean_birds/663",
+    "sha256": "b5ba569486d2369d123e93b8d46434502dfd7eb86ab5c6db6668d36dce05ed48"
+  },
+  "d1a5c1a4bbaad973a60584c7": {
+    "id": "670",
+    "path": "datasets/birds/CUB_200_2011/images/013.Bobolink/Bobolink_0099_9314.jpg",
+    "label": 12,
+    "split": "train",
+    "key": "clean_birds/670",
+    "sha256": "4977a376fd1ad953d5ced6ef07316774bc6253874c3a963d95f1f3f2dff1a225"
+  },
+  "2b1799a6071934afe1fd5482": {
+    "id": "706",
+    "path": "datasets/birds/CUB_200_2011/images/013.Bobolink/Bobolink_0069_9085.jpg",
+    "label": 12,
+    "split": "train",
+    "key": "clean_birds/706",
+    "sha256": "42dafc824159c2830878764c69e9c1ea191d57e69db26f6acef1a16624928d2c"
+  },
+  "736b1364bc41c0e5b0d99583": {
+    "id": "732",
+    "path": "datasets/birds/CUB_200_2011/images/014.Indigo_Bunting/Indigo_Bunting_0001_12469.jpg",
+    "label": 13,
+    "split": "train",
+    "key": "clean_birds/732",
+    "sha256": "ac0d3ee99a495df1d03ebbca8bea93eb533a657cf6a47431d216dc3e0418acf0"
+  },
+  "c2d8af4bd6d0c42595647152": {
+    "id": "734",
+    "path": "datasets/birds/CUB_200_2011/images/014.Indigo_Bunting/Indigo_Bunting_0084_11848.jpg",
+    "label": 13,
+    "split": "train",
+    "key": "clean_birds/734",
+    "sha256": "32916bb4beafa65cb1eb069e5f969c82e31e34f3e06ae876405031bd275bc26b"
+  },
+  "d72c0f636f56305b23f94bf9": {
+    "id": "760",
+    "path": "datasets/birds/CUB_200_2011/images/014.Indigo_Bunting/Indigo_Bunting_0032_12215.jpg",
+    "label": 13,
+    "split": "train",
+    "key": "clean_birds/760",
+    "sha256": "39b2b280ee5d6af0bf25e3182061b6c8704b7f19c6049a077ff7d8fec94e8312"
+  },
+  "2a2c4d8d1aaaec1cb9bfb43a": {
+    "id": "814",
+    "path": "datasets/birds/CUB_200_2011/images/015.Lazuli_Bunting/Lazuli_Bunting_0081_14709.jpg",
+    "label": 14,
+    "split": "train",
+    "key": "clean_birds/814",
+    "sha256": "48a831c3ddf19d7c8e7a96f6af24209deff790b44b9a9ecd01d29eb8554373de"
+  },
+  "eb41c1f4ab4381952322df1d": {
+    "id": "835",
+    "path": "datasets/birds/CUB_200_2011/images/015.Lazuli_Bunting/Lazuli_Bunting_0020_14837.jpg",
+    "label": 14,
+    "split": "train",
+    "key": "clean_birds/835",
+    "sha256": "a7b7b5f3225d60c52e223afc0acabe20fea288103b71de17d01741548fd4b370"
+  },
+  "164f72c240e4de092b097b13": {
+    "id": "819",
+    "path": "datasets/birds/CUB_200_2011/images/015.Lazuli_Bunting/Lazuli_Bunting_0046_14787.jpg",
+    "label": 14,
+    "split": "train",
+    "key": "clean_birds/819",
+    "sha256": "973dc6bc8b8a9aa1e1a66f53bb3ad793fe1f2afe2612ac0823fb6067effbbcb7"
+  },
+  "d76ee87dde53c2c1ded83e5d": {
+    "id": "881",
+    "path": "datasets/birds/CUB_200_2011/images/016.Painted_Bunting/Painted_Bunting_0086_16540.jpg",
+    "label": 15,
+    "split": "train",
+    "key": "clean_birds/881",
+    "sha256": "e113847ebdc5be1fe5beaf98ab8dd89df3db48b1cfceee23dd07601313779e56"
+  },
+  "fcc152b0a024d1549a146b98": {
+    "id": "888",
+    "path": "datasets/birds/CUB_200_2011/images/016.Painted_Bunting/Painted_Bunting_0001_16585.jpg",
+    "label": 15,
+    "split": "train",
+    "key": "clean_birds/888",
+    "sha256": "851bf787f8bb877e3524be1daa0f5e381f855d3bd3d51c508344ce07b403b6f6"
+  },
+  "12b99f44772394acd3f232a0": {
+    "id": "872",
+    "path": "datasets/birds/CUB_200_2011/images/016.Painted_Bunting/Painted_Bunting_0070_16515.jpg",
+    "label": 15,
+    "split": "train",
+    "key": "clean_birds/872",
+    "sha256": "7660a7504c3a65e7302e166fec22164d8dcfb3aefd6e7383aa52c0cd5193241f"
+  },
+  "c325bd3e0d2e581ae8032a8f": {
+    "id": "922",
+    "path": "datasets/birds/CUB_200_2011/images/017.Cardinal/Cardinal_0029_17297.jpg",
+    "label": 16,
+    "split": "train",
+    "key": "clean_birds/922",
+    "sha256": "ce1919d328769d5f44aef8472770199531305a4c1419c1b21040dcd8710b6006"
+  },
+  "81a9fb558b52bf406e8fc90e": {
+    "id": "898",
+    "path": "datasets/birds/CUB_200_2011/images/017.Cardinal/Cardinal_0085_19162.jpg",
+    "label": 16,
+    "split": "train",
+    "key": "clean_birds/898",
+    "sha256": "1735f4433dc85c1fa26efaef3d62ce6e68653979036c6b05ee888b99115a4d49"
+  },
+  "6d13d64c0153f51778954c27": {
+    "id": "906",
+    "path": "datasets/birds/CUB_200_2011/images/017.Cardinal/Cardinal_0054_19334.jpg",
+    "label": 16,
+    "split": "train",
+    "key": "clean_birds/906",
+    "sha256": "7d2b301459cbe68dd09be3b439f724e2003377dbc98a4a5e81ed83b544129de8"
+  },
+  "5f2b50c5312023b44cc9641a": {
+    "id": "990",
+    "path": "datasets/birds/CUB_200_2011/images/018.Spotted_Catbird/Spotted_Catbird_0024_796791.jpg",
+    "label": 17,
+    "split": "train",
+    "key": "clean_birds/990",
+    "sha256": "3aea3652233328721751ab18a86e74ace4754562cf2e62807620f931d6744240"
+  },
+  "b9083c9f857e1f0b529ab6d9": {
+    "id": "994",
+    "path": "datasets/birds/CUB_200_2011/images/018.Spotted_Catbird/Spotted_Catbird_0027_796796.jpg",
+    "label": 17,
+    "split": "train",
+    "key": "clean_birds/994",
+    "sha256": "8e7035a390e80693250a487b9f25299b2e8f339586a3bbd2d8387fe7ddb1d141"
+  },
+  "46154dfc4f12a614f44983ec": {
+    "id": "967",
+    "path": "datasets/birds/CUB_200_2011/images/018.Spotted_Catbird/Spotted_Catbird_0011_796815.jpg",
+    "label": 17,
+    "split": "train",
+    "key": "clean_birds/967",
+    "sha256": "4dca0da0ff1ba00ddd9e6b57ff542ed2f910e03a4378dfaab267bd6831544ef8"
+  },
+  "6ea72e964dd3ffb9709e3ad4": {
+    "id": "1000",
+    "path": "datasets/birds/CUB_200_2011/images/019.Gray_Catbird/Gray_Catbird_0067_21043.jpg",
+    "label": 18,
+    "split": "train",
+    "key": "clean_birds/1000",
+    "sha256": "0312cbeb406492b71944b8dfb30b460d419f499aecb9547f3992f4bbfdbdb024"
+  },
+  "d74ca4eb076a9ba7dc7dc581": {
+    "id": "1004",
+    "path": "datasets/birds/CUB_200_2011/images/019.Gray_Catbird/Gray_Catbird_0048_20558.jpg",
+    "label": 18,
+    "split": "train",
+    "key": "clean_birds/1004",
+    "sha256": "c55d2eea7d25df1d39cd2a35e1ce9310a135e4eb1b630fc32b7f58015d746e35"
+  },
+  "66c0c43599afc8044a302795": {
+    "id": "1039",
+    "path": "datasets/birds/CUB_200_2011/images/019.Gray_Catbird/Gray_Catbird_0117_21333.jpg",
+    "label": 18,
+    "split": "train",
+    "key": "clean_birds/1039",
+    "sha256": "a132297bb24c0c00520cf08199b64ad39340225307eeb80cda9571aa725c8873"
+  },
+  "b599ee7d1a2d00df2a8bbcc2": {
+    "id": "1087",
+    "path": "datasets/birds/CUB_200_2011/images/020.Yellow_breasted_Chat/Yellow_Breasted_Chat_0039_21654.jpg",
+    "label": 19,
+    "split": "train",
+    "key": "clean_birds/1087",
+    "sha256": "d2fd22285d1412a78a1f1096e5e417c37be2ed99e19a9d0a8e786214447dfe71"
+  },
+  "897a7862e95e1c7287eba164": {
+    "id": "1094",
+    "path": "datasets/birds/CUB_200_2011/images/020.Yellow_breasted_Chat/Yellow_Breasted_Chat_0101_21677.jpg",
+    "label": 19,
+    "split": "train",
+    "key": "clean_birds/1094",
+    "sha256": "78fd116ff02eaafb1ef81d80ebd565a890b81a544c97c2c4d5b607b51b8495cc"
+  },
+  "95ec1026d1042fb1ed1bcfc4": {
+    "id": "1083",
+    "path": "datasets/birds/CUB_200_2011/images/020.Yellow_breasted_Chat/Yellow_Breasted_Chat_0071_22129.jpg",
+    "label": 19,
+    "split": "train",
+    "key": "clean_birds/1083",
+    "sha256": "aa6db748d408515e993d04984f834bde4717695e5966af7b26a7a511649f3b54"
+  },
+  "543cb6e1116e9697e75189d2": {
+    "id": "1141",
+    "path": "datasets/birds/CUB_200_2011/images/021.Eastern_Towhee/Eastern_Towhee_0042_22155.jpg",
+    "label": 20,
+    "split": "train",
+    "key": "clean_birds/1141",
+    "sha256": "283626615f8af27d015362c4d926e39be0a23727377da00a35eed15cb0ab7278"
+  },
+  "7d6488698acf61aed5d1c8eb": {
+    "id": "1134",
+    "path": "datasets/birds/CUB_200_2011/images/021.Eastern_Towhee/Eastern_Towhee_0126_22639.jpg",
+    "label": 20,
+    "split": "train",
+    "key": "clean_birds/1134",
+    "sha256": "2a1d604be43685c40055f9f5448b98ed2cdccc82ad7ba4e04b7ec5ceb5b72f22"
+  },
+  "9bac285e15944ce17b785356": {
+    "id": "1163",
+    "path": "datasets/birds/CUB_200_2011/images/021.Eastern_Towhee/Eastern_Towhee_0002_22318.jpg",
+    "label": 20,
+    "split": "train",
+    "key": "clean_birds/1163",
+    "sha256": "894895156fc4419cdacbc53183fd58bf8eba36780372dc3ff922b8312aca4ad8"
+  },
+  "c5dc3833e799bb8e056ee6c9": {
+    "id": "1219",
+    "path": "datasets/birds/CUB_200_2011/images/022.Chuck_will_Widow/Chuck_Will_Widow_0024_796993.jpg",
+    "label": 21,
+    "split": "train",
+    "key": "clean_birds/1219",
+    "sha256": "20c693601741ed4467e50a27d96acb55bc06d0e53c6cdf3f7535b6a058199d3c"
+  },
+  "d2fa7e452ee086f0755007c3": {
+    "id": "1201",
+    "path": "datasets/birds/CUB_200_2011/images/022.Chuck_will_Widow/Chuck_Will_Widow_0055_796973.jpg",
+    "label": 21,
+    "split": "train",
+    "key": "clean_birds/1201",
+    "sha256": "08a4509242666dba2e89b4969fbb1a3910b913b70a53ba6ba552ebca135f94fd"
+  },
+  "e93cff78a913e9df6e3ded6e": {
+    "id": "1210",
+    "path": "datasets/birds/CUB_200_2011/images/022.Chuck_will_Widow/Chuck_Will_Widow_0059_796982.jpg",
+    "label": 21,
+    "split": "train",
+    "key": "clean_birds/1210",
+    "sha256": "e90a49f6c81dcbe7b8c418d743e324ac3d758ec0fd7b84fe5a1effad2c6d8d5b"
+  },
+  "878653ab65ff2bb8362121f1": {
+    "id": "1290",
+    "path": "datasets/birds/CUB_200_2011/images/023.Brandt_Cormorant/Brandt_Cormorant_0062_23038.jpg",
+    "label": 22,
+    "split": "train",
+    "key": "clean_birds/1290",
+    "sha256": "33901737727c3ab7b0bb6aafd3ae425d1a5308e59fc9be7aa51006c6d648348d"
+  },
+  "961bc28b6e1a4a984fff0768": {
+    "id": "1248",
+    "path": "datasets/birds/CUB_200_2011/images/023.Brandt_Cormorant/Brandt_Cormorant_0087_23126.jpg",
+    "label": 22,
+    "split": "train",
+    "key": "clean_birds/1248",
+    "sha256": "b697003c2ff85bc653199216af4560097dd65a253d2dc23513fcece046b58b40"
+  },
+  "262579ca5ce0c88d8d1aea3e": {
+    "id": "1287",
+    "path": "datasets/birds/CUB_200_2011/images/023.Brandt_Cormorant/Brandt_Cormorant_0068_23019.jpg",
+    "label": 22,
+    "split": "train",
+    "key": "clean_birds/1287",
+    "sha256": "521973220019ddeb2af793e7caf4238e75985f2f52267c6cb563d38e4a81a7ea"
+  },
+  "bf19d5ae40e708e180f2226a": {
+    "id": "1327",
+    "path": "datasets/birds/CUB_200_2011/images/024.Red_faced_Cormorant/Red_Faced_Cormorant_0017_796323.jpg",
+    "label": 23,
+    "split": "train",
+    "key": "clean_birds/1327",
+    "sha256": "e871060cbab20470b0b96d389f219905154d5fe351180f2a1e0d6ad0d4da9ae0"
+  },
+  "814211a690d977966068cd60": {
+    "id": "1329",
+    "path": "datasets/birds/CUB_200_2011/images/024.Red_faced_Cormorant/Red_Faced_Cormorant_0030_796325.jpg",
+    "label": 23,
+    "split": "train",
+    "key": "clean_birds/1329",
+    "sha256": "a2fc61f704a80bfbcb0b9211e1708611bc8aed3fa92372ae71fe1da1874c7812"
+  },
+  "8ebd5118b8a34e3a6123b8d5": {
+    "id": "1291",
+    "path": "datasets/birds/CUB_200_2011/images/024.Red_faced_Cormorant/Red_Faced_Cormorant_0053_796331.jpg",
+    "label": 23,
+    "split": "train",
+    "key": "clean_birds/1291",
+    "sha256": "c091dbd415bf39f9d0a4643a571a816d8414c7bfd275620fabff822fd1f08cbd"
+  },
+  "b79f3a043d1138205ec74ae5": {
+    "id": "1344",
+    "path": "datasets/birds/CUB_200_2011/images/025.Pelagic_Cormorant/Pelagic_Cormorant_0083_23557.jpg",
+    "label": 24,
+    "split": "train",
+    "key": "clean_birds/1344",
+    "sha256": "6a6b2e2c0a78159662313092fa61c996f6b817d3e5664a502a9bea55c3cf1849"
+  },
+  "226059536f09da4b021f0460": {
+    "id": "1354",
+    "path": "datasets/birds/CUB_200_2011/images/025.Pelagic_Cormorant/Pelagic_Cormorant_0088_23855.jpg",
+    "label": 24,
+    "split": "train",
+    "key": "clean_birds/1354",
+    "sha256": "f5c3bad341bec7512b7ac87c0487249aa9f93ff8449ea7ef68d90981c542dc14"
+  },
+  "5b47d47622be0e447b276335": {
+    "id": "1369",
+    "path": "datasets/birds/CUB_200_2011/images/025.Pelagic_Cormorant/Pelagic_Cormorant_0029_23545.jpg",
+    "label": 24,
+    "split": "train",
+    "key": "clean_birds/1369",
+    "sha256": "8053586b59b57039abc8d5bd6ee615abb0743d573ab796d80d52c21d36a6cf89"
+  },
+  "d29e92fef043ac7c01ff1289": {
+    "id": "1438",
+    "path": "datasets/birds/CUB_200_2011/images/026.Bronzed_Cowbird/Bronzed_Cowbird_0008_796250.jpg",
+    "label": 25,
+    "split": "train",
+    "key": "clean_birds/1438",
+    "sha256": "7dbcfc04175c8394bdca2d9bcde494a4f08e9881855ad933e3e39356bb4e9d34"
+  },
+  "d71d62ecdb95e784638c86f2": {
+    "id": "1408",
+    "path": "datasets/birds/CUB_200_2011/images/026.Bronzed_Cowbird/Bronzed_Cowbird_0060_24082.jpg",
+    "label": 25,
+    "split": "train",
+    "key": "clean_birds/1408",
+    "sha256": "61c9f383a968bffe6705f43f500dce368f30eb83ff5836da2424075e025e49a4"
+  },
+  "5bb7c632960f19f629c5d4a1": {
+    "id": "1461",
+    "path": "datasets/birds/CUB_200_2011/images/026.Bronzed_Cowbird/Bronzed_Cowbird_0023_24058.jpg",
+    "label": 25,
+    "split": "train",
+    "key": "clean_birds/1461",
+    "sha256": "cfcc999e0acc548f0dd128ec83a37ae4d06464bde08e5ef0a5c13328e0a1e884"
+  },
+  "3069ae5885a24eae5a87c8f5": {
+    "id": "1493",
+    "path": "datasets/birds/CUB_200_2011/images/027.Shiny_Cowbird/Shiny_Cowbird_0083_796834.jpg",
+    "label": 26,
+    "split": "train",
+    "key": "clean_birds/1493",
+    "sha256": "1c4e3634159d24296ba73543e7729bf0e8f6230bf1d4fd9f2c55ad61d5802174"
+  },
+  "8c7ccb8d8368695ff8374abf": {
+    "id": "1469",
+    "path": "datasets/birds/CUB_200_2011/images/027.Shiny_Cowbird/Shiny_Cowbird_0069_24351.jpg",
+    "label": 26,
+    "split": "train",
+    "key": "clean_birds/1469",
+    "sha256": "35287ffaf31f3761cd52396c6e486665ca763af1a88698b73e62c2d1cc0eafb3"
+  },
+  "5f03636b86a85decc4527443": {
+    "id": "1470",
+    "path": "datasets/birds/CUB_200_2011/images/027.Shiny_Cowbird/Shiny_Cowbird_0066_24358.jpg",
+    "label": 26,
+    "split": "train",
+    "key": "clean_birds/1470",
+    "sha256": "89785163f670bff750f2800661faaa9f0afbaede0bf960fd05acdc5d3c5d096f"
+  },
+  "84a49d637a124072db4997bb": {
+    "id": "1540",
+    "path": "datasets/birds/CUB_200_2011/images/028.Brown_Creeper/Brown_Creeper_0074_24789.jpg",
+    "label": 27,
+    "split": "train",
+    "key": "clean_birds/1540",
+    "sha256": "dff87cec070790cf75a0eecdec52342023680f7610a36b4c776a99b7fe39bd52"
+  },
+  "42831a4f2b67618b68e87cb3": {
+    "id": "1533",
+    "path": "datasets/birds/CUB_200_2011/images/028.Brown_Creeper/Brown_Creeper_0127_24656.jpg",
+    "label": 27,
+    "split": "train",
+    "key": "clean_birds/1533",
+    "sha256": "a1a9529d99e0be26ea21edca1e3409b583f8c1d040a5b776ad96da260405b8f9"
+  },
+  "4924f0817cce7e80081a8039": {
+    "id": "1537",
+    "path": "datasets/birds/CUB_200_2011/images/028.Brown_Creeper/Brown_Creeper_0063_24724.jpg",
+    "label": 27,
+    "split": "train",
+    "key": "clean_birds/1537",
+    "sha256": "c28056314e77bb0895901a81630191dfa6480a35b3df41ea9769be522cf35cdb"
+  },
+  "5dd9274a8e9d42eaee009687": {
+    "id": "1588",
+    "path": "datasets/birds/CUB_200_2011/images/029.American_Crow/American_Crow_0101_25118.jpg",
+    "label": 28,
+    "split": "train",
+    "key": "clean_birds/1588",
+    "sha256": "58c199cad94d38e00cd2ad1b5a27f657786051287a68a2793958e98cf146f388"
+  },
+  "83b505fb51c22e54c0ba3539": {
+    "id": "1598",
+    "path": "datasets/birds/CUB_200_2011/images/029.American_Crow/American_Crow_0130_25163.jpg",
+    "label": 28,
+    "split": "train",
+    "key": "clean_birds/1598",
+    "sha256": "c9a123b1076dc91e8e4364efcad3bef54478ff27b73761d7024bfd955dbb86ee"
+  },
+  "3e6c93bd180eeb4d99db7244": {
+    "id": "1587",
+    "path": "datasets/birds/CUB_200_2011/images/029.American_Crow/American_Crow_0136_25117.jpg",
+    "label": 28,
+    "split": "train",
+    "key": "clean_birds/1587",
+    "sha256": "6fa0faf5949d9c8da8e9a68e700eef29a0d1c6600c9fd05d948d3b0da22b6b84"
+  },
+  "39c373912addc890a97d7e43": {
+    "id": "1689",
+    "path": "datasets/birds/CUB_200_2011/images/030.Fish_Crow/Fish_Crow_0060_26016.jpg",
+    "label": 29,
+    "split": "train",
+    "key": "clean_birds/1689",
+    "sha256": "78eb5e30ef1c2dfcbabbb96349549c2659af6d4071154f7cc6e04456e8454218"
+  },
+  "3a4157d077cc4725f5b39cf0": {
+    "id": "1645",
+    "path": "datasets/birds/CUB_200_2011/images/030.Fish_Crow/Fish_Crow_0011_25866.jpg",
+    "label": 29,
+    "split": "train",
+    "key": "clean_birds/1645",
+    "sha256": "ac3ca767a8cbf8ae7d868e8becb6ec2c1113b1264b7a136638e68aad8e9129d6"
+  },
+  "66e0792eb187ee702693f444": {
+    "id": "1647",
+    "path": "datasets/birds/CUB_200_2011/images/030.Fish_Crow/Fish_Crow_0017_26127.jpg",
+    "label": 29,
+    "split": "train",
+    "key": "clean_birds/1647",
+    "sha256": "97a630c418ea95118e78b116e278b3e2b15a7b0da8ec3e645be46bb2748fd6e3"
+  },
+  "a0c135fdf3a27284f63aac44": {
+    "id": "1749",
+    "path": "datasets/birds/CUB_200_2011/images/031.Black_billed_Cuckoo/Black_Billed_Cuckoo_0057_795323.jpg",
+    "label": 30,
+    "split": "train",
+    "key": "clean_birds/1749",
+    "sha256": "183474c7e4a0638d176ab853e0a8a893283a6c5c535b36acc7628ef4eb98077f"
+  },
+  "659a88b1428036a99de85221": {
+    "id": "1720",
+    "path": "datasets/birds/CUB_200_2011/images/031.Black_billed_Cuckoo/Black_Billed_Cuckoo_0077_26222.jpg",
+    "label": 30,
+    "split": "train",
+    "key": "clean_birds/1720",
+    "sha256": "da9768acbe8772c41586fec0557763d2f47502ffbfe885695a94ab3a0953678d"
+  },
+  "7f13cb65e77493e842fe36fa": {
+    "id": "1744",
+    "path": "datasets/birds/CUB_200_2011/images/031.Black_billed_Cuckoo/Black_Billed_Cuckoo_0093_795316.jpg",
+    "label": 30,
+    "split": "train",
+    "key": "clean_birds/1744",
+    "sha256": "06ae4c6ff469da0b4d533f439cfecd75cd72d3f434b27a3ab8027eab8cc9a71e"
+  },
+  "ec63f6e572bade7cd05febc5": {
+    "id": "1781",
+    "path": "datasets/birds/CUB_200_2011/images/032.Mangrove_Cuckoo/Mangrove_Cuckoo_0031_26401.jpg",
+    "label": 31,
+    "split": "train",
+    "key": "clean_birds/1781",
+    "sha256": "730a737666d19912949bb7c4dc5c077b86194ba8e7f2c6f5d803cf0784635f68"
+  },
+  "8afc37a824893c0d90167dff": {
+    "id": "1792",
+    "path": "datasets/birds/CUB_200_2011/images/032.Mangrove_Cuckoo/Mangrove_Cuckoo_0050_794594.jpg",
+    "label": 31,
+    "split": "train",
+    "key": "clean_birds/1792",
+    "sha256": "45ae030fd718a5207d13add5d8fd7b90ec0883d19413c93333611eca3f63714c"
+  },
+  "08e8e25a89def695c7b090f1": {
+    "id": "1809",
+    "path": "datasets/birds/CUB_200_2011/images/032.Mangrove_Cuckoo/Mangrove_Cuckoo_0033_26359.jpg",
+    "label": 31,
+    "split": "train",
+    "key": "clean_birds/1809",
+    "sha256": "546b7bf73d3f85e167a62577a208cd046da868bce58c70c71734422091a3e8ab"
+  },
+  "813f5885a36e60cbc5a5a741": {
+    "id": "1863",
+    "path": "datasets/birds/CUB_200_2011/images/033.Yellow_billed_Cuckoo/Yellow_Billed_Cuckoo_0038_26912.jpg",
+    "label": 32,
+    "split": "train",
+    "key": "clean_birds/1863",
+    "sha256": "bd667a2c727a48170e5d3ee9866d78e9b15c42d15dca35771e25eb414daa9e2b"
+  },
+  "3a5be59533737bcc2fa106c4": {
+    "id": "1824",
+    "path": "datasets/birds/CUB_200_2011/images/033.Yellow_billed_Cuckoo/Yellow_Billed_Cuckoo_0050_26424.jpg",
+    "label": 32,
+    "split": "train",
+    "key": "clean_birds/1824",
+    "sha256": "14edfadfea32940026d72fb65dc392ae1d23ed0aa636b9bd89b765641a6bb851"
+  },
+  "761bb7db7f480a6e90615330": {
+    "id": "1817",
+    "path": "datasets/birds/CUB_200_2011/images/033.Yellow_billed_Cuckoo/Yellow_Billed_Cuckoo_0094_26643.jpg",
+    "label": 32,
+    "split": "train",
+    "key": "clean_birds/1817",
+    "sha256": "146ff7db5ef52e1df402ab1a019a8e35fa0ef84833d332b59bdc18f397fcf591"
+  },
+  "06b47b90565eb57b78957e9a": {
+    "id": "1897",
+    "path": "datasets/birds/CUB_200_2011/images/034.Gray_crowned_Rosy_Finch/Gray_Crowned_Rosy_Finch_0006_797284.jpg",
+    "label": 33,
+    "split": "train",
+    "key": "clean_birds/1897",
+    "sha256": "7918c9c3171e649f510699f82ed6f33a46a359f9daa606f10a367107053700be"
+  },
+  "5170c97067fab60d919d9bb9": {
+    "id": "1895",
+    "path": "datasets/birds/CUB_200_2011/images/034.Gray_crowned_Rosy_Finch/Gray_Crowned_Rosy_Finch_0044_26976.jpg",
+    "label": 33,
+    "split": "train",
+    "key": "clean_birds/1895",
+    "sha256": "ad974a983e520e86e6be231194832f6ec53615bda92346ec099706cfe8ae2747"
+  },
+  "9d50a3432b0efb76fbc9d923": {
+    "id": "1899",
+    "path": "datasets/birds/CUB_200_2011/images/034.Gray_crowned_Rosy_Finch/Gray_Crowned_Rosy_Finch_0021_797286.jpg",
+    "label": 33,
+    "split": "train",
+    "key": "clean_birds/1899",
+    "sha256": "33a2ca2cb7aa4d4534ed4da94c8862025dc90201061ca4495adc48e490b8f186"
+  },
+  "e64c82ef670243656170ad82": {
+    "id": "1981",
+    "path": "datasets/birds/CUB_200_2011/images/035.Purple_Finch/Purple_Finch_0104_28088.jpg",
+    "label": 34,
+    "split": "train",
+    "key": "clean_birds/1981",
+    "sha256": "72d0a9a68be4510f64308afb6dabca0c9e11b16d02670002988cd44a56d4e257"
+  },
+  "886f10701ac4fc4d0ac79882": {
+    "id": "1941",
+    "path": "datasets/birds/CUB_200_2011/images/035.Purple_Finch/Purple_Finch_0110_27750.jpg",
+    "label": 34,
+    "split": "train",
+    "key": "clean_birds/1941",
+    "sha256": "ac112b6652b392f3615926c9d6834ddcd1ff593e70034addb050d9afad95750e"
+  },
+  "53e16b62d964db07ba70ee90": {
+    "id": "1974",
+    "path": "datasets/birds/CUB_200_2011/images/035.Purple_Finch/Purple_Finch_0053_27543.jpg",
+    "label": 34,
+    "split": "train",
+    "key": "clean_birds/1974",
+    "sha256": "2e94ac4ca1b9ea3988bc6a0baab3ddb1eaa09da96606ddab3063fb6aa1d6ed45"
+  },
+  "d54f48ffec5faf7d1f6e9ad4": {
+    "id": "1998",
+    "path": "datasets/birds/CUB_200_2011/images/036.Northern_Flicker/Northern_Flicker_0075_28729.jpg",
+    "label": 35,
+    "split": "train",
+    "key": "clean_birds/1998",
+    "sha256": "19a89dd11813fc5be6563cf70d15b006e454b228212f4d3cc367536348ffbd7d"
+  },
+  "22c5c2ef63942c5dd1dae7fa": {
+    "id": "2028",
+    "path": "datasets/birds/CUB_200_2011/images/036.Northern_Flicker/Northern_Flicker_0106_28441.jpg",
+    "label": 35,
+    "split": "train",
+    "key": "clean_birds/2028",
+    "sha256": "a7ab289e39a92a6b931ab31a303c0e83864cba7471b53a1f3b80e11678d66269"
+  },
+  "f6ee4334bcc4901707329549": {
+    "id": "2011",
+    "path": "datasets/birds/CUB_200_2011/images/036.Northern_Flicker/Northern_Flicker_0035_28332.jpg",
+    "label": 35,
+    "split": "train",
+    "key": "clean_birds/2011",
+    "sha256": "fbac25d502048c5f55b6fb11f933e730ed9655103bcac3f3bc087d7cdf4d2a6f"
+  },
+  "e79030cdb6298935cb808eb5": {
+    "id": "2065",
+    "path": "datasets/birds/CUB_200_2011/images/037.Acadian_Flycatcher/Acadian_Flycatcher_0020_29069.jpg",
+    "label": 36,
+    "split": "train",
+    "key": "clean_birds/2065",
+    "sha256": "aef3047bc3ac49b436704433b36449a47825efd96fb6a89d964b479f7dcf11fe"
+  },
+  "6a5a01631468ae1ecd4f6bfb": {
+    "id": "2110",
+    "path": "datasets/birds/CUB_200_2011/images/037.Acadian_Flycatcher/Acadian_Flycatcher_0040_795629.jpg",
+    "label": 36,
+    "split": "train",
+    "key": "clean_birds/2110",
+    "sha256": "b0416da95d5567f5528d3d5833658fc89ebe7d6a733bc80dd66b55fca62f5c58"
+  },
+  "439bd50397db312f1926349a": {
+    "id": "2055",
+    "path": "datasets/birds/CUB_200_2011/images/037.Acadian_Flycatcher/Acadian_Flycatcher_0067_29197.jpg",
+    "label": 36,
+    "split": "train",
+    "key": "clean_birds/2055",
+    "sha256": "238d017106b3937716371710053c06e1bf54875a6efee8cb485a5d822d70020a"
+  },
+  "8416d2761810ec9faf578246": {
+    "id": "2118",
+    "path": "datasets/birds/CUB_200_2011/images/038.Great_Crested_Flycatcher/Great_Crested_Flycatcher_0087_29252.jpg",
+    "label": 37,
+    "split": "train",
+    "key": "clean_birds/2118",
+    "sha256": "283a7d7417402ba10eadd1734354900bddf1f702cfb198628b6b1dd22dc0303e"
+  },
+  "8ae28535a8befae8f28f052f": {
+    "id": "2165",
+    "path": "datasets/birds/CUB_200_2011/images/038.Great_Crested_Flycatcher/Great_Crested_Flycatcher_0092_29583.jpg",
+    "label": 37,
+    "split": "train",
+    "key": "clean_birds/2165",
+    "sha256": "be6513741295bfb79c2a984154f4344b8439ad41ac2c8c4af31b665508375bd4"
+  },
+  "81a43a36d4e52c776ef1eb5a": {
+    "id": "2157",
+    "path": "datasets/birds/CUB_200_2011/images/038.Great_Crested_Flycatcher/Great_Crested_Flycatcher_0086_29518.jpg",
+    "label": 37,
+    "split": "train",
+    "key": "clean_birds/2157",
+    "sha256": "61806bf71b37bc963ea305d8f0f177dcee5f9ee2d35466217a0fe30a75c46fe3"
+  },
+  "b0bc097e8a36aff8f783ad17": {
+    "id": "2217",
+    "path": "datasets/birds/CUB_200_2011/images/039.Least_Flycatcher/Least_Flycatcher_0082_30132.jpg",
+    "label": 38,
+    "split": "train",
+    "key": "clean_birds/2217",
+    "sha256": "d6824c8acef5173719f76904a493daa71d9abcee53a5fb8a48be171c0a0accfa"
+  },
+  "dabb10edf9a3ae1a25c37635": {
+    "id": "2208",
+    "path": "datasets/birds/CUB_200_2011/images/039.Least_Flycatcher/Least_Flycatcher_0047_30393.jpg",
+    "label": 38,
+    "split": "train",
+    "key": "clean_birds/2208",
+    "sha256": "4eba33e0b21fd6c646d5650e31634cca3123cebf1c34b7ca964a43ae34644766"
+  },
+  "c7f68e2a8ed701cc60904545": {
+    "id": "2175",
+    "path": "datasets/birds/CUB_200_2011/images/039.Least_Flycatcher/Least_Flycatcher_0011_30222.jpg",
+    "label": 38,
+    "split": "train",
+    "key": "clean_birds/2175",
+    "sha256": "fa1d6347523cfd75897c439ba1eb274df6204194510954bc10e074abc8257194"
+  },
+  "bea9a6b853cf5564772430e8": {
+    "id": "2248",
+    "path": "datasets/birds/CUB_200_2011/images/040.Olive_sided_Flycatcher/Olive_Sided_Flycatcher_0035_30799.jpg",
+    "label": 39,
+    "split": "train",
+    "key": "clean_birds/2248",
+    "sha256": "bd73252e27654fe4960ea0d9bd1830a73bff008d7e8c74339e63bcd6e1769f96"
+  },
+  "77780bfd02eb694b3fcb279c": {
+    "id": "2247",
+    "path": "datasets/birds/CUB_200_2011/images/040.Olive_sided_Flycatcher/Olive_Sided_Flycatcher_0061_30540.jpg",
+    "label": 39,
+    "split": "train",
+    "key": "clean_birds/2247",
+    "sha256": "157a095b484d6a2b74ca5d5856a61c6e5f18b24d38d4343681eb274480905903"
+  },
+  "8d864b7c0995faaf197dfb17": {
+    "id": "2259",
+    "path": "datasets/birds/CUB_200_2011/images/040.Olive_sided_Flycatcher/Olive_Sided_Flycatcher_0040_30620.jpg",
+    "label": 39,
+    "split": "train",
+    "key": "clean_birds/2259",
+    "sha256": "bc62a870242e13c1789ffcba30590395e81777a23ac27512e498645dfd0ff834"
+  },
+  "56fc5fd92b81192acbf8874f": {
+    "id": "2334",
+    "path": "datasets/birds/CUB_200_2011/images/041.Scissor_tailed_Flycatcher/Scissor_Tailed_Flycatcher_0008_41670.jpg",
+    "label": 40,
+    "split": "train",
+    "key": "clean_birds/2334",
+    "sha256": "8397c186872be329beca3830b83cc5cfb37bbd4265d716999b54db0001c9e43a"
+  },
+  "708cf8ab8915e2169bf6ce43": {
+    "id": "2325",
+    "path": "datasets/birds/CUB_200_2011/images/041.Scissor_tailed_Flycatcher/Scissor_Tailed_Flycatcher_0110_42136.jpg",
+    "label": 40,
+    "split": "train",
+    "key": "clean_birds/2325",
+    "sha256": "6d1815a160dfe3061d61e5b161030934bbdccf870f7c40797a7c9befcbe1ab94"
+  },
+  "f6702b2565e05917136a19d2": {
+    "id": "2337",
+    "path": "datasets/birds/CUB_200_2011/images/041.Scissor_tailed_Flycatcher/Scissor_Tailed_Flycatcher_0020_41680.jpg",
+    "label": 40,
+    "split": "train",
+    "key": "clean_birds/2337",
+    "sha256": "543a052b5f623a88742678076860ead212b4747eb75b24037beae557bd6284a6"
+  },
+  "d345ba815a90f9a1dc891076": {
+    "id": "2388",
+    "path": "datasets/birds/CUB_200_2011/images/042.Vermilion_Flycatcher/Vermilion_Flycatcher_0040_42398.jpg",
+    "label": 41,
+    "split": "train",
+    "key": "clean_birds/2388",
+    "sha256": "432bbc70a47ec278191423efcc6d8c6203710b8d093875888c19ac2722d5745b"
+  },
+  "60038d95d2062287fe8f559e": {
+    "id": "2396",
+    "path": "datasets/birds/CUB_200_2011/images/042.Vermilion_Flycatcher/Vermilion_Flycatcher_0067_42185.jpg",
+    "label": 41,
+    "split": "train",
+    "key": "clean_birds/2396",
+    "sha256": "a752010734c784fdbbaa93866d10d0deca176e603c8726355d2be16413f01feb"
+  },
+  "2e379b1b925022bdc4671b28": {
+    "id": "2383",
+    "path": "datasets/birds/CUB_200_2011/images/042.Vermilion_Flycatcher/Vermilion_Flycatcher_0027_42388.jpg",
+    "label": 41,
+    "split": "train",
+    "key": "clean_birds/2383",
+    "sha256": "73b642ba0cb2f2d6c0c1570367468be109495be027b4838e69c47040e7d29b46"
+  },
+  "8f3a7b710540dec6d70971e4": {
+    "id": "2424",
+    "path": "datasets/birds/CUB_200_2011/images/043.Yellow_bellied_Flycatcher/Yellow_Bellied_Flycatcher_0031_42580.jpg",
+    "label": 42,
+    "split": "train",
+    "key": "clean_birds/2424",
+    "sha256": "0d6c3e2d2cfaab27fd5d731a7a91d9acee5e13eb84a8a3329ed61eb1c124e4f8"
+  },
+  "550296d2f7289f7e41ad4867": {
+    "id": "2425",
+    "path": "datasets/birds/CUB_200_2011/images/043.Yellow_bellied_Flycatcher/Yellow_Bellied_Flycatcher_0038_795477.jpg",
+    "label": 42,
+    "split": "train",
+    "key": "clean_birds/2425",
+    "sha256": "1a6f25fd0af8364a8b1ce3b3c10c7fe81421912055afaad4d938154f21799378"
+  },
+  "58054d4977231c030d5bab77": {
+    "id": "2451",
+    "path": "datasets/birds/CUB_200_2011/images/043.Yellow_bellied_Flycatcher/Yellow_Bellied_Flycatcher_0052_42621.jpg",
+    "label": 42,
+    "split": "train",
+    "key": "clean_birds/2451",
+    "sha256": "29854696e0a26465c36281a7be931a2bd452b1115e9bf35f90d338afd3031d23"
+  },
+  "04fbdba884c5afc09fd3f10d": {
+    "id": "2490",
+    "path": "datasets/birds/CUB_200_2011/images/044.Frigatebird/Frigatebird_0001_43101.jpg",
+    "label": 43,
+    "split": "train",
+    "key": "clean_birds/2490",
+    "sha256": "e6f6b3b18d8df49f14badda5b7e2008a2e5e77635e4c12b6fe5ddd0a90cc8460"
+  },
+  "146637b7763d2d2bb2f9422d": {
+    "id": "2471",
+    "path": "datasets/birds/CUB_200_2011/images/044.Frigatebird/Frigatebird_0057_43016.jpg",
+    "label": 43,
+    "split": "train",
+    "key": "clean_birds/2471",
+    "sha256": "2fac5b65a8cd28dc27c7451bf77a0ee0fb0e817b3153dcf1bc191bf9d6566f9a"
+  },
+  "97720dfbca3fd28cda499055": {
+    "id": "2502",
+    "path": "datasets/birds/CUB_200_2011/images/044.Frigatebird/Frigatebird_0004_43221.jpg",
+    "label": 43,
+    "split": "train",
+    "key": "clean_birds/2502",
+    "sha256": "6484c2357534c6f067a9fb98f0666eda943886650a54e2b563d2872c5894a5a6"
+  },
+  "445766eef205033d3d38eb6b": {
+    "id": "2565",
+    "path": "datasets/birds/CUB_200_2011/images/045.Northern_Fulmar/Northern_Fulmar_0043_43685.jpg",
+    "label": 44,
+    "split": "train",
+    "key": "clean_birds/2565",
+    "sha256": "71709b36e93b4c3f29a61a44aa3149b08c0332d8ebd6fd2ee2952e3b6ca5fe16"
+  },
+  "4dfff20c924d9d440fe131bb": {
+    "id": "2554",
+    "path": "datasets/birds/CUB_200_2011/images/045.Northern_Fulmar/Northern_Fulmar_0076_43893.jpg",
+    "label": 44,
+    "split": "train",
+    "key": "clean_birds/2554",
+    "sha256": "081c938f78c5ecb1f51a9edb38c298d7dac21e6266759aa39a56adf74aa0163f"
+  },
+  "45fce710416e70e9a30d7bc3": {
+    "id": "2537",
+    "path": "datasets/birds/CUB_200_2011/images/045.Northern_Fulmar/Northern_Fulmar_0098_43578.jpg",
+    "label": 44,
+    "split": "train",
+    "key": "clean_birds/2537",
+    "sha256": "8a39786db8704471768588e2d92f9801b9a0c3fb13bbe7f94f22b81eef680d03"
+  },
+  "7982f0a10d1a90b31f229a3f": {
+    "id": "2639",
+    "path": "datasets/birds/CUB_200_2011/images/046.Gadwall/Gadwall_0070_31187.jpg",
+    "label": 45,
+    "split": "train",
+    "key": "clean_birds/2639",
+    "sha256": "eac506bc91c2893678e821905be618e536302a4cd80f6b5b319c64494eb454f2"
+  },
+  "e6e6fc50e9e153819abda49d": {
+    "id": "2602",
+    "path": "datasets/birds/CUB_200_2011/images/046.Gadwall/Gadwall_0069_31291.jpg",
+    "label": 45,
+    "split": "train",
+    "key": "clean_birds/2602",
+    "sha256": "45d6f2b1f8ee60c92e0a882aa0f0c6befbcf6d28a5aaf06ecc8a76d6fb5ac0f8"
+  },
+  "2bacaf3ce2c60025d217901e": {
+    "id": "2601",
+    "path": "datasets/birds/CUB_200_2011/images/046.Gadwall/Gadwall_0042_31411.jpg",
+    "label": 45,
+    "split": "train",
+    "key": "clean_birds/2601",
+    "sha256": "cf99dba8674c3f938de40b83d0ff2a3d44c4c2da94bdeb2b95c15467bd00db9c"
+  },
+  "c6606e12e6d729722b227411": {
+    "id": "2688",
+    "path": "datasets/birds/CUB_200_2011/images/047.American_Goldfinch/American_Goldfinch_0104_32540.jpg",
+    "label": 46,
+    "split": "train",
+    "key": "clean_birds/2688",
+    "sha256": "4f7a577a8159051b39fbbe36283b01180661e277a65dd8ac0e9de211e5b5126b"
+  },
+  "77476b14fe125e55b2a96a1f": {
+    "id": "2690",
+    "path": "datasets/birds/CUB_200_2011/images/047.American_Goldfinch/American_Goldfinch_0037_32071.jpg",
+    "label": 46,
+    "split": "train",
+    "key": "clean_birds/2690",
+    "sha256": "acb389652712f03ec5921091c757f62ce17f737788aee902ad4ec5ea0d2ea85b"
+  },
+  "3e0ffd311ac79a8abb173167": {
+    "id": "2679",
+    "path": "datasets/birds/CUB_200_2011/images/047.American_Goldfinch/American_Goldfinch_0091_31938.jpg",
+    "label": 46,
+    "split": "train",
+    "key": "clean_birds/2679",
+    "sha256": "9aad5a62adf9c9912c61702f49c930a9b7b9556a13c4ee7f0919b45cb758571c"
+  },
+  "924f37f45321376eb86dea6e": {
+    "id": "2720",
+    "path": "datasets/birds/CUB_200_2011/images/048.European_Goldfinch/European_Goldfinch_0025_794647.jpg",
+    "label": 47,
+    "split": "train",
+    "key": "clean_birds/2720",
+    "sha256": "f99d9625eb57bc93962e3d5af5786410aa271fd56e80bcb727fee71afe5f1320"
+  },
+  "4ac188ca1ab6ab57663ad516": {
+    "id": "2768",
+    "path": "datasets/birds/CUB_200_2011/images/048.European_Goldfinch/European_Goldfinch_0003_33066.jpg",
+    "label": 47,
+    "split": "train",
+    "key": "clean_birds/2768",
+    "sha256": "61eabdd843c4bb542ea397480de82c2c5f4faa30c0d9cd83c7bfb23c33a08aeb"
+  },
+  "fb5ab9fd9384b25a317b9bf7": {
+    "id": "2743",
+    "path": "datasets/birds/CUB_200_2011/images/048.European_Goldfinch/European_Goldfinch_0097_794688.jpg",
+    "label": 47,
+    "split": "train",
+    "key": "clean_birds/2743",
+    "sha256": "d10f0bceb17144314ef571f70d9dc0335ae6134cac15bd347ba3b86c0ed6094c"
+  },
+  "498b83c5b90713a80f77739a": {
+    "id": "2828",
+    "path": "datasets/birds/CUB_200_2011/images/049.Boat_tailed_Grackle/Boat_Tailed_Grackle_0033_33524.jpg",
+    "label": 48,
+    "split": "train",
+    "key": "clean_birds/2828",
+    "sha256": "f9b36e1d6ce35a24b884c2ad4f29f25e3c084e3a24852f89f136ee0cebf00007"
+  },
+  "18b13f3670857950133151da": {
+    "id": "2786",
+    "path": "datasets/birds/CUB_200_2011/images/049.Boat_tailed_Grackle/Boat_Tailed_Grackle_0070_33612.jpg",
+    "label": 48,
+    "split": "train",
+    "key": "clean_birds/2786",
+    "sha256": "a92b9f2e892d1075e50a823bc3107baff2dcc6eaeb06663541fa2d05aac6993c"
+  },
+  "39f025474d442ec70b1c9864": {
+    "id": "2781",
+    "path": "datasets/birds/CUB_200_2011/images/049.Boat_tailed_Grackle/Boat_Tailed_Grackle_0126_33593.jpg",
+    "label": 48,
+    "split": "train",
+    "key": "clean_birds/2781",
+    "sha256": "edc86f8dc5fe2d9501189b23b7c364d09041647d147200324e99f660e8761ee3"
+  },
+  "10e9ba7ae29cd5acf52ce32d": {
+    "id": "2832",
+    "path": "datasets/birds/CUB_200_2011/images/050.Eared_Grebe/Eared_Grebe_0068_34052.jpg",
+    "label": 49,
+    "split": "train",
+    "key": "clean_birds/2832",
+    "sha256": "8893cf1a7eb156b391702bab2fbde1b0a7c2400f99761276a1edf9239414e7c6"
+  },
+  "653d4029187bc3e5a43f9d67": {
+    "id": "2872",
+    "path": "datasets/birds/CUB_200_2011/images/050.Eared_Grebe/Eared_Grebe_0045_34212.jpg",
+    "label": 49,
+    "split": "train",
+    "key": "clean_birds/2872",
+    "sha256": "48dbb48c6686a21de59ec0952267dd9575ffca0304a287ca045800614a541cde"
+  },
+  "b15f9db3e74d459b07d671c7": {
+    "id": "2850",
+    "path": "datasets/birds/CUB_200_2011/images/050.Eared_Grebe/Eared_Grebe_0020_34131.jpg",
+    "label": 49,
+    "split": "train",
+    "key": "clean_birds/2850",
+    "sha256": "d967991f310982330a43f669379c7135aadec43563b4fdb1c14aa66eb866bef2"
+  },
+  "549075522bd91d7f9927b07d": {
+    "id": "2945",
+    "path": "datasets/birds/CUB_200_2011/images/051.Horned_Grebe/Horned_Grebe_0049_34779.jpg",
+    "label": 50,
+    "split": "train",
+    "key": "clean_birds/2945",
+    "sha256": "fb0485451aa2399c6a4c594f7133878f17908437d83f82406ac2b2b0c50f1253"
+  },
+  "be297e2c63c318dbabe1a779": {
+    "id": "2939",
+    "path": "datasets/birds/CUB_200_2011/images/051.Horned_Grebe/Horned_Grebe_0070_34514.jpg",
+    "label": 50,
+    "split": "train",
+    "key": "clean_birds/2939",
+    "sha256": "ec29d9ab0021984bc2e537f5ad255a90611c7479df8f5ab5e59d81ca68972650"
+  },
+  "ada3767dac1522b4091eadae": {
+    "id": "2911",
+    "path": "datasets/birds/CUB_200_2011/images/051.Horned_Grebe/Horned_Grebe_0046_34926.jpg",
+    "label": 50,
+    "split": "train",
+    "key": "clean_birds/2911",
+    "sha256": "53751bd814b2d29006ac06ecad57b020a81bfda13508d2d213c254c70c1bea8c"
+  },
+  "c88706444e2d0a5352b6e722": {
+    "id": "2980",
+    "path": "datasets/birds/CUB_200_2011/images/052.Pied_billed_Grebe/Pied_Billed_Grebe_0122_35970.jpg",
+    "label": 51,
+    "split": "train",
+    "key": "clean_birds/2980",
+    "sha256": "5559d101afdef92636ed4a6a1b247848eb1f37a442c2ae40907f9135b841ac84"
+  },
+  "ee86e1101050ea8d9c5d137e": {
+    "id": "2989",
+    "path": "datasets/birds/CUB_200_2011/images/052.Pied_billed_Grebe/Pied_Billed_Grebe_0086_35483.jpg",
+    "label": 51,
+    "split": "train",
+    "key": "clean_birds/2989",
+    "sha256": "320a7bede0a6d563f33f1c3fd26b71eeb2210766731e6a20b5b0229c337bfbe4"
+  },
+  "a766250a944aec0dffcb48b8": {
+    "id": "2950",
+    "path": "datasets/birds/CUB_200_2011/images/052.Pied_billed_Grebe/Pied_Billed_Grebe_0064_35843.jpg",
+    "label": 51,
+    "split": "train",
+    "key": "clean_birds/2950",
+    "sha256": "1e56f88f264c73229b7345eb325ac51a6aae2e9009166b1882fdf5bf6fb00b7b"
+  },
+  "bae54eccb5e017e0a4b22ef5": {
+    "id": "3052",
+    "path": "datasets/birds/CUB_200_2011/images/053.Western_Grebe/Western_Grebe_0050_36163.jpg",
+    "label": 52,
+    "split": "train",
+    "key": "clean_birds/3052",
+    "sha256": "e32e570974f0e6d59b2187dfb6e1fe7d819e2e0a8cca4213e8c286363a36cbbf"
+  },
+  "5007065982b67e7947d6e094": {
+    "id": "3014",
+    "path": "datasets/birds/CUB_200_2011/images/053.Western_Grebe/Western_Grebe_0099_36112.jpg",
+    "label": 52,
+    "split": "train",
+    "key": "clean_birds/3014",
+    "sha256": "fee3328eeb1b509ef6bfdd3883c9fffc275d6d5127aa25b593eb1e133b1dbd70"
+  },
+  "cb93e763bc64afa3f5da0cee": {
+    "id": "3035",
+    "path": "datasets/birds/CUB_200_2011/images/053.Western_Grebe/Western_Grebe_0032_36439.jpg",
+    "label": 52,
+    "split": "train",
+    "key": "clean_birds/3035",
+    "sha256": "d7bc7a85a809696ac5d86bd27c47b34719a5ef580dba1c810269da031bf4a346"
+  },
+  "8da5158171f3b3c360f8a9a5": {
+    "id": "3122",
+    "path": "datasets/birds/CUB_200_2011/images/054.Blue_Grosbeak/Blue_Grosbeak_0086_36818.jpg",
+    "label": 53,
+    "split": "train",
+    "key": "clean_birds/3122",
+    "sha256": "2083a13612407be50f1f31c0ebad6c2ddc3e5531c649c37c6e5f84c5a245c557"
+  },
+  "60cc68a388f7f7f776e99a83": {
+    "id": "3092",
+    "path": "datasets/birds/CUB_200_2011/images/054.Blue_Grosbeak/Blue_Grosbeak_0067_36965.jpg",
+    "label": 53,
+    "split": "train",
+    "key": "clean_birds/3092",
+    "sha256": "b2369cbe41f118a85cca4c5fb742bd81574d5cc63f9c85834e4fea894e5f9716"
+  },
+  "1b0db99fd31cd59d7791a833": {
+    "id": "3073",
+    "path": "datasets/birds/CUB_200_2011/images/054.Blue_Grosbeak/Blue_Grosbeak_0073_37148.jpg",
+    "label": 53,
+    "split": "train",
+    "key": "clean_birds/3073",
+    "sha256": "43de957792adb929a28244d6abb306f16ee0877b64c94581d6d00db8e9df2373"
+  },
+  "8eceef68aed0b83703fde65a": {
+    "id": "3161",
+    "path": "datasets/birds/CUB_200_2011/images/055.Evening_Grosbeak/Evening_Grosbeak_0107_37933.jpg",
+    "label": 54,
+    "split": "train",
+    "key": "clean_birds/3161",
+    "sha256": "30935f0fe21ec64c6f2973af79f40196b8bc7a19d40c6077b0a4eeda4da48636"
+  },
+  "3a4698fffb1df0ec840078cc": {
+    "id": "3141",
+    "path": "datasets/birds/CUB_200_2011/images/055.Evening_Grosbeak/Evening_Grosbeak_0001_37437.jpg",
+    "label": 54,
+    "split": "train",
+    "key": "clean_birds/3141",
+    "sha256": "e359adca308cce2e019d7a1f94d5358fe368d6e19ff8c15d73c621961187feb1"
+  },
+  "4f0d5b632859c5ef5ed53f28": {
+    "id": "3178",
+    "path": "datasets/birds/CUB_200_2011/images/055.Evening_Grosbeak/Evening_Grosbeak_0065_37296.jpg",
+    "label": 54,
+    "split": "train",
+    "key": "clean_birds/3178",
+    "sha256": "9d3fc91fe1cd61122f6ae324aea83c1f14297db2a8aaadd8e2c3e26649dbf430"
+  },
+  "0a19cb29dd365b5906eb9756": {
+    "id": "3229",
+    "path": "datasets/birds/CUB_200_2011/images/056.Pine_Grosbeak/Pine_Grosbeak_0105_38210.jpg",
+    "label": 55,
+    "split": "train",
+    "key": "clean_birds/3229",
+    "sha256": "034e99421023e5f60a2f7b56d0994c6c6ad1ec00e9f6827299c3175d3dc76c8c"
+  },
+  "09917b63caf9a9f654d5d144": {
+    "id": "3217",
+    "path": "datasets/birds/CUB_200_2011/images/056.Pine_Grosbeak/Pine_Grosbeak_0111_38741.jpg",
+    "label": 55,
+    "split": "train",
+    "key": "clean_birds/3217",
+    "sha256": "695a2d13f5f6a17d284a89271222e3b5ea4e471a521e6ef6d055b690c9ac26f1"
+  },
+  "28b164d70eb9b7b613118f47": {
+    "id": "3241",
+    "path": "datasets/birds/CUB_200_2011/images/056.Pine_Grosbeak/Pine_Grosbeak_0107_38351.jpg",
+    "label": 55,
+    "split": "train",
+    "key": "clean_birds/3241",
+    "sha256": "b59095e844e13290136193120bc27ed33ba546f1f4895020b767d35ea4d75a24"
+  },
+  "51b06f78d71b357a36f00f07": {
+    "id": "3263",
+    "path": "datasets/birds/CUB_200_2011/images/057.Rose_breasted_Grosbeak/Rose_Breasted_Grosbeak_0125_39597.jpg",
+    "label": 56,
+    "split": "train",
+    "key": "clean_birds/3263",
+    "sha256": "54fca7cef398330afdf951dfb4002065603df24570174ae82d8dd9aec4bfe6af"
+  },
+  "08db922e8e811c02d866e8cd": {
+    "id": "3277",
+    "path": "datasets/birds/CUB_200_2011/images/057.Rose_breasted_Grosbeak/Rose_Breasted_Grosbeak_0095_39178.jpg",
+    "label": 56,
+    "split": "train",
+    "key": "clean_birds/3277",
+    "sha256": "d2eff604a4dd397c3d21253478f09fa2d5ae98b381d43437dad32abcd2fbdc15"
+  },
+  "96d3fed5b6ef7025739c20ac": {
+    "id": "3266",
+    "path": "datasets/birds/CUB_200_2011/images/057.Rose_breasted_Grosbeak/Rose_Breasted_Grosbeak_0077_39613.jpg",
+    "label": 56,
+    "split": "train",
+    "key": "clean_birds/3266",
+    "sha256": "a4677e12d2e393c689e7c49395afef8acd6a1bf67112377ed6a38470d4fcb2ea"
+  },
+  "e0a899a8ab6bf03db03abd4b": {
+    "id": "3346",
+    "path": "datasets/birds/CUB_200_2011/images/058.Pigeon_Guillemot/Pigeon_Guillemot_0092_39864.jpg",
+    "label": 57,
+    "split": "train",
+    "key": "clean_birds/3346",
+    "sha256": "dd8cd73b38a8b24d87a9259741b2de90987fa2a00be325fe775874e266791f07"
+  },
+  "9bd116a3ab14a02a4e26c3f8": {
+    "id": "3341",
+    "path": "datasets/birds/CUB_200_2011/images/058.Pigeon_Guillemot/Pigeon_Guillemot_0020_40088.jpg",
+    "label": 57,
+    "split": "train",
+    "key": "clean_birds/3341",
+    "sha256": "c9875d3e1f6864453ae046d9181f2bc5f33dfdad173eb2cd130cb7cb45a3ac7d"
+  },
+  "8161b622f695e8e7223f8344": {
+    "id": "3332",
+    "path": "datasets/birds/CUB_200_2011/images/058.Pigeon_Guillemot/Pigeon_Guillemot_0068_40039.jpg",
+    "label": 57,
+    "split": "train",
+    "key": "clean_birds/3332",
+    "sha256": "12a4ecf1fd35862b5abb5706084a2e793f97e9d8ddfb8ba52a3bb33ae7053528"
+  },
+  "b1bd73ccfeb7c28abc80f49d": {
+    "id": "3389",
+    "path": "datasets/birds/CUB_200_2011/images/059.California_Gull/California_Gull_0105_41116.jpg",
+    "label": 58,
+    "split": "train",
+    "key": "clean_birds/3389",
+    "sha256": "05a06d4b42aca469091ed137eb12183178ad0b7f7c87169f179411b7b5aab926"
+  },
+  "531f44f0421493efc367d54a": {
+    "id": "3415",
+    "path": "datasets/birds/CUB_200_2011/images/059.California_Gull/California_Gull_0074_41358.jpg",
+    "label": 58,
+    "split": "train",
+    "key": "clean_birds/3415",
+    "sha256": "41c1ff26a278cf287bc6766a1f97042f49bb77c75ca493d09d0cabb0eb40f65b"
+  },
+  "c265a57ffd80c1d4c87b8ea4": {
+    "id": "3369",
+    "path": "datasets/birds/CUB_200_2011/images/059.California_Gull/California_Gull_0025_41479.jpg",
+    "label": 58,
+    "split": "train",
+    "key": "clean_birds/3369",
+    "sha256": "70b68ffe465ec66fbce4f0f4a546aba4f2b7c53b6db1e2a46dc9e5c370657e45"
+  },
+  "29ebc858fc96621c3b93a388": {
+    "id": "3443",
+    "path": "datasets/birds/CUB_200_2011/images/060.Glaucous_winged_Gull/Glaucous_Winged_Gull_0067_45156.jpg",
+    "label": 59,
+    "split": "train",
+    "key": "clean_birds/3443",
+    "sha256": "e24100b5243e2b04c5b60b02ad44bca2e5e3a19c7cd06e177999454650cee93d"
+  },
+  "72997a41b0e54a1a85ce134b": {
+    "id": "3476",
+    "path": "datasets/birds/CUB_200_2011/images/060.Glaucous_winged_Gull/Glaucous_Winged_Gull_0005_44860.jpg",
+    "label": 59,
+    "split": "train",
+    "key": "clean_birds/3476",
+    "sha256": "9b212a1f285d6e8f7c416e21eab8005c0f6acf5919d0ee810190a7e527a30738"
+  },
+  "a520ed49e4771caa5d80276f": {
+    "id": "3431",
+    "path": "datasets/birds/CUB_200_2011/images/060.Glaucous_winged_Gull/Glaucous_Winged_Gull_0078_44461.jpg",
+    "label": 59,
+    "split": "train",
+    "key": "clean_birds/3431",
+    "sha256": "9892917c21743fbb395700a5e7c59b86ba9db3b3f8398daa436c10c6c0ec282d"
+  },
+  "4ec671731069a5c9cf998fc6": {
+    "id": "3507",
+    "path": "datasets/birds/CUB_200_2011/images/061.Heermann_Gull/Heermann_Gull_0139_45749.jpg",
+    "label": 60,
+    "split": "train",
+    "key": "clean_birds/3507",
+    "sha256": "35155157f63bdd4d7dac43806721da64eedba8d4e82e287cb12943678ffd85ba"
+  },
+  "bc0f98a75a808d83c5137f45": {
+    "id": "3504",
+    "path": "datasets/birds/CUB_200_2011/images/061.Heermann_Gull/Heermann_Gull_0073_45714.jpg",
+    "label": 60,
+    "split": "train",
+    "key": "clean_birds/3504",
+    "sha256": "c2f7fb79212372d17b6b5e6690fa713ac5f5d8ae702e8ebb5f5032072bc061b1"
+  },
+  "a6b8b8a08120da3e84ebdc06": {
+    "id": "3540",
+    "path": "datasets/birds/CUB_200_2011/images/061.Heermann_Gull/Heermann_Gull_0100_45440.jpg",
+    "label": 60,
+    "split": "train",
+    "key": "clean_birds/3540",
+    "sha256": "d2586995b716c489672f540a7e1f3bdcad3cc70bf83ee601d817f0287a0dc870"
+  },
+  "e177983e0949cd72508dc4fa": {
+    "id": "3555",
+    "path": "datasets/birds/CUB_200_2011/images/062.Herring_Gull/Herring_Gull_0094_47172.jpg",
+    "label": 61,
+    "split": "train",
+    "key": "clean_birds/3555",
+    "sha256": "5590ae4e9bc44de7982b0182e26f902fcf776f84e6dbd06ea2ccfdf7eb7db111"
+  },
+  "82abfad60bca028d31ab8da8": {
+    "id": "3588",
+    "path": "datasets/birds/CUB_200_2011/images/062.Herring_Gull/Herring_Gull_0039_46420.jpg",
+    "label": 61,
+    "split": "train",
+    "key": "clean_birds/3588",
+    "sha256": "b1a658a0097ce8ce255be80f93e96e884ca11841248af5a50039cf5a681324e0"
+  },
+  "23e822c3818c8f4f2244faf6": {
+    "id": "3586",
+    "path": "datasets/birds/CUB_200_2011/images/062.Herring_Gull/Herring_Gull_0084_46406.jpg",
+    "label": 61,
+    "split": "train",
+    "key": "clean_birds/3586",
+    "sha256": "490dce5e8926fa925706062a67c76e09284d5412503e27f3ecbf9af7690fab12"
+  },
+  "c1266ea70a6e3927821f812e": {
+    "id": "3653",
+    "path": "datasets/birds/CUB_200_2011/images/063.Ivory_Gull/Ivory_Gull_0055_49353.jpg",
+    "label": 62,
+    "split": "train",
+    "key": "clean_birds/3653",
+    "sha256": "798779e3c39101102d94ab71dce0be42e16df4c6e4d4a523bb29fd82b628e0dc"
+  },
+  "e8df4f1f05cc3cb95914f956": {
+    "id": "3611",
+    "path": "datasets/birds/CUB_200_2011/images/063.Ivory_Gull/Ivory_Gull_0061_49416.jpg",
+    "label": 62,
+    "split": "train",
+    "key": "clean_birds/3611",
+    "sha256": "c4e7a46d97d938b05f864b1c6c17057ac5cc8f8ee33dbed9eb89bff463a0be8b"
+  },
+  "317b0f18a7723ea5d87dcd90": {
+    "id": "3645",
+    "path": "datasets/birds/CUB_200_2011/images/063.Ivory_Gull/Ivory_Gull_0105_49559.jpg",
+    "label": 62,
+    "split": "train",
+    "key": "clean_birds/3645",
+    "sha256": "9b19c9494f77b8c8fd14ed837b54dadc4326262bec03088a70aeb4b6a629dc27"
+  },
+  "959177aafbf60fac992d2509": {
+    "id": "3725",
+    "path": "datasets/birds/CUB_200_2011/images/064.Ring_billed_Gull/Ring_Billed_Gull_0055_51156.jpg",
+    "label": 63,
+    "split": "train",
+    "key": "clean_birds/3725",
+    "sha256": "f1297ced4b5fb693ef92e060e06b4e32da74c6784a6887261e66dc338f2f9ff6"
+  },
+  "1ade77d1773ff4a95a3d9681": {
+    "id": "3676",
+    "path": "datasets/birds/CUB_200_2011/images/064.Ring_billed_Gull/Ring_Billed_Gull_0063_51256.jpg",
+    "label": 63,
+    "split": "train",
+    "key": "clean_birds/3676",
+    "sha256": "d4657c33e69def51357e0524de526822d7f91aed2eb7dc39eae5c691462910b6"
+  },
+  "e2a04d50e4f6334d86741473": {
+    "id": "3703",
+    "path": "datasets/birds/CUB_200_2011/images/064.Ring_billed_Gull/Ring_Billed_Gull_0001_51416.jpg",
+    "label": 63,
+    "split": "train",
+    "key": "clean_birds/3703",
+    "sha256": "a7c1280b464bee8bf1aa04cbca9773d1d0707e0988e9b9a7b7bcc7fd29a7f301"
+  },
+  "4aa28a769a998f1acc27f513": {
+    "id": "3764",
+    "path": "datasets/birds/CUB_200_2011/images/065.Slaty_backed_Gull/Slaty_Backed_Gull_0053_796051.jpg",
+    "label": 64,
+    "split": "train",
+    "key": "clean_birds/3764",
+    "sha256": "65b30dc64e264ca3975d0742cda28e8f999c93d31a3cde535bf2817d0dac252e"
+  },
+  "d8475c9dd08b6bc214d55844": {
+    "id": "3747",
+    "path": "datasets/birds/CUB_200_2011/images/065.Slaty_backed_Gull/Slaty_Backed_Gull_0058_796024.jpg",
+    "label": 64,
+    "split": "train",
+    "key": "clean_birds/3747",
+    "sha256": "7ce6b9650d35c42a9543513c26707a4dcb397e3debd196bcd36952d2e8dba515"
+  },
+  "35e6d783cee1d7903b254244": {
+    "id": "3743",
+    "path": "datasets/birds/CUB_200_2011/images/065.Slaty_backed_Gull/Slaty_Backed_Gull_0077_796017.jpg",
+    "label": 64,
+    "split": "train",
+    "key": "clean_birds/3743",
+    "sha256": "bb2873530a91d99b5cbf63f550efaede88a9b60d1fef716637db4024539f8de2"
+  },
+  "7aa28a83f0dff89834e7493c": {
+    "id": "3792",
+    "path": "datasets/birds/CUB_200_2011/images/066.Western_Gull/Western_Gull_0093_54925.jpg",
+    "label": 65,
+    "split": "train",
+    "key": "clean_birds/3792",
+    "sha256": "3ca084287e315eeefc25de411ca2c13513e0b28ac4a309a9634c3803c0feaf77"
+  },
+  "c36f3f1c308321f899599d0e": {
+    "id": "3781",
+    "path": "datasets/birds/CUB_200_2011/images/066.Western_Gull/Western_Gull_0051_54320.jpg",
+    "label": 65,
+    "split": "train",
+    "key": "clean_birds/3781",
+    "sha256": "3570b04a2c169dbf8cbdd32a19b0455bff30669ea36c383ffd119f3a34f4b54e"
+  },
+  "c14296478f847a97f209cb0b": {
+    "id": "3807",
+    "path": "datasets/birds/CUB_200_2011/images/066.Western_Gull/Western_Gull_0062_53538.jpg",
+    "label": 65,
+    "split": "train",
+    "key": "clean_birds/3807",
+    "sha256": "39f421be8df2fc406274c984fa61405caaa35ff59edbb62f6399cf1a10ee33eb"
+  },
+  "822c8929c29e4bd3a3a86d17": {
+    "id": "3873",
+    "path": "datasets/birds/CUB_200_2011/images/067.Anna_Hummingbird/Anna_Hummingbird_0094_56092.jpg",
+    "label": 66,
+    "split": "train",
+    "key": "clean_birds/3873",
+    "sha256": "fde8fc783ddcc9a5b5957c50f469ed8c0e629c4d46f05169dda667364dbe7e4f"
+  },
+  "f3c14779c25819a607266840": {
+    "id": "3843",
+    "path": "datasets/birds/CUB_200_2011/images/067.Anna_Hummingbird/Anna_Hummingbird_0006_55871.jpg",
+    "label": 66,
+    "split": "train",
+    "key": "clean_birds/3843",
+    "sha256": "92b359abb1369ede33e57285ed3f250df5bacfb1936445d1f8b8f263fc385841"
+  },
+  "4aa57a5abd17722b30887ef6": {
+    "id": "3889",
+    "path": "datasets/birds/CUB_200_2011/images/067.Anna_Hummingbird/Anna_Hummingbird_0115_55766.jpg",
+    "label": 66,
+    "split": "train",
+    "key": "clean_birds/3889",
+    "sha256": "e6c32f4c362a0cb13ac9ac7e5b7dcc6571127551bffda0fcb3e85ae4a15eec14"
+  },
+  "6cf9df535ab9143ef0ad7d2e": {
+    "id": "3913",
+    "path": "datasets/birds/CUB_200_2011/images/068.Ruby_throated_Hummingbird/Ruby_Throated_Hummingbird_0042_57431.jpg",
+    "label": 67,
+    "split": "train",
+    "key": "clean_birds/3913",
+    "sha256": "55fba01b77445fdceebb56b7d649fdd3f7f438dbb2ebeae04be0230b9577b8c1"
+  },
+  "9497e99b58fefa482964a7d9": {
+    "id": "3902",
+    "path": "datasets/birds/CUB_200_2011/images/068.Ruby_throated_Hummingbird/Ruby_Throated_Hummingbird_0088_57366.jpg",
+    "label": 67,
+    "split": "train",
+    "key": "clean_birds/3902",
+    "sha256": "42fce17f04fc65492a7a71f80052372fe71d5d50b577c9a71104b66e5669900f"
+  },
+  "6759a9a6f9c2ec9fe9a008f2": {
+    "id": "3912",
+    "path": "datasets/birds/CUB_200_2011/images/068.Ruby_throated_Hummingbird/Ruby_Throated_Hummingbird_0030_57422.jpg",
+    "label": 67,
+    "split": "train",
+    "key": "clean_birds/3912",
+    "sha256": "6503a5597fe196b11113abce7dbc557298517d24e08be461ab3a12a2ee68699f"
+  },
+  "0786b4f885bfeda349282d8a": {
+    "id": "4005",
+    "path": "datasets/birds/CUB_200_2011/images/069.Rufous_Hummingbird/Rufous_Hummingbird_0091_60551.jpg",
+    "label": 68,
+    "split": "train",
+    "key": "clean_birds/4005",
+    "sha256": "12391c3190db716a34e79440d3db224150bc8339ef9f973c1a730946905dd71a"
+  },
+  "6333133b8a4307d84b1e8e27": {
+    "id": "4012",
+    "path": "datasets/birds/CUB_200_2011/images/069.Rufous_Hummingbird/Rufous_Hummingbird_0095_60360.jpg",
+    "label": 68,
+    "split": "train",
+    "key": "clean_birds/4012",
+    "sha256": "9962e2c51cd5919c79074e600833505ed761bf38f361c5e798ec17570e13d675"
+  },
+  "9338dc748aa3d579c793a52c": {
+    "id": "3962",
+    "path": "datasets/birds/CUB_200_2011/images/069.Rufous_Hummingbird/Rufous_Hummingbird_0031_58391.jpg",
+    "label": 68,
+    "split": "train",
+    "key": "clean_birds/3962",
+    "sha256": "eb73e2a2b059a665cb76f378b1d9f925e09d465b6c7c28560e94bad294e53ed0"
+  },
+  "53a06cf98d39c7d418c9dcbf": {
+    "id": "4074",
+    "path": "datasets/birds/CUB_200_2011/images/070.Green_Violetear/Green_Violetear_0103_795644.jpg",
+    "label": 69,
+    "split": "train",
+    "key": "clean_birds/4074",
+    "sha256": "8a2bac1d0a681371522e0c3a10c0c4bc341eb4172fee4cf3f8258c77db87c0e6"
+  },
+  "39b2d3826a03370fb2115270": {
+    "id": "4027",
+    "path": "datasets/birds/CUB_200_2011/images/070.Green_Violetear/Green_Violetear_0013_795684.jpg",
+    "label": 69,
+    "split": "train",
+    "key": "clean_birds/4027",
+    "sha256": "5d1f9d45fdfa79ad022e0efe22f45be34790e868411ac6820aef8c88bb2810bc"
+  },
+  "f175a2baf0527330c10a02a4": {
+    "id": "4075",
+    "path": "datasets/birds/CUB_200_2011/images/070.Green_Violetear/Green_Violetear_0095_795646.jpg",
+    "label": 69,
+    "split": "train",
+    "key": "clean_birds/4075",
+    "sha256": "a35069e898dbd51f2501867443c73151c5e18cd5c2abc18fd2c700389c6ca82a"
+  },
+  "c29dcd309c20439f98e83e2a": {
+    "id": "4131",
+    "path": "datasets/birds/CUB_200_2011/images/071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0041_60891.jpg",
+    "label": 70,
+    "split": "train",
+    "key": "clean_birds/4131",
+    "sha256": "27e73aba70f0b1d15a1f394d4f0bbc213efed58a7629c8c4899d707413676c3b"
+  },
+  "1247cbf2d8ccdffe38ea2f78": {
+    "id": "4090",
+    "path": "datasets/birds/CUB_200_2011/images/071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0061_61049.jpg",
+    "label": 70,
+    "split": "train",
+    "key": "clean_birds/4090",
+    "sha256": "1a74a25a1b84d42d3017254ef14f7b51210cb974568ada90985efc131942383f"
+  },
+  "fe472baf1c59036dae384044": {
+    "id": "4117",
+    "path": "datasets/birds/CUB_200_2011/images/071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0068_797093.jpg",
+    "label": 70,
+    "split": "train",
+    "key": "clean_birds/4117",
+    "sha256": "a7c5631b5372d345ee6f3c4b348266c1f339adecdba5da68ccaed4f363065e24"
+  },
+  "19a299af84e21d3ba5ee7000": {
+    "id": "4147",
+    "path": "datasets/birds/CUB_200_2011/images/072.Pomarine_Jaeger/Pomarine_Jaeger_0072_795743.jpg",
+    "label": 71,
+    "split": "train",
+    "key": "clean_birds/4147",
+    "sha256": "d7ed6d1ff1731a9c7ff335fbe447803f319994a21c8248ef9eac79766f318da5"
+  },
+  "6b27a86520cc17fcbfd63fa3": {
+    "id": "4188",
+    "path": "datasets/birds/CUB_200_2011/images/072.Pomarine_Jaeger/Pomarine_Jaeger_0079_61370.jpg",
+    "label": 71,
+    "split": "train",
+    "key": "clean_birds/4188",
+    "sha256": "1c3af67671e2cccb67ea8003daf1cb54d4752f5ded5b178b5ec178aa087978ca"
+  },
+  "26a01301048e9c6c19d22d03": {
+    "id": "4157",
+    "path": "datasets/birds/CUB_200_2011/images/072.Pomarine_Jaeger/Pomarine_Jaeger_0020_795761.jpg",
+    "label": 71,
+    "split": "train",
+    "key": "clean_birds/4157",
+    "sha256": "06cb831f92eb3eebce2985f9c4676c4d2d409cb8ed298c66a901af22eaaa1c32"
+  },
+  "14ad70cd2150871670cd3f9b": {
+    "id": "4239",
+    "path": "datasets/birds/CUB_200_2011/images/073.Blue_Jay/Blue_Jay_0003_63408.jpg",
+    "label": 72,
+    "split": "train",
+    "key": "clean_birds/4239",
+    "sha256": "7905440a99e215524201882bd2a3452ddb650e636494c752b4a2d0504173896d"
+  },
+  "85a2bb810d8442977fbfaf1b": {
+    "id": "4218",
+    "path": "datasets/birds/CUB_200_2011/images/073.Blue_Jay/Blue_Jay_0089_61521.jpg",
+    "label": 72,
+    "split": "train",
+    "key": "clean_birds/4218",
+    "sha256": "17fa21745dd1a2df8d6cb89a6ddaf317c471153a6ea47f18137a709b345473df"
+  },
+  "8184249672e9b9b7aa3b3b70": {
+    "id": "4208",
+    "path": "datasets/birds/CUB_200_2011/images/073.Blue_Jay/Blue_Jay_0075_63021.jpg",
+    "label": 72,
+    "split": "train",
+    "key": "clean_birds/4208",
+    "sha256": "5738b3e5374769e9d690c8bf2891466069cf793d7fb831eb80710f46c780ec08"
+  },
+  "5f9cd47d11e3c71d914bbb03": {
+    "id": "4309",
+    "path": "datasets/birds/CUB_200_2011/images/074.Florida_Jay/Florida_Jay_0008_64482.jpg",
+    "label": 73,
+    "split": "train",
+    "key": "clean_birds/4309",
+    "sha256": "44c76e1b2903f7704e39c38097a47ccf48f1c06d948ab4d6e117ea887793395a"
+  },
+  "9fc6698846a4af3ec87fd4a1": {
+    "id": "4296",
+    "path": "datasets/birds/CUB_200_2011/images/074.Florida_Jay/Florida_Jay_0108_64694.jpg",
+    "label": 73,
+    "split": "train",
+    "key": "clean_birds/4296",
+    "sha256": "a26201b1013ce333bee8b998840d03f2162e6c4ae91c2ac1945c8f26aae7cbe0"
+  },
+  "e0dc97ce337527b2319b7662": {
+    "id": "4306",
+    "path": "datasets/birds/CUB_200_2011/images/074.Florida_Jay/Florida_Jay_0002_64476.jpg",
+    "label": 73,
+    "split": "train",
+    "key": "clean_birds/4306",
+    "sha256": "6e3e68ae8dc91db3f0af5430fc4003d080e8a462ad9e8452f0badc1646e78800"
+  },
+  "17afd09ede42995c4ada2486": {
+    "id": "4343",
+    "path": "datasets/birds/CUB_200_2011/images/075.Green_Jay/Green_Jay_0051_65662.jpg",
+    "label": 74,
+    "split": "train",
+    "key": "clean_birds/4343",
+    "sha256": "2c752da32c9d11ef0964bd3f20f11d6db1b1e8d2a3e395c28a05518b018e0467"
+  },
+  "ebbad6eac00712ef36267de2": {
+    "id": "4341",
+    "path": "datasets/birds/CUB_200_2011/images/075.Green_Jay/Green_Jay_0003_65767.jpg",
+    "label": 74,
+    "split": "train",
+    "key": "clean_birds/4341",
+    "sha256": "f5cf604cc54b50fe31ad86be5933340f5938c43ffd32fb22f6ea2182575c07d4"
+  },
+  "ede8609375dc7ebc7e6c3e12": {
+    "id": "4352",
+    "path": "datasets/birds/CUB_200_2011/images/075.Green_Jay/Green_Jay_0102_65813.jpg",
+    "label": 74,
+    "split": "train",
+    "key": "clean_birds/4352",
+    "sha256": "3e27c71341c1c671e0da7337f01ab6b49ebc752e3094d4184d715f2faa0242a0"
+  },
+  "1a475100653db8eac0e13fb7": {
+    "id": "4385",
+    "path": "datasets/birds/CUB_200_2011/images/076.Dark_eyed_Junco/Dark_Eyed_Junco_0103_67700.jpg",
+    "label": 75,
+    "split": "train",
+    "key": "clean_birds/4385",
+    "sha256": "d20344de1328e76769bb0114511cd9ea5e361bbfb22723744f48a32257f45842"
+  },
+  "5091eb10b51eec7a3d8bf843": {
+    "id": "4428",
+    "path": "datasets/birds/CUB_200_2011/images/076.Dark_eyed_Junco/Dark_Eyed_Junco_0056_67498.jpg",
+    "label": 75,
+    "split": "train",
+    "key": "clean_birds/4428",
+    "sha256": "7631784838d2d826f19d79a05e9728be74ed4362a9d48d36cb9ef4b687cce130"
+  },
+  "ed45356c3f566e4b4b2e50a6": {
+    "id": "4427",
+    "path": "datasets/birds/CUB_200_2011/images/076.Dark_eyed_Junco/Dark_Eyed_Junco_0048_66981.jpg",
+    "label": 75,
+    "split": "train",
+    "key": "clean_birds/4427",
+    "sha256": "f7e09566328fc68a921fdde1286918cf61b48cca5d49028ce8013764cc241379"
+  },
+  "7a9197b091857ee4db8c6b80": {
+    "id": "4490",
+    "path": "datasets/birds/CUB_200_2011/images/077.Tropical_Kingbird/Tropical_Kingbird_0018_69619.jpg",
+    "label": 76,
+    "split": "train",
+    "key": "clean_birds/4490",
+    "sha256": "db177217ee3a2cece62cda045b53f122c6d4fd300b63528e1f257ce6931ebbf9"
+  },
+  "37f7765cefd10309ce89202e": {
+    "id": "4489",
+    "path": "datasets/birds/CUB_200_2011/images/077.Tropical_Kingbird/Tropical_Kingbird_0007_69361.jpg",
+    "label": 76,
+    "split": "train",
+    "key": "clean_birds/4489",
+    "sha256": "4efe5696acfd35968046f1ab05ac900b1692c8647dc3029da36ae3aa8aed03db"
+  },
+  "6f8b829a679fd0084c5f8206": {
+    "id": "4435",
+    "path": "datasets/birds/CUB_200_2011/images/077.Tropical_Kingbird/Tropical_Kingbird_0098_69642.jpg",
+    "label": 76,
+    "split": "train",
+    "key": "clean_birds/4435",
+    "sha256": "b617e41a80de8ff24ae3d5ee0119a1bbd8b8eb66aa72625fb5d0a430abd14e9f"
+  },
+  "9227c8c8c0f030752b747d04": {
+    "id": "4534",
+    "path": "datasets/birds/CUB_200_2011/images/078.Gray_Kingbird/Gray_Kingbird_0050_70056.jpg",
+    "label": 77,
+    "split": "train",
+    "key": "clean_birds/4534",
+    "sha256": "fc75a5fa3aa25df9ea4821e22470181aef1722f8466aefd5587d296900da1d3a"
+  },
+  "e3dcb35509d454560c004105": {
+    "id": "4509",
+    "path": "datasets/birds/CUB_200_2011/images/078.Gray_Kingbird/Gray_Kingbird_0018_70241.jpg",
+    "label": 77,
+    "split": "train",
+    "key": "clean_birds/4509",
+    "sha256": "19ba71451343cdc5f43c776516f01f4137065b47aaf2aabe3fdd69517891dd6b"
+  },
+  "12a72b6d3c2ffb5d7a307005": {
+    "id": "4546",
+    "path": "datasets/birds/CUB_200_2011/images/078.Gray_Kingbird/Gray_Kingbird_0030_70110.jpg",
+    "label": 77,
+    "split": "train",
+    "key": "clean_birds/4546",
+    "sha256": "57751da02c7dd14568eada1f67d9452a32132c05475a37a2fe56a04b49486610"
+  },
+  "2de5b0bff5e37e714f11b1d7": {
+    "id": "4581",
+    "path": "datasets/birds/CUB_200_2011/images/079.Belted_Kingfisher/Belted_Kingfisher_0041_70595.jpg",
+    "label": 78,
+    "split": "train",
+    "key": "clean_birds/4581",
+    "sha256": "f73e58f1ee819a640edb89023c8ae2c4128d101841ff1ebc90fdd8c3dea1c55c"
+  },
+  "fd40221ed3e3dacb79b4b823": {
+    "id": "4570",
+    "path": "datasets/birds/CUB_200_2011/images/079.Belted_Kingfisher/Belted_Kingfisher_0013_70753.jpg",
+    "label": 78,
+    "split": "train",
+    "key": "clean_birds/4570",
+    "sha256": "e68c46988a906039ef7a2e2b5ea2c11b81188b45e4b8b2798867f8b0f65f6936"
+  },
+  "afafc6b21ca32addcc361085": {
+    "id": "4580",
+    "path": "datasets/birds/CUB_200_2011/images/079.Belted_Kingfisher/Belted_Kingfisher_0024_70538.jpg",
+    "label": 78,
+    "split": "train",
+    "key": "clean_birds/4580",
+    "sha256": "1fda149c5300d8f2dc40bcfa4e3fa582774decf3dddbbc67ff03ae0a70b8a3ce"
+  },
+  "53ecb5f6bc1bff3e0c5dfb24": {
+    "id": "4616",
+    "path": "datasets/birds/CUB_200_2011/images/080.Green_Kingfisher/Green_Kingfisher_0018_71189.jpg",
+    "label": 79,
+    "split": "train",
+    "key": "clean_birds/4616",
+    "sha256": "be5b79f0b735211eb9e547607c2089c4535facf9f793d53dc74b4e07aa4ba110"
+  },
+  "b46e61cdfc74d28f31eefd3b": {
+    "id": "4645",
+    "path": "datasets/birds/CUB_200_2011/images/080.Green_Kingfisher/Green_Kingfisher_0027_71048.jpg",
+    "label": 79,
+    "split": "train",
+    "key": "clean_birds/4645",
+    "sha256": "3185189c01ab75939e19433d1989554be7407ae916cb250a02d9045dbcc91fd7"
+  },
+  "ef5c5f8ccdfe2ab2c0837a5d": {
+    "id": "4661",
+    "path": "datasets/birds/CUB_200_2011/images/080.Green_Kingfisher/Green_Kingfisher_0059_71119.jpg",
+    "label": 79,
+    "split": "train",
+    "key": "clean_birds/4661",
+    "sha256": "3c0d82ac611b7fd30f6a942d1612a4e44fc4c7fb3163c250c31de106408bac5a"
+  },
+  "5f6cd5be59d597e2db9592d6": {
+    "id": "4727",
+    "path": "datasets/birds/CUB_200_2011/images/081.Pied_Kingfisher/Pied_Kingfisher_0019_72659.jpg",
+    "label": 80,
+    "split": "train",
+    "key": "clean_birds/4727",
+    "sha256": "1f7a7d03491587c2c7cf5be0db027742f5b5a05dea3abe329cc00adafd31f775"
+  },
+  "9bf0e178cc88706b317752d4": {
+    "id": "4674",
+    "path": "datasets/birds/CUB_200_2011/images/081.Pied_Kingfisher/Pied_Kingfisher_0080_72199.jpg",
+    "label": 80,
+    "split": "train",
+    "key": "clean_birds/4674",
+    "sha256": "521d0f1109ab2adabac3ea58676fa8bc67dd29a2417fd576a2f3009710e4bee0"
+  },
+  "39f62fc3e9671c5f93a67d4f": {
+    "id": "4694",
+    "path": "datasets/birds/CUB_200_2011/images/081.Pied_Kingfisher/Pied_Kingfisher_0026_71875.jpg",
+    "label": 80,
+    "split": "train",
+    "key": "clean_birds/4694",
+    "sha256": "2400febacf6acf56dfbe13f098ed463bb4f8238fd9cfd009b292dd9f6b52c336"
+  },
+  "f5ce8320df907d34c3f7c644": {
+    "id": "4767",
+    "path": "datasets/birds/CUB_200_2011/images/082.Ringed_Kingfisher/Ringed_Kingfisher_0056_72863.jpg",
+    "label": 81,
+    "split": "train",
+    "key": "clean_birds/4767",
+    "sha256": "7e5b8e04c2dc5c9258b4460bccb2b337eb116c99be05e65ba3a056bf1df4835d"
+  },
+  "ddf538e8865a6c10c8b48c33": {
+    "id": "4792",
+    "path": "datasets/birds/CUB_200_2011/images/082.Ringed_Kingfisher/Ringed_Kingfisher_0071_72958.jpg",
+    "label": 81,
+    "split": "train",
+    "key": "clean_birds/4792",
+    "sha256": "92512b83e3f9b094a9f7ce503fba15d624edfecea83dcd27c007f54f20932a52"
+  },
+  "2b530cdcf9148fa18ae5cbef": {
+    "id": "4768",
+    "path": "datasets/birds/CUB_200_2011/images/082.Ringed_Kingfisher/Ringed_Kingfisher_0026_72867.jpg",
+    "label": 81,
+    "split": "train",
+    "key": "clean_birds/4768",
+    "sha256": "bb5dce16e6a8472e6b60c589c086b46977f2ea3f08a4497d0e4b86ad1c111ddc"
+  },
+  "76dc6801b3cd696494423556": {
+    "id": "4840",
+    "path": "datasets/birds/CUB_200_2011/images/083.White_breasted_Kingfisher/White_Breasted_Kingfisher_0074_73408.jpg",
+    "label": 82,
+    "split": "train",
+    "key": "clean_birds/4840",
+    "sha256": "43b4abfd09f95eced0d839ad16e12cb81c51e8807d344edd4bb99b9a787e5501"
+  },
+  "19b52852fd49dffa525754f1": {
+    "id": "4839",
+    "path": "datasets/birds/CUB_200_2011/images/083.White_breasted_Kingfisher/White_Breasted_Kingfisher_0109_73683.jpg",
+    "label": 82,
+    "split": "train",
+    "key": "clean_birds/4839",
+    "sha256": "c66946306024cd3f33e4f32d5b404e0c44af2476096e19b08e1fe33636882f62"
+  },
+  "c5610ffce398aa5ebc455746": {
+    "id": "4801",
+    "path": "datasets/birds/CUB_200_2011/images/083.White_breasted_Kingfisher/White_Breasted_Kingfisher_0053_73476.jpg",
+    "label": 82,
+    "split": "train",
+    "key": "clean_birds/4801",
+    "sha256": "d4a334db0005b92d1c1ea797f6da3f5c1b67f0f51f4e4c10ba5c99cedbd9e314"
+  },
+  "4620650d0d5e269fccaec922": {
+    "id": "4858",
+    "path": "datasets/birds/CUB_200_2011/images/084.Red_legged_Kittiwake/Red_Legged_Kittiwake_0032_795399.jpg",
+    "label": 83,
+    "split": "train",
+    "key": "clean_birds/4858",
+    "sha256": "193eacc1d7fc51e9193700e12d3859a1fbca430859dfbf29284ab3f40ab0d669"
+  },
+  "052294034f53522a65d3f9cc": {
+    "id": "4877",
+    "path": "datasets/birds/CUB_200_2011/images/084.Red_legged_Kittiwake/Red_Legged_Kittiwake_0006_795436.jpg",
+    "label": 83,
+    "split": "train",
+    "key": "clean_birds/4877",
+    "sha256": "7b910583d93f09f8dffc4b40d8a1910bacf8d70e290bbaefb8a85701c516ded7"
+  },
+  "a64096c9ef86a61f354800e3": {
+    "id": "4853",
+    "path": "datasets/birds/CUB_200_2011/images/084.Red_legged_Kittiwake/Red_Legged_Kittiwake_0001_795394.jpg",
+    "label": 83,
+    "split": "train",
+    "key": "clean_birds/4853",
+    "sha256": "f689daa994ade615ad31845de4e12297f4d56c54204fdb5755920ac70ecfebf7"
+  },
+  "70e770a1a0671db69fc42270": {
+    "id": "4947",
+    "path": "datasets/birds/CUB_200_2011/images/085.Horned_Lark/Horned_Lark_0049_74574.jpg",
+    "label": 84,
+    "split": "train",
+    "key": "clean_birds/4947",
+    "sha256": "643d675f7ecbf3d32357d2cf9b2d78780447153ea7a0d3a0075af589a05b7775"
+  },
+  "eeefa20fdce6209d824aeb02": {
+    "id": "4906",
+    "path": "datasets/birds/CUB_200_2011/images/085.Horned_Lark/Horned_Lark_0067_75266.jpg",
+    "label": 84,
+    "split": "train",
+    "key": "clean_birds/4906",
+    "sha256": "701979fb07f9a31ffc6774700a542bbfad7d7a1c035ad786ea9f0adad79b7032"
+  },
+  "b39a9d9f5940570bf67c63fd": {
+    "id": "4959",
+    "path": "datasets/birds/CUB_200_2011/images/085.Horned_Lark/Horned_Lark_0059_74144.jpg",
+    "label": 84,
+    "split": "train",
+    "key": "clean_birds/4959",
+    "sha256": "6395e4ff0482bde9d192bbd578dd50834ca42595232b6e3e26961cc4a680986c"
+  },
+  "e7e5e81fd6ec445f20796239": {
+    "id": "5022",
+    "path": "datasets/birds/CUB_200_2011/images/086.Pacific_Loon/Pacific_Loon_0029_75495.jpg",
+    "label": 85,
+    "split": "train",
+    "key": "clean_birds/5022",
+    "sha256": "0c761bbbd4ca1455ba83e46b9b614cb318c20072f1a0147260863232e85a7290"
+  },
+  "0310bb991077bc5d2712212a": {
+    "id": "4992",
+    "path": "datasets/birds/CUB_200_2011/images/086.Pacific_Loon/Pacific_Loon_0057_75854.jpg",
+    "label": 85,
+    "split": "train",
+    "key": "clean_birds/4992",
+    "sha256": "d3aa0b3d2ff38b3747040899217b4b95dada4c045d69e104d8eaacd181491991"
+  },
+  "a664f9be2f270a31b151d34b": {
+    "id": "5011",
+    "path": "datasets/birds/CUB_200_2011/images/086.Pacific_Loon/Pacific_Loon_0015_75443.jpg",
+    "label": 85,
+    "split": "train",
+    "key": "clean_birds/5011",
+    "sha256": "57318ca0aca264b4cf8e1c5b6abc921104b7a969019d60f2153e48487156a1bc"
+  },
+  "87b8bb00d60254a617212f01": {
+    "id": "5073",
+    "path": "datasets/birds/CUB_200_2011/images/087.Mallard/Mallard_0030_77143.jpg",
+    "label": 86,
+    "split": "train",
+    "key": "clean_birds/5073",
+    "sha256": "9fb83238619c4252c534f90667c78dc7cc2f6ba908077bd737c7ab3ee370ea1c"
+  },
+  "766e6e16416b2dcb52a77d25": {
+    "id": "5053",
+    "path": "datasets/birds/CUB_200_2011/images/087.Mallard/Mallard_0018_76511.jpg",
+    "label": 86,
+    "split": "train",
+    "key": "clean_birds/5053",
+    "sha256": "a6cf201a6139398be8215f3780fb521c0e34daa18900b6efabca5b90dedb3ea7"
+  },
+  "f136a9879c5ba9a73eedbd27": {
+    "id": "5064",
+    "path": "datasets/birds/CUB_200_2011/images/087.Mallard/Mallard_0136_76593.jpg",
+    "label": 86,
+    "split": "train",
+    "key": "clean_birds/5064",
+    "sha256": "c245c58fd3aca556b1877f70f8c8b127c6f504619b88073bf2b47391e3a5238e"
+  },
+  "a7391a4d59985ff044939071": {
+    "id": "5099",
+    "path": "datasets/birds/CUB_200_2011/images/088.Western_Meadowlark/Western_Meadowlark_0098_78382.jpg",
+    "label": 87,
+    "split": "train",
+    "key": "clean_birds/5099",
+    "sha256": "36ad557b8095cf9802703b6eb5ba876082b38c7881fa41b87ca0895560e02ab1"
+  },
+  "6a2f8008508917e1eda1211e": {
+    "id": "5144",
+    "path": "datasets/birds/CUB_200_2011/images/088.Western_Meadowlark/Western_Meadowlark_0069_78587.jpg",
+    "label": 87,
+    "split": "train",
+    "key": "clean_birds/5144",
+    "sha256": "bd92bb79edfaa5b8bf7dfdb1f581ba339ec6858343f653fd159dd9798c35cb14"
+  },
+  "694fbe7a156760e4e78cb1ac": {
+    "id": "5112",
+    "path": "datasets/birds/CUB_200_2011/images/088.Western_Meadowlark/Western_Meadowlark_0024_78432.jpg",
+    "label": 87,
+    "split": "train",
+    "key": "clean_birds/5112",
+    "sha256": "773f53c144b2b21d3c4922ce338a216d188f1641505db87a0f748e093800f954"
+  },
+  "042fc497ff4e9b4f28abb168": {
+    "id": "5200",
+    "path": "datasets/birds/CUB_200_2011/images/089.Hooded_Merganser/Hooded_Merganser_0070_79054.jpg",
+    "label": 88,
+    "split": "train",
+    "key": "clean_birds/5200",
+    "sha256": "f3fbd424804f0707d1f35af3af8e13e01febf2728650939c55a120e3bbfac096"
+  },
+  "d3212c90087e85f2d22d4987": {
+    "id": "5153",
+    "path": "datasets/birds/CUB_200_2011/images/089.Hooded_Merganser/Hooded_Merganser_0053_796728.jpg",
+    "label": 88,
+    "split": "train",
+    "key": "clean_birds/5153",
+    "sha256": "deb04e05b1d82a76e838277f22831f1f2f39c8b1fb8c42d98e16d7d2f5d793d4"
+  },
+  "fdad898e4db236bcf521e560": {
+    "id": "5149",
+    "path": "datasets/birds/CUB_200_2011/images/089.Hooded_Merganser/Hooded_Merganser_0085_79146.jpg",
+    "label": 88,
+    "split": "train",
+    "key": "clean_birds/5149",
+    "sha256": "b5857c2a04ae05389e42cb0085b8436fad7c19b1b6325e4679340d279eaeb30a"
+  },
+  "c913c01434fe2adadb9f03f0": {
+    "id": "5222",
+    "path": "datasets/birds/CUB_200_2011/images/090.Red_breasted_Merganser/Red_Breasted_Merganser_0002_79447.jpg",
+    "label": 89,
+    "split": "train",
+    "key": "clean_birds/5222",
+    "sha256": "b7a5c1bc12ea57ac84b0a1ff07beefbc20b293d9192ddfa3c21ef730efacb786"
+  },
+  "5b5d3952f9563922b7af6b9f": {
+    "id": "5215",
+    "path": "datasets/birds/CUB_200_2011/images/090.Red_breasted_Merganser/Red_Breasted_Merganser_0021_79168.jpg",
+    "label": 89,
+    "split": "train",
+    "key": "clean_birds/5215",
+    "sha256": "e4a9ae64f4b6f6e9b2ba146202a2bb77e36b8edca1f0f9b85e7254e5a509c0d5"
+  },
+  "c14a72a181dad09382407eed": {
+    "id": "5230",
+    "path": "datasets/birds/CUB_200_2011/images/090.Red_breasted_Merganser/Red_Breasted_Merganser_0040_79207.jpg",
+    "label": 89,
+    "split": "train",
+    "key": "clean_birds/5230",
+    "sha256": "f8c91b1eff9d01033c8f762f73a95f5e9745f92eb045d02efefbd102b75e12a2"
+  },
+  "a2a3281f8cc0afc375454a60": {
+    "id": "5302",
+    "path": "datasets/birds/CUB_200_2011/images/091.Mockingbird/Mockingbird_0019_81296.jpg",
+    "label": 90,
+    "split": "train",
+    "key": "clean_birds/5302",
+    "sha256": "1b257a368f983b6f1cae6d77ce464a8a0f20cc13b8c6e6e32e2f4f62c68a1e7d"
+  },
+  "9deece4f4319a6344a63b28e": {
+    "id": "5287",
+    "path": "datasets/birds/CUB_200_2011/images/091.Mockingbird/Mockingbird_0008_81226.jpg",
+    "label": 90,
+    "split": "train",
+    "key": "clean_birds/5287",
+    "sha256": "428fc5edd2727216e168f046c207ff9ad5d8186e8f06aad8f9ea2f58b3512e0e"
+  },
+  "3608b14d99e082291e1dc700": {
+    "id": "5295",
+    "path": "datasets/birds/CUB_200_2011/images/091.Mockingbird/Mockingbird_0094_80232.jpg",
+    "label": 90,
+    "split": "train",
+    "key": "clean_birds/5295",
+    "sha256": "3fe35c24e8692c33d08bf34efa10b49451c0ce9b0a573e2998aa72732088a059"
+  },
+  "7a9b0643285a70797f5c424a": {
+    "id": "5354",
+    "path": "datasets/birds/CUB_200_2011/images/092.Nighthawk/Nighthawk_0019_83850.jpg",
+    "label": 91,
+    "split": "train",
+    "key": "clean_birds/5354",
+    "sha256": "e448334b5cda2555451f2573df369d29b4fabe9f01597f85e337652301d0ad3b"
+  },
+  "c3ab9fcefe868a7b30a3f958": {
+    "id": "5348",
+    "path": "datasets/birds/CUB_200_2011/images/092.Nighthawk/Nighthawk_0045_82807.jpg",
+    "label": 91,
+    "split": "train",
+    "key": "clean_birds/5348",
+    "sha256": "6c381b171327f1c26ff8219364107bab87e5c3aed655fd4fa8da36dc5fd5912b"
+  },
+  "51f1643f1b7a8c03fb35b070": {
+    "id": "5375",
+    "path": "datasets/birds/CUB_200_2011/images/092.Nighthawk/Nighthawk_0063_795339.jpg",
+    "label": 91,
+    "split": "train",
+    "key": "clean_birds/5375",
+    "sha256": "4faa28f5614ff4c80e65321861686d46c42a994af604f5f5b9f76182960dddbb"
+  },
+  "107c567333adf9e2de24bffe": {
+    "id": "5442",
+    "path": "datasets/birds/CUB_200_2011/images/093.Clark_Nutcracker/Clark_Nutcracker_0082_85477.jpg",
+    "label": 92,
+    "split": "train",
+    "key": "clean_birds/5442",
+    "sha256": "153eccecd59474da70a322b8bae99d3aac6fe1c61d9c38cea73e2b0def368331"
+  },
+  "5d6503a80614bbda6ec64ed5": {
+    "id": "5400",
+    "path": "datasets/birds/CUB_200_2011/images/093.Clark_Nutcracker/Clark_Nutcracker_0101_85656.jpg",
+    "label": 92,
+    "split": "train",
+    "key": "clean_birds/5400",
+    "sha256": "21e367776006aee19baa55d301a2d9872940af29a4ab0bb3cca34a12b30bde8d"
+  },
+  "2623b2d7e5421a2ae11976fc": {
+    "id": "5397",
+    "path": "datasets/birds/CUB_200_2011/images/093.Clark_Nutcracker/Clark_Nutcracker_0071_85125.jpg",
+    "label": 92,
+    "split": "train",
+    "key": "clean_birds/5397",
+    "sha256": "c6e3e3ac46e5ceb6adca251a525479fb9cbecaea1b13f867e04f84efa652a869"
+  },
+  "a2ca9debe9cd748650490d3a": {
+    "id": "5465",
+    "path": "datasets/birds/CUB_200_2011/images/094.White_breasted_Nuthatch/White_Breasted_Nuthatch_0094_86156.jpg",
+    "label": 93,
+    "split": "train",
+    "key": "clean_birds/5465",
+    "sha256": "264f280d041beea9bab8d857d4bb14ac8f1cc5916194d1a5836dd77f84b2712e"
+  },
+  "2013b06a1a75e502dda1c62c": {
+    "id": "5504",
+    "path": "datasets/birds/CUB_200_2011/images/094.White_breasted_Nuthatch/White_Breasted_Nuthatch_0128_86947.jpg",
+    "label": 93,
+    "split": "train",
+    "key": "clean_birds/5504",
+    "sha256": "d9420cc73a0cfba2d65405479d1fe54e6aee0fb66f9f5c766acbbc00501d25bd"
+  },
+  "d1022ae77535999647896eba": {
+    "id": "5484",
+    "path": "datasets/birds/CUB_200_2011/images/094.White_breasted_Nuthatch/White_Breasted_Nuthatch_0047_85819.jpg",
+    "label": 93,
+    "split": "train",
+    "key": "clean_birds/5484",
+    "sha256": "406b11b818dfee98739ee7050ac46d7d1f64aa32d1757ec45749bba05cfa1349"
+  },
+  "6b14705ab9c7ece77e0cf07c": {
+    "id": "5534",
+    "path": "datasets/birds/CUB_200_2011/images/095.Baltimore_Oriole/Baltimore_Oriole_0102_88818.jpg",
+    "label": 94,
+    "split": "train",
+    "key": "clean_birds/5534",
+    "sha256": "a21287a4e648f786202e745e58ffc6d6d3c03a2d7318b9e79986da0e7a3de2c5"
+  },
+  "9f155a71b84599bdc5d87798": {
+    "id": "5549",
+    "path": "datasets/birds/CUB_200_2011/images/095.Baltimore_Oriole/Baltimore_Oriole_0120_88403.jpg",
+    "label": 94,
+    "split": "train",
+    "key": "clean_birds/5549",
+    "sha256": "0016451ffc921299d246789c0c5aba995cff6ade8d95cbb45d8487aa3640d1e1"
+  },
+  "9f1aed9eda20904ea8e41ac8": {
+    "id": "5517",
+    "path": "datasets/birds/CUB_200_2011/images/095.Baltimore_Oriole/Baltimore_Oriole_0106_89680.jpg",
+    "label": 94,
+    "split": "train",
+    "key": "clean_birds/5517",
+    "sha256": "f2d299b10833db6ce4a03d9813cad9f25cc19df19e63142a1e9e0a50cfbe9a0a"
+  },
+  "17403b15471876028eeae360": {
+    "id": "5593",
+    "path": "datasets/birds/CUB_200_2011/images/096.Hooded_Oriole/Hooded_Oriole_0076_90895.jpg",
+    "label": 95,
+    "split": "train",
+    "key": "clean_birds/5593",
+    "sha256": "62cefc39a463bf11be75f2120b4e59f725651b4595d45c59c1d655658a461600"
+  },
+  "2d9dc2ad1a037f974e6755c7": {
+    "id": "5619",
+    "path": "datasets/birds/CUB_200_2011/images/096.Hooded_Oriole/Hooded_Oriole_0074_91081.jpg",
+    "label": 95,
+    "split": "train",
+    "key": "clean_birds/5619",
+    "sha256": "1e41d94e68d2572ea500af39e80e1c3e5f5b3654215c16d1ed2a65a2be08db5b"
+  },
+  "e02d63117e008ee680cefdb5": {
+    "id": "5601",
+    "path": "datasets/birds/CUB_200_2011/images/096.Hooded_Oriole/Hooded_Oriole_0054_90849.jpg",
+    "label": 95,
+    "split": "train",
+    "key": "clean_birds/5601",
+    "sha256": "0959ab34e44160888b06920d6ca8f0f202787ac33c3b961f22e073d74da44900"
+  },
+  "eacbeb097a95537184b87a30": {
+    "id": "5681",
+    "path": "datasets/birds/CUB_200_2011/images/097.Orchard_Oriole/Orchard_Oriole_0046_91646.jpg",
+    "label": 96,
+    "split": "train",
+    "key": "clean_birds/5681",
+    "sha256": "1a3639dfee8c516bd0fb6f14a58fe2e6f2360af33448dfc90e632c656f944262"
+  },
+  "3a483099e64c1bb385e19ee9": {
+    "id": "5666",
+    "path": "datasets/birds/CUB_200_2011/images/097.Orchard_Oriole/Orchard_Oriole_0061_91941.jpg",
+    "label": 96,
+    "split": "train",
+    "key": "clean_birds/5666",
+    "sha256": "aacccceacfb9000d9211adf2e8ab442e991b566f98a704bde7c21d783517d8fd"
+  },
+  "15956e81a10f7826e765ec0a": {
+    "id": "5661",
+    "path": "datasets/birds/CUB_200_2011/images/097.Orchard_Oriole/Orchard_Oriole_0004_91275.jpg",
+    "label": 96,
+    "split": "train",
+    "key": "clean_birds/5661",
+    "sha256": "f5be554f9b45ffa872db420c99c6f1df3af68c38a188b6b2574a84f0efa1f9f8"
+  },
+  "bda8c380b1b588cd518ed9a4": {
+    "id": "5701",
+    "path": "datasets/birds/CUB_200_2011/images/098.Scott_Oriole/Scott_Oriole_0031_90270.jpg",
+    "label": 97,
+    "split": "train",
+    "key": "clean_birds/5701",
+    "sha256": "a38aa1b1f748a764fef34edec6bebb0a39f9b8e74550c1b1991bfb536195c5b4"
+  },
+  "4c7a0d7956fd9dfb9b150336": {
+    "id": "5704",
+    "path": "datasets/birds/CUB_200_2011/images/098.Scott_Oriole/Scott_Oriole_0064_92321.jpg",
+    "label": 97,
+    "split": "train",
+    "key": "clean_birds/5704",
+    "sha256": "408122d3027aece6b5644fa33b1c03e9770c1d5d7576dbf42e9f861788de59ec"
+  },
+  "e2b72618cb5ab689af3c7be2": {
+    "id": "5702",
+    "path": "datasets/birds/CUB_200_2011/images/098.Scott_Oriole/Scott_Oriole_0051_795807.jpg",
+    "label": 97,
+    "split": "train",
+    "key": "clean_birds/5702",
+    "sha256": "435b7ed0cfdc0c2f8f7358d25fd6d1af43bd0f427141041f446a5cfd63baa5ef"
+  },
+  "b8dbf5df47f293edda64332a": {
+    "id": "5761",
+    "path": "datasets/birds/CUB_200_2011/images/099.Ovenbird/Ovenbird_0128_93366.jpg",
+    "label": 98,
+    "split": "train",
+    "key": "clean_birds/5761",
+    "sha256": "b570e12cd3ee83fa4d22275c3aa6217f2674b0b94d019758e1690bc71aed0935"
+  },
+  "dc782f33777398fda2ff7a9e": {
+    "id": "5771",
+    "path": "datasets/birds/CUB_200_2011/images/099.Ovenbird/Ovenbird_0045_92973.jpg",
+    "label": 98,
+    "split": "train",
+    "key": "clean_birds/5771",
+    "sha256": "b8c07e8758bc7bcc9ed9b26e47d0398790bd7fb487837be5b1ac87b476b4ca26"
+  },
+  "01747b1a002ba86ede084b1d": {
+    "id": "5754",
+    "path": "datasets/birds/CUB_200_2011/images/099.Ovenbird/Ovenbird_0104_92763.jpg",
+    "label": 98,
+    "split": "train",
+    "key": "clean_birds/5754",
+    "sha256": "93b13a7812b53b56a59154d8c879bd5fdb5f9ba0d44a110a7ae6ba7e42d74e9f"
+  },
+  "c0a4a366687cdca317169ed6": {
+    "id": "5824",
+    "path": "datasets/birds/CUB_200_2011/images/100.Brown_Pelican/Brown_Pelican_0111_93872.jpg",
+    "label": 99,
+    "split": "train",
+    "key": "clean_birds/5824",
+    "sha256": "789bee14d65a86852103b25a742fe23ceade49c334310109df5fba335c30ee7c"
+  },
+  "6a41a56239614636e1c4399f": {
+    "id": "5836",
+    "path": "datasets/birds/CUB_200_2011/images/100.Brown_Pelican/Brown_Pelican_0077_93464.jpg",
+    "label": 99,
+    "split": "train",
+    "key": "clean_birds/5836",
+    "sha256": "a1dedac83558aae660f5857637d368def6713d3db8b082f9d903cd7b3ee428ab"
+  },
+  "4cfa147507d17cafb4f95fc1": {
+    "id": "5822",
+    "path": "datasets/birds/CUB_200_2011/images/100.Brown_Pelican/Brown_Pelican_0010_94370.jpg",
+    "label": 99,
+    "split": "train",
+    "key": "clean_birds/5822",
+    "sha256": "dc1efeedfba5713c5b3e28d2242aebcd42d7939313c63177a127a57b1c1f0cec"
+  },
+  "88f4037b2e7555f284969725": {
+    "id": "5888",
+    "path": "datasets/birds/CUB_200_2011/images/101.White_Pelican/White_Pelican_0068_95635.jpg",
+    "label": 100,
+    "split": "train",
+    "key": "clean_birds/5888",
+    "sha256": "d884730d026b3d770aa89093aa7533c47800a18e1de03b0645e68815c33b8e77"
+  },
+  "85b2753123b53a4d84ae2c8c": {
+    "id": "5906",
+    "path": "datasets/birds/CUB_200_2011/images/101.White_Pelican/White_Pelican_0028_95950.jpg",
+    "label": 100,
+    "split": "train",
+    "key": "clean_birds/5906",
+    "sha256": "06a7d0d90fa0d68caeac4db02f412ef0d59b4ea1d16959df2283598d927fff9d"
+  },
+  "4ae32b5038868ab67c77aabd": {
+    "id": "5869",
+    "path": "datasets/birds/CUB_200_2011/images/101.White_Pelican/White_Pelican_0013_96901.jpg",
+    "label": 100,
+    "split": "train",
+    "key": "clean_birds/5869",
+    "sha256": "3613d4a15f2c21a714c79cf2e24300112a699c69811ac89e91dd0445ca1a8ad6"
+  },
+  "958c10b10aafb176c6536e33": {
+    "id": "5932",
+    "path": "datasets/birds/CUB_200_2011/images/102.Western_Wood_Pewee/Western_Wood_Pewee_0015_98184.jpg",
+    "label": 101,
+    "split": "train",
+    "key": "clean_birds/5932",
+    "sha256": "d393d29915c51ffe5c19dc33ca4eb6d0ef684bc6fe990e7ba271b9ed93c5ee98"
+  },
+  "6772746257df80f37908b02b": {
+    "id": "5945",
+    "path": "datasets/birds/CUB_200_2011/images/102.Western_Wood_Pewee/Western_Wood_Pewee_0079_795047.jpg",
+    "label": 101,
+    "split": "train",
+    "key": "clean_birds/5945",
+    "sha256": "0b2e528d5e60bba77960b8a4483b8f00fa463b33da23b40a7b501b11c3816798"
+  },
+  "6c32964877e4185975f102cb": {
+    "id": "5960",
+    "path": "datasets/birds/CUB_200_2011/images/102.Western_Wood_Pewee/Western_Wood_Pewee_0004_98257.jpg",
+    "label": 101,
+    "split": "train",
+    "key": "clean_birds/5960",
+    "sha256": "97a52c7bc90c62bc7364dd5de44611f71e4b9c233fec41129c5522869ecfcf7b"
+  },
+  "cca0f3e04650b6da7045e253": {
+    "id": "5980",
+    "path": "datasets/birds/CUB_200_2011/images/103.Sayornis/Sayornis_0036_98323.jpg",
+    "label": 102,
+    "split": "train",
+    "key": "clean_birds/5980",
+    "sha256": "80e6bcfa7baac52b40f2e6b00ae5a2a75742f409e64575dba3a8e2ba4918b91d"
+  },
+  "cd01e414e024430caaa9c612": {
+    "id": "6004",
+    "path": "datasets/birds/CUB_200_2011/images/103.Sayornis/Sayornis_0005_98958.jpg",
+    "label": 102,
+    "split": "train",
+    "key": "clean_birds/6004",
+    "sha256": "ec7eb1275743c79b75a35c199645b0c94ae10974ec101482d6f2a6a3f46c6906"
+  },
+  "f5960f17506c63ba8ab74c2b": {
+    "id": "5995",
+    "path": "datasets/birds/CUB_200_2011/images/103.Sayornis/Sayornis_0129_98924.jpg",
+    "label": 102,
+    "split": "train",
+    "key": "clean_birds/5995",
+    "sha256": "23e375ff1bdfb666547b60363c2e5687fe34611f5f467a5935c3f5ecb2db9b5e"
+  },
+  "c9810b92b9d7bd5c14570028": {
+    "id": "6044",
+    "path": "datasets/birds/CUB_200_2011/images/104.American_Pipit/American_Pipit_0008_100390.jpg",
+    "label": 103,
+    "split": "train",
+    "key": "clean_birds/6044",
+    "sha256": "40e9433288c23cdfec501ce4fb96a0447ba605d133eb0a9ae65c2a7fb138342c"
+  },
+  "69e5f40d63e729dab86a4edd": {
+    "id": "6040",
+    "path": "datasets/birds/CUB_200_2011/images/104.American_Pipit/American_Pipit_0031_99607.jpg",
+    "label": 103,
+    "split": "train",
+    "key": "clean_birds/6040",
+    "sha256": "1c5a2bce958d1a91114a292757a07ab7e9453c5cbc10f9bc46dda02f4d5c34df"
+  },
+  "903fd0b463d7358877d0b694": {
+    "id": "6083",
+    "path": "datasets/birds/CUB_200_2011/images/104.American_Pipit/American_Pipit_0116_100015.jpg",
+    "label": 103,
+    "split": "train",
+    "key": "clean_birds/6083",
+    "sha256": "8fa46a4cacbe02e929224e70a84c2727df3d5d14944f934a818d14b730351a8c"
+  },
+  "b1da21c737f71bf88671ac45": {
+    "id": "6142",
+    "path": "datasets/birds/CUB_200_2011/images/105.Whip_poor_Will/Whip_Poor_Will_0012_796414.jpg",
+    "label": 104,
+    "split": "train",
+    "key": "clean_birds/6142",
+    "sha256": "ee03c55e899b11d36226bc450f56d26f1124f8d8375c1ae44484280694f1ff0a"
+  },
+  "2c9bd7e3f4fc907aa036e18e": {
+    "id": "6120",
+    "path": "datasets/birds/CUB_200_2011/images/105.Whip_poor_Will/Whip_Poor_Will_0043_796442.jpg",
+    "label": 104,
+    "split": "train",
+    "key": "clean_birds/6120",
+    "sha256": "121ec083a643340e98e674dfa554f900e937a31c3c611369cefb2acdec8d1cea"
+  },
+  "ff7e9b869e12575fa4837619": {
+    "id": "6099",
+    "path": "datasets/birds/CUB_200_2011/images/105.Whip_poor_Will/Whip_Poor_Will_0008_796420.jpg",
+    "label": 104,
+    "split": "train",
+    "key": "clean_birds/6099",
+    "sha256": "386ebc1ae1c1c4dc9f81f6c8ea0eb0cfaafe95eead3f63ba7c22a577ee149114"
+  },
+  "08315a03c94740f3096b78b0": {
+    "id": "6196",
+    "path": "datasets/birds/CUB_200_2011/images/106.Horned_Puffin/Horned_Puffin_0031_100804.jpg",
+    "label": 105,
+    "split": "train",
+    "key": "clean_birds/6196",
+    "sha256": "c83e1e24bd45e49abab57e2fcafd1603a74ea0c18922852ee6ca9258fec698b1"
+  },
+  "91de2afb25f6f08d90aeccc9": {
+    "id": "6191",
+    "path": "datasets/birds/CUB_200_2011/images/106.Horned_Puffin/Horned_Puffin_0046_100785.jpg",
+    "label": 105,
+    "split": "train",
+    "key": "clean_birds/6191",
+    "sha256": "3ac6a71b2581010352b65d2e89b9d91cf12f54e4151e369630dbb9a7c32e75cc"
+  },
+  "5ace42b0fca2b02e92ea6d9e": {
+    "id": "6146",
+    "path": "datasets/birds/CUB_200_2011/images/106.Horned_Puffin/Horned_Puffin_0024_100620.jpg",
+    "label": 105,
+    "split": "train",
+    "key": "clean_birds/6146",
+    "sha256": "ba9a41d4635898d6f6aef0251d7e08521f5385beca5e7a472520ee1d3bb0d31c"
+  },
+  "e1efdd7cddaa2e5ec09d3ba6": {
+    "id": "6208",
+    "path": "datasets/birds/CUB_200_2011/images/107.Common_Raven/Common_Raven_0010_101390.jpg",
+    "label": 106,
+    "split": "train",
+    "key": "clean_birds/6208",
+    "sha256": "db918bbee9280dbb8287aede9a9a6110cb50125cf0282fb4143e6c28835f5bd8"
+  },
+  "be1a926255b3c6651883ea9a": {
+    "id": "6247",
+    "path": "datasets/birds/CUB_200_2011/images/107.Common_Raven/Common_Raven_0001_101213.jpg",
+    "label": 106,
+    "split": "train",
+    "key": "clean_birds/6247",
+    "sha256": "55b8a477046e505812cb77cbcfbd09202325b881603abe4950fbe72b77b39978"
+  },
+  "0c53c5f40d84db3201404ca3": {
+    "id": "6213",
+    "path": "datasets/birds/CUB_200_2011/images/107.Common_Raven/Common_Raven_0072_102443.jpg",
+    "label": 106,
+    "split": "train",
+    "key": "clean_birds/6213",
+    "sha256": "1926c7e89987e506edd34ceae8d17bd4e2270d1a95641a1e45920e775e0e227b"
+  },
+  "2ec7a5ed76fcbbb84ed00ced": {
+    "id": "6318",
+    "path": "datasets/birds/CUB_200_2011/images/108.White_necked_Raven/White_Necked_Raven_0068_102610.jpg",
+    "label": 107,
+    "split": "train",
+    "key": "clean_birds/6318",
+    "sha256": "c1b3006cd1e144ff906a1563063f567892cc2b43fc4b3726b85f07188a278c52"
+  },
+  "df4957bcd4c0b9bba59b361c": {
+    "id": "6319",
+    "path": "datasets/birds/CUB_200_2011/images/108.White_necked_Raven/White_Necked_Raven_0067_102630.jpg",
+    "label": 107,
+    "split": "train",
+    "key": "clean_birds/6319",
+    "sha256": "bd930f82773ba29516360194e0325fec907e5edd2ecd419d07173b09f7e7d8b7"
+  },
+  "748f1426c3bcd595ae9dd030": {
+    "id": "6302",
+    "path": "datasets/birds/CUB_200_2011/images/108.White_necked_Raven/White_Necked_Raven_0002_797370.jpg",
+    "label": 107,
+    "split": "train",
+    "key": "clean_birds/6302",
+    "sha256": "b1c95bfa599e138a93763ba8027a1bdce4d4bebe41164bfb1b46d2e550eaf265"
+  },
+  "af64fd8b1c7ec93a20bf9e90": {
+    "id": "6373",
+    "path": "datasets/birds/CUB_200_2011/images/109.American_Redstart/American_Redstart_0087_103371.jpg",
+    "label": 108,
+    "split": "train",
+    "key": "clean_birds/6373",
+    "sha256": "65eb96e85c4890588165cc5e147cbc6ab92a07e1d42c5d5f9bad8ec0d463a1af"
+  },
+  "76d20b88f272e2ff3c216c60": {
+    "id": "6345",
+    "path": "datasets/birds/CUB_200_2011/images/109.American_Redstart/American_Redstart_0116_103631.jpg",
+    "label": 108,
+    "split": "train",
+    "key": "clean_birds/6345",
+    "sha256": "f6fe092577b476b5b5b226a2b2783737a9e6fb99213d0fb05da0f078b7575e9e"
+  },
+  "cc0a6d6c876067361e28ae9b": {
+    "id": "6363",
+    "path": "datasets/birds/CUB_200_2011/images/109.American_Redstart/American_Redstart_0033_103783.jpg",
+    "label": 108,
+    "split": "train",
+    "key": "clean_birds/6363",
+    "sha256": "0c390a8d5f90f84c6c2698bdc3fa71f478a372834bfbca185b2b3c204a2d7927"
+  },
+  "60257d07f68ea148b6bf14ed": {
+    "id": "6399",
+    "path": "datasets/birds/CUB_200_2011/images/110.Geococcyx/Geococcyx_0124_104141.jpg",
+    "label": 109,
+    "split": "train",
+    "key": "clean_birds/6399",
+    "sha256": "8da7824dfd21361935065f5129043687401f84f6c14d5440d0a54b98fe7cfc30"
+  },
+  "6db724565ac3790e0a266796": {
+    "id": "6394",
+    "path": "datasets/birds/CUB_200_2011/images/110.Geococcyx/Geococcyx_0091_104301.jpg",
+    "label": 109,
+    "split": "train",
+    "key": "clean_birds/6394",
+    "sha256": "5cb68e8e96ffc29a68c2684ad376db771f61156fe37dfb86a1eb4007875f6998"
+  },
+  "9d0e49e5f695d7cb5a499248": {
+    "id": "6435",
+    "path": "datasets/birds/CUB_200_2011/images/110.Geococcyx/Geococcyx_0075_104334.jpg",
+    "label": 109,
+    "split": "train",
+    "key": "clean_birds/6435",
+    "sha256": "a0d79ff6ccc2346b094065f5cc48288a62bbedfe30576a321b388692ffd96133"
+  },
+  "2537172bd1ee04d50b0241b5": {
+    "id": "6489",
+    "path": "datasets/birds/CUB_200_2011/images/111.Loggerhead_Shrike/Loggerhead_Shrike_0029_104849.jpg",
+    "label": 110,
+    "split": "train",
+    "key": "clean_birds/6489",
+    "sha256": "f6a595d92d5afc37326e78a2fe156bb48317ed82eaa4e8c94ef2dec084d302d3"
+  },
+  "d2b43f1ee9b9bcbe0978d7bf": {
+    "id": "6465",
+    "path": "datasets/birds/CUB_200_2011/images/111.Loggerhead_Shrike/Loggerhead_Shrike_0119_105138.jpg",
+    "label": 110,
+    "split": "train",
+    "key": "clean_birds/6465",
+    "sha256": "d7ee54525cd9a31b1eb9966455e22e180699d8b1890e505c767668b502a45714"
+  },
+  "3479b1dbac0aef6c2805a72e": {
+    "id": "6477",
+    "path": "datasets/birds/CUB_200_2011/images/111.Loggerhead_Shrike/Loggerhead_Shrike_0127_105742.jpg",
+    "label": 110,
+    "split": "train",
+    "key": "clean_birds/6477",
+    "sha256": "9846206389d7d23df2636f1d00c787f2467b6e2745db741c569099a20c4dc1b9"
+  },
+  "fc36ce60fcb7ab9b7e4c3122": {
+    "id": "6539",
+    "path": "datasets/birds/CUB_200_2011/images/112.Great_Grey_Shrike/Great_Grey_Shrike_0083_797051.jpg",
+    "label": 111,
+    "split": "train",
+    "key": "clean_birds/6539",
+    "sha256": "6f86471bbab7dd250ac26b0f547db16e74f067c7203dab45d13b868e7a35094e"
+  },
+  "6ae5f179ae1976d67b7ec5e9": {
+    "id": "6514",
+    "path": "datasets/birds/CUB_200_2011/images/112.Great_Grey_Shrike/Great_Grey_Shrike_0070_106547.jpg",
+    "label": 111,
+    "split": "train",
+    "key": "clean_birds/6514",
+    "sha256": "7225c26e7fa1dfa20c66a5c373fd601fad21c711ea6d787eb08fa7b7e189ff18"
+  },
+  "60e526769e172d470209e894": {
+    "id": "6533",
+    "path": "datasets/birds/CUB_200_2011/images/112.Great_Grey_Shrike/Great_Grey_Shrike_0063_797042.jpg",
+    "label": 111,
+    "split": "train",
+    "key": "clean_birds/6533",
+    "sha256": "b7647e15ebfd326ede0ea78a6f3d5d57a2f5ed03e3b374a2298a542c5b24d94c"
+  },
+  "738b5891d3530671edf732e5": {
+    "id": "6607",
+    "path": "datasets/birds/CUB_200_2011/images/113.Baird_Sparrow/Baird_Sparrow_0038_794592.jpg",
+    "label": 112,
+    "split": "train",
+    "key": "clean_birds/6607",
+    "sha256": "eac4d05a65509d9e282719794e0d85b8598b706df60b61459fb8f2e543e89e3e"
+  },
+  "f717101127f962befeb88a15": {
+    "id": "6604",
+    "path": "datasets/birds/CUB_200_2011/images/113.Baird_Sparrow/Baird_Sparrow_0034_794589.jpg",
+    "label": 112,
+    "split": "train",
+    "key": "clean_birds/6604",
+    "sha256": "d3ea5205e8cec07e3833d58e66f3691c0b27d873ef04d1dc4f54f63e55bba1d5"
+  },
+  "d0c4f387f37cb425d248b123": {
+    "id": "6566",
+    "path": "datasets/birds/CUB_200_2011/images/113.Baird_Sparrow/Baird_Sparrow_0008_106929.jpg",
+    "label": 112,
+    "split": "train",
+    "key": "clean_birds/6566",
+    "sha256": "fb4402ded7c66920d7764aa04afe7f5b9387f637c04a98bff3fd00c695e59b51"
+  },
+  "6cb8dde9d6e879861dc2f64c": {
+    "id": "6647",
+    "path": "datasets/birds/CUB_200_2011/images/114.Black_throated_Sparrow/Black_Throated_Sparrow_0035_107185.jpg",
+    "label": 113,
+    "split": "train",
+    "key": "clean_birds/6647",
+    "sha256": "fa991c3b628e3638e9a90acf2bf55e6c19eaeb94d80436f808c3ee7db83283c3"
+  },
+  "a318c36c9e8006a478b49a5d": {
+    "id": "6662",
+    "path": "datasets/birds/CUB_200_2011/images/114.Black_throated_Sparrow/Black_Throated_Sparrow_0020_106971.jpg",
+    "label": 113,
+    "split": "train",
+    "key": "clean_birds/6662",
+    "sha256": "f2d1169f54e8b70f71f7d42212b410f3b910f593fd94ae18503a99b80fe886f8"
+  },
+  "0b16036c2deb526e7e2587eb": {
+    "id": "6627",
+    "path": "datasets/birds/CUB_200_2011/images/114.Black_throated_Sparrow/Black_Throated_Sparrow_0034_107327.jpg",
+    "label": 113,
+    "split": "train",
+    "key": "clean_birds/6627",
+    "sha256": "1fc52d17fe49b2e4a6a917e304147eb7c54e903be41411d2abdfefae7d93fc1f"
+  },
+  "f00846dd4180970ccd59371f": {
+    "id": "6725",
+    "path": "datasets/birds/CUB_200_2011/images/115.Brewer_Sparrow/Brewer_Sparrow_0009_107481.jpg",
+    "label": 114,
+    "split": "train",
+    "key": "clean_birds/6725",
+    "sha256": "ef2c2123a6e6b96042c8571f1c6c9acf8368460cfaab248fd356fa0e956f500c"
+  },
+  "1d2a24ef40e7fbcbe0ede71e": {
+    "id": "6715",
+    "path": "datasets/birds/CUB_200_2011/images/115.Brewer_Sparrow/Brewer_Sparrow_0019_107452.jpg",
+    "label": 114,
+    "split": "train",
+    "key": "clean_birds/6715",
+    "sha256": "d49100f0442de341114c5b6154840b87023a3fe0f47707fc5ef7a60dc63c6b8b"
+  },
+  "a364ba9d240889a132deb14b": {
+    "id": "6683",
+    "path": "datasets/birds/CUB_200_2011/images/115.Brewer_Sparrow/Brewer_Sparrow_0049_796705.jpg",
+    "label": 114,
+    "split": "train",
+    "key": "clean_birds/6683",
+    "sha256": "f51e3104508e2cf70a2461566faf28e7cb1d1315198070bc09893d659f1da926"
+  },
+  "8ca9a6cf5cffa8bb859afe76": {
+    "id": "6734",
+    "path": "datasets/birds/CUB_200_2011/images/116.Chipping_Sparrow/Chipping_Sparrow_0066_109187.jpg",
+    "label": 115,
+    "split": "train",
+    "key": "clean_birds/6734",
+    "sha256": "a5d84e972389a98bd2e2c26f3ba7e80ef3ca4b5e1b0d6532f0b97e2ae2687f5e"
+  },
+  "02b6af4b9f9a5affe312733c": {
+    "id": "6754",
+    "path": "datasets/birds/CUB_200_2011/images/116.Chipping_Sparrow/Chipping_Sparrow_0098_108644.jpg",
+    "label": 115,
+    "split": "train",
+    "key": "clean_birds/6754",
+    "sha256": "a88fa93be15b0b73e843574703f369d73e0a5d0fbcfab4d030f1e6b1c5def73b"
+  },
+  "afa4bb585840bbec826d2098": {
+    "id": "6768",
+    "path": "datasets/birds/CUB_200_2011/images/116.Chipping_Sparrow/Chipping_Sparrow_0037_109851.jpg",
+    "label": 115,
+    "split": "train",
+    "key": "clean_birds/6768",
+    "sha256": "a29be9a11f8f744a066c69ad8b564ed85d2d409d7fb6f0984298df54c178affa"
+  },
+  "d1692fb12bb42d74dd6a15b2": {
+    "id": "6805",
+    "path": "datasets/birds/CUB_200_2011/images/117.Clay_colored_Sparrow/Clay_Colored_Sparrow_0071_110656.jpg",
+    "label": 116,
+    "split": "train",
+    "key": "clean_birds/6805",
+    "sha256": "7b4ecf235095387cbe2141e585eab624e5b7dc31680afb76e09edfad37eb6650"
+  },
+  "77b77f45506b947d1eb897da": {
+    "id": "6828",
+    "path": "datasets/birds/CUB_200_2011/images/117.Clay_colored_Sparrow/Clay_Colored_Sparrow_0029_110720.jpg",
+    "label": 116,
+    "split": "train",
+    "key": "clean_birds/6828",
+    "sha256": "b974de82bbc758122d5ea49b1c9b635cb9ac603884e9a00b341997f98788b083"
+  },
+  "5fe97d40b463a97aa63f7837": {
+    "id": "6822",
+    "path": "datasets/birds/CUB_200_2011/images/117.Clay_colored_Sparrow/Clay_Colored_Sparrow_0062_110908.jpg",
+    "label": 116,
+    "split": "train",
+    "key": "clean_birds/6822",
+    "sha256": "872ef10030899290e6c44f88ad0e34d509c981622e9f885406d62d7b098a43dd"
+  },
+  "11293cb5052686c5cf2c692e": {
+    "id": "6878",
+    "path": "datasets/birds/CUB_200_2011/images/118.House_Sparrow/House_Sparrow_0030_111387.jpg",
+    "label": 117,
+    "split": "train",
+    "key": "clean_birds/6878",
+    "sha256": "bf1e5856019cf19f040c18b648b8d4543f0344884dd3bd737287c57ce8290fe7"
+  },
+  "dcc959b80d237ea0d9b77ed9": {
+    "id": "6869",
+    "path": "datasets/birds/CUB_200_2011/images/118.House_Sparrow/House_Sparrow_0119_111471.jpg",
+    "label": 117,
+    "split": "train",
+    "key": "clean_birds/6869",
+    "sha256": "5e10196fe7a06b4d18bac8d23b4f75ac4d18e8d9d9d81669d01fca4ab8253682"
+  },
+  "7de5c506d00125c1b6b7045e": {
+    "id": "6892",
+    "path": "datasets/birds/CUB_200_2011/images/118.House_Sparrow/House_Sparrow_0082_112478.jpg",
+    "label": 117,
+    "split": "train",
+    "key": "clean_birds/6892",
+    "sha256": "2ac45e3a3f07981c890c92dad19a6b904f39b75f96803b2344f3d9a18f516dba"
+  },
+  "19b499ea4b207ad88f09b2f6": {
+    "id": "6955",
+    "path": "datasets/birds/CUB_200_2011/images/119.Field_Sparrow/Field_Sparrow_0066_114109.jpg",
+    "label": 118,
+    "split": "train",
+    "key": "clean_birds/6955",
+    "sha256": "de538c26c096c0341d385815881963751c5e8976a4fee858100b3249ddc9841f"
+  },
+  "b2cf75a6497020200973327b": {
+    "id": "6926",
+    "path": "datasets/birds/CUB_200_2011/images/119.Field_Sparrow/Field_Sparrow_0100_113503.jpg",
+    "label": 118,
+    "split": "train",
+    "key": "clean_birds/6926",
+    "sha256": "fa0c18836f2cb3ea311004a98e3ac6019c916fcdd3b18c62ff76ae6791783136"
+  },
+  "770d1ca2fea9c9b11ec4a08c": {
+    "id": "6961",
+    "path": "datasets/birds/CUB_200_2011/images/119.Field_Sparrow/Field_Sparrow_0099_113872.jpg",
+    "label": 118,
+    "split": "train",
+    "key": "clean_birds/6961",
+    "sha256": "7950c3f6d9de190b2027f7e7b14700cfd58926bc6c943ba8384a60a7a88d2f76"
+  },
+  "62aeb7c0c6b578d26f83aede": {
+    "id": "6987",
+    "path": "datasets/birds/CUB_200_2011/images/120.Fox_Sparrow/Fox_Sparrow_0009_114796.jpg",
+    "label": 119,
+    "split": "train",
+    "key": "clean_birds/6987",
+    "sha256": "409da678e7ec3f0fd79c4342124c27910a1be4814192d5ab1e87fcd66b5374c7"
+  },
+  "d38937e543c49bd6064fad09": {
+    "id": "6989",
+    "path": "datasets/birds/CUB_200_2011/images/120.Fox_Sparrow/Fox_Sparrow_0055_114809.jpg",
+    "label": 119,
+    "split": "train",
+    "key": "clean_birds/6989",
+    "sha256": "669ce2f9613b32afb96bac7f87330b000955e34c3b610521a7946fb5369faf2b"
+  },
+  "f3d394d0a8e66d87c9d1746b": {
+    "id": "6980",
+    "path": "datasets/birds/CUB_200_2011/images/120.Fox_Sparrow/Fox_Sparrow_0093_114757.jpg",
+    "label": 119,
+    "split": "train",
+    "key": "clean_birds/6980",
+    "sha256": "7c680be02212e12e38d6ff63155329732e564fa387f55b73a17aefdc45bd70fa"
+  },
+  "010af12a75ffe2718b9ef64c": {
+    "id": "7071",
+    "path": "datasets/birds/CUB_200_2011/images/121.Grasshopper_Sparrow/Grasshopper_Sparrow_0119_116081.jpg",
+    "label": 120,
+    "split": "train",
+    "key": "clean_birds/7071",
+    "sha256": "95af81755a6b712d3ec60a1f67a989f99736230ef1fe4ee33f7756d7200f2213"
+  },
+  "8699ca8e301db84fafae02c2": {
+    "id": "7039",
+    "path": "datasets/birds/CUB_200_2011/images/121.Grasshopper_Sparrow/Grasshopper_Sparrow_0040_115696.jpg",
+    "label": 120,
+    "split": "train",
+    "key": "clean_birds/7039",
+    "sha256": "9d962bd6212739915b01402474e58fff7a0663585b49fa4e19169bb60e45c490"
+  },
+  "736a5405c8f52d3af1b55290": {
+    "id": "7044",
+    "path": "datasets/birds/CUB_200_2011/images/121.Grasshopper_Sparrow/Grasshopper_Sparrow_0125_116031.jpg",
+    "label": 120,
+    "split": "train",
+    "key": "clean_birds/7044",
+    "sha256": "70ce7b6a3ec03a8c0b5f0d03cbbb921379fd03e57b814fac7645e65bbb7d731b"
+  },
+  "da2e4c7384f26f87847243d3": {
+    "id": "7109",
+    "path": "datasets/birds/CUB_200_2011/images/122.Harris_Sparrow/Harris_Sparrow_0026_116620.jpg",
+    "label": 121,
+    "split": "train",
+    "key": "clean_birds/7109",
+    "sha256": "25907e1c7bc7f32a2c0c8fe1492c5e502414e22c1b8268d5a37b47e0746bb74e"
+  },
+  "579600e1a2e995734b53d719": {
+    "id": "7145",
+    "path": "datasets/birds/CUB_200_2011/images/122.Harris_Sparrow/Harris_Sparrow_0005_116694.jpg",
+    "label": 121,
+    "split": "train",
+    "key": "clean_birds/7145",
+    "sha256": "2277753516a4ded4777f6e892583c952800cae86c4db4c5ca79d1050ba08c596"
+  },
+  "77cac3fcf4cf37d04500c8cf": {
+    "id": "7129",
+    "path": "datasets/birds/CUB_200_2011/images/122.Harris_Sparrow/Harris_Sparrow_0020_116379.jpg",
+    "label": 121,
+    "split": "train",
+    "key": "clean_birds/7129",
+    "sha256": "42ffc1f21c6ed3ff081be0b67be6ad84aedac9efda23f244d636b46548137d4b"
+  },
+  "77b3b5a9b7ca6afd2a771710": {
+    "id": "7171",
+    "path": "datasets/birds/CUB_200_2011/images/123.Henslow_Sparrow/Henslow_Sparrow_0027_796543.jpg",
+    "label": 122,
+    "split": "train",
+    "key": "clean_birds/7171",
+    "sha256": "d71b21d64623d23e4de722cd42a7d842e941f4e8fe9980076050dcb1198320b5"
+  },
+  "0c494461cd1477e7c979cecc": {
+    "id": "7186",
+    "path": "datasets/birds/CUB_200_2011/images/123.Henslow_Sparrow/Henslow_Sparrow_0106_796580.jpg",
+    "label": 122,
+    "split": "train",
+    "key": "clean_birds/7186",
+    "sha256": "0e1f567e52f071763f43cde0f2a565cdcc99af83f6726aecdb10cf9a5a77f981"
+  },
+  "90494dbd69395dcc2b71bade": {
+    "id": "7157",
+    "path": "datasets/birds/CUB_200_2011/images/123.Henslow_Sparrow/Henslow_Sparrow_0042_796595.jpg",
+    "label": 122,
+    "split": "train",
+    "key": "clean_birds/7157",
+    "sha256": "76256a362f04486dee4b441caf3c643ede8f1570feb7a184cfc802814e5c654c"
+  },
+  "300ba932bc079d8fe609b977": {
+    "id": "7243",
+    "path": "datasets/birds/CUB_200_2011/images/124.Le_Conte_Sparrow/Le_Conte_Sparrow_0078_117052.jpg",
+    "label": 123,
+    "split": "train",
+    "key": "clean_birds/7243",
+    "sha256": "801530fac6ac8cee8b64458a277b1589edb56b246e0bacbf7275f18d6ec06eaf"
+  },
+  "3be3da38fe266f394e79750e": {
+    "id": "7265",
+    "path": "datasets/birds/CUB_200_2011/images/124.Le_Conte_Sparrow/Le_Conte_Sparrow_0067_117146.jpg",
+    "label": 123,
+    "split": "train",
+    "key": "clean_birds/7265",
+    "sha256": "0e9ec743de3c7ca753e3736cc05f92146cef516739c2b80bf11e455c2a496491"
+  },
+  "f972465bf5d54396f1cf004c": {
+    "id": "7211",
+    "path": "datasets/birds/CUB_200_2011/images/124.Le_Conte_Sparrow/Le_Conte_Sparrow_0020_117035.jpg",
+    "label": 123,
+    "split": "train",
+    "key": "clean_birds/7211",
+    "sha256": "45b71dfba183ab66f26735035d8da0c07f1fabad25100f68c6095f368b4190af"
+  },
+  "cde984852f5b86fa9b2bc363": {
+    "id": "7324",
+    "path": "datasets/birds/CUB_200_2011/images/125.Lincoln_Sparrow/Lincoln_Sparrow_0050_117744.jpg",
+    "label": 124,
+    "split": "train",
+    "key": "clean_birds/7324",
+    "sha256": "a9ffbd8ecb0e557895bab08f5b52657c3f222dccc832586acf52707497756e23"
+  },
+  "70171d44fd3e64c0006a6d91": {
+    "id": "7275",
+    "path": "datasets/birds/CUB_200_2011/images/125.Lincoln_Sparrow/Lincoln_Sparrow_0059_117271.jpg",
+    "label": 124,
+    "split": "train",
+    "key": "clean_birds/7275",
+    "sha256": "9794508950b07dec962e2f3055cb1b4628d43d1d1033d827ec3f4dadaed56b9c"
+  },
+  "0fafe14434a1f0b761e1e81e": {
+    "id": "7322",
+    "path": "datasets/birds/CUB_200_2011/images/125.Lincoln_Sparrow/Lincoln_Sparrow_0040_117721.jpg",
+    "label": 124,
+    "split": "train",
+    "key": "clean_birds/7322",
+    "sha256": "7c40de4a7dc3b322219778f2ea360b1e6c528c4cffdd772d87cf07d528ff2671"
+  },
+  "ba2e9713aab58bea8280a833": {
+    "id": "7370",
+    "path": "datasets/birds/CUB_200_2011/images/126.Nelson_Sharp_tailed_Sparrow/Nelson_Sharp_Tailed_Sparrow_0022_796905.jpg",
+    "label": 125,
+    "split": "train",
+    "key": "clean_birds/7370",
+    "sha256": "792af83a06cfea290d8a67f48b9a23f5efc9faa8c4eff70f532bddce2b3ef0b9"
+  },
+  "0b375ced84beb91b8e93a698": {
+    "id": "7362",
+    "path": "datasets/birds/CUB_200_2011/images/126.Nelson_Sharp_tailed_Sparrow/Nelson_Sharp_Tailed_Sparrow_0064_117965.jpg",
+    "label": 125,
+    "split": "train",
+    "key": "clean_birds/7362",
+    "sha256": "0cdbbce7c135e9103beaac1ae156c141fc40b82eb228ebce5edab540549c39e3"
+  },
+  "455be3d748d9be8682aa7262": {
+    "id": "7371",
+    "path": "datasets/birds/CUB_200_2011/images/126.Nelson_Sharp_tailed_Sparrow/Nelson_Sharp_Tailed_Sparrow_0014_796906.jpg",
+    "label": 125,
+    "split": "train",
+    "key": "clean_birds/7371",
+    "sha256": "e6a62b290e4dc2ece667b774a579a3e594e006b3e0f06492d8d86b6d23b85d9e"
+  },
+  "9c2edf6ed9f31fd93320196a": {
+    "id": "7432",
+    "path": "datasets/birds/CUB_200_2011/images/127.Savannah_Sparrow/Savannah_Sparrow_0116_118108.jpg",
+    "label": 126,
+    "split": "train",
+    "key": "clean_birds/7432",
+    "sha256": "ded9e4408b1dc557082d0b01da10a7219ecb3fb359ffd447faa0cf26c9892cf4"
+  },
+  "d6f2ea58d2bac8734f90d9cc": {
+    "id": "7423",
+    "path": "datasets/birds/CUB_200_2011/images/127.Savannah_Sparrow/Savannah_Sparrow_0049_119596.jpg",
+    "label": 126,
+    "split": "train",
+    "key": "clean_birds/7423",
+    "sha256": "f93b435d3dbe40283aa929b92fb0dd71927222b65c545786069ffc68597da753"
+  },
+  "ce4da6216c6be2fb3bef9717": {
+    "id": "7444",
+    "path": "datasets/birds/CUB_200_2011/images/127.Savannah_Sparrow/Savannah_Sparrow_0137_119757.jpg",
+    "label": 126,
+    "split": "train",
+    "key": "clean_birds/7444",
+    "sha256": "3c1332fa8a9971eb8f105aca70f21c402855e0a6fab00d2ebac7e064fb11fe7b"
+  },
+  "f815ee8820c108979d8b0d58": {
+    "id": "7467",
+    "path": "datasets/birds/CUB_200_2011/images/128.Seaside_Sparrow/Seaside_Sparrow_0042_796528.jpg",
+    "label": 127,
+    "split": "train",
+    "key": "clean_birds/7467",
+    "sha256": "1e4a2a25c86b3d3195ded75c492f8c57fae69cb9a9a75267961e77c722573f11"
+  },
+  "c69eed2f9ca62e58ee576205": {
+    "id": "7455",
+    "path": "datasets/birds/CUB_200_2011/images/128.Seaside_Sparrow/Seaside_Sparrow_0027_796512.jpg",
+    "label": 127,
+    "split": "train",
+    "key": "clean_birds/7455",
+    "sha256": "9939bc1cb97affe2943f986a029295a49e5cb13037f67236007103f557421fb3"
+  },
+  "a8ac090d68c27989e38908f9": {
+    "id": "7461",
+    "path": "datasets/birds/CUB_200_2011/images/128.Seaside_Sparrow/Seaside_Sparrow_0071_796519.jpg",
+    "label": 127,
+    "split": "train",
+    "key": "clean_birds/7461",
+    "sha256": "954618b9e7ba0d26485330df7e47d7826cebdf895fd0504e23213f5abe1ac54a"
+  },
+  "8e475a94a478aa8df7340def": {
+    "id": "7547",
+    "path": "datasets/birds/CUB_200_2011/images/129.Song_Sparrow/Song_Sparrow_0132_121153.jpg",
+    "label": 128,
+    "split": "train",
+    "key": "clean_birds/7547",
+    "sha256": "4317f8d1a119f4517feed6108849da9a9306288acadd0b756c95840a28c14ddf"
+  },
+  "16dfd2edead40f13e6062549": {
+    "id": "7555",
+    "path": "datasets/birds/CUB_200_2011/images/129.Song_Sparrow/Song_Sparrow_0121_121203.jpg",
+    "label": 128,
+    "split": "train",
+    "key": "clean_birds/7555",
+    "sha256": "41ded393aec5c2b8c40d2426b5079e33243f7b23d4ace21f687942d5763ee218"
+  },
+  "114725cf5258f288ecf6e8ce": {
+    "id": "7519",
+    "path": "datasets/birds/CUB_200_2011/images/129.Song_Sparrow/Song_Sparrow_0101_120920.jpg",
+    "label": 128,
+    "split": "train",
+    "key": "clean_birds/7519",
+    "sha256": "480c8848c2aeae6e0cebf3173468eb15eaa84754091e9276f06fa4ce8e9aa9a2"
+  },
+  "2ef8cc925e0f3a37b9433882": {
+    "id": "7600",
+    "path": "datasets/birds/CUB_200_2011/images/130.Tree_Sparrow/Tree_Sparrow_0094_124974.jpg",
+    "label": 129,
+    "split": "train",
+    "key": "clean_birds/7600",
+    "sha256": "71d2eb9b924f136f46fa75ec1add62d48a1c53d2d94d973d86a7d05c224b18b1"
+  },
+  "349c36b2fbe7dce107385683": {
+    "id": "7618",
+    "path": "datasets/birds/CUB_200_2011/images/130.Tree_Sparrow/Tree_Sparrow_0081_124348.jpg",
+    "label": 129,
+    "split": "train",
+    "key": "clean_birds/7618",
+    "sha256": "6c0a803b0496f479abf9ccc4345605bb7c1eb26ef58374deb4d02e834b3e31f8"
+  },
+  "aad33d0ad27587aca66e4064": {
+    "id": "7608",
+    "path": "datasets/birds/CUB_200_2011/images/130.Tree_Sparrow/Tree_Sparrow_0121_124296.jpg",
+    "label": 129,
+    "split": "train",
+    "key": "clean_birds/7608",
+    "sha256": "ede854d62e3e17588d4bf8bef4889f3d67fc44a82240ad987751f2c2f8834144"
+  },
+  "e72ba1285148ef2b81a54290": {
+    "id": "7673",
+    "path": "datasets/birds/CUB_200_2011/images/131.Vesper_Sparrow/Vesper_Sparrow_0053_125641.jpg",
+    "label": 130,
+    "split": "train",
+    "key": "clean_birds/7673",
+    "sha256": "8d06c52f14178e5c02fda4d6d359b1de2e169f6e648cf8626d04dd11ea1ab7ad"
+  },
+  "02fc08b67fd5d84b8023750b": {
+    "id": "7677",
+    "path": "datasets/birds/CUB_200_2011/images/131.Vesper_Sparrow/Vesper_Sparrow_0018_125651.jpg",
+    "label": 130,
+    "split": "train",
+    "key": "clean_birds/7677",
+    "sha256": "e6cbcb9326bd589845e8897706f918203fb9f24cc8308adaee96f3f7dc83742b"
+  },
+  "26bb9f1118f2f8b0c487bbf3": {
+    "id": "7662",
+    "path": "datasets/birds/CUB_200_2011/images/131.Vesper_Sparrow/Vesper_Sparrow_0007_125630.jpg",
+    "label": 130,
+    "split": "train",
+    "key": "clean_birds/7662",
+    "sha256": "cc9e7b381cc5f0fa60c185c6938c8d742b2961118a3c893e27426ce51e037300"
+  },
+  "c9988eae708f825abfc23422": {
+    "id": "7698",
+    "path": "datasets/birds/CUB_200_2011/images/132.White_crowned_Sparrow/White_Crowned_Sparrow_0115_126027.jpg",
+    "label": 131,
+    "split": "train",
+    "key": "clean_birds/7698",
+    "sha256": "eb7392d46d191f0fd7911b571dbd61d16d147e53f3e5153d422edb4ec6faef14"
+  },
+  "8be7d9ca5cdf9e80c884a6af": {
+    "id": "7708",
+    "path": "datasets/birds/CUB_200_2011/images/132.White_crowned_Sparrow/White_Crowned_Sparrow_0010_127651.jpg",
+    "label": 131,
+    "split": "train",
+    "key": "clean_birds/7708",
+    "sha256": "4f6b71aa6fea86e1bfc5033ee7d36e18b63726e4c657069b084dc6276fef3395"
+  },
+  "4cd02a410fcbc443b5be4c82": {
+    "id": "7704",
+    "path": "datasets/birds/CUB_200_2011/images/132.White_crowned_Sparrow/White_Crowned_Sparrow_0021_127092.jpg",
+    "label": 131,
+    "split": "train",
+    "key": "clean_birds/7704",
+    "sha256": "6a6aa4427e9b94c6fb5f8c2bd49f40634836eb4e458141c2e60539a6fa5ac4e4"
+  },
+  "8500590f32652012f2f9798f": {
+    "id": "7773",
+    "path": "datasets/birds/CUB_200_2011/images/133.White_throated_Sparrow/White_Throated_Sparrow_0021_128804.jpg",
+    "label": 132,
+    "split": "train",
+    "key": "clean_birds/7773",
+    "sha256": "b68ccd638f0ddf71893a892206947c9f46dfbe8417836a565d6d5384699d5e71"
+  },
+  "20841d409666c0b1f50962a8": {
+    "id": "7764",
+    "path": "datasets/birds/CUB_200_2011/images/133.White_throated_Sparrow/White_Throated_Sparrow_0023_129179.jpg",
+    "label": 132,
+    "split": "train",
+    "key": "clean_birds/7764",
+    "sha256": "829f9d0248babe7bda2238a6dd3fa1591b16476ad5d9c8f528ab8e38bb5993ad"
+  },
+  "d638abbfb24666dd9d7687bb": {
+    "id": "7767",
+    "path": "datasets/birds/CUB_200_2011/images/133.White_throated_Sparrow/White_Throated_Sparrow_0134_129190.jpg",
+    "label": 132,
+    "split": "train",
+    "key": "clean_birds/7767",
+    "sha256": "137b6582184c13dbe818176adac64be26ed8045b850f69857a98bd3cbc3e6c06"
+  },
+  "23e3e5dfe0c4cf0ab95e8bd7": {
+    "id": "7826",
+    "path": "datasets/birds/CUB_200_2011/images/134.Cape_Glossy_Starling/Cape_Glossy_Starling_0059_129357.jpg",
+    "label": 133,
+    "split": "train",
+    "key": "clean_birds/7826",
+    "sha256": "1780a7d2d14caa94aa589329b0bc72d13e393f52440b3d8cd270d8f1d4769434"
+  },
+  "4ab0ae820b18b9fa7de5d099": {
+    "id": "7834",
+    "path": "datasets/birds/CUB_200_2011/images/134.Cape_Glossy_Starling/Cape_Glossy_Starling_0024_129384.jpg",
+    "label": 133,
+    "split": "train",
+    "key": "clean_birds/7834",
+    "sha256": "51d47612ddd51e35cff78487df8b2ccf98066d88008dc921b52ed9d3274607e3"
+  },
+  "3ad174acb642f5309bee1626": {
+    "id": "7848",
+    "path": "datasets/birds/CUB_200_2011/images/134.Cape_Glossy_Starling/Cape_Glossy_Starling_0030_129443.jpg",
+    "label": 133,
+    "split": "train",
+    "key": "clean_birds/7848",
+    "sha256": "a740d3136965625b06c4593db767111af9fa6ba9a741dd97a6ac53a6d849a976"
+  },
+  "01f10b331a81fc5bd4e904a9": {
+    "id": "7873",
+    "path": "datasets/birds/CUB_200_2011/images/135.Bank_Swallow/Bank_Swallow_0064_129816.jpg",
+    "label": 134,
+    "split": "train",
+    "key": "clean_birds/7873",
+    "sha256": "2fcaad6636de639ddb30f16748daa9922b8ecedb0df02c39071131e6372c102f"
+  },
+  "13314de1faf7ce8fd768717c": {
+    "id": "7896",
+    "path": "datasets/birds/CUB_200_2011/images/135.Bank_Swallow/Bank_Swallow_0030_129560.jpg",
+    "label": 134,
+    "split": "train",
+    "key": "clean_birds/7896",
+    "sha256": "39a2f95ffb4d66cf50131d964fbd59203cbdf75e26ac9c33afe8d0db600aa1c6"
+  },
+  "e275bfe7f94931e931e3da81": {
+    "id": "7912",
+    "path": "datasets/birds/CUB_200_2011/images/135.Bank_Swallow/Bank_Swallow_0053_129501.jpg",
+    "label": 134,
+    "split": "train",
+    "key": "clean_birds/7912",
+    "sha256": "6cdc4934d062029a514f325dbd987fcc7be805f55d600fb971cc8e2f20962e5d"
+  },
+  "05aedde2c6410633917ae2e2": {
+    "id": "7935",
+    "path": "datasets/birds/CUB_200_2011/images/136.Barn_Swallow/Barn_Swallow_0056_132916.jpg",
+    "label": 135,
+    "split": "train",
+    "key": "clean_birds/7935",
+    "sha256": "5de2d02912d70c0c99681ed81ae94000841683e6a2b5d7893456ae1e8527e618"
+  },
+  "ba602fe0c56162e217739e3e": {
+    "id": "7959",
+    "path": "datasets/birds/CUB_200_2011/images/136.Barn_Swallow/Barn_Swallow_0077_130707.jpg",
+    "label": 135,
+    "split": "train",
+    "key": "clean_birds/7959",
+    "sha256": "91da54fa694b6d412b42798ed3c389dc41fac3fc541f69fdea8453b055cf09f9"
+  },
+  "be939e2823777bb248c92e94": {
+    "id": "7958",
+    "path": "datasets/birds/CUB_200_2011/images/136.Barn_Swallow/Barn_Swallow_0030_130191.jpg",
+    "label": 135,
+    "split": "train",
+    "key": "clean_birds/7958",
+    "sha256": "e883af2dbb0e04ca54512224d68f15423001cd4580b3bd42215e34c73d9c7a84"
+  },
+  "33914526967267e441b6e2fb": {
+    "id": "8010",
+    "path": "datasets/birds/CUB_200_2011/images/137.Cliff_Swallow/Cliff_Swallow_0049_132965.jpg",
+    "label": 136,
+    "split": "train",
+    "key": "clean_birds/8010",
+    "sha256": "7794b2782944a6c571a9e5720069ea89983b994e9f39a51ad8fda9b508d1679a"
+  },
+  "229eaed13ab7e8c184a74711": {
+    "id": "8002",
+    "path": "datasets/birds/CUB_200_2011/images/137.Cliff_Swallow/Cliff_Swallow_0047_133955.jpg",
+    "label": 136,
+    "split": "train",
+    "key": "clean_birds/8002",
+    "sha256": "aa2b275b6a3b8f36dd78ce79272fe648be333693eb614920d8c357720e909422"
+  },
+  "d1414a082de40ad6c622d94e": {
+    "id": "8019",
+    "path": "datasets/birds/CUB_200_2011/images/137.Cliff_Swallow/Cliff_Swallow_0018_132974.jpg",
+    "label": 136,
+    "split": "train",
+    "key": "clean_birds/8019",
+    "sha256": "93db6a5c451927078423af448cd3eb545e20a66a30e0c1dc5535110b1b2caac8"
+  },
+  "27bb67c753913f28ed55d658": {
+    "id": "8090",
+    "path": "datasets/birds/CUB_200_2011/images/138.Tree_Swallow/Tree_Swallow_0043_136878.jpg",
+    "label": 137,
+    "split": "train",
+    "key": "clean_birds/8090",
+    "sha256": "a3e1d3ce30d4c3f566f8892df9d0047c060155ae632d6f929f5f718fbf371052"
+  },
+  "cec52656edbd9062258c628f": {
+    "id": "8046",
+    "path": "datasets/birds/CUB_200_2011/images/138.Tree_Swallow/Tree_Swallow_0040_135172.jpg",
+    "label": 137,
+    "split": "train",
+    "key": "clean_birds/8046",
+    "sha256": "07f749ef176cc0d52267c09bdd5e408a60fbfdb22e5178ac05854bd799d73631"
+  },
+  "1fc7a3833b4c1f2dc6cde6b4": {
+    "id": "8062",
+    "path": "datasets/birds/CUB_200_2011/images/138.Tree_Swallow/Tree_Swallow_0114_136265.jpg",
+    "label": 137,
+    "split": "train",
+    "key": "clean_birds/8062",
+    "sha256": "8ef7a8ef4b56d8f39a79580f6a8adb6fb109936e963da01c28438d392e0c3cf8"
+  },
+  "e9424b52d1aed0ebdb19d784": {
+    "id": "8144",
+    "path": "datasets/birds/CUB_200_2011/images/139.Scarlet_Tanager/Scarlet_Tanager_0095_137618.jpg",
+    "label": 138,
+    "split": "train",
+    "key": "clean_birds/8144",
+    "sha256": "6d03d0466ba6c3d003bd4c8556104708652fb484bb78ef5b54ed40bc0542a308"
+  },
+  "b2aac943dcbe5035832bd868": {
+    "id": "8116",
+    "path": "datasets/birds/CUB_200_2011/images/139.Scarlet_Tanager/Scarlet_Tanager_0119_138291.jpg",
+    "label": 138,
+    "split": "train",
+    "key": "clean_birds/8116",
+    "sha256": "db98e415f59aeb2c5711a07cc55513e0fa2ab18d719a07f33dca0a1a97d9a73c"
+  },
+  "ac0cdf0a499d233d3fed2663": {
+    "id": "8113",
+    "path": "datasets/birds/CUB_200_2011/images/139.Scarlet_Tanager/Scarlet_Tanager_0110_138274.jpg",
+    "label": 138,
+    "split": "train",
+    "key": "clean_birds/8113",
+    "sha256": "3265c521d188bd856c645a29a563cd57e68c0467758e0173d204404491b33938"
+  },
+  "4317fb91f6606ec3dfbdbfd2": {
+    "id": "8192",
+    "path": "datasets/birds/CUB_200_2011/images/140.Summer_Tanager/Summer_Tanager_0120_140060.jpg",
+    "label": 139,
+    "split": "train",
+    "key": "clean_birds/8192",
+    "sha256": "38fb9c340eede023685d17846564087f11bb0c693214b9bdd6bd178d2ff33e2e"
+  },
+  "8511db73132e7e08b7d8ad12": {
+    "id": "8209",
+    "path": "datasets/birds/CUB_200_2011/images/140.Summer_Tanager/Summer_Tanager_0058_139427.jpg",
+    "label": 139,
+    "split": "train",
+    "key": "clean_birds/8209",
+    "sha256": "0339901b36dc2f61cbb92d042a1c2f7b9fe601e4541a727cb073fb9b1d35c00c"
+  },
+  "14b6a48dbfaed7e21141d639": {
+    "id": "8211",
+    "path": "datasets/birds/CUB_200_2011/images/140.Summer_Tanager/Summer_Tanager_0013_140828.jpg",
+    "label": 139,
+    "split": "train",
+    "key": "clean_birds/8211",
+    "sha256": "9c343a8003ded1b251b071888695c62e1aa052ab87cface40ec31ebc2d2faf03"
+  },
+  "f857f5f2ce128160a6d502bc": {
+    "id": "8230",
+    "path": "datasets/birds/CUB_200_2011/images/141.Artic_Tern/Artic_Tern_0092_141849.jpg",
+    "label": 140,
+    "split": "train",
+    "key": "clean_birds/8230",
+    "sha256": "f7a31101e1b563472cc619483852d907ef90008ff6cb700f90c9d3e8761ac1a9"
+  },
+  "f332bba52d19e4e553908663": {
+    "id": "8256",
+    "path": "datasets/birds/CUB_200_2011/images/141.Artic_Tern/Artic_Tern_0090_143583.jpg",
+    "label": 140,
+    "split": "train",
+    "key": "clean_birds/8256",
+    "sha256": "c7cc1cadb5f2e85d599418cd8917dab9608228b9e438cb48bb50dd9d367f1f3b"
+  },
+  "71e3739986d555ee7ffd25cd": {
+    "id": "8236",
+    "path": "datasets/birds/CUB_200_2011/images/141.Artic_Tern/Artic_Tern_0112_141893.jpg",
+    "label": 140,
+    "split": "train",
+    "key": "clean_birds/8236",
+    "sha256": "4f06853aceed88d16904193a7b5ff5ec5b220b7834bab8577d28f72f36602f08"
+  },
+  "e54bb13821f20294f10a2e5f": {
+    "id": "8291",
+    "path": "datasets/birds/CUB_200_2011/images/142.Black_Tern/Black_Tern_0013_143892.jpg",
+    "label": 141,
+    "split": "train",
+    "key": "clean_birds/8291",
+    "sha256": "417de1440d05c5ab6299d0676dcec5f937df0c66fc697c48f0ce15dea0f664e3"
+  },
+  "813fc9409aa29b0e473021a1": {
+    "id": "8337",
+    "path": "datasets/birds/CUB_200_2011/images/142.Black_Tern/Black_Tern_0041_144103.jpg",
+    "label": 141,
+    "split": "train",
+    "key": "clean_birds/8337",
+    "sha256": "0bcd74e918c1f2d19df46dacd52bc54b920d13b9f5ba7d4cf52ab249bd9a9b72"
+  },
+  "4322f4e9fbba23a3e3d2e98c": {
+    "id": "8321",
+    "path": "datasets/birds/CUB_200_2011/images/142.Black_Tern/Black_Tern_0009_144046.jpg",
+    "label": 141,
+    "split": "train",
+    "key": "clean_birds/8321",
+    "sha256": "cb2b119f1bf4e4285a711680bc5c12d07cfb88c8f00b981f01c0120c4e8c9ed7"
+  },
+  "eae76f7599955b7c30ba581b": {
+    "id": "8369",
+    "path": "datasets/birds/CUB_200_2011/images/143.Caspian_Tern/Caspian_Tern_0055_146014.jpg",
+    "label": 142,
+    "split": "train",
+    "key": "clean_birds/8369",
+    "sha256": "6f126210d4d83a28a8ddc26527fcd8b2cef32a54c613997f15c545a06f3e1db1"
+  },
+  "951acdd872bd56c0fcf9c9d5": {
+    "id": "8374",
+    "path": "datasets/birds/CUB_200_2011/images/143.Caspian_Tern/Caspian_Tern_0011_146058.jpg",
+    "label": 142,
+    "split": "train",
+    "key": "clean_birds/8374",
+    "sha256": "d6e9ab510996b74d6b8069a7e2600d69344b73ab1b6f885f2f0ad627bf24b077"
+  },
+  "d44af46de02d78d18bf7fc5a": {
+    "id": "8350",
+    "path": "datasets/birds/CUB_200_2011/images/143.Caspian_Tern/Caspian_Tern_0051_145930.jpg",
+    "label": 142,
+    "split": "train",
+    "key": "clean_birds/8350",
+    "sha256": "4e8fac6dcc97f03e0528674110b752a5ec288ad448c122970906cd99f9624325"
+  },
+  "d458372f6116da10cf7b4349": {
+    "id": "8450",
+    "path": "datasets/birds/CUB_200_2011/images/144.Common_Tern/Common_Tern_0117_148944.jpg",
+    "label": 143,
+    "split": "train",
+    "key": "clean_birds/8450",
+    "sha256": "5a315498fd9e0f6b38b140a3613d83082a20d916354fb3818a7148b85b18c62b"
+  },
+  "366bfc9dfda841e74301a767": {
+    "id": "8410",
+    "path": "datasets/birds/CUB_200_2011/images/144.Common_Tern/Common_Tern_0100_149541.jpg",
+    "label": 143,
+    "split": "train",
+    "key": "clean_birds/8410",
+    "sha256": "90d9b3f432aa75020a6d9595b8965bd5c593c37f0996c1ef581ed274632be1c5"
+  },
+  "9e320ec6180bce82a9772240": {
+    "id": "8419",
+    "path": "datasets/birds/CUB_200_2011/images/144.Common_Tern/Common_Tern_0030_147825.jpg",
+    "label": 143,
+    "split": "train",
+    "key": "clean_birds/8419",
+    "sha256": "817e40164edb275b6c0c2aeed5eca6c1c34af6f0932208ec825c7a32f875b7bf"
+  },
+  "5278bd5b3391b9ef67debbda": {
+    "id": "8472",
+    "path": "datasets/birds/CUB_200_2011/images/145.Elegant_Tern/Elegant_Tern_0083_150829.jpg",
+    "label": 144,
+    "split": "train",
+    "key": "clean_birds/8472",
+    "sha256": "5e44f3928763b221925aecaa3cbd428cf66fe2ac4f3681dc1254d24387e5611c"
+  },
+  "8a6edf28a73a4f37d62ed7e4": {
+    "id": "8480",
+    "path": "datasets/birds/CUB_200_2011/images/145.Elegant_Tern/Elegant_Tern_0026_150869.jpg",
+    "label": 144,
+    "split": "train",
+    "key": "clean_birds/8480",
+    "sha256": "28bc9f5d605f5ebec4da0a12f8055b01559e8886ec8cfa168f5a2e977b6bbda7"
+  },
+  "c1d47b7e870d3c4a7c16acde": {
+    "id": "8486",
+    "path": "datasets/birds/CUB_200_2011/images/145.Elegant_Tern/Elegant_Tern_0046_150905.jpg",
+    "label": 144,
+    "split": "train",
+    "key": "clean_birds/8486",
+    "sha256": "fc0293285ebc054c7c676d01386c8c975cf5b1bd1124a4c03f9d861832e0595e"
+  },
+  "67ddb82111fb900633bcee9e": {
+    "id": "8556",
+    "path": "datasets/birds/CUB_200_2011/images/146.Forsters_Tern/Forsters_Tern_0016_152463.jpg",
+    "label": 145,
+    "split": "train",
+    "key": "clean_birds/8556",
+    "sha256": "16b5ac7519e61cc221463420fc21529132c76e3b5f2bd8107a2a49cb41d5c91c"
+  },
+  "2f4e099f49a49411af5f096d": {
+    "id": "8540",
+    "path": "datasets/birds/CUB_200_2011/images/146.Forsters_Tern/Forsters_Tern_0088_151893.jpg",
+    "label": 145,
+    "split": "train",
+    "key": "clean_birds/8540",
+    "sha256": "7001f057916fd287a38e3549c88fc394b78a3ea894d8e16c164a08ae6362e322"
+  },
+  "276a1dd3626eba8dc5539564": {
+    "id": "8570",
+    "path": "datasets/birds/CUB_200_2011/images/146.Forsters_Tern/Forsters_Tern_0080_152521.jpg",
+    "label": 145,
+    "split": "train",
+    "key": "clean_birds/8570",
+    "sha256": "a9e829f724fb7892e4e47289820963fe24fd56cf11834410df40f08961880a60"
+  },
+  "7378f27c0a16714c2108d787": {
+    "id": "8642",
+    "path": "datasets/birds/CUB_200_2011/images/147.Least_Tern/Least_Tern_0112_153074.jpg",
+    "label": 146,
+    "split": "train",
+    "key": "clean_birds/8642",
+    "sha256": "51abd03fae6e8ddae913443df92f46386ce9f1483737ce9bbf2f197663a2539f"
+  },
+  "53735b65ad3f5002b06eb557": {
+    "id": "8607",
+    "path": "datasets/birds/CUB_200_2011/images/147.Least_Tern/Least_Tern_0133_153816.jpg",
+    "label": 146,
+    "split": "train",
+    "key": "clean_birds/8607",
+    "sha256": "91bf8b05704427ad6320fb46a87d7c52dec4faa5ee0035ea2d0135f3461f9353"
+  },
+  "db3e8a25ea3173af155b191c": {
+    "id": "8635",
+    "path": "datasets/birds/CUB_200_2011/images/147.Least_Tern/Least_Tern_0052_154021.jpg",
+    "label": 146,
+    "split": "train",
+    "key": "clean_birds/8635",
+    "sha256": "1221daca4b04753806b3c42e972ff1222e7bef4a3e29687c0b79cad7a2eb7482"
+  },
+  "671b75c6ff0414e2bef5ea43": {
+    "id": "8688",
+    "path": "datasets/birds/CUB_200_2011/images/148.Green_tailed_Towhee/Green_Tailed_Towhee_0012_797435.jpg",
+    "label": 147,
+    "split": "train",
+    "key": "clean_birds/8688",
+    "sha256": "8042677db55f9b0d8b1b123920469aa6a1caee725e7ab7233c366ba6b95ac65c"
+  },
+  "7565e27b6d566cd7b4b13f0f": {
+    "id": "8668",
+    "path": "datasets/birds/CUB_200_2011/images/148.Green_tailed_Towhee/Green_Tailed_Towhee_0068_154783.jpg",
+    "label": 147,
+    "split": "train",
+    "key": "clean_birds/8668",
+    "sha256": "2305a30c5c444b853e4dd10cee1903f72813f6a4675f937e7fb97e321dd3f3b2"
+  },
+  "a61f454302777c2f5c8c80f2": {
+    "id": "8703",
+    "path": "datasets/birds/CUB_200_2011/images/148.Green_tailed_Towhee/Green_Tailed_Towhee_0066_797439.jpg",
+    "label": 147,
+    "split": "train",
+    "key": "clean_birds/8703",
+    "sha256": "e80a51bafd6b5a418a75e83517b69409b067add6b6bc79c1487bcc0b41ae3851"
+  },
+  "e1e877ae156ad8b0151dffef": {
+    "id": "8711",
+    "path": "datasets/birds/CUB_200_2011/images/149.Brown_Thrasher/Brown_Thrasher_0021_155160.jpg",
+    "label": 148,
+    "split": "train",
+    "key": "clean_birds/8711",
+    "sha256": "5c52cfd446128ec413c15aeff4b06a7c69a15be6a9ac520e1807f9e0724a7119"
+  },
+  "92e41e09f8b2c62fd5eae988": {
+    "id": "8745",
+    "path": "datasets/birds/CUB_200_2011/images/149.Brown_Thrasher/Brown_Thrasher_0079_155394.jpg",
+    "label": 148,
+    "split": "train",
+    "key": "clean_birds/8745",
+    "sha256": "df52ba7c3dbb79196476c08f4a6a94771a611deeb20517812406e27ee7a1ec16"
+  },
+  "99eb4fe6d002550038381205": {
+    "id": "8725",
+    "path": "datasets/birds/CUB_200_2011/images/149.Brown_Thrasher/Brown_Thrasher_0009_155221.jpg",
+    "label": 148,
+    "split": "train",
+    "key": "clean_birds/8725",
+    "sha256": "b109605cb945b11d504bf1175ef15387d5dcea6dfd19d04bdea1d7768ab2efaa"
+  },
+  "5cfb7eb39451fd79f7300dc8": {
+    "id": "8766",
+    "path": "datasets/birds/CUB_200_2011/images/150.Sage_Thrasher/Sage_Thrasher_0040_155667.jpg",
+    "label": 149,
+    "split": "train",
+    "key": "clean_birds/8766",
+    "sha256": "d9264faf47713864c6f65a3a4ad66ff63866d80da26b16673897455c43ad87f6"
+  },
+  "a99e25848cc65b2b6d9cf6fa": {
+    "id": "8787",
+    "path": "datasets/birds/CUB_200_2011/images/150.Sage_Thrasher/Sage_Thrasher_0051_155464.jpg",
+    "label": 149,
+    "split": "train",
+    "key": "clean_birds/8787",
+    "sha256": "1667fe8dc69ad009ccb1d7a6b76dcb44e5421c3355a2be22f6c82220f25fe656"
+  },
+  "d3a29a7e9f33d1f317677cd1": {
+    "id": "8801",
+    "path": "datasets/birds/CUB_200_2011/images/150.Sage_Thrasher/Sage_Thrasher_0104_155529.jpg",
+    "label": 149,
+    "split": "train",
+    "key": "clean_birds/8801",
+    "sha256": "5cc53d0b128b8301d6512773002ffa37ba4e6221977ea753282e81a922f52d23"
+  },
+  "c86fc073437bd883fdd19be3": {
+    "id": "8848",
+    "path": "datasets/birds/CUB_200_2011/images/151.Black_capped_Vireo/Black_Capped_Vireo_0012_797473.jpg",
+    "label": 150,
+    "split": "train",
+    "key": "clean_birds/8848",
+    "sha256": "b8ecf032bda16f3817ab6e5d766996b95ed2401db4e4899a8fbb9a1ac4dd2756"
+  },
+  "5c040c154ef16704ba453953": {
+    "id": "8833",
+    "path": "datasets/birds/CUB_200_2011/images/151.Black_capped_Vireo/Black_Capped_Vireo_0027_797455.jpg",
+    "label": 150,
+    "split": "train",
+    "key": "clean_birds/8833",
+    "sha256": "2cc37011ab6b6145cc9d5826611ddbc8905bec9a6099f180af4638edbc336de9"
+  },
+  "b3942f737b41383958e70b3b": {
+    "id": "8823",
+    "path": "datasets/birds/CUB_200_2011/images/151.Black_capped_Vireo/Black_Capped_Vireo_0024_155905.jpg",
+    "label": 150,
+    "split": "train",
+    "key": "clean_birds/8823",
+    "sha256": "b18301946d6f2090d831744c83fbd857a4d2ddbf241fe40b8c0103cc21b685a0"
+  },
+  "b82f27602df932ffbb0277e6": {
+    "id": "8913",
+    "path": "datasets/birds/CUB_200_2011/images/152.Blue_headed_Vireo/Blue_Headed_Vireo_0122_156017.jpg",
+    "label": 151,
+    "split": "train",
+    "key": "clean_birds/8913",
+    "sha256": "ad12dc8eb7c2a18298d0449916ba345b9c6758ff0728a463d7c9ca1ddcac97d9"
+  },
+  "2d0d620c2697b2191a58af71": {
+    "id": "8916",
+    "path": "datasets/birds/CUB_200_2011/images/152.Blue_headed_Vireo/Blue_Headed_Vireo_0019_156311.jpg",
+    "label": 151,
+    "split": "train",
+    "key": "clean_birds/8916",
+    "sha256": "f6cc6a6597d50a1d18657ecc85b07dc63f87bb28fb46a0350fae38f759315177"
+  },
+  "5aa7cd8e05583dd6ea7bfc70": {
+    "id": "8928",
+    "path": "datasets/birds/CUB_200_2011/images/152.Blue_headed_Vireo/Blue_Headed_Vireo_0062_156109.jpg",
+    "label": 151,
+    "split": "train",
+    "key": "clean_birds/8928",
+    "sha256": "268b02e2c913b878621104593b299c129fdaa4a60085587db2f1986257fee702"
+  },
+  "df01bde54f88cfaddf4dac85": {
+    "id": "8948",
+    "path": "datasets/birds/CUB_200_2011/images/153.Philadelphia_Vireo/Philadelphia_Vireo_0085_794757.jpg",
+    "label": 152,
+    "split": "train",
+    "key": "clean_birds/8948",
+    "sha256": "fd6d12acf7c99bdcf538bda3742fe3d92f68fcb53ce654d0f6b3dc1b07c7b999"
+  },
+  "2fa90635df47cd085beb1e92": {
+    "id": "8989",
+    "path": "datasets/birds/CUB_200_2011/images/153.Philadelphia_Vireo/Philadelphia_Vireo_0024_156645.jpg",
+    "label": 152,
+    "split": "train",
+    "key": "clean_birds/8989",
+    "sha256": "a4df11b872cf123153e913d08847b9452d3b14cd620721866eb56c0450a17989"
+  },
+  "1b7b5205ca6d33d66d6f12d8": {
+    "id": "8985",
+    "path": "datasets/birds/CUB_200_2011/images/153.Philadelphia_Vireo/Philadelphia_Vireo_0007_156617.jpg",
+    "label": 152,
+    "split": "train",
+    "key": "clean_birds/8985",
+    "sha256": "3554eb7723c8f1ea3c6f8830f749c30fd35728d3451a3761f8e2d321f05b7e5a"
+  },
+  "fd6a95e6ebfcab4a984c18d4": {
+    "id": "9036",
+    "path": "datasets/birds/CUB_200_2011/images/154.Red_eyed_Vireo/Red_Eyed_Vireo_0111_157030.jpg",
+    "label": 153,
+    "split": "train",
+    "key": "clean_birds/9036",
+    "sha256": "b1fa307d5000f49fbdeb40af2674b122bbf14944291966a18ac4e07ebadea780"
+  },
+  "d1f21c4d44b6416123a85e2c": {
+    "id": "9000",
+    "path": "datasets/birds/CUB_200_2011/images/154.Red_eyed_Vireo/Red_Eyed_Vireo_0003_157226.jpg",
+    "label": 153,
+    "split": "train",
+    "key": "clean_birds/9000",
+    "sha256": "8495c01b358e770491a6bf6c480163872eae5211efaac9c25bffe69520bba4c2"
+  },
+  "a4e42060b31a831616dc8f32": {
+    "id": "9002",
+    "path": "datasets/birds/CUB_200_2011/images/154.Red_eyed_Vireo/Red_Eyed_Vireo_0112_156742.jpg",
+    "label": 153,
+    "split": "train",
+    "key": "clean_birds/9002",
+    "sha256": "5501f929dc25b439fcde2b4371bf291b51f22486af9afc81d72fc71f56ac010e"
+  },
+  "1d31da8049e26af13704bfb3": {
+    "id": "9092",
+    "path": "datasets/birds/CUB_200_2011/images/155.Warbling_Vireo/Warbling_Vireo_0028_158492.jpg",
+    "label": 154,
+    "split": "train",
+    "key": "clean_birds/9092",
+    "sha256": "7634c045bf1e47bc0c0a2ab7e8d420a5fd71e58a791b193045a06abb34e53f0e"
+  },
+  "6fdedd630ca952e5b9afc234": {
+    "id": "9068",
+    "path": "datasets/birds/CUB_200_2011/images/155.Warbling_Vireo/Warbling_Vireo_0002_158319.jpg",
+    "label": 154,
+    "split": "train",
+    "key": "clean_birds/9068",
+    "sha256": "96a1cba7fa58d6a7658217361de7ee57e7c67fe56fc75229b60a2b9bc3d42ef4"
+  },
+  "a6ddc97452f1d11e4be5e6ad": {
+    "id": "9089",
+    "path": "datasets/birds/CUB_200_2011/images/155.Warbling_Vireo/Warbling_Vireo_0075_158480.jpg",
+    "label": 154,
+    "split": "train",
+    "key": "clean_birds/9089",
+    "sha256": "4f1009e3b36d6e8dfba5d68c557f87060121aca2789e90fef031bf3f582853c1"
+  },
+  "6459f6ed3575a321ff45bf85": {
+    "id": "9134",
+    "path": "datasets/birds/CUB_200_2011/images/156.White_eyed_Vireo/White_Eyed_Vireo_0102_159420.jpg",
+    "label": 155,
+    "split": "train",
+    "key": "clean_birds/9134",
+    "sha256": "1b84f3bd80a09856302dffdfd550ef39c4b366ce806c39da669f66d7bed078a0"
+  },
+  "d330fdca0d885a9a4ec68fb3": {
+    "id": "9166",
+    "path": "datasets/birds/CUB_200_2011/images/156.White_eyed_Vireo/White_Eyed_Vireo_0002_159180.jpg",
+    "label": 155,
+    "split": "train",
+    "key": "clean_birds/9166",
+    "sha256": "cdb69f2a16f121835eec5845baa385f280bfba7b5cd1dd41b10b31612a02f651"
+  },
+  "950c094649d874b017e5f862": {
+    "id": "9144",
+    "path": "datasets/birds/CUB_200_2011/images/156.White_eyed_Vireo/White_Eyed_Vireo_0012_159495.jpg",
+    "label": 155,
+    "split": "train",
+    "key": "clean_birds/9144",
+    "sha256": "979b10b52a30e4c4e0bfde843e0eac3bb7327b6ff97e0b7c31da44383b74576b"
+  },
+  "86a8286c975d1ee7ac303006": {
+    "id": "9214",
+    "path": "datasets/birds/CUB_200_2011/images/157.Yellow_throated_Vireo/Yellow_Throated_Vireo_0040_159624.jpg",
+    "label": 156,
+    "split": "train",
+    "key": "clean_birds/9214",
+    "sha256": "50d922f2f607268601a448d728badbd989176bc3862fb3d65d55ada16ea801ad"
+  },
+  "59677aa35e16d50af8ef2f9b": {
+    "id": "9192",
+    "path": "datasets/birds/CUB_200_2011/images/157.Yellow_throated_Vireo/Yellow_Throated_Vireo_0009_794976.jpg",
+    "label": 156,
+    "split": "train",
+    "key": "clean_birds/9192",
+    "sha256": "4f3621f7b1beed34f9a4c3870e3ca9ae1608482c0294121f2a5a094209f0fecf"
+  },
+  "cdc6649e02b060e7b745e17c": {
+    "id": "9228",
+    "path": "datasets/birds/CUB_200_2011/images/157.Yellow_throated_Vireo/Yellow_Throated_Vireo_0078_159694.jpg",
+    "label": 156,
+    "split": "train",
+    "key": "clean_birds/9228",
+    "sha256": "5c8cbfe3730ada4479f7a29e24c56a01e68e75a734e70f5592eeeb5ad581c418"
+  },
+  "f00ddbf4434484508294afcd": {
+    "id": "9247",
+    "path": "datasets/birds/CUB_200_2011/images/158.Bay_breasted_Warbler/Bay_Breasted_Warbler_0109_159883.jpg",
+    "label": 157,
+    "split": "train",
+    "key": "clean_birds/9247",
+    "sha256": "79550ecb7b2980170cb263060ba37a88930c249b925d18ad99a153e67f7f1cd6"
+  },
+  "9f3f4245ce43d864a603c4fa": {
+    "id": "9234",
+    "path": "datasets/birds/CUB_200_2011/images/158.Bay_breasted_Warbler/Bay_Breasted_Warbler_0099_159753.jpg",
+    "label": 157,
+    "split": "train",
+    "key": "clean_birds/9234",
+    "sha256": "9cfe6a6c298e7a82d89df1bc749979c03f48798821374f9b7ab4d9d188ffb862"
+  },
+  "303095243166f766e624ceaf": {
+    "id": "9286",
+    "path": "datasets/birds/CUB_200_2011/images/158.Bay_breasted_Warbler/Bay_Breasted_Warbler_0011_159736.jpg",
+    "label": 157,
+    "split": "train",
+    "key": "clean_birds/9286",
+    "sha256": "ee4cf7e0d51c93b03386c4a4a18c9aff1d5bf2e777d75a7a602746d712b53052"
+  },
+  "0bba13fd6f9d53f0cb9a883c": {
+    "id": "9292",
+    "path": "datasets/birds/CUB_200_2011/images/159.Black_and_white_Warbler/Black_And_White_Warbler_0031_160773.jpg",
+    "label": 158,
+    "split": "train",
+    "key": "clean_birds/9292",
+    "sha256": "69b5364b8661fec75310d6c38363808ca76d3d30f9fb3dc44194c4d03a6bd316"
+  },
+  "555d7bac2f6ed8ced323a789": {
+    "id": "9332",
+    "path": "datasets/birds/CUB_200_2011/images/159.Black_and_white_Warbler/Black_And_White_Warbler_0035_160102.jpg",
+    "label": 158,
+    "split": "train",
+    "key": "clean_birds/9332",
+    "sha256": "32ef0b3ee420956c85e74be82378fb02a244aa1bb509302716c43b903c61193e"
+  },
+  "9ae074e006c0052f71ef7628": {
+    "id": "9328",
+    "path": "datasets/birds/CUB_200_2011/images/159.Black_and_white_Warbler/Black_And_White_Warbler_0102_160073.jpg",
+    "label": 158,
+    "split": "train",
+    "key": "clean_birds/9328",
+    "sha256": "ac5c0d804451deacbdce6267f6cd6faaa649d4824a9e27e32e8b3348d8689b8b"
+  },
+  "93ef9ea85c850a93450466fb": {
+    "id": "9374",
+    "path": "datasets/birds/CUB_200_2011/images/160.Black_throated_Blue_Warbler/Black_Throated_Blue_Warbler_0073_161558.jpg",
+    "label": 159,
+    "split": "train",
+    "key": "clean_birds/9374",
+    "sha256": "538c90178732c82d87a9473150b13da004e1f595530d086a9f73a2b5d938745b"
+  },
+  "89ec8889676ed3cb768fff44": {
+    "id": "9394",
+    "path": "datasets/birds/CUB_200_2011/images/160.Black_throated_Blue_Warbler/Black_Throated_Blue_Warbler_0053_161684.jpg",
+    "label": 159,
+    "split": "train",
+    "key": "clean_birds/9394",
+    "sha256": "6bf0bb9898271c31eda54410d8f24d4a1eba72bf88816d828af45926b32bff06"
+  },
+  "fd5d1ede33d1b26ba5cdefdb": {
+    "id": "9408",
+    "path": "datasets/birds/CUB_200_2011/images/160.Black_throated_Blue_Warbler/Black_Throated_Blue_Warbler_0016_161216.jpg",
+    "label": 159,
+    "split": "train",
+    "key": "clean_birds/9408",
+    "sha256": "5c7000ff150e0fd74c0293d9462ed49f31f0e8318e03fd68fa9d53ef9c343e4f"
+  },
+  "1c2cae718bf11d5cc7bfe75b": {
+    "id": "9421",
+    "path": "datasets/birds/CUB_200_2011/images/161.Blue_winged_Warbler/Blue_Winged_Warbler_0012_162086.jpg",
+    "label": 160,
+    "split": "train",
+    "key": "clean_birds/9421",
+    "sha256": "ef533ba9f362fcd8c77bb3f22684626aa0c22d18488c884cfa7fda7da431151a"
+  },
+  "66098c969e8f9cb91bd0d142": {
+    "id": "9425",
+    "path": "datasets/birds/CUB_200_2011/images/161.Blue_winged_Warbler/Blue_Winged_Warbler_0036_161758.jpg",
+    "label": 160,
+    "split": "train",
+    "key": "clean_birds/9425",
+    "sha256": "27c6bca09c320a6956de6ad3619653378c392490130c172e2dbd7054e414718d"
+  },
+  "39f7049eeba2fccdc387aea2": {
+    "id": "9432",
+    "path": "datasets/birds/CUB_200_2011/images/161.Blue_winged_Warbler/Blue_Winged_Warbler_0018_161871.jpg",
+    "label": 160,
+    "split": "train",
+    "key": "clean_birds/9432",
+    "sha256": "878c16eceb6cfdd76a382c72c19a5f5928c8a4291ed4d21b17e2509f08c6f050"
+  },
+  "81ede1b21e7399379b67024b": {
+    "id": "9499",
+    "path": "datasets/birds/CUB_200_2011/images/162.Canada_Warbler/Canada_Warbler_0085_162385.jpg",
+    "label": 161,
+    "split": "train",
+    "key": "clean_birds/9499",
+    "sha256": "9985599184ceeb0776f27fe537a092d5a31e1ace9999e4e3473ceb5b12601c32"
+  },
+  "e65e73e9d6ef110e3072fd45": {
+    "id": "9526",
+    "path": "datasets/birds/CUB_200_2011/images/162.Canada_Warbler/Canada_Warbler_0024_162218.jpg",
+    "label": 161,
+    "split": "train",
+    "key": "clean_birds/9526",
+    "sha256": "ab873c6884c330bfa64ed5b277b47d44a54a08a14daf184c0aafddd2f4c4ad00"
+  },
+  "841051eb7898815c37957d67": {
+    "id": "9511",
+    "path": "datasets/birds/CUB_200_2011/images/162.Canada_Warbler/Canada_Warbler_0019_162409.jpg",
+    "label": 161,
+    "split": "train",
+    "key": "clean_birds/9511",
+    "sha256": "267acc7f7c8ca0a8dee4d8e633a86d0753b540f52c32f70abafca2150eb628fa"
+  },
+  "6732774d4e340a9db07ebef2": {
+    "id": "9545",
+    "path": "datasets/birds/CUB_200_2011/images/163.Cape_May_Warbler/Cape_May_Warbler_0088_163149.jpg",
+    "label": 162,
+    "split": "train",
+    "key": "clean_birds/9545",
+    "sha256": "b2a5220477667c193e951dd2165e233fb5c680b381bff5bcd05ad28f38538c4c"
+  },
+  "bc955848c79a1f15ec118fba": {
+    "id": "9572",
+    "path": "datasets/birds/CUB_200_2011/images/163.Cape_May_Warbler/Cape_May_Warbler_0111_162959.jpg",
+    "label": 162,
+    "split": "train",
+    "key": "clean_birds/9572",
+    "sha256": "db01be35b224cb010b9f8e4e3dc5b7df9b194d5c55c23f478d14bd9cb568e027"
+  },
+  "4692038823c38bb2ed8fef5d": {
+    "id": "9568",
+    "path": "datasets/birds/CUB_200_2011/images/163.Cape_May_Warbler/Cape_May_Warbler_0013_163052.jpg",
+    "label": 162,
+    "split": "train",
+    "key": "clean_birds/9568",
+    "sha256": "97ca615bb397574310e29b72829c56478196043f570c348f62c4e04edd506a6d"
+  },
+  "8bc81f4c96b073864279e4d0": {
+    "id": "9596",
+    "path": "datasets/birds/CUB_200_2011/images/164.Cerulean_Warbler/Cerulean_Warbler_0056_163339.jpg",
+    "label": 163,
+    "split": "train",
+    "key": "clean_birds/9596",
+    "sha256": "9da8512e5b0ffd9c25719bc9348b90a922811936b9c5e1fbb66b5ee16fa6aad5"
+  },
+  "82c5300e3aae260dd62bcc35": {
+    "id": "9601",
+    "path": "datasets/birds/CUB_200_2011/images/164.Cerulean_Warbler/Cerulean_Warbler_0094_797200.jpg",
+    "label": 163,
+    "split": "train",
+    "key": "clean_birds/9601",
+    "sha256": "400ffea5fe54c7df28f0a2f71423a44de938150d1575fe0fa1c8e5d026d28662"
+  },
+  "6d22cd4f257bbb2ee44ab0b8": {
+    "id": "9609",
+    "path": "datasets/birds/CUB_200_2011/images/164.Cerulean_Warbler/Cerulean_Warbler_0047_797211.jpg",
+    "label": 163,
+    "split": "train",
+    "key": "clean_birds/9609",
+    "sha256": "bf120a8653ed6fcacb1f2a0807cc64e0df69289cba8603701b99ab60a415358d"
+  },
+  "31d1665a3d829d1d35d6703d": {
+    "id": "9674",
+    "path": "datasets/birds/CUB_200_2011/images/165.Chestnut_sided_Warbler/Chestnut_Sided_Warbler_0110_164023.jpg",
+    "label": 164,
+    "split": "train",
+    "key": "clean_birds/9674",
+    "sha256": "26aaa133ff8f9e6f898abfeffcbe2aaa37cb9594f314cf506ef380b95c4db20b"
+  },
+  "d5fa5e2f6903516a3f762afc": {
+    "id": "9657",
+    "path": "datasets/birds/CUB_200_2011/images/165.Chestnut_sided_Warbler/Chestnut_Sided_Warbler_0081_163854.jpg",
+    "label": 164,
+    "split": "train",
+    "key": "clean_birds/9657",
+    "sha256": "ed911f1b482ed3c2bc1828ef72263fefd998b3ea83571052bbb32513c6814ffa"
+  },
+  "646d366524e2f3f4ecb46b54": {
+    "id": "9682",
+    "path": "datasets/birds/CUB_200_2011/images/165.Chestnut_sided_Warbler/Chestnut_Sided_Warbler_0128_163696.jpg",
+    "label": 164,
+    "split": "train",
+    "key": "clean_birds/9682",
+    "sha256": "75726a5a9eac6afaf5505551dba8310e7f45b1f7a98b105419fe235db24af763"
+  },
+  "fcaae9ac122e576619c54cb8": {
+    "id": "9749",
+    "path": "datasets/birds/CUB_200_2011/images/166.Golden_winged_Warbler/Golden_Winged_Warbler_0078_794827.jpg",
+    "label": 165,
+    "split": "train",
+    "key": "clean_birds/9749",
+    "sha256": "cec14e8238c15ee073e1735b96b6d2e70e4ba9feef8d4183631373db35aa6f20"
+  },
+  "428e0e13b33df1d147542467": {
+    "id": "9751",
+    "path": "datasets/birds/CUB_200_2011/images/166.Golden_winged_Warbler/Golden_Winged_Warbler_0018_164558.jpg",
+    "label": 165,
+    "split": "train",
+    "key": "clean_birds/9751",
+    "sha256": "653a36ae51ae79df8e5b20b2204a850ce7a73c589b871d839515c4ac7aba8f25"
+  },
+  "8924de13565b1f3284995829": {
+    "id": "9760",
+    "path": "datasets/birds/CUB_200_2011/images/166.Golden_winged_Warbler/Golden_Winged_Warbler_0056_794845.jpg",
+    "label": 165,
+    "split": "train",
+    "key": "clean_birds/9760",
+    "sha256": "39d59acf701351d26b533af48be2b6f621571e63358fa1f414e31049fb4fef5f"
+  },
+  "bc7443aeecb2d6a1f79f7dfb": {
+    "id": "9793",
+    "path": "datasets/birds/CUB_200_2011/images/167.Hooded_Warbler/Hooded_Warbler_0021_165057.jpg",
+    "label": 166,
+    "split": "train",
+    "key": "clean_birds/9793",
+    "sha256": "dc6843cac3d32c79be11dee14dfb07c8a940871a1a94429205da4db47f5d7a4d"
+  },
+  "84e573e0c1f92e955ce8a30a": {
+    "id": "9788",
+    "path": "datasets/birds/CUB_200_2011/images/167.Hooded_Warbler/Hooded_Warbler_0104_164982.jpg",
+    "label": 166,
+    "split": "train",
+    "key": "clean_birds/9788",
+    "sha256": "ee58e6727298ed9977bcca858b7ac378cbc1a78c4fa8985934b0c5282bcfbbf2"
+  },
+  "26c76fe34a485d71f12cfbf8": {
+    "id": "9811",
+    "path": "datasets/birds/CUB_200_2011/images/167.Hooded_Warbler/Hooded_Warbler_0058_164674.jpg",
+    "label": 166,
+    "split": "train",
+    "key": "clean_birds/9811",
+    "sha256": "83ddefcf1873779b37bb1f467701a5593aaa686cf60774408a8ce72678816947"
+  },
+  "cab8c696df2eb7c033317894": {
+    "id": "9874",
+    "path": "datasets/birds/CUB_200_2011/images/168.Kentucky_Warbler/Kentucky_Warbler_0035_795878.jpg",
+    "label": 167,
+    "split": "train",
+    "key": "clean_birds/9874",
+    "sha256": "e1da00b4860543d165d811b2f6131ff0660a821454960f265c9a2ee3afd3ecfd"
+  },
+  "d2dfa8235d1baa84eb239f77": {
+    "id": "9846",
+    "path": "datasets/birds/CUB_200_2011/images/168.Kentucky_Warbler/Kentucky_Warbler_0013_165228.jpg",
+    "label": 167,
+    "split": "train",
+    "key": "clean_birds/9846",
+    "sha256": "2f3cea6d5501a4978e7d6b7d5b8f991d87f0ad8c2809428cd8c7df4b009dbcb8"
+  },
+  "8edb68af661fca0c091d98ba": {
+    "id": "9858",
+    "path": "datasets/birds/CUB_200_2011/images/168.Kentucky_Warbler/Kentucky_Warbler_0025_165304.jpg",
+    "label": 167,
+    "split": "train",
+    "key": "clean_birds/9858",
+    "sha256": "683c9cefb50a395808a112706cbbfd1c4805a4cf2990a9b7074e16b4b5cda3b9"
+  },
+  "f6a475092cf44c111c3a96f6": {
+    "id": "9936",
+    "path": "datasets/birds/CUB_200_2011/images/169.Magnolia_Warbler/Magnolia_Warbler_0092_165807.jpg",
+    "label": 168,
+    "split": "train",
+    "key": "clean_birds/9936",
+    "sha256": "d6027a63a20df751a3e0a94bb54dec663bf445124f31475c2640f1721dc97ecb"
+  },
+  "8ed3fc52a0eb4d9023c9b710": {
+    "id": "9929",
+    "path": "datasets/birds/CUB_200_2011/images/169.Magnolia_Warbler/Magnolia_Warbler_0041_165709.jpg",
+    "label": 168,
+    "split": "train",
+    "key": "clean_birds/9929",
+    "sha256": "55fdd25bbc6335af36366dec64fdc69694aa5f2afd99bec063c7a29eed55fa7b"
+  },
+  "7c61d57d4ec68a6e438192a6": {
+    "id": "9909",
+    "path": "datasets/birds/CUB_200_2011/images/169.Magnolia_Warbler/Magnolia_Warbler_0004_165535.jpg",
+    "label": 168,
+    "split": "train",
+    "key": "clean_birds/9909",
+    "sha256": "11aa9869ced89eb9451eefb0fee9013f462d44d5f50c51d0e75c4f8ec4b80283"
+  },
+  "565fa626e9129fb4fb08bcbf": {
+    "id": "9964",
+    "path": "datasets/birds/CUB_200_2011/images/170.Mourning_Warbler/Mourning_Warbler_0002_166520.jpg",
+    "label": 169,
+    "split": "train",
+    "key": "clean_birds/9964",
+    "sha256": "5e315c3ebfb464a7ec03965746f105ff640fd4f37cd97f88cb2fb5a2e52ab80f"
+  },
+  "03f4c21f507f19cc65334b76": {
+    "id": "9995",
+    "path": "datasets/birds/CUB_200_2011/images/170.Mourning_Warbler/Mourning_Warbler_0074_795367.jpg",
+    "label": 169,
+    "split": "train",
+    "key": "clean_birds/9995",
+    "sha256": "9ab6c5d1f3c12bba5bc9b11173c7490cd5c1af78d97f4377743db09180147107"
+  },
+  "b5c4b26cc7654b49d8426ce8": {
+    "id": "9977",
+    "path": "datasets/birds/CUB_200_2011/images/170.Mourning_Warbler/Mourning_Warbler_0082_166574.jpg",
+    "label": 169,
+    "split": "train",
+    "key": "clean_birds/9977",
+    "sha256": "baaa39ab8e0c09677e9f686b5acc2a0fd7a57d137ff98b5270d344feaf0c0ecb"
+  },
+  "8e8493d07c87c74b2aad15e2": {
+    "id": "10060",
+    "path": "datasets/birds/CUB_200_2011/images/171.Myrtle_Warbler/Myrtle_Warbler_0037_166690.jpg",
+    "label": 170,
+    "split": "train",
+    "key": "clean_birds/10060",
+    "sha256": "b83dc71c13d6c394ac0da18c73044fc9d1a1000622092bef081aecfe9db4f406"
+  },
+  "60ae20a598529da970f037fa": {
+    "id": "10015",
+    "path": "datasets/birds/CUB_200_2011/images/171.Myrtle_Warbler/Myrtle_Warbler_0101_166942.jpg",
+    "label": 170,
+    "split": "train",
+    "key": "clean_birds/10015",
+    "sha256": "2e3ae6ff928cad7aee35fe25e2362a1af2cf56e90d8cbc6fc65614c3eba6d2a2"
+  },
+  "bb51d34db65559dd6b67ecae": {
+    "id": "10036",
+    "path": "datasets/birds/CUB_200_2011/images/171.Myrtle_Warbler/Myrtle_Warbler_0084_166747.jpg",
+    "label": 170,
+    "split": "train",
+    "key": "clean_birds/10036",
+    "sha256": "49a04d62fa58fccd10dd42fd295805a29822e9ce7c33dd8cc6b9b23eb22570e7"
+  },
+  "ec36b0fd4be877adf3d31ed4": {
+    "id": "10125",
+    "path": "datasets/birds/CUB_200_2011/images/172.Nashville_Warbler/Nashville_Warbler_0053_167403.jpg",
+    "label": 171,
+    "split": "train",
+    "key": "clean_birds/10125",
+    "sha256": "12f133738f5d3771435b7539231a9a4d4498b477c347040bb61c16fcc8b87e42"
+  },
+  "04cca0d1a9f62571e26ffc40": {
+    "id": "10107",
+    "path": "datasets/birds/CUB_200_2011/images/172.Nashville_Warbler/Nashville_Warbler_0068_167266.jpg",
+    "label": 171,
+    "split": "train",
+    "key": "clean_birds/10107",
+    "sha256": "1e773c0a43f489f9be74e02b2dc7cdc0aa6427ad60e3ad52766d5829a5604725"
+  },
+  "db0aa3dd88c0b419138bedfe": {
+    "id": "10119",
+    "path": "datasets/birds/CUB_200_2011/images/172.Nashville_Warbler/Nashville_Warbler_0060_167347.jpg",
+    "label": 171,
+    "split": "train",
+    "key": "clean_birds/10119",
+    "sha256": "5bffc447d6ab4a7bcdfe664853a9935a64efde5e8db63f09052e35b39418794f"
+  },
+  "4875ce734c1c6b3bf99375cd": {
+    "id": "10144",
+    "path": "datasets/birds/CUB_200_2011/images/173.Orange_crowned_Warbler/Orange_Crowned_Warbler_0052_168013.jpg",
+    "label": 172,
+    "split": "train",
+    "key": "clean_birds/10144",
+    "sha256": "1c7eeb29d887123e8843709dd56bcef57311d59031da367872957957869f4ddf"
+  },
+  "96b16549aadcb9da49bd5a61": {
+    "id": "10183",
+    "path": "datasets/birds/CUB_200_2011/images/173.Orange_crowned_Warbler/Orange_Crowned_Warbler_0056_167876.jpg",
+    "label": 172,
+    "split": "train",
+    "key": "clean_birds/10183",
+    "sha256": "42edf152c8cc0c5f0ece944282bffa20f6beddde0eb5b1e096e246c1b6a37bb5"
+  },
+  "f13aa5c63203139b225fc100": {
+    "id": "10166",
+    "path": "datasets/birds/CUB_200_2011/images/173.Orange_crowned_Warbler/Orange_Crowned_Warbler_0028_167641.jpg",
+    "label": 172,
+    "split": "train",
+    "key": "clean_birds/10166",
+    "sha256": "bce500d91bf00c8a03e8b26153bccd9311d518ee9ff1b1eb75aa2cdc7125927a"
+  },
+  "1122b9886037a8089669603c": {
+    "id": "10227",
+    "path": "datasets/birds/CUB_200_2011/images/174.Palm_Warbler/Palm_Warbler_0004_168786.jpg",
+    "label": 173,
+    "split": "train",
+    "key": "clean_birds/10227",
+    "sha256": "975940ad5af0d1a70454d7f54e96112a6e50fcd0be070759fa5da298ad1ac7d8"
+  },
+  "c80eae243f0feb797742a625": {
+    "id": "10213",
+    "path": "datasets/birds/CUB_200_2011/images/174.Palm_Warbler/Palm_Warbler_0136_170276.jpg",
+    "label": 173,
+    "split": "train",
+    "key": "clean_birds/10213",
+    "sha256": "0e013fdacd00f9b049f27b9e84e369b94f9b6dfd6476dd43e9d99d38608076b1"
+  },
+  "f9cddbb98cb42a76b36bfad3": {
+    "id": "10240",
+    "path": "datasets/birds/CUB_200_2011/images/174.Palm_Warbler/Palm_Warbler_0040_169922.jpg",
+    "label": 173,
+    "split": "train",
+    "key": "clean_birds/10240",
+    "sha256": "b99ffa33f40df5bdc29dfd3d3a5d78c72d1b48a523a27818850f0022787100e2"
+  },
+  "c52cbafe06c8e6ac3a66fe30": {
+    "id": "10304",
+    "path": "datasets/birds/CUB_200_2011/images/175.Pine_Warbler/Pine_Warbler_0085_170981.jpg",
+    "label": 174,
+    "split": "train",
+    "key": "clean_birds/10304",
+    "sha256": "1b13ac2b300ce87d20465dc9641f99476ad4f20a730bde1e51eda9388b040045"
+  },
+  "4ab8fda5870c8763175f8b17": {
+    "id": "10280",
+    "path": "datasets/birds/CUB_200_2011/images/175.Pine_Warbler/Pine_Warbler_0056_172064.jpg",
+    "label": 174,
+    "split": "train",
+    "key": "clean_birds/10280",
+    "sha256": "8f4bd63c77d0f41ebb1843a7d5a64f5115974bd67a80257c5783c6b32010c2da"
+  },
+  "b1253cf3cbcee403e8ed9855": {
+    "id": "10291",
+    "path": "datasets/birds/CUB_200_2011/images/175.Pine_Warbler/Pine_Warbler_0009_171869.jpg",
+    "label": 174,
+    "split": "train",
+    "key": "clean_birds/10291",
+    "sha256": "58364ec7d3096695134d9add0a5f6ca5653343817d33aa1467ec76b4ebd995ff"
+  },
+  "883161129425cbc8c4a4e1b8": {
+    "id": "10354",
+    "path": "datasets/birds/CUB_200_2011/images/176.Prairie_Warbler/Prairie_Warbler_0050_173281.jpg",
+    "label": 175,
+    "split": "train",
+    "key": "clean_birds/10354",
+    "sha256": "e1d8a66e735920912150906cd5a3dca18c5cdd74ca2339da77be692d286b6820"
+  },
+  "2611211b25eec87c78743672": {
+    "id": "10309",
+    "path": "datasets/birds/CUB_200_2011/images/176.Prairie_Warbler/Prairie_Warbler_0040_173056.jpg",
+    "label": 175,
+    "split": "train",
+    "key": "clean_birds/10309",
+    "sha256": "be266419ae96b3306b3b1f98db46d4d8223fc56934163c19a6414712c3de86e7"
+  },
+  "4838086d9dbed9869113885d": {
+    "id": "10349",
+    "path": "datasets/birds/CUB_200_2011/images/176.Prairie_Warbler/Prairie_Warbler_0120_173097.jpg",
+    "label": 175,
+    "split": "train",
+    "key": "clean_birds/10349",
+    "sha256": "5259b2d1310f0bf558e2e52f42db5cfd5a9e0d62cebb889f442cea3385c53f15"
+  },
+  "07cc96cbc5eacc33f5488dd7": {
+    "id": "10414",
+    "path": "datasets/birds/CUB_200_2011/images/177.Prothonotary_Warbler/Prothonotary_Warbler_0084_173939.jpg",
+    "label": 176,
+    "split": "train",
+    "key": "clean_birds/10414",
+    "sha256": "dd6f0b4c3838a2c1e2b70f7da7d3557a5f8b095091b7355a80b46557429c0532"
+  },
+  "4fd777ca1f2052b0f866dae4": {
+    "id": "10382",
+    "path": "datasets/birds/CUB_200_2011/images/177.Prothonotary_Warbler/Prothonotary_Warbler_0108_174125.jpg",
+    "label": 176,
+    "split": "train",
+    "key": "clean_birds/10382",
+    "sha256": "93e08f639c2bb11428636b17e1a8d7df05f67d79ad5a3af76da2858308432896"
+  },
+  "a532332b52fc4184c7f13d08": {
+    "id": "10418",
+    "path": "datasets/birds/CUB_200_2011/images/177.Prothonotary_Warbler/Prothonotary_Warbler_0116_173444.jpg",
+    "label": 176,
+    "split": "train",
+    "key": "clean_birds/10418",
+    "sha256": "1d974d8fcc776c6fead941828b5624b74036280ca20774549fd277b998618025"
+  },
+  "a65c7171aecbdf02a8548ff8": {
+    "id": "10461",
+    "path": "datasets/birds/CUB_200_2011/images/178.Swainson_Warbler/Swainson_Warbler_0037_174691.jpg",
+    "label": 177,
+    "split": "train",
+    "key": "clean_birds/10461",
+    "sha256": "c5dc39c743cae1fc8e82266a3871d1aa8d2678a3890ef2e9b6ae14a9aa626c20"
+  },
+  "1877e83603ea4fca304079df": {
+    "id": "10428",
+    "path": "datasets/birds/CUB_200_2011/images/178.Swainson_Warbler/Swainson_Warbler_0049_794880.jpg",
+    "label": 177,
+    "split": "train",
+    "key": "clean_birds/10428",
+    "sha256": "cd04cd0cd02887808f06b7d6e9626a7c3dae43c0a9f2b07b5a755fadbbb44dcb"
+  },
+  "77c702e87825601dfb22d236": {
+    "id": "10451",
+    "path": "datasets/birds/CUB_200_2011/images/178.Swainson_Warbler/Swainson_Warbler_0043_794865.jpg",
+    "label": 177,
+    "split": "train",
+    "key": "clean_birds/10451",
+    "sha256": "824bd0fd7629bc5fa28432df8120334c83e4fce0d66d644acac6a0658b0cb2c3"
+  },
+  "5d8a5da488e3268892b396a9": {
+    "id": "10530",
+    "path": "datasets/birds/CUB_200_2011/images/179.Tennessee_Warbler/Tennessee_Warbler_0046_174798.jpg",
+    "label": 178,
+    "split": "train",
+    "key": "clean_birds/10530",
+    "sha256": "139155f32d7a06e6aaac28a976ecc8beac13279a54b158ef2a41d0c0af239d34"
+  },
+  "0036687fd649eff9842a3c72": {
+    "id": "10503",
+    "path": "datasets/birds/CUB_200_2011/images/179.Tennessee_Warbler/Tennessee_Warbler_0063_168561.jpg",
+    "label": 178,
+    "split": "train",
+    "key": "clean_birds/10503",
+    "sha256": "ba3b10caf1b1127417fce7c9b7e9d7b52f1f5441ed0d80e1f34af8c12b2a3e06"
+  },
+  "d608644f9b5f00a7c31cd71c": {
+    "id": "10486",
+    "path": "datasets/birds/CUB_200_2011/images/179.Tennessee_Warbler/Tennessee_Warbler_0034_174854.jpg",
+    "label": 178,
+    "split": "train",
+    "key": "clean_birds/10486",
+    "sha256": "c4de06e3b9607f500a28bea53e5e01726abe934f7c4c0dc9e8de5d86ea1e5172"
+  },
+  "792922962692d589cb930884": {
+    "id": "10574",
+    "path": "datasets/birds/CUB_200_2011/images/180.Wilson_Warbler/Wilson_Warbler_0047_175304.jpg",
+    "label": 179,
+    "split": "train",
+    "key": "clean_birds/10574",
+    "sha256": "8047fe5ff73f7a6f49a9c72372a5abcec8398d7afd76e7d2b01a528c0a9689ca"
+  },
+  "1f4df4928b5412c95692f04e": {
+    "id": "10589",
+    "path": "datasets/birds/CUB_200_2011/images/180.Wilson_Warbler/Wilson_Warbler_0038_175449.jpg",
+    "label": 179,
+    "split": "train",
+    "key": "clean_birds/10589",
+    "sha256": "843ab087b443973253efd7ca66c9e55431a9d4d4719a33222cd339d6a9ba9d9b"
+  },
+  "58cffd2f77b1bee4514de3ef": {
+    "id": "10560",
+    "path": "datasets/birds/CUB_200_2011/images/180.Wilson_Warbler/Wilson_Warbler_0083_175253.jpg",
+    "label": 179,
+    "split": "train",
+    "key": "clean_birds/10560",
+    "sha256": "63d751c15bd7eb5f86bb17cc6404fb92186771397e8c06a52891e27a49c9742e"
+  },
+  "c5470f7fb9eac7f79a30f36d": {
+    "id": "10630",
+    "path": "datasets/birds/CUB_200_2011/images/181.Worm_eating_Warbler/Worm_Eating_Warbler_0018_795546.jpg",
+    "label": 180,
+    "split": "train",
+    "key": "clean_birds/10630",
+    "sha256": "9a99a5142b97865807438f768a778ee8e3b188e0c94cfce876848b4779860d42"
+  },
+  "e9172a601331aa43e3fe17bd": {
+    "id": "10658",
+    "path": "datasets/birds/CUB_200_2011/images/181.Worm_eating_Warbler/Worm_Eating_Warbler_0026_176096.jpg",
+    "label": 180,
+    "split": "train",
+    "key": "clean_birds/10658",
+    "sha256": "ca22e6568c8dfb876d09aa6c411c68bfc5ecca3f34d0fc3ae7731398fa1fc5da"
+  },
+  "d46defac751c53ff84f03010": {
+    "id": "10612",
+    "path": "datasets/birds/CUB_200_2011/images/181.Worm_eating_Warbler/Worm_Eating_Warbler_0022_176111.jpg",
+    "label": 180,
+    "split": "train",
+    "key": "clean_birds/10612",
+    "sha256": "0b6cd57ec5a86c3cfde99d5b64ed11a128ac4ced589f82905ef5cacae67bdb3a"
+  },
+  "aeb19802ef63c8a688beb416": {
+    "id": "10692",
+    "path": "datasets/birds/CUB_200_2011/images/182.Yellow_Warbler/Yellow_Warbler_0043_176247.jpg",
+    "label": 181,
+    "split": "train",
+    "key": "clean_birds/10692",
+    "sha256": "49c8287bd3a89cb3611bdc001dccfb6dac50b2bc7bfee0c7036ef5b885baafc4"
+  },
+  "c5eecadd819b09a961b77877": {
+    "id": "10674",
+    "path": "datasets/birds/CUB_200_2011/images/182.Yellow_Warbler/Yellow_Warbler_0013_176437.jpg",
+    "label": 181,
+    "split": "train",
+    "key": "clean_birds/10674",
+    "sha256": "202cdd2b3e5d51f7bf009b55d77b0a7bb948d7d446118c8349a1242f0ed3d6c5"
+  },
+  "2d41132288d88d07882541f5": {
+    "id": "10701",
+    "path": "datasets/birds/CUB_200_2011/images/182.Yellow_Warbler/Yellow_Warbler_0102_176821.jpg",
+    "label": 181,
+    "split": "train",
+    "key": "clean_birds/10701",
+    "sha256": "63b7efd4dc167d1b598f24e00d6d9b0fbc6ab28966fd9b1385db124a2e1cc8fa"
+  },
+  "39f0a04c7911332e0e80327e": {
+    "id": "10743",
+    "path": "datasets/birds/CUB_200_2011/images/183.Northern_Waterthrush/Northern_Waterthrush_0022_177003.jpg",
+    "label": 182,
+    "split": "train",
+    "key": "clean_birds/10743",
+    "sha256": "65b79d878281112fb3a1f482d23d6488ff28f474ddabc7e91dd5f472882a1ec0"
+  },
+  "566c99753ef273820ab9efdf": {
+    "id": "10757",
+    "path": "datasets/birds/CUB_200_2011/images/183.Northern_Waterthrush/Northern_Waterthrush_0011_177311.jpg",
+    "label": 182,
+    "split": "train",
+    "key": "clean_birds/10757",
+    "sha256": "ef7a3b5ca1c2cfdfd54760fedd8d039dd7d0db79758e543adf6c7fcde11bfead"
+  },
+  "c56062665f4e2d11adde49b2": {
+    "id": "10724",
+    "path": "datasets/birds/CUB_200_2011/images/183.Northern_Waterthrush/Northern_Waterthrush_0089_177167.jpg",
+    "label": 182,
+    "split": "train",
+    "key": "clean_birds/10724",
+    "sha256": "df50fa3a35a4d01538cdce266d51e008b2083bfcbad6b6ccd007f6ce0632d194"
+  },
+  "b55b0095380b530f8468347b": {
+    "id": "10789",
+    "path": "datasets/birds/CUB_200_2011/images/184.Louisiana_Waterthrush/Louisiana_Waterthrush_0035_177457.jpg",
+    "label": 183,
+    "split": "train",
+    "key": "clean_birds/10789",
+    "sha256": "6645ddb6e6a124df027350461bd7f4d51543012b76c62450f7d2927f09213e0c"
+  },
+  "cc56ca987e3109b972138a60": {
+    "id": "10788",
+    "path": "datasets/birds/CUB_200_2011/images/184.Louisiana_Waterthrush/Louisiana_Waterthrush_0004_177455.jpg",
+    "label": 183,
+    "split": "train",
+    "key": "clean_birds/10788",
+    "sha256": "281930e4e1d3f97ff3b18d540ef5b537f9cd84b331216281b69ea74cf9489ff2"
+  },
+  "b7a625930914ba2e7cf599bb": {
+    "id": "10800",
+    "path": "datasets/birds/CUB_200_2011/images/184.Louisiana_Waterthrush/Louisiana_Waterthrush_0049_795244.jpg",
+    "label": 183,
+    "split": "train",
+    "key": "clean_birds/10800",
+    "sha256": "cbbd8cdfefb569efdf7c8a5067e4982a26f5008727c79cb01eb3641d83a112a8"
+  },
+  "4d83fe52ea639f25fbb12fa4": {
+    "id": "10895",
+    "path": "datasets/birds/CUB_200_2011/images/185.Bohemian_Waxwing/Bohemian_Waxwing_0072_177901.jpg",
+    "label": 184,
+    "split": "train",
+    "key": "clean_birds/10895",
+    "sha256": "a7acd16c2e02410a763c730def3749cd296d075f114c388be1f618aecb37fe60"
+  },
+  "ec88f95be5aa1730f52ff2d7": {
+    "id": "10885",
+    "path": "datasets/birds/CUB_200_2011/images/185.Bohemian_Waxwing/Bohemian_Waxwing_0091_796634.jpg",
+    "label": 184,
+    "split": "train",
+    "key": "clean_birds/10885",
+    "sha256": "34db4e538f4225bd42ebf6166543eb2189d8fba7fabbbf8958e9149879d3ddba"
+  },
+  "ae49ffdf7ae89779b671f0fd": {
+    "id": "10893",
+    "path": "datasets/birds/CUB_200_2011/images/185.Bohemian_Waxwing/Bohemian_Waxwing_0028_796647.jpg",
+    "label": 184,
+    "split": "train",
+    "key": "clean_birds/10893",
+    "sha256": "3bf409c21be738e20e45b9732b9224b51db9cd23d93c6e17a1dafc0920772648"
+  },
+  "737110b47e2f745faaf5365a": {
+    "id": "10941",
+    "path": "datasets/birds/CUB_200_2011/images/186.Cedar_Waxwing/Cedar_Waxwing_0029_179569.jpg",
+    "label": 185,
+    "split": "train",
+    "key": "clean_birds/10941",
+    "sha256": "c862a410bac09457bd79b4cd6f0d8783aec3b261c7a1da10247831915b2d3247"
+  },
+  "cb8712e197abe7a7e4600ecd": {
+    "id": "10954",
+    "path": "datasets/birds/CUB_200_2011/images/186.Cedar_Waxwing/Cedar_Waxwing_0054_178141.jpg",
+    "label": 185,
+    "split": "train",
+    "key": "clean_birds/10954",
+    "sha256": "f5a245b788607cfab89e5cb96d6ae011a3f2d0de56affd973a1b491bb231c74b"
+  },
+  "d0fe57201531d93949c8d4cf": {
+    "id": "10961",
+    "path": "datasets/birds/CUB_200_2011/images/186.Cedar_Waxwing/Cedar_Waxwing_0037_179710.jpg",
+    "label": 185,
+    "split": "train",
+    "key": "clean_birds/10961",
+    "sha256": "d6de1e7569df97b2f4443f6bf51e3a4aab6e89c6063fef4cd3c19f5c93de0d15"
+  },
+  "f127092a5bc3fea5b074fa06": {
+    "id": "10982",
+    "path": "datasets/birds/CUB_200_2011/images/187.American_Three_toed_Woodpecker/American_Three_Toed_Woodpecker_0002_179885.jpg",
+    "label": 186,
+    "split": "train",
+    "key": "clean_birds/10982",
+    "sha256": "3d1a66db54c9c025c5d03ddad7dcc8dd4a87b4464f9a07f0a1582fa36977059e"
+  },
+  "27b8d9b8587e476264280be2": {
+    "id": "10980",
+    "path": "datasets/birds/CUB_200_2011/images/187.American_Three_toed_Woodpecker/American_Three_Toed_Woodpecker_0013_179833.jpg",
+    "label": 186,
+    "split": "train",
+    "key": "clean_birds/10980",
+    "sha256": "3365dfb925c94c40f19ba2e4982166d316d12a775afbc186cd570c0a9bb0bf70"
+  },
+  "a1a1a613018bae8f25d8c01f": {
+    "id": "10968",
+    "path": "datasets/birds/CUB_200_2011/images/187.American_Three_toed_Woodpecker/American_Three_Toed_Woodpecker_0008_179850.jpg",
+    "label": 186,
+    "split": "train",
+    "key": "clean_birds/10968",
+    "sha256": "d022a7404aeea7e51a173f26d0f58091a5925b41a95d8bff5bcb285acda38af9"
+  },
+  "c9c3c2399ee8ae0c88945d64": {
+    "id": "11071",
+    "path": "datasets/birds/CUB_200_2011/images/188.Pileated_Woodpecker/Pileated_Woodpecker_0051_179965.jpg",
+    "label": 187,
+    "split": "train",
+    "key": "clean_birds/11071",
+    "sha256": "48dce988f7f7382431ac9617a42bf480fbcd4d87cd0d6715b2717270e4cb9623"
+  },
+  "7ad26320e5ec88154e0ad639": {
+    "id": "11061",
+    "path": "datasets/birds/CUB_200_2011/images/188.Pileated_Woodpecker/Pileated_Woodpecker_0112_180439.jpg",
+    "label": 187,
+    "split": "train",
+    "key": "clean_birds/11061",
+    "sha256": "00b56f31d2876c679042787975a539690d9e583ed76da33e7a23f7e35976ca5f"
+  },
+  "9f273df74ebfc63168e56fdd": {
+    "id": "11014",
+    "path": "datasets/birds/CUB_200_2011/images/188.Pileated_Woodpecker/Pileated_Woodpecker_0119_180030.jpg",
+    "label": 187,
+    "split": "train",
+    "key": "clean_birds/11014",
+    "sha256": "f3e8e7921bffda431f78a634a372f3fc192fb84d331ececf82a10b9bf4206ab5"
+  },
+  "71335da870076891ddac24ec": {
+    "id": "11092",
+    "path": "datasets/birds/CUB_200_2011/images/189.Red_bellied_Woodpecker/Red_Bellied_Woodpecker_0077_182334.jpg",
+    "label": 188,
+    "split": "train",
+    "key": "clean_birds/11092",
+    "sha256": "8e9c915dd8832299cf02e8dde54df53089e7521b55bf1a0a1ff124f1905e168a"
+  },
+  "0ecfa94973bc3963359d8876": {
+    "id": "11113",
+    "path": "datasets/birds/CUB_200_2011/images/189.Red_bellied_Woodpecker/Red_Bellied_Woodpecker_0120_181420.jpg",
+    "label": 188,
+    "split": "train",
+    "key": "clean_birds/11113",
+    "sha256": "42e94776b6ba7fa65cf9e11350bb3c6044ab4cf96ca6cbd7028987fcd22a74b5"
+  },
+  "6b9fe7c256076315f6ad2523": {
+    "id": "11088",
+    "path": "datasets/birds/CUB_200_2011/images/189.Red_bellied_Woodpecker/Red_Bellied_Woodpecker_0125_180780.jpg",
+    "label": 188,
+    "split": "train",
+    "key": "clean_birds/11088",
+    "sha256": "e139ea223bfe027861199e0a30176c009491599dc00d06cf209db233c76b69b2"
+  },
+  "4ca4523ca699eb1004698f8b": {
+    "id": "11155",
+    "path": "datasets/birds/CUB_200_2011/images/190.Red_cockaded_Woodpecker/Red_Cockaded_Woodpecker_0021_182647.jpg",
+    "label": 189,
+    "split": "train",
+    "key": "clean_birds/11155",
+    "sha256": "72037e89bc87b9f05f96fc4a03c963bcdfa22f963c6d9b219434b1cedd637fdc"
+  },
+  "22c65a83c32643b26bb28d31": {
+    "id": "11158",
+    "path": "datasets/birds/CUB_200_2011/images/190.Red_cockaded_Woodpecker/Red_Cockaded_Woodpecker_0018_794705.jpg",
+    "label": 189,
+    "split": "train",
+    "key": "clean_birds/11158",
+    "sha256": "65e4edcb29dd47e46f8763539b4b0ed29f154155468ce6337f485452e315a243"
+  },
+  "1c74874a8577092dfe4b862f": {
+    "id": "11156",
+    "path": "datasets/birds/CUB_200_2011/images/190.Red_cockaded_Woodpecker/Red_Cockaded_Woodpecker_0022_794700.jpg",
+    "label": 189,
+    "split": "train",
+    "key": "clean_birds/11156",
+    "sha256": "13b8104f45e25aa12aaecc5e744b65f2c18d2c9cbd434befa394ab0589f56d14"
+  },
+  "a967dfc77bbc7e6423816b05": {
+    "id": "11211",
+    "path": "datasets/birds/CUB_200_2011/images/191.Red_headed_Woodpecker/Red_Headed_Woodpecker_0012_183395.jpg",
+    "label": 190,
+    "split": "train",
+    "key": "clean_birds/11211",
+    "sha256": "9bad296c26d6adae2a1d3418f66afe582b92615633346f6c8e10d9fcdb5a6d88"
+  },
+  "7a278fb93b072a8a7e52b379": {
+    "id": "11216",
+    "path": "datasets/birds/CUB_200_2011/images/191.Red_headed_Woodpecker/Red_Headed_Woodpecker_0068_183662.jpg",
+    "label": 190,
+    "split": "train",
+    "key": "clean_birds/11216",
+    "sha256": "033b2c7c35e3bfb3ba0ee1c97cbf130033594a5888f16090b5386208a9deea78"
+  },
+  "8a8f73402e3bb229a2d707e3": {
+    "id": "11248",
+    "path": "datasets/birds/CUB_200_2011/images/191.Red_headed_Woodpecker/Red_Headed_Woodpecker_0076_183288.jpg",
+    "label": 190,
+    "split": "train",
+    "key": "clean_birds/11248",
+    "sha256": "0288aed2ea9ee77b65517c031d11917cfdfa91c8569dc0880097b0babd84b90b"
+  },
+  "da6144cc3d4a054e8f5e4a1f": {
+    "id": "11264",
+    "path": "datasets/birds/CUB_200_2011/images/192.Downy_Woodpecker/Downy_Woodpecker_0073_184430.jpg",
+    "label": 191,
+    "split": "train",
+    "key": "clean_birds/11264",
+    "sha256": "cb5ced93fce110c62def4b6fc60fdf26ec41a5e6eafc5dabbcb1535a546be96d"
+  },
+  "838881951175f4034d91d56b": {
+    "id": "11291",
+    "path": "datasets/birds/CUB_200_2011/images/192.Downy_Woodpecker/Downy_Woodpecker_0115_184096.jpg",
+    "label": 191,
+    "split": "train",
+    "key": "clean_birds/11291",
+    "sha256": "8c42247d1b31f86a2a8624be683fe352667326ba79c1afcb4d34696b2c001d56"
+  },
+  "404c32c1c227eb0b33396ddc": {
+    "id": "11252",
+    "path": "datasets/birds/CUB_200_2011/images/192.Downy_Woodpecker/Downy_Woodpecker_0075_184346.jpg",
+    "label": 191,
+    "split": "train",
+    "key": "clean_birds/11252",
+    "sha256": "124c314091bf0cf2d14c0c494eb5f98376462903ce6567f7d3860e8134031b6e"
+  },
+  "79ab6bfdf785c5386beda1cc": {
+    "id": "11347",
+    "path": "datasets/birds/CUB_200_2011/images/193.Bewick_Wren/Bewick_Wren_0010_185142.jpg",
+    "label": 192,
+    "split": "train",
+    "key": "clean_birds/11347",
+    "sha256": "db6baca48414db76c7f88e4df6eff7e2114543335628b7969fa296b28e442905"
+  },
+  "5b8706cd28ca2b65d21c26c4": {
+    "id": "11333",
+    "path": "datasets/birds/CUB_200_2011/images/193.Bewick_Wren/Bewick_Wren_0039_184989.jpg",
+    "label": 192,
+    "split": "train",
+    "key": "clean_birds/11333",
+    "sha256": "4bab34d705f923ef49ff7a3a8ede9fa8807d901d721a5b0f3699401b2e0971dc"
+  },
+  "6059e0233609b916eb76f7c9": {
+    "id": "11341",
+    "path": "datasets/birds/CUB_200_2011/images/193.Bewick_Wren/Bewick_Wren_0003_185072.jpg",
+    "label": 192,
+    "split": "train",
+    "key": "clean_birds/11341",
+    "sha256": "046e08b8f5f267f90d5d6c2dcd3f6c7f5c1750463623422c2bbdb2b7eedfee9a"
+  },
+  "6dbf1fccbed86761d1ddd83c": {
+    "id": "11376",
+    "path": "datasets/birds/CUB_200_2011/images/194.Cactus_Wren/Cactus_Wren_0108_185733.jpg",
+    "label": 193,
+    "split": "train",
+    "key": "clean_birds/11376",
+    "sha256": "6827090f95d16d6b73657df84ea6abcfe0d893c4af5f8d041387c84fc1a84ceb"
+  },
+  "7fa16964dbb0be534988f058": {
+    "id": "11403",
+    "path": "datasets/birds/CUB_200_2011/images/194.Cactus_Wren/Cactus_Wren_0033_186014.jpg",
+    "label": 193,
+    "split": "train",
+    "key": "clean_birds/11403",
+    "sha256": "d18ccefb5efdac5d534e74e2b3fcba6bac08b96a89b9ad67bbb94b89571f08f8"
+  },
+  "1467f9e58370af72c66d2b87": {
+    "id": "11392",
+    "path": "datasets/birds/CUB_200_2011/images/194.Cactus_Wren/Cactus_Wren_0060_185950.jpg",
+    "label": 193,
+    "split": "train",
+    "key": "clean_birds/11392",
+    "sha256": "a95687c65bbfc30cb3b3edfb67f75dc9d70b8cfd72769d5f7431f3e944e2966a"
+  },
+  "7c7122b4ce22344414f4f170": {
+    "id": "11468",
+    "path": "datasets/birds/CUB_200_2011/images/195.Carolina_Wren/Carolina_Wren_0020_186702.jpg",
+    "label": 194,
+    "split": "train",
+    "key": "clean_birds/11468",
+    "sha256": "bab6073ffdc56783c63adfcc231169a8b20d7ec953f199706765c242cf0cac6d"
+  },
+  "34225bc2f33fd07379b60160": {
+    "id": "11475",
+    "path": "datasets/birds/CUB_200_2011/images/195.Carolina_Wren/Carolina_Wren_0043_186286.jpg",
+    "label": 194,
+    "split": "train",
+    "key": "clean_birds/11475",
+    "sha256": "47c9c3fdd86cb44ae3269f53c941cb5f5cb46c227c55018edc0b850ce1212b8c"
+  },
+  "828086d8a9ab11f226760323": {
+    "id": "11479",
+    "path": "datasets/birds/CUB_200_2011/images/195.Carolina_Wren/Carolina_Wren_0072_186309.jpg",
+    "label": 194,
+    "split": "train",
+    "key": "clean_birds/11479",
+    "sha256": "a60e8dc56e9053483fc19e90b20174aa5c28b72c7420b92bd487999a457fdce8"
+  },
+  "a83f3fbf4659d251a2a5206d": {
+    "id": "11516",
+    "path": "datasets/birds/CUB_200_2011/images/196.House_Wren/House_Wren_0133_187101.jpg",
+    "label": 195,
+    "split": "train",
+    "key": "clean_birds/11516",
+    "sha256": "572ac009c65bab9e5bd553fa779ea6449a740a9fffec5cf6f9c901e136b571c2"
+  },
+  "f07cd4abb43877f049c52744": {
+    "id": "11529",
+    "path": "datasets/birds/CUB_200_2011/images/196.House_Wren/House_Wren_0035_187708.jpg",
+    "label": 195,
+    "split": "train",
+    "key": "clean_birds/11529",
+    "sha256": "6e97b1ca0209a0423d5868e7082f9838133aa19627ab756093421700f587ff8e"
+  },
+  "7f891c399ff88bd5ec9c1870": {
+    "id": "11522",
+    "path": "datasets/birds/CUB_200_2011/images/196.House_Wren/House_Wren_0126_187647.jpg",
+    "label": 195,
+    "split": "train",
+    "key": "clean_birds/11522",
+    "sha256": "94d75a39f0bfae83a27232a18e24f565afcb7d54215ac3d3d82be651d1877dad"
+  },
+  "b6957606227496574ea5e4c8": {
+    "id": "11558",
+    "path": "datasets/birds/CUB_200_2011/images/197.Marsh_Wren/Marsh_Wren_0008_188533.jpg",
+    "label": 196,
+    "split": "train",
+    "key": "clean_birds/11558",
+    "sha256": "00fb33d16120f2a67aedd038b7b9dbf8260784c3739d01d2ebe7c606bb549217"
+  },
+  "c8989b654ced47f213934213": {
+    "id": "11584",
+    "path": "datasets/birds/CUB_200_2011/images/197.Marsh_Wren/Marsh_Wren_0005_188235.jpg",
+    "label": 196,
+    "split": "train",
+    "key": "clean_birds/11584",
+    "sha256": "b1cd1bd3ed49af15e763c6dd8e927b6a54f2a6e0b47e84b978121434b21bcd35"
+  },
+  "92e342930c8440d249785e91": {
+    "id": "11579",
+    "path": "datasets/birds/CUB_200_2011/images/197.Marsh_Wren/Marsh_Wren_0094_188710.jpg",
+    "label": 196,
+    "split": "train",
+    "key": "clean_birds/11579",
+    "sha256": "719e8c066482e73c3cec89c51f5bd7e5c97bae7056f31c68b4e9a13a8363dfdc"
+  },
+  "ec9cef5bd73d8a9b4be9fde3": {
+    "id": "11636",
+    "path": "datasets/birds/CUB_200_2011/images/198.Rock_Wren/Rock_Wren_0001_189289.jpg",
+    "label": 197,
+    "split": "train",
+    "key": "clean_birds/11636",
+    "sha256": "f3b0c6d50e9a11bc3043cf4b37ca20035dae179d9fd93c376d871be4675b22c5"
+  },
+  "9bef0a3c9aad280b46edbeec": {
+    "id": "11667",
+    "path": "datasets/birds/CUB_200_2011/images/198.Rock_Wren/Rock_Wren_0026_189181.jpg",
+    "label": 197,
+    "split": "train",
+    "key": "clean_birds/11667",
+    "sha256": "4d91d990adbf71733dcc9ffbdcd21e14994c999e919305754cbcbb8116b447dd"
+  },
+  "bfdb5af9de63557c183a1d86": {
+    "id": "11633",
+    "path": "datasets/birds/CUB_200_2011/images/198.Rock_Wren/Rock_Wren_0114_189283.jpg",
+    "label": 197,
+    "split": "train",
+    "key": "clean_birds/11633",
+    "sha256": "ee869a4d1729f8f9dc86a6b65f318964534849212cc9e3aa3505c9bbb491faae"
+  },
+  "fcf320d9020c1e59e88d562f": {
+    "id": "11718",
+    "path": "datasets/birds/CUB_200_2011/images/199.Winter_Wren/Winter_Wren_0126_190342.jpg",
+    "label": 198,
+    "split": "train",
+    "key": "clean_birds/11718",
+    "sha256": "c6d5539d2242315507b208b2fc7b5b490b4142c7115f75efc865458c06f06d30"
+  },
+  "077a027ae2692cce75bf1d9a": {
+    "id": "11706",
+    "path": "datasets/birds/CUB_200_2011/images/199.Winter_Wren/Winter_Wren_0066_189637.jpg",
+    "label": 198,
+    "split": "train",
+    "key": "clean_birds/11706",
+    "sha256": "1d6e8307caabf59ed96b31a08a67350b70cca806ede35ad51ebd45d8c0aa5e9c"
+  },
+  "40a6d613c13f7d841af9589c": {
+    "id": "11685",
+    "path": "datasets/birds/CUB_200_2011/images/199.Winter_Wren/Winter_Wren_0081_190049.jpg",
+    "label": 198,
+    "split": "train",
+    "key": "clean_birds/11685",
+    "sha256": "e9fa37de96e678b6495426db0b1cc6c06c62d02357c78142f35a39aea44099b9"
+  },
+  "6690e3125f5030f3ce45e120": {
+    "id": "11731",
+    "path": "datasets/birds/CUB_200_2011/images/200.Common_Yellowthroat/Common_Yellowthroat_0077_190990.jpg",
+    "label": 199,
+    "split": "train",
+    "key": "clean_birds/11731",
+    "sha256": "5fe2e306f0a4992afd313d62879dfe6c9a226cc308059692c5080ea6b3bf22ff"
+  },
+  "250ab567ad4ebe25c4f9beec": {
+    "id": "11760",
+    "path": "datasets/birds/CUB_200_2011/images/200.Common_Yellowthroat/Common_Yellowthroat_0121_190597.jpg",
+    "label": 199,
+    "split": "train",
+    "key": "clean_birds/11760",
+    "sha256": "5112aedbce0aff653dee109cc668490910e827db52f985fd0e93ff9ab379ecfb"
+  },
+  "0b7dfcacf9a682ffe6d3d85c": {
+    "id": "11752",
+    "path": "datasets/birds/CUB_200_2011/images/200.Common_Yellowthroat/Common_Yellowthroat_0010_190572.jpg",
+    "label": 199,
+    "split": "train",
+    "key": "clean_birds/11752",
+    "sha256": "570abf18b7633a3445f4f6f552c6b360e6a89b1484a6fa3ec73388d1dc962b22"
+  }
+}

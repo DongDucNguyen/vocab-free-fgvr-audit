@@ -1,0 +1,83 @@
+{
+  "dataset": "flowers",
+  "method": "finer",
+  "runs": 10,
+  "api_calls_made": 0,
+  "network_disabled": true,
+  "names_source": "upstream/FineR/experiments/flower102/guess/flower_llm_gussed_names_3.json",
+  "names_sha256": "87c1a669f296fa36bc758edfb411c92b280fe3e4f64ce6cb7ad3257635fb2f67",
+  "sentences_source": null,
+  "sentences_sha256": null,
+  "upstream_commits": {
+    "FineR": "6a98db0a487726f1b2ccb2fdc982af0882e766d5",
+    "E-FineR": "341559586366d4cde59dc4b7331b92e1208675aa"
+  },
+  "metrics": {
+    "cACC": {
+      "mean": 62.063750203285096,
+      "std_sample": 0.5656013168866366
+    },
+    "sACC": {
+      "mean": 51.14489674568176,
+      "std_sample": 0.15056208581569125
+    },
+    "sACC_multi_v1": {
+      "mean": 60.7774416702848,
+      "std_sample": 0.13469483620174752
+    },
+    "name_accept_v1": {
+      "mean": 21.733615221987314,
+      "std_sample": 0.3694358699125288
+    },
+    "sACC_multi_v2": {
+      "mean": 59.963106410939886,
+      "std_sample": 0.13319177175159796
+    },
+    "name_accept_v2": {
+      "mean": 20.512278419255164,
+      "std_sample": 0.38431719396649405
+    },
+    "NMI": {
+      "mean": 79.87175998339647,
+      "std_sample": 0.17279276525612366
+    },
+    "ARI": {
+      "mean": 60.15356860773676,
+      "std_sample": 0.7623700974801049
+    }
+  },
+  "reference_table1": {
+    "cACC": 63.8,
+    "sACC": 51.3
+  },
+  "cACC_absolute_difference": 1.736249796714901,
+  "within_1_5_points": false,
+  "candidate_names": 700,
+  "selected_names": [
+    168,
+    168,
+    168,
+    168,
+    168,
+    168,
+    168,
+    168,
+    168,
+    168
+  ],
+  "test_images": 6149,
+  "features_reused_from": "outputs/features/pilot_b/flowers/5a87062342f7da1b",
+  "elapsed_seconds": 138.5452582836151,
+  "python": "3.12.10",
+  "torch": "2.7.1+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "code_sha256": {
+    "pilot_b/replay_baselines.py": "5f8a40aaabcf97b80c3d9b303205764d8078c266e7de9a9aa5069c93b0eb6e51",
+    "pilot_b/replay.py": "b99882abc12baf44b5bf7015ac543ea2469187ba6fe2d9acd4462f4c50a118ac",
+    "pilot_a/run_local.py": "e90a6e9809491c355517120d5231974dbe44daced586528cdba0ae4b16f06995"
+  },
+  "limitations": [
+    "Discovery images: the FiNDR authors set (FineR describe keys are class_index, not file names, so identity with the FineR discovery set cannot be checked directly).",
+    "Stable seeds differ from upstream RNG stream."
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "pets": {
+    "selection": {
+      "scores": {
+        "animal / species / zoologist": {
+          "mean_clip_cosine": 0.2600128173828125,
+          "self_retrieval": 0.675,
+          "parse_failures": 0,
+          "distinct_names": 26,
+          "count_in_meta_calls": 6,
+          "example_names": [
+            "Abyssinian cat",
+            "American Bulldog",
+            "American Eskimo Dog",
+            "American Staffordshire Terrier",
+            "Basset Hound",
+            "Boxer",
+            "Bulldog",
+            "Burmese cat",
+            "Canis lupus familiaris",
+            "Dachshund",
+            "Dog",
+            "Domestic Cat"
+          ]
+        },
+        "cat / breed / feline specialist": {
+          "mean_clip_cosine": 0.18658447265625,
+          "self_retrieval": 0.475,
+          "parse_failures": 10,
+          "distinct_names": 22,
+          "count_in_meta_calls": 1,
+          "example_names": [
+            "Abyssinian",
+            "American Bulldog",
+            "American Shorthair",
+            "American Staffordshire Terrier",
+            "Basset Hound",
+            "Boxer",
+            "British Shorthair",
+            "Bulldog",
+            "Dog",
+            "Egyptian Mau",
+            "English Springer Spaniel",
+            "Golden Retriever"
+          ]
+        },
+        "dog / breed / canine specialist": {
+          "mean_clip_cosine": 0.21915283203125,
+          "self_retrieval": 0.725,
+          "parse_failures": 6,
+          "distinct_names": 19,
+          "count_in_meta_calls": 2,
+          "example_names": [
+            "Abyssinian",
+            "American Bulldog",
+            "American Eskimo Dog",
+            "American Staffordshire Terrier",
+            "Basset Hound",
+            "Boxer",
+            "Dachshund",
+            "English Setter",
+            "Golden Retriever",
+            "Japanese Chin",
+            "Keeshond",
+            "Labradoodle"
+          ]
+        },
+        "pet / animal / veterinarian": {
+          "mean_clip_cosine": 0.267645263671875,
+          "self_retrieval": 0.75,
+          "parse_failures": 0,
+          "distinct_names": 27,
+          "count_in_meta_calls": 1,
+          "example_names": [
+            "Abyssinian",
+            "Abyssinian cat",
+            "American Bulldog",
+            "American Eskimo Dog",
+            "American Staffordshire Terrier",
+            "Basset Hound",
+            "Boxer",
+            "British Shorthair",
+            "Bulldog",
+            "Burmese cat",
+            "Dachshund",
+            "Domestic Shorthair"
+          ]
+        }
+      },
+      "winner": "pet / animal / veterinarian",
+      "winner_meta": {
+        "category_singular": "pet",
+        "category_plural": "pets",
+        "unit_singular": "animal",
+        "unit_plural": "animals",
+        "expert_name": "veterinarian"
+      },
+      "v1_meta": "animal / species / zoologist",
+      "same_as_v1": false
+    },
+    "scenarios": {
+      "longtail": {
+        "v1": {
+          "cACC": {
+            "mean": 75.91441809757426,
+            "std_sample": 0.2427786823769658
+          },
+          "sACC": {
+            "mean": 81.49493455886841,
+            "std_sample": 0.15801193228091198
+          },
+          "NMI": {
+            "mean": 85.84525663687727,
+            "std_sample": 0.1069936325767147
+          },
+          "ARI": {
+            "mean": 70.66010870751296,
+            "std_sample": 0.17728620168832934
+          }
+        },
+        "method": {
+          "cACC": {
+            "mean": 74.59525756336876,
+            "std_sample": 0.31246764153362305
+          },
+          "sACC": {
+            "mean": 80.81727921962738,
+            "std_sample": 0.12672407558849977
+          },
+          "NMI": {
+            "mean": 85.52367096146395,
+            "std_sample": 0.11633330033509581
+          },
+          "ARI": {
+            "mean": 70.35063342134328,
+            "std_sample": 0.25901909063302514
+          }
+        },
+        "cACC_gain": -1.3191605342054942
+      },
+      "longtail_missing20": {
+        "v1": {
+          "cACC": {
+            "mean": 66.53856636685745,
+            "std_sample": 0.21191924423719116
+          },
+          "sACC": {
+            "mean": 75.54513096809387,
+            "std_sample": 0.12005048665556205
+          },
+          "NMI": {
+            "mean": 80.42721657248833,
+            "std_sample": 0.08633420706898617
+          },
+          "ARI": {
+            "mean": 59.15672944530437,
+            "std_sample": 0.15651858753832915
+          }
+        },
+        "method": {
+          "cACC": {
+            "mean": 65.11310983919324,
+            "std_sample": 0.28411912003474304
+          },
+          "sACC": {
+            "mean": 74.75011944770813,
+            "std_sample": 0.10076997770998675
+          },
+          "NMI": {
+            "mean": 80.00060222837081,
+            "std_sample": 0.1240861879906449
+          },
+          "ARI": {
+            "mean": 58.382329091047964,
+            "std_sample": 0.24112529270028243
+          }
+        },
+        "cACC_gain": -1.4254565276642097
+      }
+    }
+  },
+  "birds": {
+    "selection": {
+      "scores": {
+        "animal / species / zoologist": {
+          "mean_clip_cosine": 0.27763671875,
+          "self_retrieval": 0.825,
+          "parse_failures": 0,
+          "distinct_names": 32,
+          "count_in_meta_calls": 1,
+          "example_names": [
+            "American White Pelican",
+            "Anna's Hummingbird",
+            "Baltimore Oriole",
+            "Black-necked Grebe",
+            "Blue-headed Vireo",
+            "Bobolink",
+            "Cactus Wren",
+            "Chipping Sparrow",
+            "Common Murre",
+            "Downy Woodpecker",
+            "Eastern Wood-Pewee",
+            "Evening Grosbeak"
+          ]
+        },
+        "bird / species / ornithologist": {
+          "mean_clip_cosine": 0.278057861328125,
+          "self_retrieval": 0.85,
+          "parse_failures": 0,
+          "distinct_names": 32,
+          "count_in_meta_calls": 9,
+          "example_names": [
+            "American White Pelican",
+            "Anna's Hummingbird",
+            "Baltimore Oriole",
+            "Black-necked Grebe",
+            "Blue-headed Vireo",
+            "Bobolink",
+            "Cactus Wren",
+            "Chipping Sparrow",
+            "Common Murre",
+            "Downy Woodpecker",
+            "Evening Grosbeak",
+            "Gadwall"
+          ]
+        }
+      },
+      "winner": "bird / species / ornithologist",
+      "winner_meta": {
+        "category_singular": "bird",
+        "category_plural": "birds",
+        "unit_singular": "species",
+        "unit_plural": "species",
+        "expert_name": "ornithologist"
+      },
+      "v1_meta": "bird / species / ornithologist",
+      "same_as_v1": true
+    },
+    "scenarios": {
+      "longtail": {
+        "v1": {
+          "cACC": {
+            "mean": 57.141870900932,
+            "std_sample": 0.16430049163230054
+          },
+          "sACC": {
+            "mean": 76.87807500362396,
+            "std_sample": 0.09601501564620547
+          },
+          "NMI": {
+            "mean": 79.74431797066153,
+            "std_sample": 0.0753795742179823
+          },
+          "ARI": {
+            "mean": 43.50362520997971,
+            "std_sample": 0.16033800255970224
+          }
+        },
+        "method": {
+          "cACC": {
+            "mean": 57.141870900932,
+            "std_sample": 0.16430049163230054
+          },
+          "sACC": {
+            "mean": 76.87807500362396,
+            "std_sample": 0.09601501564620547
+          },
+          "NMI": {
+            "mean": 79.74431797066153,
+            "std_sample": 0.0753795742179823
+          },
+          "ARI": {
+            "mean": 43.50362520997971,
+            "std_sample": 0.16033800255970224
+          }
+        },
+        "cACC_gain": 0.0
+      },
+      "longtail_missing20": {
+        "v1": {
+          "cACC": {
+            "mean": 51.468760787021054,
+            "std_sample": 0.13818169762684282
+          },
+          "sACC": {
+            "mean": 73.71149718761444,
+            "std_sample": 0.07185283616047623
+          },
+          "NMI": {
+            "mean": 77.69271905960936,
+            "std_sample": 0.07449220897205248
+          },
+          "ARI": {
+            "mean": 39.031020030697725,
+            "std_sample": 0.1767471850687982
+          }
+        },
+        "method": {
+          "cACC": {
+            "mean": 51.468760787021054,
+            "std_sample": 0.13818169762684282
+          },
+          "sACC": {
+            "mean": 73.71149718761444,
+            "std_sample": 0.07185283616047623
+          },
+          "NMI": {
+            "mean": 77.69271905960936,
+            "std_sample": 0.07449220897205248
+          },
+          "ARI": {
+            "mean": 39.031020030697725,
+            "std_sample": 0.1767471850687982
+          }
+        },
+        "cACC_gain": 0.0
+      }
+    }
+  },
+  "cost_usd": 0.161742
+}

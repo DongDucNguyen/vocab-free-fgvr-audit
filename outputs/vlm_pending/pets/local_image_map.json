@@ -1,0 +1,890 @@
+{
+  "7382e9e5c3454948cbc78915": {
+    "id": "Abyssinian_105",
+    "path": "datasets/pets/images/Abyssinian_105.jpg",
+    "label": 0,
+    "split": "train",
+    "key": "000.Abyssinian/000.Abyssinian_105.jpg",
+    "sha256": "411f8d596de887df05a592dfde402dd90b7b700bd35f2279a95704bdb70fa416"
+  },
+  "e10f4cf5d673e0a600fc55aa": {
+    "id": "Abyssinian_164",
+    "path": "datasets/pets/images/Abyssinian_164.jpg",
+    "label": 0,
+    "split": "train",
+    "key": "000.Abyssinian/000.Abyssinian_164.jpg",
+    "sha256": "cb3cc7b9a2690bce685fd8e3b60da09c1d9d945e4f542a6a7767a2ff1f5000e4"
+  },
+  "560ef883c520ef43ac70af3b": {
+    "id": "Abyssinian_170",
+    "path": "datasets/pets/images/Abyssinian_170.jpg",
+    "label": 0,
+    "split": "train",
+    "key": "000.Abyssinian/000.Abyssinian_170.jpg",
+    "sha256": "0ec75ed87cb9d5908e546b6ea6b90729bea4e5a7a1aaee2d0cd05e08bbddfe38"
+  },
+  "2812b41ebada5211f8bd3eb3": {
+    "id": "american_bulldog_146",
+    "path": "datasets/pets/images/american_bulldog_146.jpg",
+    "label": 1,
+    "split": "train",
+    "key": "001.American_Bulldog/001.American_Bulldog_146.jpg",
+    "sha256": "3d9c0b6b742ccb676164f2e732958617474a75a34f48254cfeda39d03ebfad47"
+  },
+  "3fe1c89ba8af34dce5d8ee48": {
+    "id": "american_bulldog_192",
+    "path": "datasets/pets/images/american_bulldog_192.jpg",
+    "label": 1,
+    "split": "train",
+    "key": "001.American_Bulldog/001.American_Bulldog_192.jpg",
+    "sha256": "cf3e7bb37bf34131830cf2fc1023df319e9db893da6afea0951b229955e9a6ab"
+  },
+  "a05348b4341275317124bdd1": {
+    "id": "american_bulldog_194",
+    "path": "datasets/pets/images/american_bulldog_194.jpg",
+    "label": 1,
+    "split": "train",
+    "key": "001.American_Bulldog/001.American_Bulldog_194.jpg",
+    "sha256": "eb0c78a283b2a975f2bfcba5b3778c6b4935adbfaec22f9e8c16cbb1c8ea4f48"
+  },
+  "19faf0f1a879409904ac20df": {
+    "id": "american_pit_bull_terrier_121",
+    "path": "datasets/pets/images/american_pit_bull_terrier_121.jpg",
+    "label": 2,
+    "split": "train",
+    "key": "002.American_Pit_Bull_Terrier/002.American_Pit_Bull_Terrier_121.jpg",
+    "sha256": "ea3686f106e9024795312aa430293ee129c382620a93ac50ba11b2cc48dc1e96"
+  },
+  "828333525af70eab4985eccc": {
+    "id": "american_pit_bull_terrier_140",
+    "path": "datasets/pets/images/american_pit_bull_terrier_140.jpg",
+    "label": 2,
+    "split": "train",
+    "key": "002.American_Pit_Bull_Terrier/002.American_Pit_Bull_Terrier_140.jpg",
+    "sha256": "b8aa53b2d0b3829aa121cfef155bad19b561f47eb4ec8d7af1cb1d10c6bf00ac"
+  },
+  "392daf3626c222836acbbf55": {
+    "id": "american_pit_bull_terrier_174",
+    "path": "datasets/pets/images/american_pit_bull_terrier_174.jpg",
+    "label": 2,
+    "split": "train",
+    "key": "002.American_Pit_Bull_Terrier/002.American_Pit_Bull_Terrier_174.jpg",
+    "sha256": "418fb3d310baa35e62a306d2b7cb485277c27f298c1384bf5a31fbf219240f5a"
+  },
+  "8b482737ea59f91452323078": {
+    "id": "basset_hound_101",
+    "path": "datasets/pets/images/basset_hound_101.jpg",
+    "label": 3,
+    "split": "train",
+    "key": "003.Basset_Hound/003.Basset_Hound_101.jpg",
+    "sha256": "5605077cdf2d60f69da6a88111448517bc1a3b51e148c707973a700ad8e3f206"
+  },
+  "eaae405285bd5007ffed789f": {
+    "id": "basset_hound_103",
+    "path": "datasets/pets/images/basset_hound_103.jpg",
+    "label": 3,
+    "split": "train",
+    "key": "003.Basset_Hound/003.Basset_Hound_103.jpg",
+    "sha256": "a131a527eab60cac271aaf1baeee15335f16f6f7fc708236477d75a46d34a45b"
+  },
+  "129dda20325724d7c2723f4c": {
+    "id": "basset_hound_139",
+    "path": "datasets/pets/images/basset_hound_139.jpg",
+    "label": 3,
+    "split": "train",
+    "key": "003.Basset_Hound/003.Basset_Hound_139.jpg",
+    "sha256": "54cc7c39c2d0eb02b5b10b8be85bbd1b3acdb6e86aa1913d707f1c10e94584d1"
+  },
+  "775e42e36d1032c960d41033": {
+    "id": "beagle_131",
+    "path": "datasets/pets/images/beagle_131.jpg",
+    "label": 4,
+    "split": "train",
+    "key": "004.Beagle/004.Beagle_131.jpg",
+    "sha256": "fa476beb9297dad3fe118fa6c1051148f1f153ee98cb140dfad5fca1897c4dce"
+  },
+  "cf98e535b6a7be182e944987": {
+    "id": "beagle_141",
+    "path": "datasets/pets/images/beagle_141.jpg",
+    "label": 4,
+    "split": "train",
+    "key": "004.Beagle/004.Beagle_141.jpg",
+    "sha256": "e9619ee40827f86f1e94a93f4c811d331af8a766ed6ffb5017ad7d6c1efd1c1a"
+  },
+  "d79c7adc27d210f8c52aa07d": {
+    "id": "beagle_167",
+    "path": "datasets/pets/images/beagle_167.jpg",
+    "label": 4,
+    "split": "train",
+    "key": "004.Beagle/004.Beagle_167.jpg",
+    "sha256": "da5e71d6872072761831c5da8a6a48114dc810a7159fac7e0597f2ed9da416ef"
+  },
+  "24eca21a936aece789483e56": {
+    "id": "Bengal_117",
+    "path": "datasets/pets/images/Bengal_117.jpg",
+    "label": 5,
+    "split": "train",
+    "key": "005.Bengal/005.Bengal_117.jpg",
+    "sha256": "a3f55d828c652c648732b29d3c29789dc722568cd34097d8e92a5c1cd68f8a5c"
+  },
+  "463bd70f6b00f080f3780418": {
+    "id": "Bengal_123",
+    "path": "datasets/pets/images/Bengal_123.jpg",
+    "label": 5,
+    "split": "train",
+    "key": "005.Bengal/005.Bengal_123.jpg",
+    "sha256": "8c454b9f8a1ceeb2f3a4e91b818e70b4e498912bf28372f09f5e41e467908159"
+  },
+  "a42e3c4ae4ba73086a313742": {
+    "id": "Bengal_127",
+    "path": "datasets/pets/images/Bengal_127.jpg",
+    "label": 5,
+    "split": "train",
+    "key": "005.Bengal/005.Bengal_127.jpg",
+    "sha256": "50664e80f64d2061d48a1cf6ccf0d499c3e30b1d328ae2b4d3dd2ac78759d9d9"
+  },
+  "c2bd0c2e374c96f76574a493": {
+    "id": "Birman_117",
+    "path": "datasets/pets/images/Birman_117.jpg",
+    "label": 6,
+    "split": "train",
+    "key": "006.Birman/006.Birman_117.jpg",
+    "sha256": "761c5e4c8d0acff676c6668d0a17b384af06eda18e8bb221609bf2633e0754d8"
+  },
+  "474a8947c8880cd5ceb26b26": {
+    "id": "Birman_169",
+    "path": "datasets/pets/images/Birman_169.jpg",
+    "label": 6,
+    "split": "train",
+    "key": "006.Birman/006.Birman_169.jpg",
+    "sha256": "32a94df4d6f49b95d08d7af550ae5f49e66ef97aa3766272efaa2481a1883bed"
+  },
+  "35673c8aa7b1a70d431ec5b9": {
+    "id": "Birman_180",
+    "path": "datasets/pets/images/Birman_180.jpg",
+    "label": 6,
+    "split": "train",
+    "key": "006.Birman/006.Birman_180.jpg",
+    "sha256": "0be6664f301df8a27713558d769bc1c4d580a2e422c9df4ecfdd58f460dda56b"
+  },
+  "f6f9a91a2139009b9c8acff5": {
+    "id": "Bombay_110",
+    "path": "datasets/pets/images/Bombay_110.jpg",
+    "label": 7,
+    "split": "train",
+    "key": "007.Bombay/007.Bombay_110.jpg",
+    "sha256": "9b30f65f8b0dce87190461349d2673d1333cc07a9fafe5eeba4a0933b8151a15"
+  },
+  "d20c6980e8ac3d78a836f94c": {
+    "id": "Bombay_111",
+    "path": "datasets/pets/images/Bombay_111.jpg",
+    "label": 7,
+    "split": "train",
+    "key": "007.Bombay/007.Bombay_111.jpg",
+    "sha256": "9064b6c12d6c6e896d550fb341bdc704aff4236736cc106753e7480ac5441ae1"
+  },
+  "b27df4106c4085a7f1172143": {
+    "id": "Bombay_12",
+    "path": "datasets/pets/images/Bombay_12.jpg",
+    "label": 7,
+    "split": "train",
+    "key": "007.Bombay/007.Bombay_12.jpg",
+    "sha256": "510c9a264535be9968bfa79ef21c4732281d23a488cecba12df4fdd4417d020b"
+  },
+  "4e0e229cac42a3c0df5121fb": {
+    "id": "boxer_102",
+    "path": "datasets/pets/images/boxer_102.jpg",
+    "label": 8,
+    "split": "train",
+    "key": "008.Boxer/008.Boxer_102.jpg",
+    "sha256": "823e071f101791dc9f93bf5c4c6dd4a86569bbcc0671416c9e3c2db5ec9f608b"
+  },
+  "4469530022aba11752575866": {
+    "id": "boxer_116",
+    "path": "datasets/pets/images/boxer_116.jpg",
+    "label": 8,
+    "split": "train",
+    "key": "008.Boxer/008.Boxer_116.jpg",
+    "sha256": "72b418494a073d9e9043f93e63cb3dfc5bdfcc8024f62bb2722c6aae12ea9ba1"
+  },
+  "43ac1db4ac6cb0d811ad42d5": {
+    "id": "boxer_174",
+    "path": "datasets/pets/images/boxer_174.jpg",
+    "label": 8,
+    "split": "train",
+    "key": "008.Boxer/008.Boxer_174.jpg",
+    "sha256": "77b675f9437fa8d27b842079894188735b876b17b5502b45792e9bcee9ed672c"
+  },
+  "b14317ab4efc4b173404cc25": {
+    "id": "British_Shorthair_105",
+    "path": "datasets/pets/images/British_Shorthair_105.jpg",
+    "label": 9,
+    "split": "train",
+    "key": "009.British_Shorthair/009.British_Shorthair_105.jpg",
+    "sha256": "aace1cd0d1ae62465676a1a4a614b5d2f02544e2a41745d1d669f68024c88def"
+  },
+  "9ea1fb775eeb8754b05375cb": {
+    "id": "British_Shorthair_139",
+    "path": "datasets/pets/images/British_Shorthair_139.jpg",
+    "label": 9,
+    "split": "train",
+    "key": "009.British_Shorthair/009.British_Shorthair_139.jpg",
+    "sha256": "d95f283fe1b8181dce60358637e6453333b3166cb136bb94fb1ab12aa2f5611e"
+  },
+  "c9e629e70c3f8bfee3b410a9": {
+    "id": "British_Shorthair_184",
+    "path": "datasets/pets/images/British_Shorthair_184.jpg",
+    "label": 9,
+    "split": "train",
+    "key": "009.British_Shorthair/009.British_Shorthair_184.jpg",
+    "sha256": "057cb4b63d6a5ee825214c6e339f3135a66be1b17e191a1e2c23c0a6b8bd2505"
+  },
+  "fb2598abcd5c8c508218b3d4": {
+    "id": "chihuahua_103",
+    "path": "datasets/pets/images/chihuahua_103.jpg",
+    "label": 10,
+    "split": "train",
+    "key": "010.Chihuahua/010.Chihuahua_103.jpg",
+    "sha256": "cce57dd52fb32420d7e44c8aff73343663291dafabf8d987c1e0227a47070b70"
+  },
+  "554e996aa341160d21560fb4": {
+    "id": "chihuahua_112",
+    "path": "datasets/pets/images/chihuahua_112.jpg",
+    "label": 10,
+    "split": "train",
+    "key": "010.Chihuahua/010.Chihuahua_112.jpg",
+    "sha256": "9bf76389671c8e3d7a64861ecede02e5048c587f726eea34fd95af5103812b15"
+  },
+  "a17ba70b8992e20d5e0ac94b": {
+    "id": "chihuahua_152",
+    "path": "datasets/pets/images/chihuahua_152.jpg",
+    "label": 10,
+    "split": "train",
+    "key": "010.Chihuahua/010.Chihuahua_152.jpg",
+    "sha256": "5cf9c0e4ca81cde06ba8954340849218d825be28305a303d8659c46a1cdc84b6"
+  },
+  "544a5c6b187c0b467fa161c3": {
+    "id": "Egyptian_Mau_156",
+    "path": "datasets/pets/images/Egyptian_Mau_156.jpg",
+    "label": 11,
+    "split": "train",
+    "key": "011.Egyptian_Mau/011.Egyptian_Mau_156.jpg",
+    "sha256": "b9a3a2eb335dd3be06b692ba443c1052ed3a5ce7c6b442f2895e53c1e54fada2"
+  },
+  "64c4c164477df682201347f2": {
+    "id": "Egyptian_Mau_180",
+    "path": "datasets/pets/images/Egyptian_Mau_180.jpg",
+    "label": 11,
+    "split": "train",
+    "key": "011.Egyptian_Mau/011.Egyptian_Mau_180.jpg",
+    "sha256": "a2529e10bb1c7e0dae5e01ce4c9f398c001e1524c2610b72e9b641c916d22746"
+  },
+  "5930b03ef09ffee3edbd48e1": {
+    "id": "Egyptian_Mau_181",
+    "path": "datasets/pets/images/Egyptian_Mau_181.jpg",
+    "label": 11,
+    "split": "train",
+    "key": "011.Egyptian_Mau/011.Egyptian_Mau_181.jpg",
+    "sha256": "39412909e8db01ee3872ea914bbba15a6793dcf8e96f3b89303f972118ae02c0"
+  },
+  "a95fbf4731c8cf279e50eeeb": {
+    "id": "english_cocker_spaniel_105",
+    "path": "datasets/pets/images/english_cocker_spaniel_105.jpg",
+    "label": 12,
+    "split": "train",
+    "key": "012.English_Cocker_Spaniel/012.English_Cocker_Spaniel_105.jpg",
+    "sha256": "ca4ded79e941b7e0e7d2f1f54c567e949f5de72b72dfdf4f4141e9ffa39ac607"
+  },
+  "163215589466f7997d6f10e1": {
+    "id": "english_cocker_spaniel_107",
+    "path": "datasets/pets/images/english_cocker_spaniel_107.jpg",
+    "label": 12,
+    "split": "train",
+    "key": "012.English_Cocker_Spaniel/012.English_Cocker_Spaniel_107.jpg",
+    "sha256": "75fe003568c236128ec952001ad16a793152225d677b6403e99a51aa8fc29011"
+  },
+  "c13d5bc4fc15c56b1225c759": {
+    "id": "english_cocker_spaniel_114",
+    "path": "datasets/pets/images/english_cocker_spaniel_114.jpg",
+    "label": 12,
+    "split": "train",
+    "key": "012.English_Cocker_Spaniel/012.English_Cocker_Spaniel_114.jpg",
+    "sha256": "6e7ed40630e654169455891c7370d2b63108eb5ff3e312d6285e42c8e4d8ddab"
+  },
+  "0bcc3ced0e45f9467376e9b3": {
+    "id": "english_setter_12",
+    "path": "datasets/pets/images/english_setter_12.jpg",
+    "label": 13,
+    "split": "train",
+    "key": "013.English_Setter/013.English_Setter_12.jpg",
+    "sha256": "22a9732babf6a50c717c3ce15d679ba5a3e7ba27092f1a230192b5d1d8a3e9e2"
+  },
+  "01439d4b680c7b0f8b07e6d7": {
+    "id": "english_setter_129",
+    "path": "datasets/pets/images/english_setter_129.jpg",
+    "label": 13,
+    "split": "train",
+    "key": "013.English_Setter/013.English_Setter_129.jpg",
+    "sha256": "16404adc93a74e176fe50d92d232796ca6d8e83948fecf2d3dc4c7c85259d8a2"
+  },
+  "d9424663bd6866298e5f46a9": {
+    "id": "english_setter_146",
+    "path": "datasets/pets/images/english_setter_146.jpg",
+    "label": 13,
+    "split": "train",
+    "key": "013.English_Setter/013.English_Setter_146.jpg",
+    "sha256": "12d9d74c1848a5a5fc3c3fa8fba5562b62568bb861391221d3ecfbcd0dbbacfd"
+  },
+  "5bd90bbb05870cd6686c776b": {
+    "id": "german_shorthaired_142",
+    "path": "datasets/pets/images/german_shorthaired_142.jpg",
+    "label": 14,
+    "split": "train",
+    "key": "014.German_Shorthaired/014.German_Shorthaired_142.jpg",
+    "sha256": "6dae35478fe8ce18962aab8a253f55fc3724753c40cd5d3dcda15e6708557ae9"
+  },
+  "ff825da9fdedf6114f1de621": {
+    "id": "german_shorthaired_168",
+    "path": "datasets/pets/images/german_shorthaired_168.jpg",
+    "label": 14,
+    "split": "train",
+    "key": "014.German_Shorthaired/014.German_Shorthaired_168.jpg",
+    "sha256": "1c6326a7aec97043311a72cb391feca624a4298950743b9b8ea2852d787771c1"
+  },
+  "06e9cec39630f4bccf3d09aa": {
+    "id": "german_shorthaired_184",
+    "path": "datasets/pets/images/german_shorthaired_184.jpg",
+    "label": 14,
+    "split": "train",
+    "key": "014.German_Shorthaired/014.German_Shorthaired_184.jpg",
+    "sha256": "69a999dbf0825c41e0eca53f6574de410baac8844f1878793d829df4aff03206"
+  },
+  "11a98c97d7e64891a27e322c": {
+    "id": "great_pyrenees_106",
+    "path": "datasets/pets/images/great_pyrenees_106.jpg",
+    "label": 15,
+    "split": "train",
+    "key": "015.Great_Pyrenees/015.Great_Pyrenees_106.jpg",
+    "sha256": "585754d884aaade7ee8acd5a85fef247bc4369286f2d4135e3f85de5078ef164"
+  },
+  "364761b4b982abea128e2ab3": {
+    "id": "great_pyrenees_109",
+    "path": "datasets/pets/images/great_pyrenees_109.jpg",
+    "label": 15,
+    "split": "train",
+    "key": "015.Great_Pyrenees/015.Great_Pyrenees_109.jpg",
+    "sha256": "74b77053111d7b9d5be2c1afbf09ab80cbd567bba0d360e4a43f4b6fb478208e"
+  },
+  "b33fe8b01167b7e8c50a816f": {
+    "id": "great_pyrenees_177",
+    "path": "datasets/pets/images/great_pyrenees_177.jpg",
+    "label": 15,
+    "split": "train",
+    "key": "015.Great_Pyrenees/015.Great_Pyrenees_177.jpg",
+    "sha256": "c9467eb01f92ddbe04a2733116f206a6a273f691f4d61450489dbce774d4c79b"
+  },
+  "6e7d913cc2d538506ba59182": {
+    "id": "havanese_156",
+    "path": "datasets/pets/images/havanese_156.jpg",
+    "label": 16,
+    "split": "train",
+    "key": "016.Havanese/016.Havanese_156.jpg",
+    "sha256": "dce885360a343dce3638b842145e13482d9f726a8dadae3d4a723dfaf7057357"
+  },
+  "deae0a7b76db9a0043c3955f": {
+    "id": "havanese_158",
+    "path": "datasets/pets/images/havanese_158.jpg",
+    "label": 16,
+    "split": "train",
+    "key": "016.Havanese/016.Havanese_158.jpg",
+    "sha256": "02efee2537d74f72c50faeb2079d70e1099bc6894e49867f565e823bb6dbfc4e"
+  },
+  "78fd4d0e5f6d131fdf0f6100": {
+    "id": "havanese_187",
+    "path": "datasets/pets/images/havanese_187.jpg",
+    "label": 16,
+    "split": "train",
+    "key": "016.Havanese/016.Havanese_187.jpg",
+    "sha256": "89d7166901b955a6014b1b9b7a4b7a31ddf4d68d101c654700ffda2c499d3dd6"
+  },
+  "8dad8e377dcd743e871a2d51": {
+    "id": "japanese_chin_106",
+    "path": "datasets/pets/images/japanese_chin_106.jpg",
+    "label": 17,
+    "split": "train",
+    "key": "017.Japanese_Chin/017.Japanese_Chin_106.jpg",
+    "sha256": "7f822cde63d3b3a81d6c52ccc8c9737f9bd4c2a0d042072663720fc4f0f85abb"
+  },
+  "c31130251dc9d8d5fffcf221": {
+    "id": "japanese_chin_146",
+    "path": "datasets/pets/images/japanese_chin_146.jpg",
+    "label": 17,
+    "split": "train",
+    "key": "017.Japanese_Chin/017.Japanese_Chin_146.jpg",
+    "sha256": "56dda604d64b5fcec60a825ea68cc5fc4c5840401f4b4f2b247156392b85fca4"
+  },
+  "ffef71e467b0a176b0490d1a": {
+    "id": "japanese_chin_185",
+    "path": "datasets/pets/images/japanese_chin_185.jpg",
+    "label": 17,
+    "split": "train",
+    "key": "017.Japanese_Chin/017.Japanese_Chin_185.jpg",
+    "sha256": "e7ff4552377de3d68b03b83533e907a34fef1634e63aab75a9bd245424aa926a"
+  },
+  "b5c48cea74a450164456e13d": {
+    "id": "keeshond_104",
+    "path": "datasets/pets/images/keeshond_104.jpg",
+    "label": 18,
+    "split": "train",
+    "key": "018.Keeshond/018.Keeshond_104.jpg",
+    "sha256": "b6458d4e8a98392d723f8cf71b54585e3faa79e5b1f1dc9616826ca24d521047"
+  },
+  "b6260e3fc9a7c641ab53ca5f": {
+    "id": "keeshond_136",
+    "path": "datasets/pets/images/keeshond_136.jpg",
+    "label": 18,
+    "split": "train",
+    "key": "018.Keeshond/018.Keeshond_136.jpg",
+    "sha256": "773d1f4761eafabea2bb89c46969e8e54bcf3a9b27e439db92618524e5d1d363"
+  },
+  "e7a2b039f905119f716d3971": {
+    "id": "keeshond_141",
+    "path": "datasets/pets/images/keeshond_141.jpg",
+    "label": 18,
+    "split": "train",
+    "key": "018.Keeshond/018.Keeshond_141.jpg",
+    "sha256": "688ba4d077126fef88ecd41be9b76722946bb1a1759eccce09672096c6bbe720"
+  },
+  "b266b57fbd53c5b65d4078b3": {
+    "id": "leonberger_133",
+    "path": "datasets/pets/images/leonberger_133.jpg",
+    "label": 19,
+    "split": "train",
+    "key": "019.Leonberger/019.Leonberger_133.jpg",
+    "sha256": "83041ebdcf574157df7ba2c7db9b395fdcc24b1f222799390c5e411cedcc5f0a"
+  },
+  "776670279b5e7a9f46c10838": {
+    "id": "leonberger_169",
+    "path": "datasets/pets/images/leonberger_169.jpg",
+    "label": 19,
+    "split": "train",
+    "key": "019.Leonberger/019.Leonberger_169.jpg",
+    "sha256": "6ce8e5e0564b74fee11b10226beac16c68b8d782be2e22f9766b432cd1b27822"
+  },
+  "ec6bd0a5beeebc12df99afa6": {
+    "id": "leonberger_187",
+    "path": "datasets/pets/images/leonberger_187.jpg",
+    "label": 19,
+    "split": "train",
+    "key": "019.Leonberger/019.Leonberger_187.jpg",
+    "sha256": "70f850568b8f5989c6b919fca97393897f7966a422e693cbb6e15bfdc89e39da"
+  },
+  "fa9e923c6224f20e4e196591": {
+    "id": "Maine_Coon_101",
+    "path": "datasets/pets/images/Maine_Coon_101.jpg",
+    "label": 20,
+    "split": "train",
+    "key": "020.Maine_Coon/020.Maine_Coon_101.jpg",
+    "sha256": "b5fc7328087105022ffa8b3eb1033c1aca13313c51704a956eb211facb85d637"
+  },
+  "028acf1b71f8e159f75d31e6": {
+    "id": "Maine_Coon_103",
+    "path": "datasets/pets/images/Maine_Coon_103.jpg",
+    "label": 20,
+    "split": "train",
+    "key": "020.Maine_Coon/020.Maine_Coon_103.jpg",
+    "sha256": "5a0c1ee5cede643fff6138fbf6f6e4f296e758f70509f2e93ead5345db7c145e"
+  },
+  "ec9ffbc7891bc222a62a95e0": {
+    "id": "Maine_Coon_19",
+    "path": "datasets/pets/images/Maine_Coon_19.jpg",
+    "label": 20,
+    "split": "train",
+    "key": "020.Maine_Coon/020.Maine_Coon_19.jpg",
+    "sha256": "1ef66c8c854e7c7e7b0f95885f94bbac45aae4d667e8a870217dea34522948ea"
+  },
+  "590a8acd6ccecc7bfff8e267": {
+    "id": "miniature_pinscher_121",
+    "path": "datasets/pets/images/miniature_pinscher_121.jpg",
+    "label": 21,
+    "split": "train",
+    "key": "021.Miniature_Pinscher/021.Miniature_Pinscher_121.jpg",
+    "sha256": "05757d6a8cafd29e923aa0630d778829790b353d9ac0f7deba5cd6c03c9be514"
+  },
+  "b22b5a1cd004284a628613eb": {
+    "id": "miniature_pinscher_127",
+    "path": "datasets/pets/images/miniature_pinscher_127.jpg",
+    "label": 21,
+    "split": "train",
+    "key": "021.Miniature_Pinscher/021.Miniature_Pinscher_127.jpg",
+    "sha256": "deb2f0375fa714a4ff1f1351c43e9ce387dbe9ce3fc0fb002a4f81163c988827"
+  },
+  "e9df436cce977ed2582f83d5": {
+    "id": "miniature_pinscher_152",
+    "path": "datasets/pets/images/miniature_pinscher_152.jpg",
+    "label": 21,
+    "split": "train",
+    "key": "021.Miniature_Pinscher/021.Miniature_Pinscher_152.jpg",
+    "sha256": "124c07c263414a002008717bde561459b11bb6f206d0a88a9c8982e3e8392ad5"
+  },
+  "366839179c30390e72f6360e": {
+    "id": "newfoundland_129",
+    "path": "datasets/pets/images/newfoundland_129.jpg",
+    "label": 22,
+    "split": "train",
+    "key": "022.Newfoundland/022.Newfoundland_129.jpg",
+    "sha256": "3246d9df32b36db0b6c180afc416998d6c6b7a5efb07facdeb97cfa81914e8e4"
+  },
+  "6af8ea34f417436a695a463f": {
+    "id": "newfoundland_131",
+    "path": "datasets/pets/images/newfoundland_131.jpg",
+    "label": 22,
+    "split": "train",
+    "key": "022.Newfoundland/022.Newfoundland_131.jpg",
+    "sha256": "ba40177fc702c685b0d2eebca2414a846a591da4991dd41e1b1a5c0b486265e0"
+  },
+  "d96c92dd950a9e7e263e916c": {
+    "id": "newfoundland_174",
+    "path": "datasets/pets/images/newfoundland_174.jpg",
+    "label": 22,
+    "split": "train",
+    "key": "022.Newfoundland/022.Newfoundland_174.jpg",
+    "sha256": "468669310f3734581e0c744a856b49c6b98f4e7d178fcf83f75710d77a6138a7"
+  },
+  "3bb4642dbc294639c2a43f22": {
+    "id": "Persian_141",
+    "path": "datasets/pets/images/Persian_141.jpg",
+    "label": 23,
+    "split": "train",
+    "key": "023.Persian/023.Persian_141.jpg",
+    "sha256": "cc19a55e95fdeea98040d845320476563e6358e0846cac43f9ce448b90ab5626"
+  },
+  "397a6bb4d38c0da4a163108c": {
+    "id": "Persian_189",
+    "path": "datasets/pets/images/Persian_189.jpg",
+    "label": 23,
+    "split": "train",
+    "key": "023.Persian/023.Persian_189.jpg",
+    "sha256": "f35eb2014c5177f00da2aaf8e261feddc1abbb0efe0f878ebe6994d59ec69998"
+  },
+  "c6f8bee7e7588be857ca3531": {
+    "id": "Persian_195",
+    "path": "datasets/pets/images/Persian_195.jpg",
+    "label": 23,
+    "split": "train",
+    "key": "023.Persian/023.Persian_195.jpg",
+    "sha256": "e15e40387fe575077280f7b44870e4d9b34ec59b75b3d936a925cc8696d66ae7"
+  },
+  "6525c95a1dfd7ac627ea0468": {
+    "id": "pomeranian_103",
+    "path": "datasets/pets/images/pomeranian_103.jpg",
+    "label": 24,
+    "split": "train",
+    "key": "024.Pomeranian/024.Pomeranian_103.jpg",
+    "sha256": "b741d99234266a98251327ec7368d991c8513acf99b45efee172c67a8e27578c"
+  },
+  "d1dbb0f0da3f939a509cee99": {
+    "id": "pomeranian_109",
+    "path": "datasets/pets/images/pomeranian_109.jpg",
+    "label": 24,
+    "split": "train",
+    "key": "024.Pomeranian/024.Pomeranian_109.jpg",
+    "sha256": "14792290cb7da0832fa141c73ad786fcbf03b97be771a1b4f36462d284b17ec7"
+  },
+  "901d9d3c3f39b1c8dc5bdd3a": {
+    "id": "pomeranian_190",
+    "path": "datasets/pets/images/pomeranian_190.jpg",
+    "label": 24,
+    "split": "train",
+    "key": "024.Pomeranian/024.Pomeranian_190.jpg",
+    "sha256": "6779c9d1f7ca96448b3ac71c59fbda76ae135f7be8219ecf3b8a59a5aa5a0a26"
+  },
+  "212f39039a68e7f324e6e514": {
+    "id": "pug_104",
+    "path": "datasets/pets/images/pug_104.jpg",
+    "label": 25,
+    "split": "train",
+    "key": "025.Pug/025.Pug_104.jpg",
+    "sha256": "8fd3e81b195b99a50ee6187a96df4214c68563aefb74e7e56ea36e9716433e6e"
+  },
+  "5849dd8dba39c469282cf927": {
+    "id": "pug_15",
+    "path": "datasets/pets/images/pug_15.jpg",
+    "label": 25,
+    "split": "train",
+    "key": "025.Pug/025.Pug_15.jpg",
+    "sha256": "bc66020b6d469b3b59678d7d990e6a0c0fed36e56fdac41716883dc896926c11"
+  },
+  "cb2d927effa0c8bb20f5e6e0": {
+    "id": "pug_175",
+    "path": "datasets/pets/images/pug_175.jpg",
+    "label": 25,
+    "split": "train",
+    "key": "025.Pug/025.Pug_175.jpg",
+    "sha256": "8643a9a842312a0e9ca723f3b8474d3cc1be777c83b1d9cb0133995db45374ad"
+  },
+  "02bf4c028f0ac763c233c3c4": {
+    "id": "Ragdoll_174",
+    "path": "datasets/pets/images/Ragdoll_174.jpg",
+    "label": 26,
+    "split": "train",
+    "key": "026.Ragdoll/026.Ragdoll_174.jpg",
+    "sha256": "b109f307a5f42434c8fcf588de6604a65f850f67b4f6e9e85b31075594c2631a"
+  },
+  "f8b6e1126ca624f70dcdb85e": {
+    "id": "Ragdoll_176",
+    "path": "datasets/pets/images/Ragdoll_176.jpg",
+    "label": 26,
+    "split": "train",
+    "key": "026.Ragdoll/026.Ragdoll_176.jpg",
+    "sha256": "0ed79ac6e3803790f9b156739676879ef5a70ca5d640d694a112e723beedda5e"
+  },
+  "59db35e4dd18369ff4702296": {
+    "id": "Ragdoll_179",
+    "path": "datasets/pets/images/Ragdoll_179.jpg",
+    "label": 26,
+    "split": "train",
+    "key": "026.Ragdoll/026.Ragdoll_179.jpg",
+    "sha256": "9a7d552aa9123ebb4e3b2ce40ff55bb9293845d32c281d9b30677b7df6195f33"
+  },
+  "abee8cb1efa52db455fc65f2": {
+    "id": "Russian_Blue_118",
+    "path": "datasets/pets/images/Russian_Blue_118.jpg",
+    "label": 27,
+    "split": "train",
+    "key": "027.Russian_Blue/027.Russian_Blue_118.jpg",
+    "sha256": "bf84764cb18128ed42cae08760fb6376f5bfb37c07a3c4e4dc4bd63701feb496"
+  },
+  "e2a61358460b362e0935a53d": {
+    "id": "Russian_Blue_151",
+    "path": "datasets/pets/images/Russian_Blue_151.jpg",
+    "label": 27,
+    "split": "train",
+    "key": "027.Russian_Blue/027.Russian_Blue_151.jpg",
+    "sha256": "e2149c86104b4048516a4125e0242d6be402c3727f9d4685da0fd8f1389b16a1"
+  },
+  "50f4ba81a0d2c580bd0f9709": {
+    "id": "Russian_Blue_161",
+    "path": "datasets/pets/images/Russian_Blue_161.jpg",
+    "label": 27,
+    "split": "train",
+    "key": "027.Russian_Blue/027.Russian_Blue_161.jpg",
+    "sha256": "5d96a663bd7e03c339f4a3a40cb0c83a8d20ceb213ae5563723a37d73166bb48"
+  },
+  "ed95beef9dc59f51c863699e": {
+    "id": "saint_bernard_107",
+    "path": "datasets/pets/images/saint_bernard_107.jpg",
+    "label": 28,
+    "split": "train",
+    "key": "028.Saint_Bernard/028.Saint_Bernard_107.jpg",
+    "sha256": "4692f6af9932c73f4458d7b53504bc5ba096a47d8a5ab56d4dd5011073e71ba3"
+  },
+  "f40ae0a69d02cb3826c4297b": {
+    "id": "saint_bernard_136",
+    "path": "datasets/pets/images/saint_bernard_136.jpg",
+    "label": 28,
+    "split": "train",
+    "key": "028.Saint_Bernard/028.Saint_Bernard_136.jpg",
+    "sha256": "62876cba56383c81c5f1b05d3a1053d02a4b1a38e2b418b12d78fdbe5eb8735e"
+  },
+  "ea84e7a91f9ea795e9e32510": {
+    "id": "saint_bernard_15",
+    "path": "datasets/pets/images/saint_bernard_15.jpg",
+    "label": 28,
+    "split": "train",
+    "key": "028.Saint_Bernard/028.Saint_Bernard_15.jpg",
+    "sha256": "46940089f5eecc36baad72840c4e7e2a0231ac961bb882243d22bd586a440d84"
+  },
+  "930fcb479a07f678377b1a9b": {
+    "id": "samoyed_104",
+    "path": "datasets/pets/images/samoyed_104.jpg",
+    "label": 29,
+    "split": "train",
+    "key": "029.Samoyed/029.Samoyed_104.jpg",
+    "sha256": "20f4f44dd0690488073dd3e15435b6678300cc1e028adffa60c3ff11f72e040c"
+  },
+  "7321993a9bdf40b8bcafe49e": {
+    "id": "samoyed_11",
+    "path": "datasets/pets/images/samoyed_11.jpg",
+    "label": 29,
+    "split": "train",
+    "key": "029.Samoyed/029.Samoyed_11.jpg",
+    "sha256": "0091d8060bc5460c57de0308ed666a79487f94c83475ec61438b68c380e08913"
+  },
+  "65fc679f166cd186e8ba70d3": {
+    "id": "samoyed_143",
+    "path": "datasets/pets/images/samoyed_143.jpg",
+    "label": 29,
+    "split": "train",
+    "key": "029.Samoyed/029.Samoyed_143.jpg",
+    "sha256": "eddb6062f27bbdf4897950bae5881854c9060b1e08e9e4aaa3fa10859c1f8460"
+  },
+  "5a769a4578995188716fc46f": {
+    "id": "scottish_terrier_132",
+    "path": "datasets/pets/images/scottish_terrier_132.jpg",
+    "label": 30,
+    "split": "train",
+    "key": "030.Scottish_Terrier/030.Scottish_Terrier_132.jpg",
+    "sha256": "1a3018024aae1c0985227ce9cba25877b20d3d3aaabfb5c191fca2b6b7d3d4e2"
+  },
+  "b8cdffeac79bd86c75609373": {
+    "id": "scottish_terrier_155",
+    "path": "datasets/pets/images/scottish_terrier_155.jpg",
+    "label": 30,
+    "split": "train",
+    "key": "030.Scottish_Terrier/030.Scottish_Terrier_155.jpg",
+    "sha256": "78819448de5fffd784a5e3720ffdd3341f15dc6f77846fb0a0e64b77a2f61702"
+  },
+  "c5fa6766b990798d6a9985e0": {
+    "id": "scottish_terrier_16",
+    "path": "datasets/pets/images/scottish_terrier_16.jpg",
+    "label": 30,
+    "split": "train",
+    "key": "030.Scottish_Terrier/030.Scottish_Terrier_16.jpg",
+    "sha256": "64057ba72bc245bebc5847ff17e94b4c1aec3ad63144964764358279724b11bc"
+  },
+  "65dce30462ac8a3d280e97a5": {
+    "id": "shiba_inu_128",
+    "path": "datasets/pets/images/shiba_inu_128.jpg",
+    "label": 31,
+    "split": "train",
+    "key": "031.Shiba_Inu/031.Shiba_Inu_128.jpg",
+    "sha256": "bd765404f10c95974da24fb1bf24a45e7747ec915069cacb1a7464313fd8149a"
+  },
+  "7964a33271a12d9ca879a758": {
+    "id": "shiba_inu_172",
+    "path": "datasets/pets/images/shiba_inu_172.jpg",
+    "label": 31,
+    "split": "train",
+    "key": "031.Shiba_Inu/031.Shiba_Inu_172.jpg",
+    "sha256": "9571b343f83ef8808357b1a68281e916bff307ed66c51bdb3ab004c0af5b2d92"
+  },
+  "c22cae07dda02d6d2c535805": {
+    "id": "shiba_inu_175",
+    "path": "datasets/pets/images/shiba_inu_175.jpg",
+    "label": 31,
+    "split": "train",
+    "key": "031.Shiba_Inu/031.Shiba_Inu_175.jpg",
+    "sha256": "93463c8a32bb2ba7c31c74100f53822b42badb981055841e687721d39f608c5a"
+  },
+  "d114f874fe81d2463a309615": {
+    "id": "Siamese_126",
+    "path": "datasets/pets/images/Siamese_126.jpg",
+    "label": 32,
+    "split": "train",
+    "key": "032.Siamese/032.Siamese_126.jpg",
+    "sha256": "cc083a5873ada3b5c11d004eae355fc91990e2f9d001f3c3871b67f63ab42a72"
+  },
+  "c77765d44602bac6b9d01991": {
+    "id": "Siamese_128",
+    "path": "datasets/pets/images/Siamese_128.jpg",
+    "label": 32,
+    "split": "train",
+    "key": "032.Siamese/032.Siamese_128.jpg",
+    "sha256": "6b8bc55e91781b0863829997ce94753f6a0d3292d5aaeeba4c4f48712b792554"
+  },
+  "628ea2e3853f046ea2871652": {
+    "id": "Siamese_176",
+    "path": "datasets/pets/images/Siamese_176.jpg",
+    "label": 32,
+    "split": "train",
+    "key": "032.Siamese/032.Siamese_176.jpg",
+    "sha256": "0a6c1d30f1082acbbd72036af84e2e72bd93e468edda8b28ca588185258ad838"
+  },
+  "ad42d9debb6a7ac8df2c2844": {
+    "id": "Sphynx_124",
+    "path": "datasets/pets/images/Sphynx_124.jpg",
+    "label": 33,
+    "split": "train",
+    "key": "033.Sphynx/033.Sphynx_124.jpg",
+    "sha256": "e66fa9f7590fefa0b7d4fab6e96635bd3f4bfb177488792a91c3f7fcc3b14757"
+  },
+  "d470f4210347a90c2b7b2e4d": {
+    "id": "Sphynx_175",
+    "path": "datasets/pets/images/Sphynx_175.jpg",
+    "label": 33,
+    "split": "train",
+    "key": "033.Sphynx/033.Sphynx_175.jpg",
+    "sha256": "e70864064f3d80aee137427c971de580b5677fd0a16545b60abf43873555b54a"
+  },
+  "cb146578ede62a6255831c7c": {
+    "id": "Sphynx_179",
+    "path": "datasets/pets/images/Sphynx_179.jpg",
+    "label": 33,
+    "split": "train",
+    "key": "033.Sphynx/033.Sphynx_179.jpg",
+    "sha256": "ce08039e9ea571a0c28430a0f4798ea5338c4a3e172b913e6fd2363fd9ef449b"
+  },
+  "723c88481f95936d7b954795": {
+    "id": "staffordshire_bull_terrier_114",
+    "path": "datasets/pets/images/staffordshire_bull_terrier_114.jpg",
+    "label": 34,
+    "split": "train",
+    "key": "034.Staffordshire_Bull_Terrier/034.Staffordshire_Bull_Terrier_114.jpg",
+    "sha256": "846c5d439923abe3a26706d05719dfcf1a9cce2f667e151927bb75dce11dceaa"
+  },
+  "4355ef30a31a38ff28552b22": {
+    "id": "staffordshire_bull_terrier_13",
+    "path": "datasets/pets/images/staffordshire_bull_terrier_13.jpg",
+    "label": 34,
+    "split": "train",
+    "key": "034.Staffordshire_Bull_Terrier/034.Staffordshire_Bull_Terrier_13.jpg",
+    "sha256": "126fb7ffc37a600e458266baf6d92d80a77c2599b142457a9893287f3b0770e1"
+  },
+  "fc5ff24dea60dfb659aee9f7": {
+    "id": "staffordshire_bull_terrier_198",
+    "path": "datasets/pets/images/staffordshire_bull_terrier_198.jpg",
+    "label": 34,
+    "split": "train",
+    "key": "034.Staffordshire_Bull_Terrier/034.Staffordshire_Bull_Terrier_198.jpg",
+    "sha256": "eae4787adff9a1565d05d45b5cb7533bcac77f67b697cee3f3b8bb11960623f8"
+  },
+  "81b59372ac9902f687b0164a": {
+    "id": "wheaten_terrier_107",
+    "path": "datasets/pets/images/wheaten_terrier_107.jpg",
+    "label": 35,
+    "split": "train",
+    "key": "035.Wheaten_Terrier/035.Wheaten_Terrier_107.jpg",
+    "sha256": "6e31e025710d2a80941e3c1e480d0250cf5882681cfb76742500c6963340d206"
+  },
+  "2ef362eb25f958cf7f0adc5d": {
+    "id": "wheaten_terrier_160",
+    "path": "datasets/pets/images/wheaten_terrier_160.jpg",
+    "label": 35,
+    "split": "train",
+    "key": "035.Wheaten_Terrier/035.Wheaten_Terrier_160.jpg",
+    "sha256": "242567e53690147f02974b5505f1d3e9db7338fa1f4ec26715abf22fc37a5294"
+  },
+  "ee6a498adf1113ab687516c1": {
+    "id": "wheaten_terrier_182",
+    "path": "datasets/pets/images/wheaten_terrier_182.jpg",
+    "label": 35,
+    "split": "train",
+    "key": "035.Wheaten_Terrier/035.Wheaten_Terrier_182.jpg",
+    "sha256": "eda2266535a2c2aa5e923a0c305057581da535f0adcc28c41d2e0a8444992712"
+  },
+  "48bab08c74410627f566795e": {
+    "id": "yorkshire_terrier_101",
+    "path": "datasets/pets/images/yorkshire_terrier_101.jpg",
+    "label": 36,
+    "split": "train",
+    "key": "036.Yorkshire_Terrier/036.Yorkshire_Terrier_101.jpg",
+    "sha256": "03afb267e310a7d17ccb42b4bd1e4e44de12bde697ce0338e9a2b1ab8beb0d06"
+  },
+  "fe1ba011f21a8ba633f22832": {
+    "id": "yorkshire_terrier_13",
+    "path": "datasets/pets/images/yorkshire_terrier_13.jpg",
+    "label": 36,
+    "split": "train",
+    "key": "036.Yorkshire_Terrier/036.Yorkshire_Terrier_13.jpg",
+    "sha256": "b0093756af3661c6d3fb78ed41c419d39e51d5d2f1f94bbdad65786f0c47233d"
+  },
+  "a11cb1b349b43e778736e3e0": {
+    "id": "yorkshire_terrier_186",
+    "path": "datasets/pets/images/yorkshire_terrier_186.jpg",
+    "label": 36,
+    "split": "train",
+    "key": "036.Yorkshire_Terrier/036.Yorkshire_Terrier_186.jpg",
+    "sha256": "bd8c7d5c5f96190ec5b98c49428834727d6d3628e1770980f841a5d854c57bac"
+  }
+}

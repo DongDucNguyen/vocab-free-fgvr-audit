@@ -1,0 +1,90 @@
+birds r2: 1 meta request
+Prepared 600 main jobs; no API calls
+   {'category_singular': 'bird', 'category_plural': 'birds', 'unit_singular': 'species', 'unit_plural': 'species', 'expert_name': 'ornithologist'}
+birds r3: 1 meta request
+Prepared 600 main jobs; no API calls
+   {'category_singular': 'bird', 'category_plural': 'birds', 'unit_singular': 'species', 'unit_plural': 'species', 'expert_name': 'ornithologist'}
+pets r2: 1 meta request
+Prepared 111 main jobs; no API calls
+   {'category_singular': 'animal', 'category_plural': 'animals', 'unit_singular': 'species', 'unit_plural': 'species', 'expert_name': 'zoologist'}
+pets r3: 1 meta request
+Prepared 111 main jobs; no API calls
+   {'category_singular': 'animal', 'category_plural': 'animals', 'unit_singular': 'species', 'unit_plural': 'species', 'expert_name': 'zoologist'}
+birds: 600 main jobs, 0 already saved, 600 to send now
+  25/600 sent; last: '{\n  "class_name": "Boat-tailed Grackle"\n}'
+  50/600 sent; last: '{\n  "class_name": "Northern Cardinal"\n}'
+  retry 1/39 after 5s: No choices in response: {'id': 'gen-1797358160-sUmjp5nKdGe8SUiypxri', 'error': {'message': 'The operation was aborted', 'code': 504, 'metadata': {'error_type': 'timeout'}}}
+  75/600 sent; last: '{\n  "class_name": "Neotropic Cormorant"\n}'
+  100/600 sent; last: '{\n  "class_name": "Gray-crowned Rosy-Finch"\n}'
+  125/600 sent; last: '{"class_name": "Scarlet Tanager"}'
+  150/600 sent; last: '{"class_name": "Black-necked Grebe"}'
+  175/600 sent; last: '{"class_name": "Herring Gull"}'
+  200/600 sent; last: '{\n    "class_name": "Anna\'s Hummingbird"\n}'
+  225/600 sent; last: '{"class_name": "Green Jay"}'
+  250/600 sent; last: '\n{"class_name": "Kittiwake"}'
+  275/600 sent; last: '{\n    "class_name": "Common Nighthawk"\n}'
+  300/600 sent; last: '{"class_name": "Brown Pelican"}'
+  325/600 sent; last: '{"class_name": "Eastern Towhee"}'
+  350/600 sent; last: '{\n    "class_name": "Chipping Sparrow"\n}'
+  375/600 sent; last: '{"class_name": "Lincoln\'s Sparrow"}'
+  400/600 sent; last: '{"class_name": "Superb Starling"}'
+  425/600 sent; last: '{"class_name": "Little Tern"}'
+  450/600 sent; last: '{"class_name": "Hermit Thrush"}'
+  475/600 sent; last: '{\n  "class_name": "Black-and-white Warbler"\n}'
+  500/600 sent; last: '{\n  "class_name": "Hooded Warbler"\n}'
+  525/600 sent; last: '\n{"class_name": "Yellow Warbler"}'
+  550/600 sent; last: '{"class_name": "Northern Waterthrush"}'
+  575/600 sent; last: '{"class_name": "Downy Woodpecker"}'
+  600/600 sent; last: '{"class_name": "Common Yellowthroat"}'
+Saved 600/600 responses to outputs\vlm_runs\birds\repeat_r2\responses.json
+birds: 600 main jobs, 0 already saved, 600 to send now
+  25/600 sent; last: '{\n  "class_name": "Boat-tailed Grackle"\n}'
+  50/600 sent; last: '{"class_name": "Northern Cardinal"}'
+  75/600 sent; last: '{\n    "class_name": "Neotropic Cormorant"\n}'
+  100/600 sent; last: '{"class_name": "Gray-crowned Rosy-Finch"}'
+  retry 1/39 after 5s: No choices in response: {'id': 'gen-1797359574-igfUgHtJHTOSoSH4nYLU', 'error': {'message': 'The operation was aborted', 'code': 504, 'metadata': {'error_type': 'timeout'}}}
+  125/600 sent; last: '{\n  "class_name": "Scarlet Tanager"\n}'
+  150/600 sent; last: '{"class_name": "Black-necked Grebe"}'
+  175/600 sent; last: '{"class_name": "Herring Gull"}'
+  200/600 sent; last: '{\n    "class_name": "Anna\'s Hummingbird"\n}'
+  225/600 sent; last: '{"class_name": "Green Jay"}'
+  250/600 sent; last: '\n{"class_name": "Kittiwake"}'
+  275/600 sent; last: '{\n    "class_name": "Common Nighthawk"\n}'
+  300/600 sent; last: '{"class_name": "Brown Pelican"}'
+  325/600 sent; last: '{"class_name": "Eastern Towhee"}'
+  350/600 sent; last: '{\n    "class_name": "Chipping Sparrow"\n}'
+  375/600 sent; last: '{"class_name": "Lincoln\'s Sparrow"}'
+  400/600 sent; last: '{"class_name": "Superb Starling"}'
+  425/600 sent; last: '{"class_name": "Little Tern"}'
+  450/600 sent; last: '{"class_name": "Hermit Thrush"}'
+  475/600 sent; last: '{\n  "class_name": "Black-and-white Warbler"\n}'
+  500/600 sent; last: '{\n  "class_name": "Hooded Warbler"\n}'
+  525/600 sent; last: '\n{"class_name": "Yellow Warbler"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  550/600 sent; last: '{"class_name": "Northern Waterthrush"}'
+  575/600 sent; last: '{\n  "class_name": "Downy Woodpecker"\n}'
+  600/600 sent; last: '{"class_name": "Common Yellowthroat"}'
+Saved 600/600 responses to outputs\vlm_runs\birds\repeat_r3\responses.json
+pets: 111 main jobs, 0 already saved, 111 to send now
+  25/111 sent; last: '{"class_name": "Boxer"}'
+  50/111 sent; last: '{"class_name": "Coton de Tulear"}'
+  75/111 sent; last: '{\n    "class_name": "Pomeranian"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  100/111 sent; last: '{"class_name": "Sphynx"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  111/111 sent; last: '{"class_name": "Yorkshire Terrier"}'
+Saved 111/111 responses to outputs\vlm_runs\pets\repeat_r2\responses.json
+pets: 111 main jobs, 0 already saved, 111 to send now
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  25/111 sent; last: '{"class_name": "Boxer"}'
+  50/111 sent; last: '{"class_name":"Cavalier King Charles Spaniel"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  75/111 sent; last: '{\n    "class_name": "Pomeranian"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  100/111 sent; last: '{"class_name": "Sphynx"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  111/111 sent; last: '{"class_name":"Yorkshire Terrier"}'
+Saved 111/111 responses to outputs\vlm_runs\pets\repeat_r3\responses.json
+REPEATS_EXIT 0

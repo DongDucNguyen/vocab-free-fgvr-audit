@@ -1,0 +1,102 @@
+{
+  "names": [
+    "Abyssinian cat",
+    "African wildcat",
+    "American Bulldog",
+    "American Pit Bull Terrier",
+    "American Staffordshire Terrier",
+    "Basset Hound",
+    "Beagle",
+    "Bengal cat",
+    "Boxer",
+    "British Shorthair",
+    "Canis lupus familiaris",
+    "Cavalier King Charles Spaniel",
+    "Chihuahua",
+    "Cocker Spaniel",
+    "Domestic Cat",
+    "Domestic Dog",
+    "Egyptian Mau",
+    "English Cocker Spaniel",
+    "English Pointer",
+    "English Setter",
+    "Flat-Coated Retriever",
+    "German Shorthaired Pointer",
+    "Golden Retriever",
+    "Great Pyrenees",
+    "Hungarian Komondor",
+    "Jack Russell Terrier",
+    "Japanese Chin",
+    "Keeshond",
+    "Labradoodle",
+    "Leonberger",
+    "Maine Coon",
+    "Miniature Pinscher",
+    "Newfoundland dog",
+    "Persian cat",
+    "Pomeranian",
+    "Pug",
+    "Ragdoll",
+    "Saint Bernard",
+    "Samoyed",
+    "Scottish Terrier",
+    "Shiba Inu",
+    "Siamese cat",
+    "Soft-coated Wheaten Terrier",
+    "Sphynx",
+    "Tibetan Mastiff",
+    "West Highland White Terrier",
+    "Yorkshire Terrier"
+  ],
+  "prompt": "Below is a list of names of pet breeds, produced by an automatic system. Some entries may be different names for the same breed: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same breed. Do not group names of different breeds, even very similar or closely related ones.\n\nReturn only a JSON object {\"groups\": [[\"name\", \"name\"], ...]} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\nAbyssinian cat\nAfrican wildcat\nAmerican Bulldog\nAmerican Pit Bull Terrier\nAmerican Staffordshire Terrier\nBasset Hound\nBeagle\nBengal cat\nBoxer\nBritish Shorthair\nCanis lupus familiaris\nCavalier King Charles Spaniel\nChihuahua\nCocker Spaniel\nDomestic Cat\nDomestic Dog\nEgyptian Mau\nEnglish Cocker Spaniel\nEnglish Pointer\nEnglish Setter\nFlat-Coated Retriever\nGerman Shorthaired Pointer\nGolden Retriever\nGreat Pyrenees\nHungarian Komondor\nJack Russell Terrier\nJapanese Chin\nKeeshond\nLabradoodle\nLeonberger\nMaine Coon\nMiniature Pinscher\nNewfoundland dog\nPersian cat\nPomeranian\nPug\nRagdoll\nSaint Bernard\nSamoyed\nScottish Terrier\nShiba Inu\nSiamese cat\nSoft-coated Wheaten Terrier\nSphynx\nTibetan Mastiff\nWest Highland White Terrier\nYorkshire Terrier",
+  "response": {
+    "raw_text": "```json\n{\"groups\": [[\"Abyssinian cat\", \"Abyssinian cat\"], [\"American Pit Bull Terrier\", \"American Staffordshire Terrier\"], [\"Canis lupus familiaris\", \"Domestic Dog\"], [\"Cocker Spaniel\", \"English Cocker Spaniel\"]]}\n```",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 364,
+      "completion_tokens": 63,
+      "total_tokens": 427,
+      "cost": 0.000303,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000303,
+        "upstream_inference_prompt_cost": 0.00024,
+        "upstream_inference_completions_cost": 6.3e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1797505985-GdxytzHB8sVjP9A1SaSh",
+    "seconds": 2.169851064682007,
+    "sent_at_unix": 1797505985.3714635
+  },
+  "groups": [
+    [
+      "Abyssinian cat",
+      "Abyssinian cat"
+    ],
+    [
+      "American Pit Bull Terrier",
+      "American Staffordshire Terrier"
+    ],
+    [
+      "Canis lupus familiaris",
+      "Domestic Dog"
+    ],
+    [
+      "Cocker Spaniel",
+      "English Cocker Spaniel"
+    ]
+  ],
+  "unknown_names_ignored": []
+}

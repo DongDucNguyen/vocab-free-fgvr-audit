@@ -1,0 +1,112 @@
+﻿image_key,ground_truth,prediction,automatic_status,human_category,evidence,sbert_cosine,reviewer
+000.Abyssinian/000.Abyssinian_105.jpg,Abyssinian,Egyptian Mau,needs_semantic_review,sai,giống khác,0.3414,claude_ai_names_only_v1
+000.Abyssinian/000.Abyssinian_164.jpg,Abyssinian,Abyssinian,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+000.Abyssinian/000.Abyssinian_170.jpg,Abyssinian,Norwegian Forest Cat,needs_semantic_review,sai,giống khác,0.3607,claude_ai_names_only_v1
+001.American_Bulldog/001.American_Bulldog_146.jpg,American Bulldog,American Bulldog,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+001.American_Bulldog/001.American_Bulldog_192.jpg,American Bulldog,American Staffordshire Terrier,needs_semantic_review,sai,giống khác,0.7537,claude_ai_names_only_v1
+001.American_Bulldog/001.American_Bulldog_194.jpg,American Bulldog,Labrador Retriever,needs_semantic_review,sai,giống khác,0.6934,claude_ai_names_only_v1
+002.American_Pit_Bull_Terrier/002.American_Pit_Bull_Terrier_121.jpg,American Pit Bull Terrier,American Staffordshire Terrier,needs_semantic_review,sai,"giống rất gần, cùng dòng gốc, nhưng là giống được công nhận riêng",0.8113,claude_ai_names_only_v1
+002.American_Pit_Bull_Terrier/002.American_Pit_Bull_Terrier_140.jpg,American Pit Bull Terrier,American Staffordshire Terrier,needs_semantic_review,sai,"giống rất gần, cùng dòng gốc, nhưng là giống được công nhận riêng",0.8113,claude_ai_names_only_v1
+002.American_Pit_Bull_Terrier/002.American_Pit_Bull_Terrier_174.jpg,American Pit Bull Terrier,American Pit Bull Terrier,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+003.Basset_Hound/003.Basset_Hound_101.jpg,Basset Hound,Basset Hound,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+003.Basset_Hound/003.Basset_Hound_103.jpg,Basset Hound,Beagle,needs_semantic_review,sai,giống khác,0.6538,claude_ai_names_only_v1
+003.Basset_Hound/003.Basset_Hound_139.jpg,Basset Hound,Basset Hound,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+004.Beagle/004.Beagle_131.jpg,Beagle,Beagle,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+004.Beagle/004.Beagle_141.jpg,Beagle,Beagle,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+004.Beagle/004.Beagle_167.jpg,Beagle,Golden Retriever,needs_semantic_review,sai,giống khác,0.7189,claude_ai_names_only_v1
+005.Bengal/005.Bengal_117.jpg,Bengal,Bengal,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+005.Bengal/005.Bengal_123.jpg,Bengal,Bengal,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+005.Bengal/005.Bengal_127.jpg,Bengal,Bengal,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+006.Birman/006.Birman_117.jpg,Birman,Siamese,needs_semantic_review,sai,giống khác,0.2390,claude_ai_names_only_v1
+006.Birman/006.Birman_169.jpg,Birman,Ragdoll,needs_semantic_review,sai,"giống khác, ngoại hình gần",0.3192,claude_ai_names_only_v1
+006.Birman/006.Birman_180.jpg,Birman,Siamese,needs_semantic_review,sai,giống khác,0.2390,claude_ai_names_only_v1
+007.Bombay/007.Bombay_110.jpg,Bombay,Bombay,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+007.Bombay/007.Bombay_111.jpg,Bombay,Bombay,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+007.Bombay/007.Bombay_12.jpg,Bombay,Domestic Shorthair,needs_semantic_review,rong_hon,chỉ nói là mèo nhà lông ngắn,0.0989,claude_ai_names_only_v1
+008.Boxer/008.Boxer_102.jpg,Boxer,Boxer,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+008.Boxer/008.Boxer_116.jpg,Boxer,Boxer,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+008.Boxer/008.Boxer_174.jpg,Boxer,Boxer,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+009.British_Shorthair/009.British_Shorthair_105.jpg,British Shorthair,British Shorthair,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+009.British_Shorthair/009.British_Shorthair_139.jpg,British Shorthair,British Shorthair,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+009.British_Shorthair/009.British_Shorthair_184.jpg,British Shorthair,British Shorthair,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+010.Chihuahua/010.Chihuahua_103.jpg,Chihuahua,Chihuahua,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+010.Chihuahua/010.Chihuahua_112.jpg,Chihuahua,Jack Russell Terrier,needs_semantic_review,sai,giống khác,0.5574,claude_ai_names_only_v1
+010.Chihuahua/010.Chihuahua_152.jpg,Chihuahua,Chihuahua,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+011.Egyptian_Mau/011.Egyptian_Mau_156.jpg,Egyptian Mau,Egyptian Mau,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+011.Egyptian_Mau/011.Egyptian_Mau_180.jpg,Egyptian Mau,Egyptian Mau,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+011.Egyptian_Mau/011.Egyptian_Mau_181.jpg,Egyptian Mau,Egyptian Mau,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+012.English_Cocker_Spaniel/012.English_Cocker_Spaniel_105.jpg,English Cocker Spaniel,English Cocker Spaniel,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+012.English_Cocker_Spaniel/012.English_Cocker_Spaniel_107.jpg,English Cocker Spaniel,English Cocker Spaniel,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+012.English_Cocker_Spaniel/012.English_Cocker_Spaniel_114.jpg,English Cocker Spaniel,English Cocker Spaniel,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+013.English_Setter/013.English_Setter_12.jpg,English Setter,English Setter,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+013.English_Setter/013.English_Setter_129.jpg,English Setter,English Setter,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+013.English_Setter/013.English_Setter_146.jpg,English Setter,English Setter,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+014.German_Shorthaired/014.German_Shorthaired_142.jpg,German Shorthaired,English Pointer,needs_semantic_review,sai,giống khác (Pointer Anh),0.2451,claude_ai_names_only_v1
+014.German_Shorthaired/014.German_Shorthaired_168.jpg,German Shorthaired,German Shorthaired Pointer,needs_semantic_review,dung,tên đầy đủ; GT bị cắt ngắn,0.8029,claude_ai_names_only_v1
+014.German_Shorthaired/014.German_Shorthaired_184.jpg,German Shorthaired,English Setter,needs_semantic_review,sai,giống khác,0.3847,claude_ai_names_only_v1
+015.Great_Pyrenees/015.Great_Pyrenees_106.jpg,Great Pyrenees,Great Pyrenees,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+015.Great_Pyrenees/015.Great_Pyrenees_109.jpg,Great Pyrenees,Great Pyrenees,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+015.Great_Pyrenees/015.Great_Pyrenees_177.jpg,Great Pyrenees,Great Pyrenees,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+016.Havanese/016.Havanese_156.jpg,Havanese,Havanese,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+016.Havanese/016.Havanese_158.jpg,Havanese,Havanese,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+016.Havanese/016.Havanese_187.jpg,Havanese,Komondor,needs_semantic_review,sai,giống khác,0.2829,claude_ai_names_only_v1
+017.Japanese_Chin/017.Japanese_Chin_106.jpg,Japanese Chin,Japanese Chin,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+017.Japanese_Chin/017.Japanese_Chin_146.jpg,Japanese Chin,Japanese Chin,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+017.Japanese_Chin/017.Japanese_Chin_185.jpg,Japanese Chin,Japanese Chin,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+018.Keeshond/018.Keeshond_104.jpg,Keeshond,Keeshond,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+018.Keeshond/018.Keeshond_136.jpg,Keeshond,Keeshond,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+018.Keeshond/018.Keeshond_141.jpg,Keeshond,Keeshond,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+019.Leonberger/019.Leonberger_133.jpg,Leonberger,Leonberger,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+019.Leonberger/019.Leonberger_169.jpg,Leonberger,Leonberger,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+019.Leonberger/019.Leonberger_187.jpg,Leonberger,Leonberger,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+020.Maine_Coon/020.Maine_Coon_101.jpg,Maine Coon,Maine Coon,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+020.Maine_Coon/020.Maine_Coon_103.jpg,Maine Coon,Maine Coon,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+020.Maine_Coon/020.Maine_Coon_19.jpg,Maine Coon,Maine Coon,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+021.Miniature_Pinscher/021.Miniature_Pinscher_121.jpg,Miniature Pinscher,Miniature Pinscher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+021.Miniature_Pinscher/021.Miniature_Pinscher_127.jpg,Miniature Pinscher,Chihuahua,needs_semantic_review,sai,giống khác,0.4592,claude_ai_names_only_v1
+021.Miniature_Pinscher/021.Miniature_Pinscher_152.jpg,Miniature Pinscher,Miniature Pinscher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+022.Newfoundland/022.Newfoundland_129.jpg,Newfoundland,Tibetan Mastiff,needs_semantic_review,sai,giống khác,0.3368,claude_ai_names_only_v1
+022.Newfoundland/022.Newfoundland_131.jpg,Newfoundland,Newfoundland Dog,needs_semantic_review,dung,khác cách viết/sở hữu cách hoặc thêm từ chung,0.6597,claude_ai_names_only_v1
+022.Newfoundland/022.Newfoundland_174.jpg,Newfoundland,Flat-Coated Retriever,needs_semantic_review,sai,giống khác,0.2475,claude_ai_names_only_v1
+023.Persian/023.Persian_141.jpg,Persian,Persian Cat,needs_semantic_review,dung,khác cách viết/sở hữu cách hoặc thêm từ chung,0.6219,claude_ai_names_only_v1
+023.Persian/023.Persian_189.jpg,Persian,Persian Cat,needs_semantic_review,dung,khác cách viết/sở hữu cách hoặc thêm từ chung,0.6219,claude_ai_names_only_v1
+023.Persian/023.Persian_195.jpg,Persian,Persian Cat,needs_semantic_review,dung,khác cách viết/sở hữu cách hoặc thêm từ chung,0.6219,claude_ai_names_only_v1
+024.Pomeranian/024.Pomeranian_103.jpg,Pomeranian,Pomeranian,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+024.Pomeranian/024.Pomeranian_109.jpg,Pomeranian,Pomeranian,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+024.Pomeranian/024.Pomeranian_190.jpg,Pomeranian,Pomeranian,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+025.Pug/025.Pug_104.jpg,Pug,Pug,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+025.Pug/025.Pug_15.jpg,Pug,Pug,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+025.Pug/025.Pug_175.jpg,Pug,Pug,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+026.Ragdoll/026.Ragdoll_174.jpg,Ragdoll,Ragdoll,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+026.Ragdoll/026.Ragdoll_176.jpg,Ragdoll,Balinese,needs_semantic_review,sai,giống khác,0.2756,claude_ai_names_only_v1
+026.Ragdoll/026.Ragdoll_179.jpg,Ragdoll,Ragdoll,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+027.Russian_Blue/027.Russian_Blue_118.jpg,Russian Blue,British Shorthair,needs_semantic_review,sai,giống khác,0.3356,claude_ai_names_only_v1
+027.Russian_Blue/027.Russian_Blue_151.jpg,Russian Blue,Russian Blue,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+027.Russian_Blue/027.Russian_Blue_161.jpg,Russian Blue,Russian Blue,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+028.Saint_Bernard/028.Saint_Bernard_107.jpg,Saint Bernard,Saint Bernard,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+028.Saint_Bernard/028.Saint_Bernard_136.jpg,Saint Bernard,Saint Bernard,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+028.Saint_Bernard/028.Saint_Bernard_15.jpg,Saint Bernard,Saint Bernard,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+029.Samoyed/029.Samoyed_104.jpg,Samoyed,Samoyed,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+029.Samoyed/029.Samoyed_11.jpg,Samoyed,Samoyed,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+029.Samoyed/029.Samoyed_143.jpg,Samoyed,Samoyed,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+030.Scottish_Terrier/030.Scottish_Terrier_132.jpg,Scottish Terrier,Scottish Terrier,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+030.Scottish_Terrier/030.Scottish_Terrier_155.jpg,Scottish Terrier,Scottish Terrier,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+030.Scottish_Terrier/030.Scottish_Terrier_16.jpg,Scottish Terrier,West Highland White Terrier,needs_semantic_review,sai,giống khác,0.7880,claude_ai_names_only_v1
+031.Shiba_Inu/031.Shiba_Inu_128.jpg,Shiba Inu,Shiba Inu,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+031.Shiba_Inu/031.Shiba_Inu_172.jpg,Shiba Inu,Shiba Inu,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+031.Shiba_Inu/031.Shiba_Inu_175.jpg,Shiba Inu,Shiba Inu,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+032.Siamese/032.Siamese_126.jpg,Siamese,Siamese,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+032.Siamese/032.Siamese_128.jpg,Siamese,Siamese,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+032.Siamese/032.Siamese_176.jpg,Siamese,Siamese,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+033.Sphynx/033.Sphynx_124.jpg,Sphynx,Sphynx,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+033.Sphynx/033.Sphynx_175.jpg,Sphynx,Sphynx,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+033.Sphynx/033.Sphynx_179.jpg,Sphynx,Sphynx,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+034.Staffordshire_Bull_Terrier/034.Staffordshire_Bull_Terrier_114.jpg,Staffordshire Bull Terrier,American Staffordshire Terrier,needs_semantic_review,sai,"giống khác, ngoại hình gần",0.9110,claude_ai_names_only_v1
+034.Staffordshire_Bull_Terrier/034.Staffordshire_Bull_Terrier_13.jpg,Staffordshire Bull Terrier,Staffordshire Bull Terrier,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+034.Staffordshire_Bull_Terrier/034.Staffordshire_Bull_Terrier_198.jpg,Staffordshire Bull Terrier,Staffordshire Bull Terrier,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+035.Wheaten_Terrier/035.Wheaten_Terrier_107.jpg,Wheaten Terrier,Soft Coated Wheaten Terrier,needs_semantic_review,dung,tên chính thức đầy đủ,0.8029,claude_ai_names_only_v1
+035.Wheaten_Terrier/035.Wheaten_Terrier_160.jpg,Wheaten Terrier,Soft Coated Wheaten Terrier,needs_semantic_review,dung,tên chính thức đầy đủ,0.8029,claude_ai_names_only_v1
+035.Wheaten_Terrier/035.Wheaten_Terrier_182.jpg,Wheaten Terrier,Soft Coated Wheaten Terrier,needs_semantic_review,dung,tên chính thức đầy đủ,0.8029,claude_ai_names_only_v1
+036.Yorkshire_Terrier/036.Yorkshire_Terrier_101.jpg,Yorkshire Terrier,Yorkshire Terrier,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+036.Yorkshire_Terrier/036.Yorkshire_Terrier_13.jpg,Yorkshire Terrier,Yorkshire Terrier,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+036.Yorkshire_Terrier/036.Yorkshire_Terrier_186.jpg,Yorkshire Terrier,Yorkshire Terrier,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1

@@ -1,0 +1,621 @@
+{
+  "version": "vnmed_v1",
+  "fixed_at_unix": 1796553679.8362658,
+  "script_sha256": "6f467dfd9c6ac7bae17c58e5ec2444ea671e2f256ac3e23d628201f104811e91",
+  "description": "Vietnamese medicinal plants (Viet Medi Species 2026) benchmark subset for Pilot C, v1.\n\nStages:\n  index     list the Kaggle archive (no extraction): images per GBIF speciesKey, other files.\n  protocol  fix the subset BEFORE any image is opened, and write configs/vnmed_v1.json:\n              eligible = Plantae, ACCEPTED, >= 1 Vietnamese name, >= MIN_IMAGES images in the\n              archive; draw N_SPECIES at random (seed SEED).\n  extract   extract only the chosen species; drop files PIL cannot decode, exact duplicates\n            inside a species (same SHA256, keep the first by name) and any image whose SHA256\n            occurs in two species (both copies); split each species 60/40 train/test (seed);\n            write the manifests:\n              outputs/manifests/vnmed_balanced3.json   3 train images per class (FiNDR setting)\n              outputs/manifests/vnmed_longtail.json    round(30/sqrt(rank)) per class, min 2,\n                                                       random class order (seed), from train\n            Both use the same test set. Ground-truth names are Latin canonical names; the other\n            names (Latin synonyms, English, Vietnamese) come from datasets/vn_medicinal/names.csv.\nImage licences: each image keeps its GBIF publisher licence (CC0 / CC BY / CC BY-NC); images are\nused for research only and are not redistributed.",
+  "names_csv_sha256": "8732541ddad78c0ebc044d7a612e261d98392afeea312deace6879294cf680e0",
+  "zip_index_sha256": "f9e5238e266efb8704be45add813008a42db89755bf4c97f74b7b66fb55400be",
+  "eligible_species": 2144,
+  "seed": 20261206,
+  "min_images": 40,
+  "n_species": 100,
+  "species": [
+    {
+      "speciesKey": "3056259",
+      "latin": "Acalypha indica",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3085175",
+      "latin": "Achyranthes bidentata",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "8414553",
+      "latin": "Acriopsis liliifolia",
+      "images_in_archive": 102,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2651706",
+      "latin": "Acrostichum aureum",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "8254182",
+      "latin": "Actaea dahurica",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3189694",
+      "latin": "Actinidia chinensis",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5358297",
+      "latin": "Afzelia xylocarpa",
+      "images_in_archive": 116,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2767031",
+      "latin": "Agave americana",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3190653",
+      "latin": "Ailanthus altissima",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5406789",
+      "latin": "Alcea rosea",
+      "images_in_archive": 73,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2871533",
+      "latin": "Amorphophallus paeoniifolius",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3829613",
+      "latin": "Anamirta cocculus",
+      "images_in_archive": 72,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5274878",
+      "latin": "Angiopteris evecta",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5558282",
+      "latin": "Ardisia hanceana",
+      "images_in_archive": 43,
+      "has_english": false
+    },
+    {
+      "speciesKey": "7147896",
+      "latin": "Balanophora fungosa",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "5392065",
+      "latin": "Bidens biternata",
+      "images_in_archive": 108,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3173333",
+      "latin": "Buddleja asiatica",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7285992",
+      "latin": "Buxus sinica",
+      "images_in_archive": 69,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2795128",
+      "latin": "Calanthe alismifolia",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "6412107",
+      "latin": "Callicarpa candicans",
+      "images_in_archive": 124,
+      "has_english": false
+    },
+    {
+      "speciesKey": "5635838",
+      "latin": "Canarium subulatum",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "4106183",
+      "latin": "Capillipedium assimile",
+      "images_in_archive": 46,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2874484",
+      "latin": "Carica papaya",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2910886",
+      "latin": "Catunaregam spinosa",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "10995009",
+      "latin": "Causonis trifolia",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "4160107",
+      "latin": "Celtis timorensis",
+      "images_in_archive": 85,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2949769",
+      "latin": "Chamaecrista mimosoides",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7277589",
+      "latin": "Clematis uncinata",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "7307233",
+      "latin": "Clinopodium chinense",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "3829341",
+      "latin": "Cocculus laurifolius",
+      "images_in_archive": 70,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3884974",
+      "latin": "Colebrookea oppositifolia",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5415080",
+      "latin": "Crescentia alata",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2942208",
+      "latin": "Crotalaria chinensis",
+      "images_in_archive": 80,
+      "has_english": false
+    },
+    {
+      "speciesKey": "5303388",
+      "latin": "Cyanotis arachnoidea",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "8544796",
+      "latin": "Cyanotis axillaris",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2874725",
+      "latin": "Datisca cannabina",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2946831",
+      "latin": "Dendrolobium triangulare",
+      "images_in_archive": 100,
+      "has_english": false
+    },
+    {
+      "speciesKey": "5350305",
+      "latin": "Derris elliptica",
+      "images_in_archive": 67,
+      "has_english": true
+    },
+    {
+      "speciesKey": "6363496",
+      "latin": "Dianthus superbus",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3190008",
+      "latin": "Dimocarpus longan",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2755784",
+      "latin": "Dioscorea hispida",
+      "images_in_archive": 81,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3032960",
+      "latin": "Diospyros ferrea",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2868272",
+      "latin": "Epipremnum pinnatum",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2705394",
+      "latin": "Eragrostis japonica",
+      "images_in_archive": 57,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2705400",
+      "latin": "Eragrostis pilosa",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5403117",
+      "latin": "Eupatorium chinense",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "5361907",
+      "latin": "Ficus altissima",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3189571",
+      "latin": "Garcinia mangostana",
+      "images_in_archive": 123,
+      "has_english": true
+    },
+    {
+      "speciesKey": "8404220",
+      "latin": "Glehnia littoralis",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3139958",
+      "latin": "Gynura bicolor",
+      "images_in_archive": 129,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7326414",
+      "latin": "Gyrocarpus americanus",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2650123",
+      "latin": "Helminthostachys zeylanica",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5549147",
+      "latin": "Hewittia malabarica",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "3852273",
+      "latin": "Heynea trijuga",
+      "images_in_archive": 61,
+      "has_english": false
+    },
+    {
+      "speciesKey": "3152583",
+      "latin": "Hibiscus syriacus",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2705781",
+      "latin": "Hymenachne amplexicaulis",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2972043",
+      "latin": "Indigofera tinctoria",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2928699",
+      "latin": "Ipomoea campanulata",
+      "images_in_archive": 63,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2928565",
+      "latin": "Ipomoea obscura",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7587215",
+      "latin": "Jasminum sambac",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3072953",
+      "latin": "Jatropha curcas",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5536040",
+      "latin": "Kopsia arborea",
+      "images_in_archive": 53,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2952236",
+      "latin": "Lablab purpureus",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3152873",
+      "latin": "Liriodendron chinense",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5409093",
+      "latin": "Lobelia chinensis",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7461054",
+      "latin": "Mitragyna speciosa",
+      "images_in_archive": 42,
+      "has_english": false
+    },
+    {
+      "speciesKey": "5415356",
+      "latin": "Nelsonia canescens",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2650930",
+      "latin": "Nephrolepis cordifolia",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2836663",
+      "latin": "Nervilia plicata",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2927096",
+      "latin": "Ocimum basilicum",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2774158",
+      "latin": "Ophiopogon japonicus",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2703459",
+      "latin": "Oryza sativa",
+      "images_in_archive": 104,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5290168",
+      "latin": "Phyllostachys edulis",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7310193",
+      "latin": "Pteris cadieri",
+      "images_in_archive": 118,
+      "has_english": false
+    },
+    {
+      "speciesKey": "11253557",
+      "latin": "Pteris fauriei",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2977636",
+      "latin": "Pueraria montana",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7290072",
+      "latin": "Pyrrosia lingua",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7329102",
+      "latin": "Rhodoleia championii",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "3114400",
+      "latin": "Rhynchospermum verticillatum",
+      "images_in_archive": 82,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7339073",
+      "latin": "Sarcandra glabra",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "2712534",
+      "latin": "Scleria lithosperma",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "4940390",
+      "latin": "Selaginella tamariscina",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "8688934",
+      "latin": "Selaginella willdenowii",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3172622",
+      "latin": "Sesamum indicum",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3084883",
+      "latin": "Sesuvium portulacastrum",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3125901",
+      "latin": "Sigesbeckia orientalis",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5295278",
+      "latin": "Smilax arisanensis",
+      "images_in_archive": 67,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2931076",
+      "latin": "Solanum procumbens",
+      "images_in_archive": 68,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2816456",
+      "latin": "Spathoglottis plicata",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "8068041",
+      "latin": "Strobilanthes cusia",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "3144503",
+      "latin": "Struchium sparganophorum",
+      "images_in_archive": 130,
+      "has_english": false
+    },
+    {
+      "speciesKey": "7370452",
+      "latin": "Syzygium grande",
+      "images_in_archive": 68,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2975768",
+      "latin": "Tamarindus indica",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "3118284",
+      "latin": "Tanacetum cinerariifolium",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5415460",
+      "latin": "Thunbergia laurifolia",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7795888",
+      "latin": "Triticum aestivum",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5535699",
+      "latin": "Vallaris solanacea",
+      "images_in_archive": 47,
+      "has_english": false
+    },
+    {
+      "speciesKey": "2982409",
+      "latin": "Vigna vexillata",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "5331181",
+      "latin": "Viola odorata",
+      "images_in_archive": 130,
+      "has_english": true
+    },
+    {
+      "speciesKey": "7908508",
+      "latin": "Wrightia pubescens",
+      "images_in_archive": 50,
+      "has_english": false
+    }
+  ],
+  "genera_with_2plus_species": {
+    "Cyanotis": 2,
+    "Eragrostis": 2,
+    "Ipomoea": 2,
+    "Pteris": 2,
+    "Selaginella": 2
+  }
+}

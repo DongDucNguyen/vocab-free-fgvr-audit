@@ -1,0 +1,31 @@
+WARNING: script changed after the protocol was fixed; record why in the report.
+cars_lt: 1 meta request (upstream rule)
+  {'category_singular': 'car', 'category_plural': 'cars', 'unit_singular': 'model', 'unit_plural': 'models', 'expert_name': 'automotive engineer'}
+WARNING: script changed after the protocol was fixed; record why in the report.
+cars_lt: 560 images, 0 saved, 560 to send
+  cars_lt 25/560; last '{\n  "class_name": "Aston Martin Virage Volante"\n}'
+  cars_lt 50/560; last '{"class_name": "Audi A6"}'
+  cars_lt 75/560; last '{"class_name":"BMW 3 Series Touring"}'
+  cars_lt 100/560; last '{"class_name":"Bentley Arnage"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_lt 125/560; last '{"class_name":"Cadillac CTS-V"}'
+  cars_lt 150/560; last '{"class_name":"Chevrolet Traverse"}'
+  cars_lt 175/560; last '{"class_name":"Chevrolet Tahoe"}'
+  cars_lt 200/560; last '{"class_name":"Chevrolet Silverado"}'
+  cars_lt 225/560; last '{"class_name":"Chevrolet Malibu Maxx"}'
+  cars_lt 250/560; last '{"class_name":"Dodge Journey"}'
+  cars_lt 275/560; last '{"class_name": "Pontiac Sunfire"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_lt 300/560; last '{\n  "class_name": "Ferrari California"\n}'
+  cars_lt 325/560; last '{"class_name":"Ford F-150"}'
+  cars_lt 350/560; last '{"class_name":"Toyota Starlet"}'
+  cars_lt 375/560; last '{"class_name": "Hyundai Sonata Hybrid"}'
+  cars_lt 400/560; last '{"class_name":"Infiniti G37 Coupe"}'
+  cars_lt 425/560; last '{"class_name":"Lamborghini Aventador"}'
+  cars_lt 450/560; last '{"class_name":"McLaren MP4-12C"}'
+  cars_lt 475/560; last '{\n  "class_name": "Nissan Juke-R"\n}'
+  cars_lt 500/560; last '{"class_name":"Spyker C8 Spyder"}'
+  cars_lt 525/560; last '{\n    "class_name": "Tesla Model S"\n}'
+  cars_lt 550/560; last '{"class_name": "Volkswagen Beetle"}'
+  cars_lt 560/560; last '{"class_name":"Smart Fortwo Cabrio"}'
+V4X_CARS_EXIT 0

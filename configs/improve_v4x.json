@@ -1,0 +1,93 @@
+{
+  "experiment": "dogs_cars_local_improvement_v1",
+  "selection_split": "10 images/class from official train, excluding discovery images and any image byte-identical to a discovery/test image",
+  "selection_seed": 20261216,
+  "images_per_class": 10,
+  "augmentation_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "encoders": [
+    "B16",
+    "L14"
+  ],
+  "preprocessing": [
+    "legacy",
+    "clip"
+  ],
+  "prompts": [
+    "raw",
+    "ensemble"
+  ],
+  "retention": [
+    "voted",
+    "all"
+  ],
+  "normalize_mixed": [
+    false,
+    true
+  ],
+  "alpha": [
+    0.3,
+    0.5,
+    0.7,
+    0.9,
+    1.0
+  ],
+  "templates": [
+    "a photo of a {}.",
+    "a close-up photo of a {}.",
+    "a photo of the {}."
+  ],
+  "selection_rule": "maximum validation mean cACC, subject to validation mean sACC >= reference minus 0.1 points; ties by mean sACC then config ID",
+  "test_policy": "freeze reference, best B16, best overall and transfer configs on validation before test scoring; no test-based reselection",
+  "labels_usage": "validation labels select hyperparameters only; no labels/GT names in classifier construction",
+  "api_calls": 0,
+  "registered": "16/12/2026, before any validation or test scoring",
+  "reference_config": {
+    "encoder": "B16",
+    "preprocessing": "legacy",
+    "prompt": "raw",
+    "retention": "voted",
+    "normalize_mixed": false,
+    "alpha": 0.7
+  },
+  "transfer_configs": {
+    "pets_B16": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "pets_overall": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "birds_v2_overall": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    }
+  },
+  "inputs": {
+    "dogs": "v4x_dogs_b3 manifest + fresh Qwen names (comparable to Table 1)",
+    "cars": "cars_published manifest + published names (no fresh balanced run)"
+  }
+}

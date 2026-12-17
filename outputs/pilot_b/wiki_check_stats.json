@@ -1,0 +1,6 @@
+{
+  "requests": 171,
+  "cache_hits": 644,
+  "rate_limited": 16,
+  "cache_dir": "outputs\\pilot_b\\wiki_cache"
+}

@@ -1,0 +1,72 @@
+{
+  "dataset": "pets",
+  "tag": "pilot_c_longtail_missing20",
+  "runs": 10,
+  "upstream_commit": "93ca20b70fdee7430d3ddada6544ce359b6ed8d3",
+  "vlm_source": "imported_outputs",
+  "api_calls_made": 0,
+  "network_disabled": true,
+  "metrics": {
+    "cACC": {
+      "mean": 66.53856636685745,
+      "std_sample": 0.21191924423719116
+    },
+    "sACC": {
+      "mean": 75.54513096809387,
+      "std_sample": 0.12005048665556205
+    },
+    "NMI": {
+      "mean": 80.42721657248833,
+      "std_sample": 0.08633420706898617
+    },
+    "ARI": {
+      "mean": 59.15672944530437,
+      "std_sample": 0.15651858753832915
+    }
+  },
+  "reference_table1": {
+    "cACC": 86.5,
+    "sACC": 83.7
+  },
+  "comparable_to_table1": false,
+  "cACC_absolute_difference": null,
+  "within_1_5_points": null,
+  "data_provenance": {
+    "dataset": "pets",
+    "source": "pilot_c_real_v1_fresh_vlm",
+    "scenario": "longtail_missing20",
+    "discovery_images": 468,
+    "classes_with_images": 29,
+    "test_images": 3669,
+    "classes": 37,
+    "selection": "longtail H=50/sqrt(rank), min 2, seed 20261206",
+    "comparable_to_table1": false,
+    "api_calls_made": 0,
+    "base_manifest_sha256": "4e806d55dd67bfdf5236048288ca4f4cc22862fb8035d07d6e089ac644141238"
+  },
+  "baseline": {
+    "cACC": 81.65712728263831,
+    "sACC": 87.79765367507935,
+    "exact_top1_accuracy": 81.65712728263831
+  },
+  "candidate_names": 65,
+  "selected_names": 49,
+  "elapsed_seconds": 152.67188358306885,
+  "python": "3.12.10",
+  "torch": "2.7.1+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "manifest_sha256": "3a86793424376d8a7f45cad557ab53caca3f6b2e860a7a68d60024de5206189e",
+  "records_sha256": "484759dcadc742d97057030105eb5437ad83f5d0d5edeba28e3b1070d49cb95c",
+  "code_sha256": "e90a6e9809491c355517120d5231974dbe44daced586528cdba0ae4b16f06995",
+  "clip_sha256": {
+    "ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "ViT-L-14.pt": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+  },
+  "features_signature": "335708941411bb63",
+  "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4",
+  "limitations": [
+    "Published VLM outputs reused; no fresh VLM reproduction.",
+    "Stable ordering and independent augmentation seeds differ from upstream RNG stream.",
+    "Modern CUDA/PyTorch required by RTX 5070 Ti."
+  ]
+}

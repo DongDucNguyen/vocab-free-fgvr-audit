@@ -1,0 +1,307 @@
+﻿image_key,ground_truth,prediction,category,reason,sbert_gt,sbert_multi
+000.Pink_Primrose/000.Pink_Primrose_image_06744.jpg,Pink Primrose,Evening Primrose,rong_hon,tên nhóm rộng hơn,0.6576,0.8154
+000.Pink_Primrose/000.Pink_Primrose_image_06750.jpg,Pink Primrose,Oenothera Speciosa,dong_nghia,tên khoa học,0.3435,1.0
+000.Pink_Primrose/000.Pink_Primrose_image_06773.jpg,Pink Primrose,Pink Evening Primrose,dong_nghia,tên thường gọi khác,0.9065,1.0
+001.Hard_leaved_Pocket_Orchid/001.Hard_leaved_Pocket_Orchid_image_05091.jpg,Hard-leaved Pocket Orchid,Paphiopedilum Niveum,cung_chi,loài khác cùng chi,0.281,0.887
+001.Hard_leaved_Pocket_Orchid/001.Hard_leaved_Pocket_Orchid_image_05100.jpg,Hard-leaved Pocket Orchid,Lady S Slipper Orb Id,sai,không khớp danh sách,0.2888,0.5664
+001.Hard_leaved_Pocket_Orchid/001.Hard_leaved_Pocket_Orchid_image_05145.jpg,Hard-leaved Pocket Orchid,Paphiopedilum Rothschildianum,cung_chi,loài khác cùng chi,0.2117,0.6538
+002.Canterbury_Bells/002.Canterbury_Bells_image_06616.jpg,Canterbury Bells,Bluebells,sai,không khớp danh sách,0.4224,0.4224
+002.Canterbury_Bells/002.Canterbury_Bells_image_06632.jpg,Canterbury Bells,Campanula Persicifolia,cung_chi,loài khác cùng chi,0.1695,0.6477
+002.Canterbury_Bells/002.Canterbury_Bells_image_06638.jpg,Canterbury Bells,Campanula Punctata,cung_chi,loài khác cùng chi,0.2065,0.6971
+003.Sweet_Pea/003.Sweet_Pea_image_05635.jpg,Sweet Pea,Sweet Peas,dung,khớp tên lớp,0.7105,0.7105
+003.Sweet_Pea/003.Sweet_Pea_image_05674.jpg,Sweet Pea,Sweet Pea,dung,khớp tên lớp,1.0,1.0
+003.Sweet_Pea/003.Sweet_Pea_image_05684.jpg,Sweet Pea,Lathyrus Odoratus,dong_nghia,tên khoa học,0.1335,1.0
+004.English_Marigold/004.English_Marigold_image_05186.jpg,English Marigold,Marigold,chua_ro,"tên mơ hồ, cần xem ảnh",0.8207,0.8233
+004.English_Marigold/004.English_Marigold_image_05192.jpg,English Marigold,Calendula Officinalis,dong_nghia,tên khoa học,0.268,1.0
+004.English_Marigold/004.English_Marigold_image_05211.jpg,English Marigold,Calendula Officinalis,dong_nghia,tên khoa học,0.268,1.0
+005.Tiger_Lily/005.Tiger_Lily_image_07171.jpg,Tiger Lily,Tiger Lily,dung,khớp tên lớp,1.0,1.0
+005.Tiger_Lily/005.Tiger_Lily_image_07195.jpg,Tiger Lily,Tiger Lily,dung,khớp tên lớp,1.0,1.0
+005.Tiger_Lily/005.Tiger_Lily_image_08105.jpg,Tiger Lily,Tiger Lily,dung,khớp tên lớp,1.0,1.0
+006.Moon_Orchid/006.Moon_Orchid_image_07215.jpg,Moon Orchid,Phalaenopsis Orchid,rong_hon,tên nhóm rộng hơn,0.7276,0.7276
+006.Moon_Orchid/006.Moon_Orchid_image_07218.jpg,Moon Orchid,Moth Orchid,rong_hon,tên nhóm rộng hơn,0.7692,0.7692
+006.Moon_Orchid/006.Moon_Orchid_image_07229.jpg,Moon Orchid,Phalaenopsis Amabilis,dong_nghia,tên khoa học,0.4297,1.0
+007.Bird_Of_Paradise/007.Bird_Of_Paradise_image_03302.jpg,Bird Of Paradise,Bird Of Paradise,dung,khớp tên lớp,1.0,1.0
+007.Bird_Of_Paradise/007.Bird_Of_Paradise_image_03315.jpg,Bird Of Paradise,Bird Of Paradise,dung,khớp tên lớp,1.0,1.0
+007.Bird_Of_Paradise/007.Bird_Of_Paradise_image_03346.jpg,Bird Of Paradise,Bird Of Paradise,dung,khớp tên lớp,1.0,1.0
+008.Monkshood/008.Monkshood_image_06403.jpg,Monkshood,Monkshood,dung,khớp tên lớp,1.0,1.0
+008.Monkshood/008.Monkshood_image_06424.jpg,Monkshood,Aconitum Napellus,hep_hon,loài/giống trong chi của lớp,0.2139,0.8018
+008.Monkshood/008.Monkshood_image_06427.jpg,Monkshood,Monkshood,dung,khớp tên lớp,1.0,1.0
+009.Globe_Thistle/009.Globe_Thistle_image_07096.jpg,Globe Thistle,Echinops Ritro,hep_hon,loài/giống trong chi của lớp,0.2798,0.7058
+009.Globe_Thistle/009.Globe_Thistle_image_07099.jpg,Globe Thistle,Globe Thistle,dung,khớp tên lớp,1.0,1.0
+009.Globe_Thistle/009.Globe_Thistle_image_08095.jpg,Globe Thistle,Echinops Ritro,hep_hon,loài/giống trong chi của lớp,0.2798,0.7058
+010.Snapdragon/010.Snapdragon_image_03101.jpg,Snapdragon,Snapdragon,dung,khớp tên lớp,1.0,1.0
+010.Snapdragon/010.Snapdragon_image_03104.jpg,Snapdragon,Snapdragon,dung,khớp tên lớp,1.0,1.0
+010.Snapdragon/010.Snapdragon_image_03128.jpg,Snapdragon,Snapdragon,dung,khớp tên lớp,1.0,1.0
+011.Colt'S_Foot/011.Colt'S_Foot_image_04036.jpg,Colt'S Foot,Coltsfoot,dong_nghia,tên thường gọi khác,0.6708,1.0
+011.Colt'S_Foot/011.Colt'S_Foot_image_04058.jpg,Colt'S Foot,Coltsfoot,dong_nghia,tên thường gọi khác,0.6708,1.0
+011.Colt'S_Foot/011.Colt'S_Foot_image_04062.jpg,Colt'S Foot,Coltsfoot,dong_nghia,tên thường gọi khác,0.6708,1.0
+012.King_Protea/012.King_Protea_image_05772.jpg,King Protea,King Protea,dung,khớp tên lớp,1.0,1.0
+012.King_Protea/012.King_Protea_image_05774.jpg,King Protea,King Protea,dung,khớp tên lớp,1.0,1.0
+012.King_Protea/012.King_Protea_image_05779.jpg,King Protea,King Protea,dung,khớp tên lớp,1.0,1.0
+013.Spear_Thistle/013.Spear_Thistle_image_06051.jpg,Spear Thistle,Spear Thistle,dung,khớp tên lớp,1.0,1.0
+013.Spear_Thistle/013.Spear_Thistle_image_06058.jpg,Spear Thistle,Spear Thistle,dung,khớp tên lớp,1.0,1.0
+013.Spear_Thistle/013.Spear_Thistle_image_06075.jpg,Spear Thistle,Spear Thistle,dung,khớp tên lớp,1.0,1.0
+014.Yellow_Iris/014.Yellow_Iris_image_06386.jpg,Yellow Iris,Iris Pseudacorus,dong_nghia,tên khoa học,0.6409,1.0
+014.Yellow_Iris/014.Yellow_Iris_image_06387.jpg,Yellow Iris,Yellow Flag Iris,dong_nghia,tên thường gọi khác,0.8312,1.0
+014.Yellow_Iris/014.Yellow_Iris_image_06393.jpg,Yellow Iris,Yellow Flag Iris,dong_nghia,tên thường gọi khác,0.8312,1.0
+015.Globe_Flower/015.Globe_Flower_image_06652.jpg,Globe-Flower,European Globe Flower,dong_nghia,tên thường gọi khác,0.8484,1.0
+015.Globe_Flower/015.Globe_Flower_image_06662.jpg,Globe-Flower,Globeflower,dong_nghia,tên thường gọi khác,0.7602,1.0
+015.Globe_Flower/015.Globe_Flower_image_06688.jpg,Globe-Flower,European Globeflower,dong_nghia,tên thường gọi khác,0.7542,1.0
+016.Purple_Coneflower/016.Purple_Coneflower_image_03843.jpg,Purple Coneflower,Echinacea Purpurea,dong_nghia,tên khoa học,0.4029,1.0
+016.Purple_Coneflower/016.Purple_Coneflower_image_03908.jpg,Purple Coneflower,Purple Coneflower,dung,khớp tên lớp,1.0,1.0
+016.Purple_Coneflower/016.Purple_Coneflower_image_03912.jpg,Purple Coneflower,Purple Coneflower,dung,khớp tên lớp,1.0,1.0
+017.Peruvian_Lily/017.Peruvian_Lily_image_04260.jpg,Peruvian Lily,Alstroemeria,dong_nghia,tên khoa học,0.27,1.0
+017.Peruvian_Lily/017.Peruvian_Lily_image_04279.jpg,Peruvian Lily,Alstroemeria,dong_nghia,tên khoa học,0.27,1.0
+017.Peruvian_Lily/017.Peruvian_Lily_image_04296.jpg,Peruvian Lily,Alstroemeria,dong_nghia,tên khoa học,0.27,1.0
+018.Balloon_Flower/018.Balloon_Flower_image_06155.jpg,Balloon Flower,Platycodon Grandiflorus,dong_nghia,tên khoa học,0.303,1.0
+018.Balloon_Flower/018.Balloon_Flower_image_06169.jpg,Balloon Flower,Platycodon Grandiflorus,dong_nghia,tên khoa học,0.303,1.0
+018.Balloon_Flower/018.Balloon_Flower_image_06189.jpg,Balloon Flower,Balloon Flower,dung,khớp tên lớp,1.0,1.0
+019.Giant_White_Arum_Lily/019.Giant_White_Arum_Lily_image_04916.jpg,Giant White Arum Lily,Calla Lily,dong_nghia,tên thường gọi khác,0.489,1.0
+019.Giant_White_Arum_Lily/019.Giant_White_Arum_Lily_image_04936.jpg,Giant White Arum Lily,Calla Lily,dong_nghia,tên thường gọi khác,0.489,1.0
+019.Giant_White_Arum_Lily/019.Giant_White_Arum_Lily_image_04947.jpg,Giant White Arum Lily,Calla Lilies,dong_nghia,tên thường gọi khác,0.452,0.8726
+020.Fire_Lily/020.Fire_Lily_image_06794.jpg,Fire Lily,Gloriosa Superba,dong_nghia,tên khoa học,0.391,1.0
+020.Fire_Lily/020.Fire_Lily_image_06799.jpg,Fire Lily,Flame Lily,dong_nghia,tên thường gọi khác,0.8949,1.0
+020.Fire_Lily/020.Fire_Lily_image_06800.jpg,Fire Lily,Gloriosa Superba,dong_nghia,tên khoa học,0.391,1.0
+021.Pincushion_Flower/021.Pincushion_Flower_image_05367.jpg,Pincushion Flower,Scabiosa Columbaria,hep_hon,loài/giống trong chi của lớp,0.2884,0.8884
+021.Pincushion_Flower/021.Pincushion_Flower_image_05376.jpg,Pincushion Flower,Pincushion Flower,dung,khớp tên lớp,1.0,1.0
+021.Pincushion_Flower/021.Pincushion_Flower_image_05396.jpg,Pincushion Flower,Sweet Scabious,hep_hon,tên lớp kèm định ngữ,0.2356,0.8591
+022.Fritillary/022.Fritillary_image_03420.jpg,Fritillary,Fritillaria Meleagris,hep_hon,loài/giống trong chi của lớp,0.5983,0.8169
+022.Fritillary/022.Fritillary_image_03440.jpg,Fritillary,Fritillaria Meleagris,hep_hon,loài/giống trong chi của lớp,0.5983,0.8169
+022.Fritillary/022.Fritillary_image_03442.jpg,Fritillary,Fritillaria Meleagris,hep_hon,loài/giống trong chi của lớp,0.5983,0.8169
+023.Red_Ginger/023.Red_Ginger_image_06816.jpg,Red Ginger,White Turmeric,sai,không khớp danh sách,0.5849,0.5869
+023.Red_Ginger/023.Red_Ginger_image_06833.jpg,Red Ginger,Red Ginger,dung,khớp tên lớp,1.0,1.0
+023.Red_Ginger/023.Red_Ginger_image_06845.jpg,Red Ginger,Red Torch Ginger,sai,không khớp danh sách,0.8745,0.8745
+024.Grape_Hyacinth/024.Grape_Hyacinth_image_06577.jpg,Grape Hyacinth,Muscari Armeniacum,hep_hon,loài/giống trong chi của lớp,0.389,0.7228
+024.Grape_Hyacinth/024.Grape_Hyacinth_image_06580.jpg,Grape Hyacinth,Grape Hyacinth,dung,khớp tên lớp,1.0,1.0
+024.Grape_Hyacinth/024.Grape_Hyacinth_image_06594.jpg,Grape Hyacinth,Muscari Armeniacum,hep_hon,loài/giống trong chi của lớp,0.389,0.7228
+025.Corn_Poppy/025.Corn_Poppy_image_06518.jpg,Corn Poppy,Red Papaver Rhoeas,dong_nghia,chỉ thêm từ chung/màu,0.3296,0.8065
+025.Corn_Poppy/025.Corn_Poppy_image_06519.jpg,Corn Poppy,Gentianopsis Detonsa,sai,không khớp danh sách,0.2365,0.2965
+025.Corn_Poppy/025.Corn_Poppy_image_06525.jpg,Corn Poppy,Papaver Rhoeas,dong_nghia,tên khoa học,0.198,1.0
+026.Prince_Of_Wales_Feathers/026.Prince_Of_Wales_Feathers_image_06867.jpg,Prince Of Wales Feathers,Celosia Argentea,chua_ro,"tên mơ hồ, cần xem ảnh",0.16,0.2005
+026.Prince_Of_Wales_Feathers/026.Prince_Of_Wales_Feathers_image_06869.jpg,Prince Of Wales Feathers,Celosia Argentea,chua_ro,"tên mơ hồ, cần xem ảnh",0.16,0.2005
+026.Prince_Of_Wales_Feathers/026.Prince_Of_Wales_Feathers_image_06885.jpg,Prince Of Wales Feathers,Celosia Cristata,chua_ro,"tên mơ hồ, cần xem ảnh",0.0863,0.1958
+027.Stemless_Gentian/027.Stemless_Gentian_image_05235.jpg,Stemless Gentian,Gentiana Scabra,cung_chi,loài khác cùng chi,0.3806,0.7513
+027.Stemless_Gentian/027.Stemless_Gentian_image_05243.jpg,Stemless Gentian,Gentiana Scabra,cung_chi,loài khác cùng chi,0.3806,0.7513
+027.Stemless_Gentian/027.Stemless_Gentian_image_05261.jpg,Stemless Gentian,Gentiana Asclepiadea,cung_chi,loài khác cùng chi,0.4368,0.8345
+028.Artichoke/028.Artichoke_image_04089.jpg,Artichoke,Cynara Cardunculus,rong_hon,tên nhóm rộng hơn,0.2342,0.8185
+028.Artichoke/028.Artichoke_image_04100.jpg,Artichoke,Artichoke Flower,dong_nghia,chỉ thêm từ chung/màu,0.8359,0.8359
+028.Artichoke/028.Artichoke_image_04110.jpg,Artichoke,Artichoke,dung,khớp tên lớp,1.0,1.0
+029.Sweet_William/029.Sweet_William_image_03488.jpg,Sweet William,Sweet William,dung,khớp tên lớp,1.0,1.0
+029.Sweet_William/029.Sweet_William_image_03518.jpg,Sweet William,Dianthus,rong_hon,tên nhóm rộng hơn,0.2351,0.7934
+029.Sweet_William/029.Sweet_William_image_03538.jpg,Sweet William,Sweet William,dung,khớp tên lớp,1.0,1.0
+030.Carnation/030.Carnation_image_06894.jpg,Carnation,Dianthus Barbatus,sai,tên của lớp khác (Sweet William),0.367,0.7467
+030.Carnation/030.Carnation_image_06911.jpg,Carnation,Dianthus Caryophyllus,dong_nghia,tên khoa học,0.4484,1.0
+030.Carnation/030.Carnation_image_06922.jpg,Carnation,White Carnation,dong_nghia,chỉ thêm từ chung/màu,0.8131,0.8131
+031.Garden_Phlox/031.Garden_Phlox_image_05592.jpg,Garden Phlox,Garden Phlox,dung,khớp tên lớp,1.0,1.0
+031.Garden_Phlox/031.Garden_Phlox_image_05608.jpg,Garden Phlox,Eastern Phlox,cung_chi,loài khác cùng chi,0.7169,0.7169
+031.Garden_Phlox/031.Garden_Phlox_image_05625.jpg,Garden Phlox,Phlox Paniculata,dong_nghia,tên khoa học,0.7654,1.0
+032.Love_In_The_Mist/032.Love_In_The_Mist_image_06441.jpg,Love In The Mist,Love In A Mist,dong_nghia,tên thường gọi khác,0.9265,1.0
+032.Love_In_The_Mist/032.Love_In_The_Mist_image_06460.jpg,Love In The Mist,Nigella Damascena,dong_nghia,tên khoa học,0.1409,1.0
+032.Love_In_The_Mist/032.Love_In_The_Mist_image_06481.jpg,Love In The Mist,Love In A Mist,dong_nghia,tên thường gọi khác,0.9265,1.0
+033.Mexican_Aster/033.Mexican_Aster_image_06947.jpg,Mexican Aster,Cosmos Bipinnatus,dong_nghia,tên khoa học,0.234,1.0
+033.Mexican_Aster/033.Mexican_Aster_image_06956.jpg,Mexican Aster,Cosmos Bipinnatus,dong_nghia,tên khoa học,0.234,1.0
+033.Mexican_Aster/033.Mexican_Aster_image_06964.jpg,Mexican Aster,Cosmos Bipinnatus,dong_nghia,tên khoa học,0.234,1.0
+034.Alpine_Sea_Holly/034.Alpine_Sea_Holly_image_06971.jpg,Alpine Sea Holly,Sea Holly,rong_hon,tên nhóm rộng hơn,0.8452,0.8452
+034.Alpine_Sea_Holly/034.Alpine_Sea_Holly_image_06989.jpg,Alpine Sea Holly,Sea Holly,rong_hon,tên nhóm rộng hơn,0.8452,0.8452
+034.Alpine_Sea_Holly/034.Alpine_Sea_Holly_image_08087.jpg,Alpine Sea Holly,Eryngium Alpinum,dong_nghia,tên khoa học,0.4266,1.0
+035.Ruby_lipped_Cattleya/035.Ruby_lipped_Cattleya_image_04350.jpg,Ruby-lipped Cattleya,Cattleya,rong_hon,tên nhóm rộng hơn,0.6763,0.6763
+035.Ruby_lipped_Cattleya/035.Ruby_lipped_Cattleya_image_04358.jpg,Ruby-lipped Cattleya,Cattleya Orchid,rong_hon,tên nhóm rộng hơn,0.5868,0.5868
+035.Ruby_lipped_Cattleya/035.Ruby_lipped_Cattleya_image_04388.jpg,Ruby-lipped Cattleya,Cattleya Orchid,rong_hon,tên nhóm rộng hơn,0.5868,0.5868
+036.Cape_Flower/036.Cape_Flower_image_03761.jpg,Cape Flower,Spider Lily,chua_ro,"tên mơ hồ, cần xem ảnh",0.5662,0.6909
+036.Cape_Flower/036.Cape_Flower_image_03789.jpg,Cape Flower,Nerine Bowdenii,dong_nghia,tên khoa học,0.3179,1.0
+036.Cape_Flower/036.Cape_Flower_image_03791.jpg,Cape Flower,Nerine Bowdenii,dong_nghia,tên khoa học,0.3179,1.0
+037.Great_Masterwort/037.Great_Masterwort_image_05797.jpg,Great Masterwort,Astrantia Major,dong_nghia,tên khoa học,0.3185,1.0
+037.Great_Masterwort/037.Great_Masterwort_image_05809.jpg,Great Masterwort,Astrantia Major,dong_nghia,tên khoa học,0.3185,1.0
+037.Great_Masterwort/037.Great_Masterwort_image_05842.jpg,Great Masterwort,Astrantia Major,dong_nghia,tên khoa học,0.3185,1.0
+038.Siam_Tulip/038.Siam_Tulip_image_07026.jpg,Siam Tulip,Curcuma Zedoaria,cung_chi,loài khác cùng chi,0.367,0.7191
+038.Siam_Tulip/038.Siam_Tulip_image_07039.jpg,Siam Tulip,Siam Tulip,dung,khớp tên lớp,1.0,1.0
+038.Siam_Tulip/038.Siam_Tulip_image_07043.jpg,Siam Tulip,Curcuma Zedoaria,cung_chi,loài khác cùng chi,0.367,0.7191
+039.Lenten_Rose/039.Lenten_Rose_image_04558.jpg,Lenten Rose,Helleborus Orientalis,dong_nghia,tên khoa học,0.2393,1.0
+039.Lenten_Rose/039.Lenten_Rose_image_04559.jpg,Lenten Rose,Helleborus,rong_hon,tên nhóm rộng hơn,0.2167,0.7613
+039.Lenten_Rose/039.Lenten_Rose_image_04572.jpg,Lenten Rose,Lenten Rose,dung,khớp tên lớp,1.0,1.0
+040.Barbeton_Daisy/040.Barbeton_Daisy_image_02204.jpg,Barbeton Daisy,Barberton Daisy,dong_nghia,tên thường gọi khác,0.7485,1.0
+040.Barbeton_Daisy/040.Barbeton_Daisy_image_02205.jpg,Barbeton Daisy,Gerbera Jamesonii,dong_nghia,tên khoa học,0.3307,1.0
+040.Barbeton_Daisy/040.Barbeton_Daisy_image_02242.jpg,Barbeton Daisy,Gerbera Daisy,rong_hon,tên nhóm rộng hơn,0.6525,0.6525
+041.Daffodil/041.Daffodil_image_05685.jpg,Daffodil,Narcissus Poeticus,hep_hon,loài/giống trong chi của lớp,0.2497,0.7886
+041.Daffodil/041.Daffodil_image_05709.jpg,Daffodil,Trumpet Daffodil,hep_hon,tên lớp kèm định ngữ,0.7216,0.7216
+041.Daffodil/041.Daffodil_image_05722.jpg,Daffodil,Narcissus Pseudonarcissus,hep_hon,loài/giống trong chi của lớp,0.2744,0.7621
+042.Sword_Lily/042.Sword_Lily_image_02350.jpg,Sword Lily,Day Lily,sai,không khớp danh sách,0.7266,0.7266
+042.Sword_Lily/042.Sword_Lily_image_02353.jpg,Sword Lily,Gladiolus,dong_nghia,tên khoa học,0.4982,1.0
+042.Sword_Lily/042.Sword_Lily_image_02404.jpg,Sword Lily,Gladiolus,dong_nghia,tên khoa học,0.4982,1.0
+043.Poinsettia/043.Poinsettia_image_01521.jpg,Poinsettia,Euphorbia Pulcherrima,dong_nghia,tên khoa học,0.3249,1.0
+043.Poinsettia/043.Poinsettia_image_01525.jpg,Poinsettia,Poinsettia,dung,khớp tên lớp,1.0,1.0
+043.Poinsettia/043.Poinsettia_image_01539.jpg,Poinsettia,Poinsettia,dung,khớp tên lớp,1.0,1.0
+044.Bolero_Deep_Blue/044.Bolero_Deep_Blue_image_07125.jpg,Bolero Deep Blue,Gentiana Scabra,sai,không khớp danh sách,0.1482,0.1482
+044.Bolero_Deep_Blue/044.Bolero_Deep_Blue_image_07140.jpg,Bolero Deep Blue,Lobelia Erinus,sai,không khớp danh sách,0.1649,0.1649
+044.Bolero_Deep_Blue/044.Bolero_Deep_Blue_image_07142.jpg,Bolero Deep Blue,Campanula Poscharskyana,sai,không khớp danh sách,0.1219,0.1219
+045.Wallflower/045.Wallflower_image_01010.jpg,Wallflower,Rhododendron Luteum Var. Splendens,sai,không khớp danh sách,0.077,0.3706
+045.Wallflower/045.Wallflower_image_01089.jpg,Wallflower,Wallflower,dung,khớp tên lớp,1.0,1.0
+045.Wallflower/045.Wallflower_image_01101.jpg,Wallflower,Wallflowers,dung,khớp tên lớp,0.8526,0.8526
+046.Marigold/046.Marigold_image_04965.jpg,Marigold,French Marigold,hep_hon,tên lớp kèm định ngữ,0.8278,0.8278
+046.Marigold/046.Marigold_image_04970.jpg,Marigold,French Marigold,hep_hon,tên lớp kèm định ngữ,0.8278,0.8278
+046.Marigold/046.Marigold_image_05019.jpg,Marigold,French Marigold,hep_hon,tên lớp kèm định ngữ,0.8278,0.8278
+047.Buttercup/047.Buttercup_image_04654.jpg,Buttercup,Common Buttercup,hep_hon,tên lớp kèm định ngữ,0.8367,0.8367
+047.Buttercup/047.Buttercup_image_04690.jpg,Buttercup,Buttercup,dung,khớp tên lớp,1.0,1.0
+047.Buttercup/047.Buttercup_image_04693.jpg,Buttercup,Greater Spearwort,hep_hon,thành viên của nhóm,0.2965,0.2965
+048.Oxeye_Daisy/048.Oxeye_Daisy_image_06213.jpg,Oxeye Daisy,Matricaria Chamomilla,sai,không khớp danh sách,0.1696,0.395
+048.Oxeye_Daisy/048.Oxeye_Daisy_image_06225.jpg,Oxeye Daisy,Bellis Perennis,sai,không khớp danh sách,0.2569,0.3028
+048.Oxeye_Daisy/048.Oxeye_Daisy_image_06229.jpg,Oxeye Daisy,Common Daisy,sai,không khớp danh sách,0.6185,0.6962
+049.Common_Dandelion/049.Common_Dandelion_image_06313.jpg,Common Dandelion,Common Dandelion,dung,khớp tên lớp,1.0,1.0
+049.Common_Dandelion/049.Common_Dandelion_image_06534.jpg,Common Dandelion,Common Dandelion,dung,khớp tên lớp,1.0,1.0
+049.Common_Dandelion/049.Common_Dandelion_image_06556.jpg,Common Dandelion,Dandelions,dong_nghia,tên thường gọi khác,0.741,0.8744
+050.Petunia/050.Petunia_image_01413.jpg,Petunia,Petunia Atkinsiana,hep_hon,loài/giống trong chi của lớp,0.7966,0.7966
+050.Petunia/050.Petunia_image_01455.jpg,Petunia,Calibrachoa,sai,không khớp danh sách,0.3073,0.3073
+050.Petunia/050.Petunia_image_03923.jpg,Petunia,Petunia Hybrida,hep_hon,loài/giống trong chi của lớp,0.8243,0.8243
+051.Wild_Pansy/051.Wild_Pansy_image_04166.jpg,Wild Pansy,Pansy,chua_ro,"tên mơ hồ, cần xem ảnh",0.8593,0.8593
+051.Wild_Pansy/051.Wild_Pansy_image_04181.jpg,Wild Pansy,Viola Cornuta,cung_chi,loài khác cùng chi,0.3847,0.6813
+051.Wild_Pansy/051.Wild_Pansy_image_04236.jpg,Wild Pansy,Viola Cornuta,cung_chi,loài khác cùng chi,0.3847,0.6813
+052.Primula/052.Primula_image_03659.jpg,Primula,Primula Veris,hep_hon,loài/giống trong chi của lớp,0.8411,0.8411
+052.Primula/052.Primula_image_03675.jpg,Primula,Primula Vulgaris,hep_hon,loài/giống trong chi của lớp,0.7149,0.7149
+052.Primula/052.Primula_image_03719.jpg,Primula,Primula Vulgaris,hep_hon,loài/giống trong chi của lớp,0.7149,0.7149
+053.Sunflower/053.Sunflower_image_05400.jpg,Sunflower,Common Sunflower,dong_nghia,tên thường gọi khác,0.8256,1.0
+053.Sunflower/053.Sunflower_image_05419.jpg,Sunflower,Helianthus Annuus,dong_nghia,tên khoa học,0.3868,1.0
+053.Sunflower/053.Sunflower_image_05425.jpg,Sunflower,Sunflower,dung,khớp tên lớp,1.0,1.0
+054.Pelargonium/054.Pelargonium_image_04698.jpg,Pelargonium,Abutilon,sai,không khớp danh sách,0.3346,0.3346
+054.Pelargonium/054.Pelargonium_image_04723.jpg,Pelargonium,Rose Of Sharon,sai,không khớp danh sách,0.2412,0.2412
+054.Pelargonium/054.Pelargonium_image_04761.jpg,Pelargonium,Hibiscus Syriacus,sai,không khớp danh sách,0.2465,0.2465
+055.Bishop_of_Llandaff/055.Bishop_of_Llandaff_image_02833.jpg,Bishop of Llandaff,Red Dahlia,rong_hon,tên nhóm rộng hơn,0.1122,0.4593
+055.Bishop_of_Llandaff/055.Bishop_of_Llandaff_image_02841.jpg,Bishop of Llandaff,Dahlia Pinnata,rong_hon,tên nhóm rộng hơn,0.0442,0.3929
+055.Bishop_of_Llandaff/055.Bishop_of_Llandaff_image_02846.jpg,Bishop of Llandaff,Dahlia Pinnata,rong_hon,tên nhóm rộng hơn,0.0442,0.3929
+056.Gaura/056.Gaura_image_07247.jpg,Gaura,Gaura Lindheimeri,dong_nghia,tên khoa học,0.5301,1.0
+056.Gaura/056.Gaura_image_07252.jpg,Gaura,Oenothera Lindheimeri,dong_nghia,tên khoa học,0.1678,1.0
+056.Gaura/056.Gaura_image_07264.jpg,Gaura,Oenothera Lindheimeri,dong_nghia,tên khoa học,0.1678,1.0
+057.Geranium/057.Geranium_image_02642.jpg,Geranium,Brightly Colored Petals,sai,không khớp danh sách,0.5676,0.5676
+057.Geranium/057.Geranium_image_02684.jpg,Geranium,Zonal Geranium,chua_ro,"tên mơ hồ, cần xem ảnh",0.7677,0.7677
+057.Geranium/057.Geranium_image_02748.jpg,Geranium,Zonal Geranium,chua_ro,"tên mơ hồ, cần xem ảnh",0.7677,0.7677
+058.Orange_Dahlia/058.Orange_Dahlia_image_05022.jpg,Orange Dahlia,Mexican Sunflower,sai,không khớp danh sách,0.5355,0.5355
+058.Orange_Dahlia/058.Orange_Dahlia_image_05046.jpg,Orange Dahlia,Mexican Sunflower,sai,không khớp danh sách,0.5355,0.5355
+058.Orange_Dahlia/058.Orange_Dahlia_image_05081.jpg,Orange Dahlia,Mexican Sunflower,sai,không khớp danh sách,0.5355,0.5355
+059.Pink_yellow_Dahlia/059.Pink_yellow_Dahlia_image_02939.jpg,Pink-yellow Dahlia,Decorative Dahlia,rong_hon,tên nhóm rộng hơn,0.69,0.69
+059.Pink_yellow_Dahlia/059.Pink_yellow_Dahlia_image_03013.jpg,Pink-yellow Dahlia,Decorative Dahlia,rong_hon,tên nhóm rộng hơn,0.69,0.69
+059.Pink_yellow_Dahlia/059.Pink_yellow_Dahlia_image_03027.jpg,Pink-yellow Dahlia,Decorative Dahlia,rong_hon,tên nhóm rộng hơn,0.69,0.69
+060.Cautleya_Spicata/060.Cautleya_Spicata_image_06248.jpg,Cautleya Spicata,Costus Spiralis,sai,không khớp danh sách,0.4438,0.4438
+060.Cautleya_Spicata/060.Cautleya_Spicata_image_06255.jpg,Cautleya Spicata,Turmeric Flower,sai,không khớp danh sách,0.289,0.289
+060.Cautleya_Spicata/060.Cautleya_Spicata_image_06285.jpg,Cautleya Spicata,Alpinia Purpurata,sai,tên của lớp khác (Red Ginger),0.4385,0.4385
+061.Japanese_Anemone/061.Japanese_Anemone_image_08175.jpg,Japanese Anemone,Japanese Anemone,dung,khớp tên lớp,1.0,1.0
+061.Japanese_Anemone/061.Japanese_Anemone_image_08177.jpg,Japanese Anemone,Anemone Hupehensis,dong_nghia,tên khoa học,0.6545,1.0
+061.Japanese_Anemone/061.Japanese_Anemone_image_08182.jpg,Japanese Anemone,Japanese Anemone Hupehensis,dong_nghia,chứa tên khoa học đúng,0.7543,0.9243
+062.Black_eyed_Susan/062.Black_eyed_Susan_image_05858.jpg,Black-eyed Susan,Black-eyed Susan,dung,khớp tên lớp,1.0,1.0
+062.Black_eyed_Susan/062.Black_eyed_Susan_image_05876.jpg,Black-eyed Susan,Black Eyed Susan,dung,khớp tên lớp,0.9491,0.9491
+062.Black_eyed_Susan/062.Black_eyed_Susan_image_05902.jpg,Black-eyed Susan,Black Eyed Susan,dung,khớp tên lớp,0.9491,0.9491
+063.Silverbush/063.Silverbush_image_06105.jpg,Silverbush,Convolvulus Sabatius,cung_chi,loài khác cùng chi,0.1756,0.8807
+063.Silverbush/063.Silverbush_image_06133.jpg,Silverbush,Convolvulus Mauritanicus,cung_chi,loài khác cùng chi,0.1272,0.8715
+063.Silverbush/063.Silverbush_image_06144.jpg,Silverbush,Field Bindweed,cung_chi,loài khác cùng chi,0.2922,0.845
+064.Californian_Poppy/064.Californian_Poppy_image_03202.jpg,Californian Poppy,California Poppy,dong_nghia,tên thường gọi khác,0.9683,1.0
+064.Californian_Poppy/064.Californian_Poppy_image_03269.jpg,Californian Poppy,California Poppy,dong_nghia,tên thường gọi khác,0.9683,1.0
+064.Californian_Poppy/064.Californian_Poppy_image_03276.jpg,Californian Poppy,California Poppy,dong_nghia,tên thường gọi khác,0.9683,1.0
+065.Osteospermum/065.Osteospermum_image_05530.jpg,Osteospermum,African Daisies Osteospermum,dong_nghia,tên thường gọi khác,0.4465,1.0
+065.Osteospermum/065.Osteospermum_image_05550.jpg,Osteospermum,African Daisy,dong_nghia,tên thường gọi khác,0.1785,1.0
+065.Osteospermum/065.Osteospermum_image_05564.jpg,Osteospermum,African Daisy,dong_nghia,tên thường gọi khác,0.1785,1.0
+066.Spring_Crocus/066.Spring_Crocus_image_07063.jpg,Spring Crocus,Crocus Sativus,cung_chi,loài khác cùng chi,0.6905,0.8825
+066.Spring_Crocus/066.Spring_Crocus_image_07077.jpg,Spring Crocus,Crocus Vernus Albus,dong_nghia,chứa tên khoa học đúng,0.6325,0.9128
+066.Spring_Crocus/066.Spring_Crocus_image_07080.jpg,Spring Crocus,Crocus Vernus,dong_nghia,tên khoa học,0.6765,1.0
+067.Bearded_Iris/067.Bearded_Iris_image_05926.jpg,Bearded Iris,White Bearded Iris,dong_nghia,chỉ thêm từ chung/màu,0.8992,0.8992
+067.Bearded_Iris/067.Bearded_Iris_image_05945.jpg,Bearded Iris,Bearded Iris,dung,khớp tên lớp,1.0,1.0
+067.Bearded_Iris/067.Bearded_Iris_image_05956.jpg,Bearded Iris,Bearded Iris,dung,khớp tên lớp,1.0,1.0
+068.Windflower/068.Windflower_image_05962.jpg,Windflower,Wood Anemone,hep_hon,tên lớp kèm định ngữ,0.2215,0.822
+068.Windflower/068.Windflower_image_05972.jpg,Windflower,Wood Anemone,hep_hon,tên lớp kèm định ngữ,0.2215,0.822
+068.Windflower/068.Windflower_image_05983.jpg,Windflower,Wood Anemone,hep_hon,tên lớp kèm định ngữ,0.2215,0.822
+069.Tree_Poppy/069.Tree_Poppy_image_05291.jpg,Tree Poppy,Matilija Poppy,dong_nghia,tên thường gọi khác,0.6607,1.0
+069.Tree_Poppy/069.Tree_Poppy_image_05320.jpg,Tree Poppy,Matilija Poppy,dong_nghia,tên thường gọi khác,0.6607,1.0
+069.Tree_Poppy/069.Tree_Poppy_image_05330.jpg,Tree Poppy,Matilija Poppy,dong_nghia,tên thường gọi khác,0.6607,1.0
+070.Gazania/070.Gazania_image_04515.jpg,Gazania,Gazania Rigens,hep_hon,loài/giống trong chi của lớp,0.7347,0.7347
+070.Gazania/070.Gazania_image_04524.jpg,Gazania,Gazania Rigens,hep_hon,loài/giống trong chi của lớp,0.7347,0.7347
+070.Gazania/070.Gazania_image_04538.jpg,Gazania,Gazania Rigens,hep_hon,loài/giống trong chi của lớp,0.7347,0.7347
+071.Azalea/071.Azalea_image_03561.jpg,Azalea,Rhododendron Indicum,hep_hon,loài/giống trong chi của lớp,0.4787,0.8397
+071.Azalea/071.Azalea_image_03566.jpg,Azalea,Sims Azalea,hep_hon,tên lớp kèm định ngữ,0.7257,0.7257
+071.Azalea/071.Azalea_image_03601.jpg,Azalea,Rhododendron Calendulaceum,hep_hon,loài/giống trong chi của lớp,0.4664,0.8
+072.Water_Lily/072.Water_Lily_image_00274.jpg,Water Lily,Nymphaea Mary Sue,hep_hon,loài/giống trong chi của lớp,0.3278,0.6795
+072.Water_Lily/072.Water_Lily_image_00304.jpg,Water Lily,Yellow Water Lily,dong_nghia,chỉ thêm từ chung/màu,0.8376,0.8376
+072.Water_Lily/072.Water_Lily_image_00366.jpg,Water Lily,Nymphaea Apricot Nymph,hep_hon,loài/giống trong chi của lớp,0.4088,0.7378
+073.Rose/073.Rose_image_01147.jpg,Rose,Hybrid Tea Rose,hep_hon,tên lớp kèm định ngữ,0.5863,0.5863
+073.Rose/073.Rose_image_01152.jpg,Rose,Hybrid Tea Rose,hep_hon,tên lớp kèm định ngữ,0.5863,0.5863
+073.Rose/073.Rose_image_01221.jpg,Rose,Rosa Dreamfire,hep_hon,loài/giống trong chi của lớp,0.5565,0.6582
+074.Thorn_Apple/074.Thorn_Apple_image_02158.jpg,Thorn Apple,White Angel Trumpet,chua_ro,"tên mơ hồ, cần xem ảnh",0.259,0.7169
+074.Thorn_Apple/074.Thorn_Apple_image_02183.jpg,Thorn Apple,Jimsonweed,dong_nghia,tên thường gọi khác,0.38,1.0
+074.Thorn_Apple/074.Thorn_Apple_image_02185.jpg,Thorn Apple,Angel Trumpet,chua_ro,"tên mơ hồ, cần xem ảnh",0.2535,0.7603
+075.Morning_Glory/075.Morning_Glory_image_02477.jpg,Morning Glory,Ipomoea Obscura,hep_hon,loài/giống trong chi của lớp,0.2556,0.8183
+075.Morning_Glory/075.Morning_Glory_image_02492.jpg,Morning Glory,Morning Glory,dung,khớp tên lớp,1.0,1.0
+075.Morning_Glory/075.Morning_Glory_image_02521.jpg,Morning Glory,Morning Glory,dung,khớp tên lớp,1.0,1.0
+076.Passion_Flower/076.Passion_Flower_image_00055.jpg,Passion Flower,Passiflora Caerulea,hep_hon,loài/giống trong chi của lớp,0.4427,0.805
+076.Passion_Flower/076.Passion_Flower_image_00079.jpg,Passion Flower,Passionflower Passiflora Edulis,hep_hon,tên lớp kèm định ngữ,0.6953,0.744
+076.Passion_Flower/076.Passion_Flower_image_00216.jpg,Passion Flower,Passiflora Caerulea,hep_hon,loài/giống trong chi của lớp,0.4427,0.805
+077.Lotus/077.Lotus_image_01847.jpg,Lotus,Sacred Lotus,dong_nghia,tên thường gọi khác,0.7126,1.0
+077.Lotus/077.Lotus_image_01852.jpg,Lotus,Lotus Nelumbo Nucifera,dong_nghia,chứa tên khoa học đúng,0.5681,0.7868
+077.Lotus/077.Lotus_image_01907.jpg,Lotus,Lotus Flower,dong_nghia,chỉ thêm từ chung/màu,0.7887,0.8165
+078.Toad_Lily/078.Toad_Lily_image_06696.jpg,Toad Lily,Tricyrtis Hirta,hep_hon,loài/giống trong chi của lớp,0.3732,0.8646
+078.Toad_Lily/078.Toad_Lily_image_06700.jpg,Toad Lily,Tricyrtis Hirta,hep_hon,loài/giống trong chi của lớp,0.3732,0.8646
+078.Toad_Lily/078.Toad_Lily_image_06719.jpg,Toad Lily,Tricyrtis Hirta,hep_hon,loài/giống trong chi của lớp,0.3732,0.8646
+079.Anthurium/079.Anthurium_image_01988.jpg,Anthurium,Anthurium Andraeanum,hep_hon,loài/giống trong chi của lớp,0.7511,0.7511
+079.Anthurium/079.Anthurium_image_01997.jpg,Anthurium,Anthurium andraeanum,hep_hon,loài/giống trong chi của lớp,0.7511,0.7511
+079.Anthurium/079.Anthurium_image_02055.jpg,Anthurium,Anthurium Andraeanum,hep_hon,loài/giống trong chi của lớp,0.7511,0.7511
+080.Frangipani/080.Frangipani_image_00839.jpg,Frangipani,Plumeria Obtusa,hep_hon,loài/giống trong chi của lớp,0.3198,0.8093
+080.Frangipani/080.Frangipani_image_00911.jpg,Frangipani,Plumeria Obtusa,hep_hon,loài/giống trong chi của lớp,0.3198,0.8093
+080.Frangipani/080.Frangipani_image_00945.jpg,Frangipani,Plumeria Obtusa,hep_hon,loài/giống trong chi của lớp,0.3198,0.8093
+081.Clematis/081.Clematis_image_01587.jpg,Clematis,Clematis Jackmanii,hep_hon,loài/giống trong chi của lớp,0.8059,0.8059
+081.Clematis/081.Clematis_image_01654.jpg,Clematis,Clematis Kermesina,hep_hon,loài/giống trong chi của lớp,0.8472,0.8472
+081.Clematis/081.Clematis_image_01688.jpg,Clematis,Pretty Pinky,sai,không khớp danh sách,0.1875,0.3352
+082.Hibiscus/082.Hibiscus_image_01759.jpg,Hibiscus,Hibiscus Rosa Sinensis,hep_hon,loài/giống trong chi của lớp,0.7992,0.7992
+082.Hibiscus/082.Hibiscus_image_01781.jpg,Hibiscus,Hibiscus Rosa-sinensis,hep_hon,loài/giống trong chi của lớp,0.7456,0.7456
+082.Hibiscus/082.Hibiscus_image_01789.jpg,Hibiscus,Chinese Hibiscus,hep_hon,thành viên của nhóm,0.8664,0.8664
+083.Columbine/083.Columbine_image_02600.jpg,Columbine,Auricula Cultivar Of Primula Auricula,sai,không khớp danh sách,0.037,0.2116
+083.Columbine/083.Columbine_image_02630.jpg,Columbine,Aquilegia X Hybrida,hep_hon,loài/giống trong chi của lớp,0.0635,0.6296
+083.Columbine/083.Columbine_image_02634.jpg,Columbine,Aquilegia Vulgaris,hep_hon,loài/giống trong chi của lớp,0.1171,0.69
+084.Desert_Rose/084.Desert_Rose_image_04770.jpg,Desert Rose,Desert Rose,dung,khớp tên lớp,1.0,1.0
+084.Desert_Rose/084.Desert_Rose_image_04797.jpg,Desert Rose,Adenium Obesum,dong_nghia,tên khoa học,0.2311,1.0
+084.Desert_Rose/084.Desert_Rose_image_04806.jpg,Desert Rose,Adenium Obesum,dong_nghia,tên khoa học,0.2311,1.0
+085.Tree_Mallow/085.Tree_Mallow_image_02873.jpg,Tree Mallow,Malva Sylvestris,cung_chi,loài khác cùng chi,0.1546,0.5811
+085.Tree_Mallow/085.Tree_Mallow_image_02879.jpg,Tree Mallow,Common Mallow,cung_chi,loài khác cùng chi,0.773,0.773
+085.Tree_Mallow/085.Tree_Mallow_image_02894.jpg,Tree Mallow,Malva Sylvestris,cung_chi,loài khác cùng chi,0.1546,0.5811
+086.Magnolia/086.Magnolia_image_05472.jpg,Magnolia,Magnolia Denudata,hep_hon,loài/giống trong chi của lớp,0.7128,0.7128
+086.Magnolia/086.Magnolia_image_05484.jpg,Magnolia,Magnolia Denudata,hep_hon,loài/giống trong chi của lớp,0.7128,0.7128
+086.Magnolia/086.Magnolia_image_05506.jpg,Magnolia,Saucer Magnolia,hep_hon,tên lớp kèm định ngữ,0.8014,0.8014
+087.Cyclamen_/087.Cyclamen__image_00495.jpg,Cyclamen,Cyclamen Persicum,hep_hon,loài/giống trong chi của lớp,0.7822,0.7822
+087.Cyclamen_/087.Cyclamen__image_00549.jpg,Cyclamen,Cyclamen Persicum,hep_hon,loài/giống trong chi của lớp,0.7822,0.7822
+087.Cyclamen_/087.Cyclamen__image_00570.jpg,Cyclamen,Cyclamen Persicum,hep_hon,loài/giống trong chi của lớp,0.7822,0.7822
+088.Watercress/088.Watercress_image_00628.jpg,Watercress,Nasturtium,chua_ro,"tên mơ hồ, cần xem ảnh",0.2408,0.7443
+088.Watercress/088.Watercress_image_00665.jpg,Watercress,Nasturtium,chua_ro,"tên mơ hồ, cần xem ảnh",0.2408,0.7443
+088.Watercress/088.Watercress_image_00706.jpg,Watercress,Nasturtium Majus,chua_ro,"tên mơ hồ, cần xem ảnh",0.2288,0.7448
+089.Canna_Lily/089.Canna_Lily_image_04418.jpg,Canna Lily,Canna Lily,dung,khớp tên lớp,1.0,1.0
+089.Canna_Lily/089.Canna_Lily_image_04429.jpg,Canna Lily,Canna Lily,dung,khớp tên lớp,1.0,1.0
+089.Canna_Lily/089.Canna_Lily_image_04475.jpg,Canna Lily,Canna Lily,dung,khớp tên lớp,1.0,1.0
+090.Hippeastrum_/090.Hippeastrum__image_04846.jpg,Hippeastrum,Hippeastrum,dung,khớp tên lớp,1.0,1.0
+090.Hippeastrum_/090.Hippeastrum__image_04847.jpg,Hippeastrum,Hippeastrum,dung,khớp tên lớp,1.0,1.0
+090.Hippeastrum_/090.Hippeastrum__image_04851.jpg,Hippeastrum,Hippeastrum,dung,khớp tên lớp,1.0,1.0
+091.Bee_Balm/091.Bee_Balm_image_03048.jpg,Bee Balm,Scarlet Bee Balm,dong_nghia,chỉ thêm từ chung/màu,0.9278,0.9278
+091.Bee_Balm/091.Bee_Balm_image_03058.jpg,Bee Balm,Monarda didyma,hep_hon,loài/giống trong chi của lớp,0.2018,0.7637
+091.Bee_Balm/091.Bee_Balm_image_03086.jpg,Bee Balm,Monarda Didyma,hep_hon,loài/giống trong chi của lớp,0.2018,0.7637
+092.Ball_Moss/092.Ball_Moss_image_06013.jpg,Ball Moss,Tillandsia Cyanea,cung_chi,loài khác cùng chi,0.2523,0.8162
+092.Ball_Moss/092.Ball_Moss_image_06033.jpg,Ball Moss,Neoregelia Spectabilis,sai,không khớp danh sách,0.2064,0.5149
+092.Ball_Moss/092.Ball_Moss_image_08115.jpg,Ball Moss,Quesnelia Testudo,sai,không khớp danh sách,0.1326,0.2984
+093.Foxglove/093.Foxglove_image_07307.jpg,Foxglove,Digitalis Purpurea,dong_nghia,tên khoa học,0.2836,1.0
+093.Foxglove/093.Foxglove_image_07325.jpg,Foxglove,Digitalis Purpurea,dong_nghia,tên khoa học,0.2836,1.0
+093.Foxglove/093.Foxglove_image_07386.jpg,Foxglove,Digitalis Purpurea,dong_nghia,tên khoa học,0.2836,1.0
+094.Bougainvillea/094.Bougainvillea_image_07491.jpg,Bougainvillea,Bougainvillea,dung,khớp tên lớp,1.0,1.0
+094.Bougainvillea/094.Bougainvillea_image_07494.jpg,Bougainvillea,Bougainvillea Spectabilis,hep_hon,loài/giống trong chi của lớp,0.8286,0.8286
+094.Bougainvillea/094.Bougainvillea_image_07564.jpg,Bougainvillea,Bougainvillea Glabra,hep_hon,loài/giống trong chi của lớp,0.8892,0.8892
+095.Camellia/095.Camellia_image_07600.jpg,Camellia,Camellia Japonica,hep_hon,loài/giống trong chi của lớp,0.8139,0.8139
+095.Camellia/095.Camellia_image_07617.jpg,Camellia,Camellia Japonica,hep_hon,loài/giống trong chi của lớp,0.8139,0.8139
+095.Camellia/095.Camellia_image_07674.jpg,Camellia,Chinese Lantern,sai,không khớp danh sách,0.3994,0.3994
+096.Mallow/096.Mallow_image_07711.jpg,Mallow,Flowering Maple,chua_ro,"tên mơ hồ, cần xem ảnh",0.1576,0.1695
+096.Mallow/096.Mallow_image_07731.jpg,Mallow,Abutilon Megapotamicum,chua_ro,"tên mơ hồ, cần xem ảnh",0.1917,0.3034
+096.Mallow/096.Mallow_image_07748.jpg,Mallow,Chinese Lantern Flower,chua_ro,"tên mơ hồ, cần xem ảnh",0.1406,0.1406
+097.Mexican_Petunia/097.Mexican_Petunia_image_07802.jpg,Mexican Petunia,Ruellia Simplex,dong_nghia,tên khoa học,0.2621,1.0
+097.Mexican_Petunia/097.Mexican_Petunia_image_07803.jpg,Mexican Petunia,Petunia Hybrida,sai,không khớp danh sách,0.7772,0.7772
+097.Mexican_Petunia/097.Mexican_Petunia_image_07804.jpg,Mexican Petunia,Ruellia Simplex,dong_nghia,tên khoa học,0.2621,1.0
+098.Bromelia/098.Bromelia_image_07833.jpg,Bromelia,Guzmania Lingulata,chua_ro,"tên mơ hồ, cần xem ảnh",0.4145,0.4145
+098.Bromelia/098.Bromelia_image_07835.jpg,Bromelia,Guzmania Lingulata,chua_ro,"tên mơ hồ, cần xem ảnh",0.4145,0.4145
+098.Bromelia/098.Bromelia_image_07857.jpg,Bromelia,Neoregelia,chua_ro,"tên mơ hồ, cần xem ảnh",0.2905,0.2905
+099.Blanket_Flower/099.Blanket_Flower_image_07908.jpg,Blanket Flower,Gaillardia Pulchella,hep_hon,loài/giống trong chi của lớp,0.4369,0.7261
+099.Blanket_Flower/099.Blanket_Flower_image_07928.jpg,Blanket Flower,Gaillardia Pulchella,hep_hon,loài/giống trong chi của lớp,0.4369,0.7261
+099.Blanket_Flower/099.Blanket_Flower_image_07932.jpg,Blanket Flower,Gaillardia Aristata,hep_hon,loài/giống trong chi của lớp,0.4223,0.7981
+100.Trumpet_Creeper/100.Trumpet_Creeper_image_07952.jpg,Trumpet Creeper,Trumpet Bush,sai,không khớp danh sách,0.5659,0.5659
+100.Trumpet_Creeper/100.Trumpet_Creeper_image_07991.jpg,Trumpet Creeper,Campsis Radicans,dong_nghia,tên khoa học,0.1475,1.0
+100.Trumpet_Creeper/100.Trumpet_Creeper_image_07999.jpg,Trumpet Creeper,Trumpet Creeper,dung,khớp tên lớp,1.0,1.0
+101.Blackberry_Lily/101.Blackberry_Lily_image_08003.jpg,Blackberry Lily,Blackberry Lily,dung,khớp tên lớp,1.0,1.0
+101.Blackberry_Lily/101.Blackberry_Lily_image_08018.jpg,Blackberry Lily,Iris Domestica,dong_nghia,tên khoa học,0.4087,1.0
+101.Blackberry_Lily/101.Blackberry_Lily_image_08042.jpg,Blackberry Lily,Blackberry Lily,dung,khớp tên lớp,1.0,1.0

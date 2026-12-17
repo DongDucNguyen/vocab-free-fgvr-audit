@@ -1,0 +1,198 @@
+{
+  "stamp": {
+    "implementation_sha256": "5570198f1b5fdc8028b9aa792ea930d37a3572393a765ed3585cecd0d318e0d8",
+    "shared_code_sha256": "80fc586aa351a343c0d747e6fe817654264518136b2a1f5580fd45143aff2897",
+    "protocol_sha256": "bc4e620cd091f50b6bb10854e8db234f6c1678c80072955acb36314e3b5f7f48",
+    "manifest_sha256": "645de8605c72c8c89cd4971e24e4fc0cdcf204058a952108a2e11afbcde5539c",
+    "records_sha256": "7aef72cbd38b1a9ac44e9c2a9fdb77d4396c29513b00e60dddacc79fbf3f1a5a",
+    "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4",
+    "flowers_implementation_sha256": "cdee4910efdd224e2a70b22877abe1717c7d5b286c958e2b19115d00c8819d97"
+  },
+  "selected": {
+    "reference": {
+      "id": "B16_legacy_raw_voted_dot_a0.7",
+      "config": {
+        "encoder": "B16",
+        "preprocessing": "legacy",
+        "prompt": "raw",
+        "retention": "voted",
+        "normalize_mixed": false,
+        "alpha": 0.7
+      },
+      "cACC_mean": 81.4607843137255,
+      "cACC_std": 0.3216921490803839,
+      "sACC_mean": 56.75269544124603,
+      "sACC_std": 0.17280047191695064
+    },
+    "B16": {
+      "id": "B16_legacy_ensemble_all_cos_a0.5",
+      "config": {
+        "encoder": "B16",
+        "preprocessing": "legacy",
+        "prompt": "ensemble",
+        "retention": "all",
+        "normalize_mixed": true,
+        "alpha": 0.5
+      },
+      "cACC_mean": 85.76470588235294,
+      "cACC_std": 0.41285259339486946,
+      "sACC_mean": 56.77256464958191,
+      "sACC_std": 0.21141173218571305
+    },
+    "overall": {
+      "id": "L14_clip_ensemble_all_dot_a0.7",
+      "config": {
+        "encoder": "L14",
+        "preprocessing": "clip",
+        "prompt": "ensemble",
+        "retention": "all",
+        "normalize_mixed": false,
+        "alpha": 0.7
+      },
+      "cACC_mean": 89.20588235294117,
+      "cACC_std": 0.3593285492131666,
+      "sACC_mean": 56.86043322086334,
+      "sACC_std": 0.10408114323728948
+    },
+    "pets_B16": {
+      "id": "B16_legacy_raw_all_dot_a0.9",
+      "config": {
+        "encoder": "B16",
+        "preprocessing": "legacy",
+        "prompt": "raw",
+        "retention": "all",
+        "normalize_mixed": false,
+        "alpha": 0.9
+      },
+      "cACC_mean": 79.55882352941175,
+      "cACC_std": 0.21304583023538454,
+      "sACC_mean": 54.43341791629791,
+      "sACC_std": 0.04137921841371547
+    },
+    "pets_overall": {
+      "id": "L14_legacy_raw_voted_cos_a1.0",
+      "config": {
+        "encoder": "L14",
+        "preprocessing": "legacy",
+        "prompt": "raw",
+        "retention": "voted",
+        "normalize_mixed": true,
+        "alpha": 1.0
+      },
+      "cACC_mean": 83.43137254901963,
+      "cACC_std": 1.4979556132593925e-14,
+      "sACC_mean": 57.686781883239746,
+      "sACC_std": 0.0
+    },
+    "birds_v2_overall": {
+      "id": "L14_clip_raw_all_dot_a0.7",
+      "config": {
+        "encoder": "L14",
+        "preprocessing": "clip",
+        "prompt": "raw",
+        "retention": "all",
+        "normalize_mixed": false,
+        "alpha": 0.7
+      },
+      "cACC_mean": 86.62745098039217,
+      "cACC_std": 0.2410338420207273,
+      "sACC_mean": 58.27617704868317,
+      "sACC_std": 0.1074398601955669
+    }
+  },
+  "candidates": 160,
+  "validation_images": 1020,
+  "test_scores_read": false,
+  "protocol": {
+    "experiment": "flowers_local_improvement_v1",
+    "selection_split": "10 images/class from official Flowers-102 train + val, excluding the 306 discovery images and any image byte-identical to a discovery/test image",
+    "selection_seed": 20261216,
+    "images_per_class": 10,
+    "augmentation_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "encoders": [
+      "B16",
+      "L14"
+    ],
+    "preprocessing": [
+      "legacy",
+      "clip"
+    ],
+    "prompts": [
+      "raw",
+      "ensemble"
+    ],
+    "retention": [
+      "voted",
+      "all"
+    ],
+    "normalize_mixed": [
+      false,
+      true
+    ],
+    "alpha": [
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0
+    ],
+    "templates": [
+      "a photo of a {}.",
+      "a close-up photo of a {}.",
+      "a photo of the {}."
+    ],
+    "selection_rule": "maximum validation mean cACC, subject to validation mean sACC >= reference minus 0.1 points; ties by mean sACC then config ID",
+    "test_policy": "freeze reference, best B16, best overall and transfer configs on validation before test scoring; no test-based reselection",
+    "labels_usage": "validation labels select hyperparameters only; no labels/GT names in classifier construction",
+    "api_calls": 0,
+    "registered": "16/12/2026, before any Flowers validation or test scoring; grid, seed, selection rule and transfer configs identical to improve_v4x (Dogs/Cars)",
+    "reference_config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "transfer_configs": {
+      "pets_B16": {
+        "encoder": "B16",
+        "preprocessing": "legacy",
+        "prompt": "raw",
+        "retention": "all",
+        "normalize_mixed": false,
+        "alpha": 0.9
+      },
+      "pets_overall": {
+        "encoder": "L14",
+        "preprocessing": "legacy",
+        "prompt": "raw",
+        "retention": "voted",
+        "normalize_mixed": true,
+        "alpha": 1.0
+      },
+      "birds_v2_overall": {
+        "encoder": "L14",
+        "preprocessing": "clip",
+        "prompt": "raw",
+        "retention": "all",
+        "normalize_mixed": false,
+        "alpha": 0.7
+      }
+    },
+    "inputs": {
+      "flowers": "flowers_published manifest (Pilot B) + authors published names (comparable to Table 1, 80.51 in Pilot B)"
+    }
+  }
+}

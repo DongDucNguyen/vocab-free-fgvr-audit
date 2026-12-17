@@ -1,0 +1,821 @@
+{
+ "flowers_v3": [
+  {
+   "class": "Anthurium",
+   "action": "move common->ambiguous",
+   "name": "painted tongue",
+   "image": false
+  },
+  {
+   "class": "Ball Moss",
+   "action": "remove common",
+   "name": "ballmoss",
+   "image": true
+  },
+  {
+   "class": "Ball Moss",
+   "action": "remove common",
+   "name": "small ballmoss",
+   "image": true
+  },
+  {
+   "class": "Bird Of Paradise",
+   "action": "move broader->common",
+   "name": "bird of paradise flower",
+   "image": false
+  },
+  {
+   "class": "Bromelia",
+   "action": "remove scientific",
+   "name": "Bromelia",
+   "image": true
+  },
+  {
+   "class": "Bromelia",
+   "action": "move ambiguous->scientific",
+   "name": "Guzmania",
+   "image": true
+  },
+  {
+   "class": "Bromelia",
+   "action": "move ambiguous->narrower",
+   "name": "Guzmania lingulata",
+   "image": true
+  },
+  {
+   "class": "Bromelia",
+   "action": "remove ambiguous",
+   "name": "Neoregelia",
+   "image": true
+  },
+  {
+   "class": "Bromelia",
+   "action": "remove ambiguous",
+   "name": "Aechmea",
+   "image": true
+  },
+  {
+   "class": "Bromelia",
+   "action": "remove ambiguous",
+   "name": "Vriesea",
+   "image": true
+  },
+  {
+   "class": "Cape Flower",
+   "action": "move broader->common",
+   "name": "Cornish lily",
+   "image": false
+  },
+  {
+   "class": "English Marigold",
+   "action": "move ambiguous->common",
+   "name": "common marigold",
+   "image": false
+  },
+  {
+   "class": "Fire Lily",
+   "action": "move broader->common",
+   "name": "gloriosa lily",
+   "image": false
+  },
+  {
+   "class": "Gazania",
+   "action": "move narrower->common",
+   "name": "treasure flower",
+   "image": false
+  },
+  {
+   "class": "Globe-Flower",
+   "action": "move broader->common",
+   "name": "globe flower",
+   "image": false
+  },
+  {
+   "class": "King Protea",
+   "action": "remove common",
+   "name": "honeypot sugarbush",
+   "image": false
+  },
+  {
+   "class": "Mallow",
+   "action": "remove scientific",
+   "name": "Malva",
+   "image": true
+  },
+  {
+   "class": "Mallow",
+   "action": "move ambiguous->scientific",
+   "name": "Abutilon",
+   "image": true
+  },
+  {
+   "class": "Mallow",
+   "action": "move ambiguous->common",
+   "name": "flowering maple",
+   "image": true
+  },
+  {
+   "class": "Mallow",
+   "action": "move ambiguous->common",
+   "name": "Chinese lantern flower",
+   "image": true
+  },
+  {
+   "class": "Mallow",
+   "action": "move ambiguous->same_genus",
+   "name": "Abutilon megapotamicum",
+   "image": true
+  },
+  {
+   "class": "Mexican Petunia",
+   "action": "move common->narrower",
+   "name": "purple showers",
+   "image": false
+  },
+  {
+   "class": "Osteospermum",
+   "action": "remove common",
+   "name": "African daisies osteospermum",
+   "image": false
+  },
+  {
+   "class": "Petunia",
+   "action": "move common->narrower",
+   "name": "garden petunia",
+   "image": false
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "remove scientific",
+   "name": "Amaranthus hypochondriacus",
+   "image": true
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "remove common",
+   "name": "prince's feather",
+   "image": true
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "remove broader",
+   "name": "Amaranthus",
+   "image": true
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "remove broader",
+   "name": "amaranth",
+   "image": true
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "move ambiguous->broader",
+   "name": "Celosia",
+   "image": true
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "move ambiguous->scientific",
+   "name": "Celosia argentea",
+   "image": true
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "remove ambiguous",
+   "name": "Celosia cristata",
+   "image": true
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "move ambiguous->scientific",
+   "name": "Celosia plumosa",
+   "image": true
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "move ambiguous->common",
+   "name": "plumed celosia",
+   "image": true
+  },
+  {
+   "class": "Red Ginger",
+   "action": "move common->ambiguous",
+   "name": "red ginger lily",
+   "image": false
+  },
+  {
+   "class": "Red Ginger",
+   "action": "move common->narrower",
+   "name": "jungle king",
+   "image": false
+  },
+  {
+   "class": "Spear Thistle",
+   "action": "move common->ambiguous",
+   "name": "Scottish thistle",
+   "image": false
+  },
+  {
+   "class": "Thorn Apple",
+   "action": "move scientific->same_genus",
+   "name": "Datura tatula",
+   "image": true
+  },
+  {
+   "class": "Thorn Apple",
+   "action": "move common->same_genus",
+   "name": "Jamestown weed",
+   "image": true
+  },
+  {
+   "class": "Watercress",
+   "action": "remove scientific",
+   "name": "Rorippa nasturtium-aquaticum",
+   "image": true
+  },
+  {
+   "class": "Azalea",
+   "action": "move scientific->broader",
+   "name": "Rhododendron",
+   "image": false
+  },
+  {
+   "class": "Ball Moss",
+   "action": "remove scientific",
+   "name": "Tillandsia recurvata",
+   "image": true
+  },
+  {
+   "class": "Bee Balm",
+   "action": "move common->ambiguous",
+   "name": "bergamot",
+   "image": false
+  },
+  {
+   "class": "Bee Balm",
+   "action": "move common->narrower",
+   "name": "Oswego tea",
+   "image": false
+  },
+  {
+   "class": "Bee Balm",
+   "action": "move common->ambiguous",
+   "name": "horsemint",
+   "image": false
+  },
+  {
+   "class": "Blackberry Lily",
+   "action": "move common->ambiguous",
+   "name": "leopard lily",
+   "image": false
+  },
+  {
+   "class": "Canna Lily",
+   "action": "move common->narrower",
+   "name": "Indian shot",
+   "image": false
+  },
+  {
+   "class": "Carnation",
+   "action": "move common->ambiguous",
+   "name": "gillyflower",
+   "image": false
+  },
+  {
+   "class": "Common Dandelion",
+   "action": "move common->broader",
+   "name": "dandelion",
+   "image": false
+  },
+  {
+   "class": "Desert Rose",
+   "action": "move common->ambiguous",
+   "name": "mock azalea",
+   "image": false
+  },
+  {
+   "class": "Geranium",
+   "action": "remove scientific",
+   "name": "Geranium",
+   "image": true
+  },
+  {
+   "class": "Geranium",
+   "action": "remove common",
+   "name": "cranesbill",
+   "image": true
+  },
+  {
+   "class": "Geranium",
+   "action": "remove common",
+   "name": "crane's bill",
+   "image": true
+  },
+  {
+   "class": "Geranium",
+   "action": "remove common",
+   "name": "hardy geranium",
+   "image": true
+  },
+  {
+   "class": "Geranium",
+   "action": "move ambiguous->common",
+   "name": "zonal geranium",
+   "image": true
+  },
+  {
+   "class": "Geranium",
+   "action": "move ambiguous->broader",
+   "name": "Pelargonium",
+   "image": true
+  },
+  {
+   "class": "Geranium",
+   "action": "move ambiguous->scientific",
+   "name": "Pelargonium zonale",
+   "image": true
+  },
+  {
+   "class": "Hippeastrum",
+   "action": "move common->ambiguous",
+   "name": "amaryllis",
+   "image": false
+  },
+  {
+   "class": "Orange Dahlia",
+   "action": "remove broader",
+   "name": "dahlia",
+   "image": true
+  },
+  {
+   "class": "Orange Dahlia",
+   "action": "remove broader",
+   "name": "Dahlia",
+   "image": true
+  },
+  {
+   "class": "Osteospermum",
+   "action": "move common->ambiguous",
+   "name": "African daisy",
+   "image": false
+  },
+  {
+   "class": "Pelargonium",
+   "action": "remove scientific",
+   "name": "Pelargonium",
+   "image": true
+  },
+  {
+   "class": "Pelargonium",
+   "action": "remove ambiguous",
+   "name": "geranium",
+   "image": true
+  },
+  {
+   "class": "Pelargonium",
+   "action": "remove ambiguous",
+   "name": "zonal geranium",
+   "image": true
+  },
+  {
+   "class": "Pelargonium",
+   "action": "remove ambiguous",
+   "name": "ivy geranium",
+   "image": true
+  },
+  {
+   "class": "Pelargonium",
+   "action": "remove ambiguous",
+   "name": "regal geranium",
+   "image": true
+  },
+  {
+   "class": "Purple Coneflower",
+   "action": "move common->broader",
+   "name": "echinacea",
+   "image": false
+  },
+  {
+   "class": "Stemless Gentian",
+   "action": "move common->ambiguous",
+   "name": "trumpet gentian",
+   "image": false
+  },
+  {
+   "class": "Thorn Apple",
+   "action": "move scientific->same_genus",
+   "name": "Datura stramonium",
+   "image": true
+  },
+  {
+   "class": "Thorn Apple",
+   "action": "move common->same_genus",
+   "name": "devil's snare",
+   "image": true
+  },
+  {
+   "class": "Tree Poppy",
+   "action": "remove scientific",
+   "name": "Dendromecon rigida",
+   "image": true
+  },
+  {
+   "class": "Tree Poppy",
+   "action": "remove common",
+   "name": "bush poppy",
+   "image": true
+  },
+  {
+   "class": "Watercress",
+   "action": "remove scientific",
+   "name": "Nasturtium officinale",
+   "image": true
+  },
+  {
+   "class": "Watercress",
+   "action": "remove common",
+   "name": "water cress",
+   "image": true
+  },
+  {
+   "class": "Watercress",
+   "action": "move ambiguous->common",
+   "name": "nasturtium",
+   "image": true
+  },
+  {
+   "class": "Watercress",
+   "action": "remove ambiguous",
+   "name": "Nasturtium majus",
+   "image": true
+  },
+  {
+   "class": "Watercress",
+   "action": "move ambiguous->scientific",
+   "name": "Tropaeolum majus",
+   "image": true
+  },
+  {
+   "class": "Watercress",
+   "action": "move ambiguous->common",
+   "name": "garden nasturtium",
+   "image": true
+  },
+  {
+   "class": "Ball Moss",
+   "action": "add common",
+   "name": "pink quill",
+   "image": true
+  },
+  {
+   "class": "King Protea",
+   "action": "add common",
+   "name": "honeypot",
+   "image": false
+  },
+  {
+   "class": "King Protea",
+   "action": "add common",
+   "name": "king sugar bush",
+   "image": false
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "add scientific",
+   "name": "Celosia argentea var. plumosa",
+   "image": true
+  },
+  {
+   "class": "Ball Moss",
+   "action": "add scientific",
+   "name": "Tillandsia cyanea",
+   "image": true
+  },
+  {
+   "class": "Geranium",
+   "action": "add scientific",
+   "name": "Pelargonium × hortorum",
+   "image": true
+  },
+  {
+   "class": "Orange Dahlia",
+   "action": "add scientific",
+   "name": "Tithonia rotundifolia",
+   "image": true
+  },
+  {
+   "class": "Orange Dahlia",
+   "action": "add broader",
+   "name": "Tithonia",
+   "image": true
+  },
+  {
+   "class": "Pelargonium",
+   "action": "add scientific",
+   "name": "Alyogyne huegelii",
+   "image": true
+  },
+  {
+   "class": "Pelargonium",
+   "action": "add common",
+   "name": "blue hibiscus",
+   "image": true
+  },
+  {
+   "class": "Bishop of Llandaff",
+   "action": "add broader",
+   "name": "Dahlia × hortensis",
+   "image": false,
+   "reason": "ghi chú dòng 'Dahlia pinnata': giống này là D. ×hortensis, gợi ý thêm vào broader"
+  },
+  {
+   "class": "Thorn Apple",
+   "action": "add scientific",
+   "name": "Datura inoxia",
+   "image": true,
+   "reason": "ghi chú [THEO ẢNH]: phần lớn ảnh là D. inoxia/D. wrightii; 'nên thêm Datura inoxia'"
+  },
+  {
+   "class": "Thorn Apple",
+   "action": "add common",
+   "name": "downy thorn-apple",
+   "image": true,
+   "reason": "ghi chú [THEO ẢNH]: 'nên thêm downy thorn-apple'"
+  },
+  {
+   "class": "Bromelia",
+   "action": "taxon genus/Bromelia -> genus/Guzmania",
+   "name": "",
+   "image": true
+  },
+  {
+   "class": "Mallow",
+   "action": "taxon genus/Malva -> genus/Abutilon",
+   "name": "",
+   "image": true
+  },
+  {
+   "class": "Prince Of Wales Feathers",
+   "action": "taxon species/Amaranthus -> species/Celosia",
+   "name": "",
+   "image": true
+  },
+  {
+   "class": "Watercress",
+   "action": "taxon species/Nasturtium -> species/Tropaeolum",
+   "name": "",
+   "image": true
+  },
+  {
+   "class": "Geranium",
+   "action": "taxon genus/Geranium -> species/Pelargonium",
+   "name": "",
+   "image": true
+  },
+  {
+   "class": "Pelargonium",
+   "action": "taxon genus/Pelargonium -> species/Alyogyne",
+   "name": "",
+   "image": true
+  },
+  {
+   "class": "Orange Dahlia",
+   "action": "taxon cultivar/Dahlia -> species/Tithonia",
+   "name": "",
+   "image": true
+  },
+  {
+   "class": "Tree Poppy",
+   "action": "taxon species/None -> species/Romneya",
+   "name": "",
+   "image": true
+  }
+ ],
+ "flowers_v3_label": [
+  {
+   "class": "Anthurium",
+   "action": "move common->ambiguous",
+   "name": "painted tongue",
+   "image": false
+  },
+  {
+   "class": "Bird Of Paradise",
+   "action": "move broader->common",
+   "name": "bird of paradise flower",
+   "image": false
+  },
+  {
+   "class": "Cape Flower",
+   "action": "move broader->common",
+   "name": "Cornish lily",
+   "image": false
+  },
+  {
+   "class": "English Marigold",
+   "action": "move ambiguous->common",
+   "name": "common marigold",
+   "image": false
+  },
+  {
+   "class": "Fire Lily",
+   "action": "move broader->common",
+   "name": "gloriosa lily",
+   "image": false
+  },
+  {
+   "class": "Gazania",
+   "action": "move narrower->common",
+   "name": "treasure flower",
+   "image": false
+  },
+  {
+   "class": "Globe-Flower",
+   "action": "move broader->common",
+   "name": "globe flower",
+   "image": false
+  },
+  {
+   "class": "King Protea",
+   "action": "remove common",
+   "name": "honeypot sugarbush",
+   "image": false
+  },
+  {
+   "class": "Mexican Petunia",
+   "action": "move common->narrower",
+   "name": "purple showers",
+   "image": false
+  },
+  {
+   "class": "Osteospermum",
+   "action": "remove common",
+   "name": "African daisies osteospermum",
+   "image": false
+  },
+  {
+   "class": "Petunia",
+   "action": "move common->narrower",
+   "name": "garden petunia",
+   "image": false
+  },
+  {
+   "class": "Red Ginger",
+   "action": "move common->ambiguous",
+   "name": "red ginger lily",
+   "image": false
+  },
+  {
+   "class": "Red Ginger",
+   "action": "move common->narrower",
+   "name": "jungle king",
+   "image": false
+  },
+  {
+   "class": "Spear Thistle",
+   "action": "move common->ambiguous",
+   "name": "Scottish thistle",
+   "image": false
+  },
+  {
+   "class": "Azalea",
+   "action": "move scientific->broader",
+   "name": "Rhododendron",
+   "image": false
+  },
+  {
+   "class": "Bee Balm",
+   "action": "move common->ambiguous",
+   "name": "bergamot",
+   "image": false
+  },
+  {
+   "class": "Bee Balm",
+   "action": "move common->narrower",
+   "name": "Oswego tea",
+   "image": false
+  },
+  {
+   "class": "Bee Balm",
+   "action": "move common->ambiguous",
+   "name": "horsemint",
+   "image": false
+  },
+  {
+   "class": "Blackberry Lily",
+   "action": "move common->ambiguous",
+   "name": "leopard lily",
+   "image": false
+  },
+  {
+   "class": "Canna Lily",
+   "action": "move common->narrower",
+   "name": "Indian shot",
+   "image": false
+  },
+  {
+   "class": "Carnation",
+   "action": "move common->ambiguous",
+   "name": "gillyflower",
+   "image": false
+  },
+  {
+   "class": "Common Dandelion",
+   "action": "move common->broader",
+   "name": "dandelion",
+   "image": false
+  },
+  {
+   "class": "Desert Rose",
+   "action": "move common->ambiguous",
+   "name": "mock azalea",
+   "image": false
+  },
+  {
+   "class": "Hippeastrum",
+   "action": "move common->ambiguous",
+   "name": "amaryllis",
+   "image": false
+  },
+  {
+   "class": "Osteospermum",
+   "action": "move common->ambiguous",
+   "name": "African daisy",
+   "image": false
+  },
+  {
+   "class": "Purple Coneflower",
+   "action": "move common->broader",
+   "name": "echinacea",
+   "image": false
+  },
+  {
+   "class": "Stemless Gentian",
+   "action": "move common->ambiguous",
+   "name": "trumpet gentian",
+   "image": false
+  },
+  {
+   "class": "King Protea",
+   "action": "add common",
+   "name": "honeypot",
+   "image": false
+  },
+  {
+   "class": "King Protea",
+   "action": "add common",
+   "name": "king sugar bush",
+   "image": false
+  },
+  {
+   "class": "Bishop of Llandaff",
+   "action": "add broader",
+   "name": "Dahlia × hortensis",
+   "image": false,
+   "reason": "ghi chú dòng 'Dahlia pinnata': giống này là D. ×hortensis, gợi ý thêm vào broader"
+  }
+ ],
+ "cars_v3": [
+  {
+   "class": "Chevrolet Express Cargo Van 2007",
+   "action": "add twin",
+   "name": "gmcsavana"
+  },
+  {
+   "class": "Chevrolet Express Van 2007",
+   "action": "add twin",
+   "name": "gmcsavana"
+  },
+  {
+   "class": "GMC Savana Van 2012",
+   "action": "add twin",
+   "name": "chevroletexpress"
+  },
+  {
+   "class": "Infiniti G Coupe IPL 2012",
+   "action": "years 2008-2013 -> 2008-2015",
+   "name": ""
+  },
+  {
+   "class": "Infiniti G Coupe IPL 2012",
+   "action": "add alt_name",
+   "name": "Infiniti Q60 IPL Coupe 2014"
+  },
+  {
+   "class": "Daewoo Nubira Wagon 2002",
+   "action": "years 1997-2003 -> 1997-2002",
+   "name": ""
+  },
+  {
+   "class": "Fisker Karma Sedan 2012",
+   "action": "years 2010-2012 -> 2011-2012",
+   "name": ""
+  },
+  {
+   "class": "Infiniti G Coupe IPL 2012",
+   "action": "add twins pattern",
+   "name": "infinitiq60ipl",
+   "reason": "alt name Infiniti Q60 IPL Coupe 2014 (đổi tên từ đời 2014)"
+  }
+ ]
+}

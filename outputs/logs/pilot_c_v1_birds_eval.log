@@ -1,0 +1,388 @@
+C:\Users\Admin\Desktop\Nexus\.venv\Lib\site-packages\transformers\utils\hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+
+  warnings.warn(
+
+birds: local CLIP L/14, 241 candidate names
+
+
+
+
+
+
+
+{'run': 1, 'seed': 1, 'selected_names': 196, 'cACC': 57.093545046599935, 'sACC': 76.86052322387695, 'NMI': 79.73194190870827, 'ARI': 43.31876641761101}
+
+
+
+{'run': 2, 'seed': 2, 'selected_names': 196, 'cACC': 57.2833966171902, 'sACC': 76.92237496376038, 'NMI': 79.84198608655655, 'ARI': 43.63125385744234}
+
+
+
+{'run': 3, 'seed': 3, 'selected_names': 196, 'cACC': 56.851915774939584, 'sACC': 76.73272490501404, 'NMI': 79.64076575571853, 'ARI': 43.2072065097972}
+
+
+
+{'run': 4, 'seed': 4, 'selected_names': 196, 'cACC': 57.11080428028995, 'sACC': 76.95123553276062, 'NMI': 79.70617981149985, 'ARI': 43.481699874834995}
+
+
+
+{'run': 5, 'seed': 5, 'selected_names': 196, 'cACC': 57.35243355195029, 'sACC': 76.87126398086548, 'NMI': 79.81310123900364, 'ARI': 43.545072903461076}
+
+
+
+{'run': 6, 'seed': 6, 'selected_names': 196, 'cACC': 56.88643424231964, 'sACC': 76.71358585357666, 'NMI': 79.60561448245839, 'ARI': 43.43463679483909}
+
+
+
+{'run': 7, 'seed': 7, 'selected_names': 196, 'cACC': 57.248878149810146, 'sACC': 76.89721584320068, 'NMI': 79.75330483812033, 'ARI': 43.732597922982016}
+
+
+
+{'run': 8, 'seed': 8, 'selected_names': 196, 'cACC': 57.19710044874008, 'sACC': 76.86988711357117, 'NMI': 79.76686897014433, 'ARI': 43.451051526599244}
+
+
+
+{'run': 9, 'seed': 9, 'selected_names': 196, 'cACC': 57.14532274767, 'sACC': 76.92848443984985, 'NMI': 79.80215145579052, 'ARI': 43.566002693473166}
+
+
+
+{'run': 10, 'seed': 10, 'selected_names': 196, 'cACC': 57.248878149810146, 'sACC': 77.0334541797638, 'NMI': 79.7812651586149, 'ARI': 43.66796359875703}
+
+{
+
+  "dataset": "birds",
+
+  "tag": "pilot_c_longtail",
+
+  "runs": 10,
+
+  "upstream_commit": "93ca20b70fdee7430d3ddada6544ce359b6ed8d3",
+
+  "vlm_source": "imported_outputs",
+
+  "api_calls_made": 0,
+
+  "network_disabled": true,
+
+  "metrics": {
+
+    "cACC": {
+
+      "mean": 57.141870900932,
+
+      "std_sample": 0.16430049163230054
+
+    },
+
+    "sACC": {
+
+      "mean": 76.87807500362396,
+
+      "std_sample": 0.09601501564620547
+
+    },
+
+    "NMI": {
+
+      "mean": 79.74431797066153,
+
+      "std_sample": 0.0753795742179823
+
+    },
+
+    "ARI": {
+
+      "mean": 43.50362520997971,
+
+      "std_sample": 0.16033800255970224
+
+    }
+
+  },
+
+  "reference_table1": {
+
+    "cACC": 58.8,
+
+    "sACC": 76.9
+
+  },
+
+  "comparable_to_table1": false,
+
+  "cACC_absolute_difference": null,
+
+  "within_1_5_points": null,
+
+  "data_provenance": {
+
+    "dataset": "birds",
+
+    "source": "pilot_c_real_v1_fresh_vlm",
+
+    "scenario": "longtail",
+
+    "discovery_images": 797,
+
+    "classes_with_images": 200,
+
+    "test_images": 5794,
+
+    "classes": 200,
+
+    "selection": "longtail H=30/sqrt(rank), min 2, seed 20261206",
+
+    "comparable_to_table1": false,
+
+    "api_calls_made": 0,
+
+    "base_manifest_sha256": "e6c28241454eec7ec8a666704207d3f4a03bb13ffbc3f08caa2e191b0250d890"
+
+  },
+
+  "baseline": {
+
+    "cACC": 57.317915084570245,
+
+    "sACC": 80.62831163406372,
+
+    "exact_top1_accuracy": 56.38591646530894
+
+  },
+
+  "candidate_names": 241,
+
+  "selected_names": 196,
+
+  "elapsed_seconds": 290.43214559555054,
+
+  "python": "3.12.10",
+
+  "torch": "2.7.1+cu128",
+
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+
+  "manifest_sha256": "8057e04b5b5428eb6f05237aa3d0eb0f659ad6ef8c88f3d94f66e40fce6d3cc8",
+
+  "records_sha256": "75afb8d5ef8c654ddc58c9b2d661fab7bd3c667821ba01be3424180a60fcc238",
+
+  "code_sha256": "e90a6e9809491c355517120d5231974dbe44daced586528cdba0ae4b16f06995",
+
+  "clip_sha256": {
+
+    "ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+
+    "ViT-L-14.pt": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+
+  },
+
+  "features_signature": "b48c0a6148b4d031",
+
+  "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4",
+
+  "limitations": [
+
+    "Published VLM outputs reused; no fresh VLM reproduction.",
+
+    "Stable ordering and independent augmentation seeds differ from upstream RNG stream.",
+
+    "Modern CUDA/PyTorch required by RTX 5070 Ti."
+
+  ]
+
+}
+
+birds longtail CLIP_seen {'classes_seen': 200, 'cACC': 57.317915084570245, 'sACC': 80.62831163406372, 'exact_top1_accuracy': 56.38591646530894}
+
+birds: local CLIP L/14, 217 candidate names
+
+
+
+
+
+
+
+{'run': 1, 'seed': 1, 'selected_names': 172, 'cACC': 51.605108733172244, 'sACC': 73.76871109008789, 'NMI': 77.6881663097929, 'ARI': 39.0715809512587}
+
+
+
+{'run': 2, 'seed': 2, 'selected_names': 172, 'cACC': 51.34622022782188, 'sACC': 73.74164462089539, 'NMI': 77.6563549345764, 'ARI': 38.87345555442607}
+
+
+
+{'run': 3, 'seed': 3, 'selected_names': 172, 'cACC': 51.328960994131855, 'sACC': 73.586106300354, 'NMI': 77.70098047788966, 'ARI': 39.04639855007083}
+
+
+
+{'run': 4, 'seed': 4, 'selected_names': 172, 'cACC': 51.57059026579219, 'sACC': 73.65476489067078, 'NMI': 77.73071438579193, 'ARI': 39.11506696271764}
+
+
+
+{'run': 5, 'seed': 5, 'selected_names': 172, 'cACC': 51.55333103210218, 'sACC': 73.76333475112915, 'NMI': 77.79971218896364, 'ARI': 39.15130527939385}
+
+
+
+{'run': 6, 'seed': 6, 'selected_names': 172, 'cACC': 51.27718329306179, 'sACC': 73.62208366394043, 'NMI': 77.61638050379696, 'ARI': 38.826886771163515}
+
+
+
+{'run': 7, 'seed': 7, 'selected_names': 172, 'cACC': 51.43251639627201, 'sACC': 73.73496890068054, 'NMI': 77.6770429323546, 'ARI': 39.041034896815404}
+
+
+
+{'run': 8, 'seed': 8, 'selected_names': 172, 'cACC': 51.518812564722126, 'sACC': 73.79763722419739, 'NMI': 77.63912705650989, 'ARI': 39.11871997512912}
+
+
+
+{'run': 9, 'seed': 9, 'selected_names': 172, 'cACC': 51.69140490162237, 'sACC': 73.76992702484131, 'NMI': 77.82368068636937, 'ARI': 39.33573421051725}
+
+
+
+{'run': 10, 'seed': 10, 'selected_names': 172, 'cACC': 51.36347946151191, 'sACC': 73.67579340934753, 'NMI': 77.5950311200482, 'ARI': 38.730017155484795}
+
+{
+
+  "dataset": "birds",
+
+  "tag": "pilot_c_longtail_missing20",
+
+  "runs": 10,
+
+  "upstream_commit": "93ca20b70fdee7430d3ddada6544ce359b6ed8d3",
+
+  "vlm_source": "imported_outputs",
+
+  "api_calls_made": 0,
+
+  "network_disabled": true,
+
+  "metrics": {
+
+    "cACC": {
+
+      "mean": 51.468760787021054,
+
+      "std_sample": 0.13818169762684282
+
+    },
+
+    "sACC": {
+
+      "mean": 73.71149718761444,
+
+      "std_sample": 0.07185283616047623
+
+    },
+
+    "NMI": {
+
+      "mean": 77.69271905960936,
+
+      "std_sample": 0.07449220897205248
+
+    },
+
+    "ARI": {
+
+      "mean": 39.031020030697725,
+
+      "std_sample": 0.1767471850687982
+
+    }
+
+  },
+
+  "reference_table1": {
+
+    "cACC": 58.8,
+
+    "sACC": 76.9
+
+  },
+
+  "comparable_to_table1": false,
+
+  "cACC_absolute_difference": null,
+
+  "within_1_5_points": null,
+
+  "data_provenance": {
+
+    "dataset": "birds",
+
+    "source": "pilot_c_real_v1_fresh_vlm",
+
+    "scenario": "longtail_missing20",
+
+    "discovery_images": 717,
+
+    "classes_with_images": 160,
+
+    "test_images": 5794,
+
+    "classes": 200,
+
+    "selection": "longtail H=30/sqrt(rank), min 2, seed 20261206",
+
+    "comparable_to_table1": false,
+
+    "api_calls_made": 0,
+
+    "base_manifest_sha256": "e6c28241454eec7ec8a666704207d3f4a03bb13ffbc3f08caa2e191b0250d890"
+
+  },
+
+  "baseline": {
+
+    "cACC": 57.317915084570245,
+
+    "sACC": 80.62831163406372,
+
+    "exact_top1_accuracy": 56.38591646530894
+
+  },
+
+  "candidate_names": 217,
+
+  "selected_names": 172,
+
+  "elapsed_seconds": 234.21155071258545,
+
+  "python": "3.12.10",
+
+  "torch": "2.7.1+cu128",
+
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+
+  "manifest_sha256": "b0cb18fe442852dcd8b0a7992f42b6e1d065f28e53e925fe97416c34a152f61b",
+
+  "records_sha256": "87c97431963c2dc5712090d966c002e73b087b6453b745494b14a0bd6c6f207d",
+
+  "code_sha256": "e90a6e9809491c355517120d5231974dbe44daced586528cdba0ae4b16f06995",
+
+  "clip_sha256": {
+
+    "ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+
+    "ViT-L-14.pt": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+
+  },
+
+  "features_signature": "d219eacc1ebdd666",
+
+  "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4",
+
+  "limitations": [
+
+    "Published VLM outputs reused; no fresh VLM reproduction.",
+
+    "Stable ordering and independent augmentation seeds differ from upstream RNG stream.",
+
+    "Modern CUDA/PyTorch required by RTX 5070 Ti."
+
+  ]
+
+}
+
+birds longtail_missing20 CLIP_seen {'classes_seen': 160, 'cACC': 49.689333793579564, 'sACC': 76.53284668922424, 'exact_top1_accuracy': 47.77355885398688}
+

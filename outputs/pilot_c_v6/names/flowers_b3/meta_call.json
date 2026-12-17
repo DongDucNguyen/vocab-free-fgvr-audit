@@ -1,0 +1,38 @@
+{
+  "image_keys": [
+    "000.Pink_Primrose/000.Pink_Primrose_image_06744.jpg",
+    "051.Wild_Pansy/051.Wild_Pansy_image_04166.jpg",
+    "101.Blackberry_Lily/101.Blackberry_Lily_image_08042.jpg"
+  ],
+  "response": {
+    "raw_text": "```json\n{\n    \"category_singular\": \"flower\",\n    \"category_plural\": \"flowers\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}\n```",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 1563,
+      "completion_tokens": 49,
+      "total_tokens": 1612,
+      "cost": 0.0012994,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0012994,
+        "upstream_inference_prompt_cost": 0.0012504,
+        "upstream_inference_completions_cost": 4.9e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1797505956-4zwE75m3UWday7NTFiHM",
+    "seconds": 3.140779495239258,
+    "sent_at_unix": 1797505955.9367936
+  }
+}

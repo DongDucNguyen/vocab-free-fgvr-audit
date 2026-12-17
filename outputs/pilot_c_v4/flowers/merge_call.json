@@ -1,0 +1,279 @@
+{
+  "names": [
+    "Abutilon grandifolium",
+    "Abutilon hybridum",
+    "Abutilon megapotamicum",
+    "Aconitum napellus",
+    "Adenium obesum",
+    "African Daisy",
+    "African Marigold",
+    "Alpinia purpurata",
+    "Alstroemeria",
+    "Anemone hupehensis",
+    "Anemone nemorosa",
+    "Angels Trumpet",
+    "Anthurium andraeanum",
+    "Antirrhinum majus",
+    "Aquilegia vulgaris",
+    "Artichoke",
+    "Astrantia major",
+    "Azalea",
+    "Barberton daisy",
+    "Bellis perennis",
+    "Bird of Paradise",
+    "Black-eyed Susan",
+    "Blackberry Lily",
+    "Blackberry lily",
+    "Blanket Flower",
+    "Bougainvillea",
+    "Bougainvillea glabra",
+    "Bull Thistle",
+    "Buttercup",
+    "Calendula officinalis",
+    "California poppy",
+    "Calla lily",
+    "Camellia japonica",
+    "Campanula medium",
+    "Campanula persicifolia",
+    "Campsis radicans",
+    "Canna indica",
+    "Cardoon",
+    "Carnation",
+    "Cattleya",
+    "Celosia argentea",
+    "Celosia cristata",
+    "Chamomile",
+    "Cirsium vulgare",
+    "Clematis",
+    "Clematis viticella",
+    "Coltsfoot",
+    "Columbine",
+    "Convolvulus cneorum",
+    "Convolvulus sabatius",
+    "Cosmos bipinnatus",
+    "Costus woodsonii",
+    "Crocus sativus",
+    "Crocus vernus",
+    "Cyclamen persicum",
+    "Dahlia",
+    "Dahlia pinnata",
+    "Dandelion",
+    "Datura stramonium",
+    "Dendrobium",
+    "Dianthus barbatus",
+    "Dianthus caryophyllus",
+    "Digitalis purpurea",
+    "Echinacea purpurea",
+    "Echinops ritro",
+    "Eryngium maritimum",
+    "Eryngium planum",
+    "Erysimum",
+    "Erysimum cheiri",
+    "Eustoma",
+    "Eustoma grandiflorum",
+    "Evening Primrose",
+    "Fritillaria meleagris",
+    "Gaillardia pulchella",
+    "Gazania rigens",
+    "Gentiana acaulis",
+    "Gerbera",
+    "German Iris",
+    "Gladiolus",
+    "Globba sessiliflora",
+    "Globeflower",
+    "Gloriosa superba",
+    "Glory Lily",
+    "Grape Hyacinth",
+    "Grape hyacinth",
+    "Guzmania lingulata",
+    "Helianthus annuus",
+    "Helleborus orientalis",
+    "Hibiscus",
+    "Hibiscus rosa-sinensis",
+    "Hibiscus syriacus",
+    "Hibiscus trionum",
+    "Hippeastrum",
+    "Ipomoea obscura",
+    "Ipomoea purpurea",
+    "Iris",
+    "Iris germanica",
+    "Iris pseudacorus",
+    "King Protea",
+    "Ladys Slipper Orchid",
+    "Lilium lancifolium",
+    "Linum lewisii",
+    "Love-in-a-mist",
+    "Magnolia",
+    "Magnolia soulangeana",
+    "Malva sylvestris",
+    "Matilija poppy",
+    "Mexican sunflower",
+    "Monarda didyma",
+    "Monarda fistulosa",
+    "Moonflower",
+    "Morning Glory",
+    "Narcissus pseudonarcissus",
+    "Nasturtium",
+    "Nasturtium officinale",
+    "Nelumbo nucifera",
+    "Neoregelia",
+    "Nerine bowdenii",
+    "Nigella damascena",
+    "Nymphaea",
+    "Nymphaea odorata",
+    "Oenothera lindheimeri",
+    "Papaver rhoeas",
+    "Paphiopedilum",
+    "Passionflower",
+    "Pelargonium",
+    "Petunia",
+    "Petunia hybrida",
+    "Phalaenopsis",
+    "Phlox paniculata",
+    "Platycodon grandiflorus",
+    "Plumeria",
+    "Poinsettia",
+    "Primula veris",
+    "Primula vulgaris",
+    "Protea cynaroides",
+    "Ranunculus aquatilis",
+    "Rhododendron",
+    "Rhododendron calendulaceum",
+    "Rhododendron indicum",
+    "Rosa",
+    "Rudbeckia hirta",
+    "Scabiosa",
+    "Scabiosa caucasica",
+    "Scabiosa columbaria",
+    "Siam Tulip",
+    "Snapdragon",
+    "Sunflower",
+    "Sweet Pea",
+    "Sweet Scabious",
+    "Tiger Lily",
+    "Tillandsia cyanea",
+    "Tricyrtis hirta",
+    "Trumpet Creeper",
+    "Viola cornuta",
+    "White Poinsettia",
+    "Yellow Flag Iris",
+    "Zantedeschia aethiopica"
+  ],
+  "prompt": "Below is a list of names of flower species, produced by an automatic system. Some entries may be different names for the same species: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same species. Do not group names of different species, even very similar or closely related ones.\n\nReturn only a JSON object {\"groups\": [[\"name\", \"name\"], ...]} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\nAbutilon grandifolium\nAbutilon hybridum\nAbutilon megapotamicum\nAconitum napellus\nAdenium obesum\nAfrican Daisy\nAfrican Marigold\nAlpinia purpurata\nAlstroemeria\nAnemone hupehensis\nAnemone nemorosa\nAngels Trumpet\nAnthurium andraeanum\nAntirrhinum majus\nAquilegia vulgaris\nArtichoke\nAstrantia major\nAzalea\nBarberton daisy\nBellis perennis\nBird of Paradise\nBlack-eyed Susan\nBlackberry Lily\nBlackberry lily\nBlanket Flower\nBougainvillea\nBougainvillea glabra\nBull Thistle\nButtercup\nCalendula officinalis\nCalifornia poppy\nCalla lily\nCamellia japonica\nCampanula medium\nCampanula persicifolia\nCampsis radicans\nCanna indica\nCardoon\nCarnation\nCattleya\nCelosia argentea\nCelosia cristata\nChamomile\nCirsium vulgare\nClematis\nClematis viticella\nColtsfoot\nColumbine\nConvolvulus cneorum\nConvolvulus sabatius\nCosmos bipinnatus\nCostus woodsonii\nCrocus sativus\nCrocus vernus\nCyclamen persicum\nDahlia\nDahlia pinnata\nDandelion\nDatura stramonium\nDendrobium\nDianthus barbatus\nDianthus caryophyllus\nDigitalis purpurea\nEchinacea purpurea\nEchinops ritro\nEryngium maritimum\nEryngium planum\nErysimum\nErysimum cheiri\nEustoma\nEustoma grandiflorum\nEvening Primrose\nFritillaria meleagris\nGaillardia pulchella\nGazania rigens\nGentiana acaulis\nGerbera\nGerman Iris\nGladiolus\nGlobba sessiliflora\nGlobeflower\nGloriosa superba\nGlory Lily\nGrape Hyacinth\nGrape hyacinth\nGuzmania lingulata\nHelianthus annuus\nHelleborus orientalis\nHibiscus\nHibiscus rosa-sinensis\nHibiscus syriacus\nHibiscus trionum\nHippeastrum\nIpomoea obscura\nIpomoea purpurea\nIris\nIris germanica\nIris pseudacorus\nKing Protea\nLadys Slipper Orchid\nLilium lancifolium\nLinum lewisii\nLove-in-a-mist\nMagnolia\nMagnolia soulangeana\nMalva sylvestris\nMatilija poppy\nMexican sunflower\nMonarda didyma\nMonarda fistulosa\nMoonflower\nMorning Glory\nNarcissus pseudonarcissus\nNasturtium\nNasturtium officinale\nNelumbo nucifera\nNeoregelia\nNerine bowdenii\nNigella damascena\nNymphaea\nNymphaea odorata\nOenothera lindheimeri\nPapaver rhoeas\nPaphiopedilum\nPassionflower\nPelargonium\nPetunia\nPetunia hybrida\nPhalaenopsis\nPhlox paniculata\nPlatycodon grandiflorus\nPlumeria\nPoinsettia\nPrimula veris\nPrimula vulgaris\nProtea cynaroides\nRanunculus aquatilis\nRhododendron\nRhododendron calendulaceum\nRhododendron indicum\nRosa\nRudbeckia hirta\nScabiosa\nScabiosa caucasica\nScabiosa columbaria\nSiam Tulip\nSnapdragon\nSunflower\nSweet Pea\nSweet Scabious\nTiger Lily\nTillandsia cyanea\nTricyrtis hirta\nTrumpet Creeper\nViola cornuta\nWhite Poinsettia\nYellow Flag Iris\nZantedeschia aethiopica",
+  "response": {
+    "raw_text": "```json\n{\n  \"groups\": [\n    [\"African Daisy\", \"Barberton daisy\"],\n    [\"Blackberry Lily\", \"Blackberry lily\"],\n    [\"Bougainvillea\", \"Bougainvillea glabra\"],\n    [\"Crocus sativus\", \"Crocus vernus\"],\n    [\"Dahlia\", \"Dahlia pinnata\"],\n    [\"Echinops ritro\", \"Eryngium maritimum\", \"Eryngium planum\"],\n    [\"Erysimum\", \"Erysimum cheiri\"],\n    [\"Eustoma\", \"Eustoma grandiflorum\"],\n    [\"Grape Hyacinth\", \"Grape hyacinth\"],\n    [\"Hippeastrum\", \"Amaryllis\"],\n    [\"Iris\", \"Iris germanica\", \"Iris pseudacorus\"],\n    [\"Ipomoea obscura\", \"Ipomoea purpurea\"],\n    [\"Morning Glory\", \"Moonflower\"],\n    [\"Nasturtium\", \"Nasturtium officinale\"],\n    [\"Nymphaea\", \"Nymphaea odorata\"],\n    [\"Primula veris\", \"Primula vulgaris\"],\n    [\"Rosa\", \"Rose\"],\n    [\"Scabiosa\", \"Scabiosa caucasica\", \"Scabiosa columbaria\"],\n    [\"Sunflower\", \"Helianthus annuus\"]\n  ]\n}\n```",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 1075,
+      "completion_tokens": 299,
+      "total_tokens": 1374,
+      "cost": 0.001159,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.001159,
+        "upstream_inference_prompt_cost": 0.00086,
+        "upstream_inference_completions_cost": 0.000299
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796823135-J5TRgSk12J0ZRNjxFlEw",
+    "seconds": 8.044710874557495,
+    "sent_at_unix": 1796823134.9277525
+  },
+  "groups": [
+    [
+      "African Daisy",
+      "Barberton daisy"
+    ],
+    [
+      "Blackberry Lily",
+      "Blackberry lily"
+    ],
+    [
+      "Bougainvillea",
+      "Bougainvillea glabra"
+    ],
+    [
+      "Crocus sativus",
+      "Crocus vernus"
+    ],
+    [
+      "Dahlia",
+      "Dahlia pinnata"
+    ],
+    [
+      "Echinops ritro",
+      "Eryngium maritimum",
+      "Eryngium planum"
+    ],
+    [
+      "Erysimum",
+      "Erysimum cheiri"
+    ],
+    [
+      "Eustoma",
+      "Eustoma grandiflorum"
+    ],
+    [
+      "Grape Hyacinth",
+      "Grape hyacinth"
+    ],
+    [
+      "Hippeastrum",
+      "Amaryllis"
+    ],
+    [
+      "Iris",
+      "Iris germanica",
+      "Iris pseudacorus"
+    ],
+    [
+      "Ipomoea obscura",
+      "Ipomoea purpurea"
+    ],
+    [
+      "Morning Glory",
+      "Moonflower"
+    ],
+    [
+      "Nasturtium",
+      "Nasturtium officinale"
+    ],
+    [
+      "Nymphaea",
+      "Nymphaea odorata"
+    ],
+    [
+      "Primula veris",
+      "Primula vulgaris"
+    ],
+    [
+      "Rosa",
+      "Rose"
+    ],
+    [
+      "Scabiosa",
+      "Scabiosa caucasica",
+      "Scabiosa columbaria"
+    ],
+    [
+      "Sunflower",
+      "Helianthus annuus"
+    ]
+  ],
+  "unknown_names_ignored": [
+    "Amaryllis",
+    "Rose"
+  ]
+}

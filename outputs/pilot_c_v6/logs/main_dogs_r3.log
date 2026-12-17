@@ -1,0 +1,69 @@
+dogs_r3: 408 images, 0 saved, 408 to send
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r3 25/408; last '{"class_name":"Pekingese"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r3 50/408; last '{\n    "class_name": "Papillon"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r3 75/408; last '{"class_name": "Beagle"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  dogs_r3 100/408; last '{"class_name": "Saluki"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r3 125/408; last '{"class_name": "Norwich Terrier"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r3 150/408; last '{"class_name":"Norwich Terrier"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r3 175/408; last '{"class_name":"Soft Coated Wheaten Terrier"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  dogs_r3 200/408; last '{\n    "class_name": "Golden Retriever"\n}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r3 225/408; last '{"class_name": "Irish Setter"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r3 250/408; last '{\n    "class_name": "Irish Water Spaniel"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  dogs_r3 275/408; last '{\n  "class_name": "Komondor"\n}'
+  retry 1/39 after 5s: No choices in response: {'id': 'gen-1797506834-HA2BTNZuY3hOslH0XWwi', 'error': {'message': 'The operation was aborted', 'code': 504, 'metadata': {'error_type': 'timeout'}}}
+  dogs_r3 300/408; last '{\n    "class_name": "German Shepherd"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  dogs_r3 325/408; last '{\n    "class_name": "Tibetan Mastiff"\n}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  dogs_r3 350/408; last '{"class_name":"Basenji"}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  dogs_r3 375/408; last '{"class_name": "Keeshond"}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 402: Payment Required
+  retry 4/39 after 20s: HTTP Error 402: Payment Required
+  dogs_r3 400/408; last '{\n  "class_name": "Australian Cattle Dog"\n}'
+  dogs_r3 408/408; last '{"class_name":"African Wild Dog"}'

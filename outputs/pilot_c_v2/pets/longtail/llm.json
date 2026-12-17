@@ -1,0 +1,105 @@
+{
+  "dataset": "pets",
+  "scenario": "longtail",
+  "candidate_names": 75,
+  "selected_before_merge": 60,
+  "selected_after_merge": 58,
+  "merged_selected_names": [
+    [
+      "Abyssinian cat",
+      "Abyssinian"
+    ],
+    [
+      "Domestic Dog",
+      "Canis lupus familiaris"
+    ]
+  ],
+  "runs": [
+    {
+      "seed": 1,
+      "cACC": 76.83292450258926,
+      "sACC": 82.0206344127655,
+      "NMI": 86.12023235483339,
+      "selected_names": 58
+    },
+    {
+      "seed": 2,
+      "cACC": 77.18724448078495,
+      "sACC": 81.9547712802887,
+      "NMI": 86.15777382197119,
+      "selected_names": 58
+    },
+    {
+      "seed": 3,
+      "cACC": 77.40528754429,
+      "sACC": 82.03530311584473,
+      "NMI": 86.34893815252667,
+      "selected_names": 58
+    },
+    {
+      "seed": 4,
+      "cACC": 77.24175524666121,
+      "sACC": 81.73741102218628,
+      "NMI": 86.0739589902947,
+      "selected_names": 58
+    },
+    {
+      "seed": 5,
+      "cACC": 77.45979831016626,
+      "sACC": 82.07715153694153,
+      "NMI": 86.20782096494433,
+      "selected_names": 58
+    },
+    {
+      "seed": 6,
+      "cACC": 76.778413736713,
+      "sACC": 82.00194239616394,
+      "NMI": 86.1131147862173,
+      "selected_names": 58
+    },
+    {
+      "seed": 7,
+      "cACC": 77.29626601253747,
+      "sACC": 81.79018497467041,
+      "NMI": 86.07683983285622,
+      "selected_names": 58
+    },
+    {
+      "seed": 8,
+      "cACC": 77.1327337149087,
+      "sACC": 81.61874413490295,
+      "NMI": 86.02340234435808,
+      "selected_names": 58
+    },
+    {
+      "seed": 9,
+      "cACC": 77.54156445898064,
+      "sACC": 81.83165192604065,
+      "NMI": 86.198611634881,
+      "selected_names": 58
+    },
+    {
+      "seed": 10,
+      "cACC": 77.54156445898064,
+      "sACC": 81.93966746330261,
+      "NMI": 86.21796660885448,
+      "selected_names": 58
+    }
+  ],
+  "metrics": {
+    "cACC": {
+      "mean": 77.24175524666123,
+      "std_sample": 0.2695084396146314
+    },
+    "sACC": {
+      "mean": 81.90074622631073,
+      "std_sample": 0.14961921389139424
+    },
+    "NMI": {
+      "mean": 86.15386594917373,
+      "std_sample": 0.09382100184381899
+    }
+  },
+  "records_sha256": "c49645e0c5c9ee0a59abd74a19e05eb316d03b07f84b807cdab6d8adecd271cc",
+  "manifest_sha256": "002415fe271c063b711cda0af87dc014664589087d2f78e629be4b6a08f4d4b8"
+}

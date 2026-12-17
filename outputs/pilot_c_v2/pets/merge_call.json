@@ -1,0 +1,131 @@
+{
+  "names": [
+    "Abyssinian",
+    "Abyssinian cat",
+    "African wildcat",
+    "American Bulldog",
+    "American Eskimo Dog",
+    "American Pit Bull Terrier",
+    "American Staffordshire Terrier",
+    "Australian Cattle Dog",
+    "Australian Silky Terrier",
+    "Basenji",
+    "Basset Hound",
+    "Beagle",
+    "Bengal cat",
+    "Bernese Mountain Dog",
+    "Boxer",
+    "British Shorthair",
+    "Bulldog",
+    "Burmese cat",
+    "Cairn Terrier",
+    "Canis lupus familiaris",
+    "Chihuahua",
+    "Chinese Crested Dog",
+    "Chow Chow",
+    "Cocker Spaniel",
+    "Dachshund",
+    "Dog",
+    "Domestic Cat",
+    "Domestic Dog",
+    "Domestic Shorthair",
+    "Egyptian Mau",
+    "English Bulldog",
+    "English Cocker Spaniel",
+    "English Setter",
+    "English Springer Spaniel",
+    "Exotic Shorthair",
+    "Flat-Coated Retriever",
+    "German Shepherd Dog",
+    "German Shorthaired Pointer",
+    "Golden Retriever",
+    "Great Dane",
+    "Great Pyrenees",
+    "Havanese",
+    "Japanese Chin",
+    "Keeshond",
+    "Labradoodle",
+    "Leonberger",
+    "Maine Coon",
+    "Manchester Terrier",
+    "Miniature Pinscher",
+    "Newfoundland dog",
+    "Norwich Terrier",
+    "Old English Sheepdog",
+    "Papillon",
+    "Pekingese",
+    "Persian cat",
+    "Pomeranian",
+    "Portuguese Water Dog",
+    "Pug",
+    "Ragdoll",
+    "Rhodesian Ridgeback",
+    "Russian Blue",
+    "Saint Bernard",
+    "Samoyed",
+    "Savannah cat",
+    "Scottish Terrier",
+    "Shiba Inu",
+    "Shih Tzu",
+    "Siamese cat",
+    "Soft Coated Wheaten Terrier",
+    "Soft-Coated Wheaten Terrier",
+    "Soft-coated Wheaten Terrier",
+    "Somali cat",
+    "Sphynx",
+    "West Highland White Terrier",
+    "Yorkshire Terrier"
+  ],
+  "prompt": "Below is a list of names of animal species, produced by an automatic system. Some entries may be different names for the same species: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same species. Do not group names of different species, even very similar or closely related ones.\n\nReturn only a JSON object {\"groups\": [[\"name\", \"name\"], ...]} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\nAbyssinian\nAbyssinian cat\nAfrican wildcat\nAmerican Bulldog\nAmerican Eskimo Dog\nAmerican Pit Bull Terrier\nAmerican Staffordshire Terrier\nAustralian Cattle Dog\nAustralian Silky Terrier\nBasenji\nBasset Hound\nBeagle\nBengal cat\nBernese Mountain Dog\nBoxer\nBritish Shorthair\nBulldog\nBurmese cat\nCairn Terrier\nCanis lupus familiaris\nChihuahua\nChinese Crested Dog\nChow Chow\nCocker Spaniel\nDachshund\nDog\nDomestic Cat\nDomestic Dog\nDomestic Shorthair\nEgyptian Mau\nEnglish Bulldog\nEnglish Cocker Spaniel\nEnglish Setter\nEnglish Springer Spaniel\nExotic Shorthair\nFlat-Coated Retriever\nGerman Shepherd Dog\nGerman Shorthaired Pointer\nGolden Retriever\nGreat Dane\nGreat Pyrenees\nHavanese\nJapanese Chin\nKeeshond\nLabradoodle\nLeonberger\nMaine Coon\nManchester Terrier\nMiniature Pinscher\nNewfoundland dog\nNorwich Terrier\nOld English Sheepdog\nPapillon\nPekingese\nPersian cat\nPomeranian\nPortuguese Water Dog\nPug\nRagdoll\nRhodesian Ridgeback\nRussian Blue\nSaint Bernard\nSamoyed\nSavannah cat\nScottish Terrier\nShiba Inu\nShih Tzu\nSiamese cat\nSoft Coated Wheaten Terrier\nSoft-Coated Wheaten Terrier\nSoft-coated Wheaten Terrier\nSomali cat\nSphynx\nWest Highland White Terrier\nYorkshire Terrier",
+  "response": {
+    "raw_text": "```json\n{\n  \"groups\": [\n    [\"Abyssinian\", \"Abyssinian cat\"],\n    [\"Domestic Cat\", \"Domestic Shorthair\"],\n    [\"Domestic Dog\", \"Canis lupus familiaris\"],\n    [\"Soft Coated Wheaten Terrier\", \"Soft-Coated Wheaten Terrier\", \"Soft-coated Wheaten Terrier\"]\n  ]\n}\n```",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 496,
+      "completion_tokens": 83,
+      "total_tokens": 579,
+      "cost": 0.0004798,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0004798,
+        "upstream_inference_prompt_cost": 0.0003968,
+        "upstream_inference_completions_cost": 8.3e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796807212-SV0xygd1UfqDtFYo66wm",
+    "seconds": 4.711420059204102,
+    "sent_at_unix": 1796807212.2458692
+  },
+  "groups": [
+    [
+      "Abyssinian",
+      "Abyssinian cat"
+    ],
+    [
+      "Domestic Cat",
+      "Domestic Shorthair"
+    ],
+    [
+      "Domestic Dog",
+      "Canis lupus familiaris"
+    ],
+    [
+      "Soft Coated Wheaten Terrier",
+      "Soft-Coated Wheaten Terrier",
+      "Soft-coated Wheaten Terrier"
+    ]
+  ],
+  "unknown_names_ignored": []
+}

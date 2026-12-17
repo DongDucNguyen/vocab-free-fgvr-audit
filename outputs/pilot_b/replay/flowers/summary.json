@@ -1,0 +1,104 @@
+{
+  "dataset": "flowers",
+  "runs": 10,
+  "upstream_commit": "93ca20b70fdee7430d3ddada6544ce359b6ed8d3",
+  "vlm_source": "author_published_outputs",
+  "api_calls_made": 0,
+  "network_disabled": true,
+  "comparable_to_table1": true,
+  "metrics": {
+    "cACC": {
+      "mean": 80.50739957716702,
+      "std_sample": 0.16481784090733664
+    },
+    "sACC": {
+      "mean": 56.638442277908325,
+      "std_sample": 0.09073879776661502
+    },
+    "sACC_multi_v1": {
+      "mean": 78.81789166194953,
+      "std_sample": 0.06727762829749442
+    },
+    "name_accept_v1": {
+      "mean": 39.736542527240196,
+      "std_sample": 0.1761929181459517
+    },
+    "sACC_multi_v2": {
+      "mean": 78.19496416362452,
+      "std_sample": 0.07060068445720086
+    },
+    "name_accept_v2": {
+      "mean": 38.18019190112213,
+      "std_sample": 0.18559086042006423
+    },
+    "NMI": {
+      "mean": 89.73551261303591,
+      "std_sample": 0.05153318482030953
+    },
+    "ARI": {
+      "mean": 76.53849300240964,
+      "std_sample": 0.08052582757644473
+    }
+  },
+  "baseline_clip_gt": {
+    "cACC": 69.97885835095138,
+    "sACC": 77.85442471504211,
+    "sACC_multi_v1": 79.93983974636987,
+    "name_accept_v1": 63.62010082940316,
+    "sACC_multi_v2": 79.89424654884074,
+    "name_accept_v2": 63.62010082940316,
+    "NMI": 81.64841337074128,
+    "ARI": 62.29812132104313,
+    "exact_top1_accuracy": 63.55504960156123
+  },
+  "reference_table1": {
+    "FiNDR": {
+      "cACC": 79.8,
+      "sACC": 56.5
+    },
+    "CLIP_GT": {
+      "cACC": 69.7,
+      "sACC": 77.8
+    }
+  },
+  "cACC_absolute_difference": 0.7073995771670241,
+  "within_1_5_points": true,
+  "baseline_cACC_absolute_difference": 0.27885835095138134,
+  "candidate_names": 217,
+  "selected_names": [
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145,
+    145
+  ],
+  "discovery_images": 306,
+  "test_images": 6149,
+  "multi_name_definition": "max SBERT cosine over GT name + accepted synonyms (flowers: class+scientific+common; cars: class+alt_names); name_accept = rule category dung/dong_nghia",
+  "elapsed_seconds": 9.248838424682617,
+  "python": "3.12.10",
+  "torch": "2.7.1+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "manifest_sha256": "645de8605c72c8c89cd4971e24e4fc0cdcf204058a952108a2e11afbcde5539c",
+  "records_sha256": "7aef72cbd38b1a9ac44e9c2a9fdb77d4396c29513b00e60dddacc79fbf3f1a5a",
+  "code_sha256": {
+    "pilot_b/replay.py": "b99882abc12baf44b5bf7015ac543ea2469187ba6fe2d9acd4462f4c50a118ac",
+    "pilot_a/run_local.py": "e90a6e9809491c355517120d5231974dbe44daced586528cdba0ae4b16f06995",
+    "pilot_b/matching.py": "195b6e377f7cfc1241a9070d0c9c1f671f12b6840aaffecb4da027074df73f5b"
+  },
+  "clip_sha256": {
+    "ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "ViT-L-14.pt": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+  },
+  "features_signature": "5a87062342f7da1b",
+  "limitations": [
+    "Published VLM outputs reused; no fresh VLM reproduction.",
+    "Synonym lists are AI-authored (v2 cross-checked with Wikidata/Wikipedia), not expert-reviewed.",
+    "Stable ordering and independent augmentation seeds differ from upstream RNG stream."
+  ]
+}

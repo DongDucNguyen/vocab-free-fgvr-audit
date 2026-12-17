@@ -1,0 +1,31 @@
+{
+  "raw_text": "{\n    \"category_plural\": \"birds\",\n    \"category_singular\": \"bird\",\n    \"expert_name\": \"ornithologist\",\n    \"unit_plural\": \"species\",\n    \"unit_singular\": \"species\"\n}",
+  "response": {
+    "model": "nexus-qwen35-9b-q8",
+    "created_at": "2026-11-12T23:00:15.4594536Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n    \"category_plural\": \"birds\",\n    \"category_singular\": \"bird\",\n    \"expert_name\": \"ornithologist\",\n    \"unit_plural\": \"species\",\n    \"unit_singular\": \"species\"\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 993417000,
+    "load_duration": 6107600,
+    "prompt_eval_count": 765,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 245358000,
+    "eval_count": 52,
+    "eval_duration": 708221000
+  },
+  "seconds": 0.9952239000122063,
+  "image_sha256": [
+    "13cc1d75e2be100802c299a957ee37b1ce078691b37a6d85d08e77bbdf1bd035",
+    "d884730d026b3d770aa89093aa7533c47800a18e1de03b0645e68815c33b8e77",
+    "570abf18b7633a3445f4f6f552c6b360e6a89b1484a6fa3ec73388d1dc962b22"
+  ],
+  "prompt": "You are given a set of images representing a specific object category. Analyze these images and provide information about the main object in the images:\n1. The category describing these specific objects (sungular and plural forms).\n2. The word typically used to describe a unit (or a sub-category) of this category, to distinct such specific similar objects (singular and plural forms).\n3. The word typically used to describe an recognized expert or professional who studied this category and is able to easily distinct its units.\n\nPlease provide this information in this specific format as a JSON object with the following fields:\n{\n    \"category_singular\": \"<category_singular>\",\n    \"category_plural\": \"<category_plural>\",\n    \"unit_singular\": \"<unit_singular>\",\n    \"unit_plural\": \"<unit_plural>\",\n    \"expert_name\": \"<expert_name>\"\n}\n\nDo not provide any additional word or information.\n",
+  "system": null,
+  "model": "Qwen/Qwen3.5-9B",
+  "provider": "local_ollama",
+  "quantization": "q8"
+}

@@ -1,0 +1,14 @@
+{
+  "chosen": {
+    "category_singular": "animal",
+    "category_plural": "animals",
+    "unit_singular": "species",
+    "unit_plural": "species",
+    "expert_name": "zoologist"
+  },
+  "votes": {
+    "animal / species": 3
+  },
+  "same_as_v1": true,
+  "rerun_main": false
+}

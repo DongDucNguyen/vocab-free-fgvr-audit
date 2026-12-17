@@ -1,0 +1,145 @@
+{
+  "dataset": "vnmed",
+  "scenario": "balanced3",
+  "candidate_names": 207,
+  "selected_before_merge": 116,
+  "selected_after_merge": 104,
+  "merged_selected_names": [
+    [
+      "Acacia pycnantha",
+      "Acacia"
+    ],
+    [
+      "Garcinia mangostana",
+      "Mangosteen"
+    ],
+    [
+      "Indigofera tinctoria",
+      "Indigofera suffruticosa"
+    ],
+    [
+      "Ipomoea obscura",
+      "Ipomoea carnea"
+    ],
+    [
+      "Ocimum basilicum",
+      "Ocimum tenuiflorum"
+    ],
+    [
+      "Selaginella",
+      "Selaginella willdenowii"
+    ],
+    [
+      "Selaginella uncinata",
+      "Selaginella willdenowii"
+    ],
+    [
+      "Solanum dulcamara",
+      "Solanum americanum"
+    ],
+    [
+      "Syzygium cumini",
+      "Syzygium malaccense"
+    ],
+    [
+      "Tamarind",
+      "Tamarindus indica"
+    ],
+    [
+      "Tradescantia zebrina",
+      "Tradescantia pallida"
+    ],
+    [
+      "Umbrella Tree",
+      "Schefflera actinophylla"
+    ]
+  ],
+  "runs": [
+    {
+      "seed": 1,
+      "cACC": 27.35416211492244,
+      "sACC": 43.191197514534,
+      "NMI": 50.109144467405685,
+      "selected_names": 104
+    },
+    {
+      "seed": 2,
+      "cACC": 27.070133275071008,
+      "sACC": 43.329450488090515,
+      "NMI": 49.942424449466074,
+      "selected_names": 104
+    },
+    {
+      "seed": 3,
+      "cACC": 27.31046537032991,
+      "sACC": 43.173760175704956,
+      "NMI": 50.202237527912615,
+      "selected_names": 104
+    },
+    {
+      "seed": 4,
+      "cACC": 27.201223508848592,
+      "sACC": 43.28094720840454,
+      "NMI": 50.01128543913206,
+      "selected_names": 104
+    },
+    {
+      "seed": 5,
+      "cACC": 26.85164955210837,
+      "sACC": 43.273258209228516,
+      "NMI": 49.68656772725959,
+      "selected_names": 104
+    },
+    {
+      "seed": 6,
+      "cACC": 27.376010487218704,
+      "sACC": 43.080440163612366,
+      "NMI": 50.16445495684903,
+      "selected_names": 104
+    },
+    {
+      "seed": 7,
+      "cACC": 27.201223508848592,
+      "sACC": 43.133702874183655,
+      "NMI": 50.00700917426493,
+      "selected_names": 104
+    },
+    {
+      "seed": 8,
+      "cACC": 26.91719466899716,
+      "sACC": 43.1634783744812,
+      "NMI": 49.81953655587388,
+      "selected_names": 104
+    },
+    {
+      "seed": 9,
+      "cACC": 27.1356783919598,
+      "sACC": 43.108439445495605,
+      "NMI": 49.95082916178362,
+      "selected_names": 104
+    },
+    {
+      "seed": 10,
+      "cACC": 27.070133275071008,
+      "sACC": 43.06497573852539,
+      "NMI": 49.96198169484593,
+      "selected_names": 104
+    }
+  ],
+  "metrics": {
+    "cACC": {
+      "mean": 27.14878741533756,
+      "std_sample": 0.17635785731748974
+    },
+    "sACC": {
+      "mean": 43.179965019226074,
+      "std_sample": 0.08948446857479758
+    },
+    "NMI": {
+      "mean": 49.98554711547934,
+      "std_sample": 0.15489442547258792
+    }
+  },
+  "records_sha256": "172fa5e326bf27a5bc62e186267512bf875290c7f32e057e5370b9d51e041e86",
+  "manifest_sha256": "0b492a209233a706349688d581001fb3dbb860338357b67acbcd74d967ad5a68"
+}

@@ -1,0 +1,452 @@
+{
+  "upstream_first_middle_last": {
+    "image_keys": [
+      "plantnet/1363778/train/2975063a6c56415b179676b63c1114d0bd466e28.jpg",
+      "plantnet/1398515/train/28b0d56acfeeff91f991cc80b9c52d8f9e54c30d.jpg",
+      "plantnet/1397209/train/c1b42929f383537d0e14567dcf96f4084a1b1a82.jpg"
+    ],
+    "parsed": {
+      "category_singular": "plant",
+      "category_plural": "plants",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "botanist"
+    },
+    "response": {
+      "raw_text": "{\n    \"category_singular\": \"plant\",\n    \"category_plural\": \"plants\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1518,
+        "completion_tokens": 45,
+        "total_tokens": 1563,
+        "cost": 0.0012594,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0012594,
+          "upstream_inference_prompt_cost": 0.0012144,
+          "upstream_inference_completions_cost": 4.5e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796556425-M0kfSq1P2DJSduZl4Xzw",
+      "seconds": 3.1856307983398438,
+      "sent_at_unix": 1796556424.193858
+    }
+  },
+  "stability_1": {
+    "image_keys": [
+      "plantnet/1397209/train/c1b42929f383537d0e14567dcf96f4084a1b1a82.jpg",
+      "plantnet/1362294/train/ee2a1aeab45afbc25692414b83a44c57d6c18227.jpg",
+      "plantnet/1393466/train/b693035684c5a9dbea0fea13727b69779ecdceaa.jpg"
+    ],
+    "parsed": {
+      "category_singular": "plant",
+      "category_plural": "plants",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "botanist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"plant\",\n    \"category_plural\": \"plants\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1518,
+        "completion_tokens": 49,
+        "total_tokens": 1567,
+        "cost": 0.0012634,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0012634,
+          "upstream_inference_prompt_cost": 0.0012144,
+          "upstream_inference_completions_cost": 4.9e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796556428-8TF3RWDKTxtqBfYfVTVz",
+      "seconds": 2.497483015060425,
+      "sent_at_unix": 1796556427.3824887
+    }
+  },
+  "stability_2": {
+    "image_keys": [
+      "plantnet/1363128/train/3aa720eabda93a1a80eafa690f504f32c4c26d3a.jpg",
+      "plantnet/1356075/train/3a2d953ca6f8de2bda93d877296ea91f7ff5093f.jpg",
+      "plantnet/1398592/train/ddd97598d8230dd24409bed16af028cb21faff84.jpg"
+    ],
+    "parsed": {
+      "category_singular": "plant",
+      "category_plural": "plants",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "botanist"
+    },
+    "response": {
+      "raw_text": "{\n    \"category_singular\": \"plant\",\n    \"category_plural\": \"plants\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1518,
+        "completion_tokens": 45,
+        "total_tokens": 1563,
+        "cost": 0.0012594,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0012594,
+          "upstream_inference_prompt_cost": 0.0012144,
+          "upstream_inference_completions_cost": 4.5e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796556430-2B6qG2gBg9NFbIjsSCDz",
+      "seconds": 3.166292190551758,
+      "sent_at_unix": 1796556429.8829727
+    }
+  },
+  "stability_3": {
+    "image_keys": [
+      "plantnet/1411524/train/6d77f3daa16dd8e60858a4a2a5193f11afa299c5.jpg",
+      "plantnet/1397209/train/aaa57ac6fd263cf48e4f912017b375594e018e9c.jpg",
+      "plantnet/1363130/train/5ae8bb187eb803ef6d3fd764cf5b05966c879f73.jpg"
+    ],
+    "parsed": {
+      "category_singular": "plant",
+      "category_plural": "plants",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "botanist"
+    },
+    "response": {
+      "raw_text": "{\n    \"category_singular\": \"plant\",\n    \"category_plural\": \"plants\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1401,
+        "completion_tokens": 45,
+        "total_tokens": 1446,
+        "cost": 0.0011658,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0011658,
+          "upstream_inference_prompt_cost": 0.0011208,
+          "upstream_inference_completions_cost": 4.5e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796556433-9JuRN6AHVQjqsfr35Fct",
+      "seconds": 2.2620959281921387,
+      "sent_at_unix": 1796556433.0532346
+    }
+  },
+  "stability_4": {
+    "image_keys": [
+      "plantnet/1394394/train/e2e15dcf308127b3b74ec5e4e934498feda93e9c.jpg",
+      "plantnet/1357635/train/81822a9c30145b15ad87bd81b0d66db63dc45960.jpg",
+      "plantnet/1391192/train/77825b9b84bb972ce92b95b82d8637edea3c0b58.jpg"
+    ],
+    "parsed": {
+      "category_singular": "flower",
+      "category_plural": "flowers",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "botanist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"flower\",\n    \"category_plural\": \"flowers\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1518,
+        "completion_tokens": 49,
+        "total_tokens": 1567,
+        "cost": 0.0012634,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0012634,
+          "upstream_inference_prompt_cost": 0.0012144,
+          "upstream_inference_completions_cost": 4.9e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796556436-CwjHWj2uEIfbqW65SFtN",
+      "seconds": 2.702425241470337,
+      "sent_at_unix": 1796556435.3193243
+    }
+  },
+  "stability_5": {
+    "image_keys": [
+      "plantnet/1355932/train/a13e07044b39dfddb3bca96069290c85388dfbaf.jpg",
+      "plantnet/1356126/train/7f4ebd90e077568bbf6fa412b41011e07c14a8c3.jpg",
+      "plantnet/1361666/train/382c159e4937b8523bdd21be319a957539b3dafe.jpg"
+    ],
+    "parsed": {
+      "category_singular": "flower",
+      "category_plural": "flowers",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "botanist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"flower\",\n    \"category_plural\": \"flowers\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1284,
+        "completion_tokens": 49,
+        "total_tokens": 1333,
+        "cost": 0.0010762,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0010762,
+          "upstream_inference_prompt_cost": 0.0010272,
+          "upstream_inference_completions_cost": 4.9e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796556438-AXJQW8XIcGA2AXm0KefI",
+      "seconds": 2.509258985519409,
+      "sent_at_unix": 1796556438.024751
+    }
+  },
+  "stability_6": {
+    "image_keys": [
+      "plantnet/1363227/train/75a45c602c0274c2697b1361bd5480a9a27fc1ac.jpg",
+      "plantnet/1376726/train/e59ee64e5ee042d2008fe0fb4590c65de2419402.jpg",
+      "plantnet/1397420/train/de8de85ca0216de67f9c9fd8b5d8c736b12a4624.jpg"
+    ],
+    "parsed": {
+      "category_singular": "plant",
+      "category_plural": "plants",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "botanist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"plant\",\n    \"category_plural\": \"plants\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1401,
+        "completion_tokens": 49,
+        "total_tokens": 1450,
+        "cost": 0.0011698,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0011698,
+          "upstream_inference_prompt_cost": 0.0011208,
+          "upstream_inference_completions_cost": 4.9e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796556447-qcBwpmJvTHzV5G59YP3u",
+      "seconds": 2.3584249019622803,
+      "sent_at_unix": 1796556446.3397427
+    }
+  },
+  "stability_7": {
+    "image_keys": [
+      "plantnet/1391192/train/1272307236651b9b7169dae61ae9802cfb5720af.jpg",
+      "plantnet/1413002/train/6885d3331b69c02913bfe09649179663cc0e0cad.jpg",
+      "plantnet/1358108/train/15925462a8cfb3add955a0d5acc8159b238de5e9.jpg"
+    ],
+    "parsed": {
+      "category_singular": "plant",
+      "category_plural": "plants",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "botanist"
+    },
+    "response": {
+      "raw_text": "{\n    \"category_singular\": \"plant\",\n    \"category_plural\": \"plants\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1518,
+        "completion_tokens": 45,
+        "total_tokens": 1563,
+        "cost": 0.0012594,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0012594,
+          "upstream_inference_prompt_cost": 0.0012144,
+          "upstream_inference_completions_cost": 4.5e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796556449-L1sFDdRfIEAvgdRc1x5t",
+      "seconds": 2.4939701557159424,
+      "sent_at_unix": 1796556448.7043052
+    }
+  },
+  "stability_8": {
+    "image_keys": [
+      "plantnet/1398041/train/f8f1c1834b42edef0adb13705223a29eec701223.jpg",
+      "plantnet/1358108/train/c726e4e6f24245711e7bc2f4090f9fe77310fd6c.jpg",
+      "plantnet/1385701/train/ab1d0fc7f1d577445692dde42f12a8a181efe45c.jpg"
+    ],
+    "parsed": {
+      "category_singular": "plant",
+      "category_plural": "plants",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "botanist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"plant\",\n    \"category_plural\": \"plants\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1518,
+        "completion_tokens": 49,
+        "total_tokens": 1567,
+        "cost": 0.0012634,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0012634,
+          "upstream_inference_prompt_cost": 0.0012144,
+          "upstream_inference_completions_cost": 4.9e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796556451-KERaf1IkWCkC663BXmkh",
+      "seconds": 2.5991225242614746,
+      "sent_at_unix": 1796556451.201269
+    }
+  },
+  "stability_9": {
+    "image_keys": [
+      "plantnet/1398515/train/981deb05943086d5caadac1597514c45aafd25c9.jpg",
+      "plantnet/1359197/train/bde0f0a7fc6248444979dd8edcbe6f950bee7b1b.jpg",
+      "plantnet/1397209/train/aaa57ac6fd263cf48e4f912017b375594e018e9c.jpg"
+    ],
+    "parsed": {
+      "category_singular": "plant",
+      "category_plural": "plants",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "botanist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"plant\",\n    \"category_plural\": \"plants\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"botanist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1401,
+        "completion_tokens": 49,
+        "total_tokens": 1450,
+        "cost": 0.0011698,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0011698,
+          "upstream_inference_prompt_cost": 0.0011208,
+          "upstream_inference_completions_cost": 4.9e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796556454-mBnajmvuyFQHxf6Mpda0",
+      "seconds": 2.3644773960113525,
+      "sent_at_unix": 1796556453.8039017
+    }
+  }
+}

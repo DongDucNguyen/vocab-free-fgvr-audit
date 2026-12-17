@@ -1,0 +1,47 @@
+food_r2: 370 images, 0 saved, 370 to send
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  food_r2 25/370; last '{"class_name":"French Toast Casserole"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  food_r2 50/370; last '{"class_name":"Caprese Salad with Prosciutto"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  food_r2 75/370; last '{"class_name": "Chocolate Cake"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  food_r2 100/370; last '{"class_name":"Beet Carpaccio"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  food_r2 125/370; last '{"class_name":"Escargots"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  food_r2 150/370; last '{"class_name":"Calamari"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  food_r2 175/370; last '{"class_name":"Avocado toast"}'
+  food_r2 200/370; last '{"class_name":"Lasagna"}'
+  food_r2 225/370; last '{"class_name":"Omelette"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  food_r2 250/370; last '{\n  "class_name": ""\n}'
+  food_r2 275/370; last '{"class_name":"Poutine"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  food_r2 300/370; last '{"class_name": "Mushroom Risotto"}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  food_r2 325/370; last '{"class_name":"Seared Scallops with Brussels Sprouts"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  food_r2 350/370; last '{"class_name":"Sushi Platter"}'
+  food_r2 370/370; last '{"class_name":"Strawberry Pancakes"}'

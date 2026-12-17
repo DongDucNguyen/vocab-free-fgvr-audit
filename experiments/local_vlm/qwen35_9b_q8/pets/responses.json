@@ -1,0 +1,3221 @@
+{
+  "7382e9e5c3454948cbc78915": {
+    "raw_text": "{\"class_name\": \"African wild cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:11.3765277Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"African wild cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 327824400,
+      "load_duration": 4754900,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 165071000,
+      "eval_count": 11,
+      "eval_duration": 121387000
+    },
+    "seconds": 0.32911330001661554,
+    "image_sha256": [
+      "411f8d596de887df05a592dfde402dd90b7b700bd35f2279a95704bdb70fa416"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "eaae405285bd5007ffed789f": {
+    "raw_text": "{\"class_name\": \"Beagle\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:11.637202Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Beagle\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 254618800,
+      "load_duration": 3818900,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 18,
+      "prompt_eval_duration": 123018000,
+      "eval_count": 9,
+      "eval_duration": 97828000
+    },
+    "seconds": 0.2554519000113942,
+    "image_sha256": [
+      "a131a527eab60cac271aaf1baeee15335f16f6f7fc708236477d75a46d34a45b"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "35673c8aa7b1a70d431ec5b9": {
+    "raw_text": "{\"class_name\": \"Ragdoll\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:11.9095298Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Ragdoll\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 268081300,
+      "load_duration": 4244400,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 18,
+      "prompt_eval_duration": 126419000,
+      "eval_count": 10,
+      "eval_duration": 109096000
+    },
+    "seconds": 0.2697422999772243,
+    "image_sha256": [
+      "0be6664f301df8a27713558d769bc1c4d580a2e422c9df4ecfdd58f460dda56b"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "fb2598abcd5c8c508218b3d4": {
+    "raw_text": "{\"class_name\": \"Chihuahua\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:12.1764426Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Chihuahua\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 263419500,
+      "load_duration": 3292600,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 18,
+      "prompt_eval_duration": 124770000,
+      "eval_count": 10,
+      "eval_duration": 107146000
+    },
+    "seconds": 0.26447900000493973,
+    "image_sha256": [
+      "cce57dd52fb32420d7e44c8aff73343663291dafabf8d987c1e0227a47070b70"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "01439d4b680c7b0f8b07e6d7": {
+    "raw_text": "{\"class_name\": \"English Setter\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:12.4386013Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"English Setter\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 258737900,
+      "load_duration": 4117300,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 18,
+      "prompt_eval_duration": 125392000,
+      "eval_count": 9,
+      "eval_duration": 96297000
+    },
+    "seconds": 0.2594963999581523,
+    "image_sha256": [
+      "16404adc93a74e176fe50d92d232796ca6d8e83948fecf2d3dc4c7c85259d8a2"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "78fd4d0e5f6d131fdf0f6100": {
+    "raw_text": "{\"class_name\": \"Bichon Frise\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:12.7367093Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Bichon Frise\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 294577000,
+      "load_duration": 4260700,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 18,
+      "prompt_eval_duration": 126847000,
+      "eval_count": 12,
+      "eval_duration": 132949000
+    },
+    "seconds": 0.29523520002840087,
+    "image_sha256": [
+      "89d7166901b955a6014b1b9b7a4b7a31ddf4d68d101c654700ffda2c499d3dd6"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "fa9e923c6224f20e4e196591": {
+    "raw_text": "{\"class_name\": \"Felis catus\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:13.0497689Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Felis catus\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 309906500,
+      "load_duration": 3698200,
+      "prompt_eval_count": 296,
+      "prompt_eval_cached_count": 18,
+      "prompt_eval_duration": 158417000,
+      "eval_count": 11,
+      "eval_duration": 119137000
+    },
+    "seconds": 0.31050070002675056,
+    "image_sha256": [
+      "b5fc7328087105022ffa8b3eb1033c1aca13313c51704a956eb211facb85d637"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "397a6bb4d38c0da4a163108c": {
+    "raw_text": "{\"class_name\": \"Persian cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:13.323615Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Persian cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 270584100,
+      "load_duration": 3772500,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 126761000,
+      "eval_count": 10,
+      "eval_duration": 110200000
+    },
+    "seconds": 0.27122859994415194,
+    "image_sha256": [
+      "f35eb2014c5177f00da2aaf8e261feddc1abbb0efe0f878ebe6994d59ec69998"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "59db35e4dd18369ff4702296": {
+    "raw_text": "{\"class_name\": \"Ragdoll\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:13.5925456Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Ragdoll\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 254693700,
+      "load_duration": 3263000,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 116792000,
+      "eval_count": 10,
+      "eval_duration": 107912000
+    },
+    "seconds": 0.25547989999176934,
+    "image_sha256": [
+      "9a7d552aa9123ebb4e3b2ce40ff55bb9293845d32c281d9b30677b7df6195f33"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "5a769a4578995188716fc46f": {
+    "raw_text": "{\"class_name\": \"Scottish Terrier\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:13.8839741Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Scottish Terrier\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 287546600,
+      "load_duration": 5549900,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 123117000,
+      "eval_count": 11,
+      "eval_duration": 122762000
+    },
+    "seconds": 0.2882450000033714,
+    "image_sha256": [
+      "1a3018024aae1c0985227ce9cba25877b20d3d3aaabfb5c191fca2b6b7d3d4e2"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "d470f4210347a90c2b7b2e4d": {
+    "raw_text": "{\"class_name\": \"Sphynx\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:14.1685441Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Sphynx\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 281610600,
+      "load_duration": 3160600,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 125206000,
+      "eval_count": 11,
+      "eval_duration": 121270000
+    },
+    "seconds": 0.28253279998898506,
+    "image_sha256": [
+      "e70864064f3d80aee137427c971de580b5677fd0a16545b60abf43873555b54a"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "a11cb1b349b43e778736e3e0": {
+    "raw_text": "{\"class_name\": \"Yorkshire Terrier\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:00:14.4508374Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Yorkshire Terrier\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 278480800,
+      "load_duration": 3702600,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 124356000,
+      "eval_count": 11,
+      "eval_duration": 120499000
+    },
+    "seconds": 0.27956380002433434,
+    "image_sha256": [
+      "bd8c7d5c5f96190ec5b98c49428834727d6d3628e1770980f841a5d854c57bac"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "e10f4cf5d673e0a600fc55aa": {
+    "raw_text": "{\"class_name\": \"Abyssinian\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:38.3638117Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Abyssinian\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 10459082400,
+      "load_duration": 10017180500,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 0,
+      "prompt_eval_duration": 302892000,
+      "eval_count": 10,
+      "eval_duration": 118349000
+    },
+    "seconds": 10.460177699977066,
+    "image_sha256": [
+      "cb3cc7b9a2690bce685fd8e3b60da09c1d9d945e4f542a6a7767a2ff1f5000e4"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "560ef883c520ef43ac70af3b": {
+    "raw_text": "{\"class_name\": \"domestic cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:39.5940937Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"domestic cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 1224032200,
+      "load_duration": 7799800,
+      "prompt_eval_count": 1972,
+      "prompt_eval_cached_count": 18,
+      "prompt_eval_duration": 1022391000,
+      "eval_count": 10,
+      "eval_duration": 110389000
+    },
+    "seconds": 1.2257630999665707,
+    "image_sha256": [
+      "0ec75ed87cb9d5908e546b6ea6b90729bea4e5a7a1aaee2d0cd05e08bbddfe38"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "2812b41ebada5211f8bd3eb3": {
+    "raw_text": "{\"class_name\": \"Great Dane\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:39.883095Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Great Dane\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 285321900,
+      "load_duration": 3089900,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 18,
+      "prompt_eval_duration": 136518000,
+      "eval_count": 9,
+      "eval_duration": 96600000
+    },
+    "seconds": 0.28617320000194013,
+    "image_sha256": [
+      "3d9c0b6b742ccb676164f2e732958617474a75a34f48254cfeda39d03ebfad47"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "3fe1c89ba8af34dce5d8ee48": {
+    "raw_text": "{\"class_name\": \"American Pit Bull Terrier\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:40.2272183Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"American Pit Bull Terrier\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 340475200,
+      "load_duration": 4607700,
+      "prompt_eval_count": 280,
+      "prompt_eval_cached_count": 18,
+      "prompt_eval_duration": 172177000,
+      "eval_count": 12,
+      "eval_duration": 131752999
+    },
+    "seconds": 0.3414535999763757,
+    "image_sha256": [
+      "cf3e7bb37bf34131830cf2fc1023df319e9db893da6afea0951b229955e9a6ab"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "a05348b4341275317124bdd1": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:40.5732409Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 342557100,
+      "load_duration": 3624500,
+      "prompt_eval_count": 296,
+      "prompt_eval_cached_count": 24,
+      "prompt_eval_duration": 158379000,
+      "eval_count": 13,
+      "eval_duration": 145336000
+    },
+    "seconds": 0.3433126999880187,
+    "image_sha256": [
+      "eb0c78a283b2a975f2bfcba5b3778c6b4935adbfaec22f9e8c16cbb1c8ea4f48"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "19faf0f1a879409904ac20df": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:40.8626005Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 286792800,
+      "load_duration": 2584700,
+      "prompt_eval_count": 153,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 114267000,
+      "eval_count": 13,
+      "eval_duration": 144293000
+    },
+    "seconds": 0.2874182999948971,
+    "image_sha256": [
+      "ea3686f106e9024795312aa430293ee129c382620a93ac50ba11b2cc48dc1e96"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "828333525af70eab4985eccc": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:41.1458913Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 280403300,
+      "load_duration": 2663900,
+      "prompt_eval_count": 153,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 109471000,
+      "eval_count": 13,
+      "eval_duration": 144404000
+    },
+    "seconds": 0.280592399998568,
+    "image_sha256": [
+      "b8aa53b2d0b3829aa121cfef155bad19b561f47eb4ec8d7af1cb1d10c6bf00ac"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "392daf3626c222836acbbf55": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:41.4455953Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 297031300,
+      "load_duration": 2556500,
+      "prompt_eval_count": 135,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 122061000,
+      "eval_count": 13,
+      "eval_duration": 145906000
+    },
+    "seconds": 0.2977350000292063,
+    "image_sha256": [
+      "418fb3d310baa35e62a306d2b7cb485277c27f298c1384bf5a31fbf219240f5a"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "8b482737ea59f91452323078": {
+    "raw_text": "{\"class_name\": \"Basset Hound\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:41.7461403Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Basset Hound\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 296956800,
+      "load_duration": 4010600,
+      "prompt_eval_count": 248,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 131850000,
+      "eval_count": 11,
+      "eval_duration": 125054000
+    },
+    "seconds": 0.2980381000088528,
+    "image_sha256": [
+      "5605077cdf2d60f69da6a88111448517bc1a3b51e148c707973a700ad8e3f206"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "129dda20325724d7c2723f4c": {
+    "raw_text": "{\"class_name\": \"Basset Hound\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:42.037937Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Basset Hound\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 287779000,
+      "load_duration": 4007700,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 127665000,
+      "eval_count": 11,
+      "eval_duration": 121435000
+    },
+    "seconds": 0.28841939999256283,
+    "image_sha256": [
+      "54cc7c39c2d0eb02b5b10b8be85bbd1b3acdb6e86aa1913d707f1c10e94584d1"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "775e42e36d1032c960d41033": {
+    "raw_text": "{\"class_name\": \"Beagle\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:42.3141286Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Beagle\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 272523400,
+      "load_duration": 4228900,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 136644000,
+      "eval_count": 9,
+      "eval_duration": 97615000
+    },
+    "seconds": 0.2733116000308655,
+    "image_sha256": [
+      "fa476beb9297dad3fe118fa6c1051148f1f153ee98cb140dfad5fca1897c4dce"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "cf98e535b6a7be182e944987": {
+    "raw_text": "{\"class_name\": \"Beagle\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:42.5842488Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Beagle\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 266178400,
+      "load_duration": 3581200,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 128733000,
+      "eval_count": 9,
+      "eval_duration": 98084000
+    },
+    "seconds": 0.26694930001394823,
+    "image_sha256": [
+      "e9619ee40827f86f1e94a93f4c811d331af8a766ed6ffb5017ad7d6c1efd1c1a"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "d79c7adc27d210f8c52aa07d": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:42.9035147Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 315667000,
+      "load_duration": 3601500,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 134076000,
+      "eval_count": 13,
+      "eval_duration": 144657000
+    },
+    "seconds": 0.31637650000629947,
+    "image_sha256": [
+      "da5e71d6872072761831c5da8a6a48114dc810a7159fac7e0597f2ed9da416ef"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "24eca21a936aece789483e56": {
+    "raw_text": "{\"class_name\": \"Bengal cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:43.1923653Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Bengal cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 285202800,
+      "load_duration": 3579500,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 126489000,
+      "eval_count": 11,
+      "eval_duration": 120699000
+    },
+    "seconds": 0.2862289999611676,
+    "image_sha256": [
+      "a3f55d828c652c648732b29d3c29789dc722568cd34097d8e92a5c1cd68f8a5c"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "463bd70f6b00f080f3780418": {
+    "raw_text": "{\"class_name\": \"Bengal cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:43.4719757Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Bengal cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 276321900,
+      "load_duration": 3609000,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 122439000,
+      "eval_count": 11,
+      "eval_duration": 120500000
+    },
+    "seconds": 0.27676249999785796,
+    "image_sha256": [
+      "8c454b9f8a1ceeb2f3a4e91b818e70b4e498912bf28372f09f5e41e467908159"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "a42e3c4ae4ba73086a313742": {
+    "raw_text": "{\"class_name\":\"Bengal cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:43.7460082Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\":\"Bengal cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 270985200,
+      "load_duration": 3543800,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 128982000,
+      "eval_count": 10,
+      "eval_duration": 109698000
+    },
+    "seconds": 0.2719402000075206,
+    "image_sha256": [
+      "50664e80f64d2061d48a1cf6ccf0d499c3e30b1d328ae2b4d3dd2ac78759d9d9"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "c2bd0c2e374c96f76574a493": {
+    "raw_text": "{\"class_name\": \"Ragdoll\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:44.029161Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Ragdoll\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 279046000,
+      "load_duration": 3055600,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 133948000,
+      "eval_count": 10,
+      "eval_duration": 109012000
+    },
+    "seconds": 0.28025650000199676,
+    "image_sha256": [
+      "761c5e4c8d0acff676c6668d0a17b384af06eda18e8bb221609bf2633e0754d8"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "474a8947c8880cd5ceb26b26": {
+    "raw_text": "{\"class_name\": \"Ragdoll\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:44.2977898Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Ragdoll\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 264538100,
+      "load_duration": 3032000,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 120179000,
+      "eval_count": 10,
+      "eval_duration": 110158000
+    },
+    "seconds": 0.2654116999474354,
+    "image_sha256": [
+      "32a94df4d6f49b95d08d7af550ae5f49e66ef97aa3766272efaa2481a1883bed"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "f6f9a91a2139009b9c8acff5": {
+    "raw_text": "{\"class_name\": \"Domestic cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:44.7955971Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Domestic cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 494337400,
+      "load_duration": 2562500,
+      "prompt_eval_count": 877,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 340905000,
+      "eval_count": 10,
+      "eval_duration": 109613000
+    },
+    "seconds": 0.4951026999624446,
+    "image_sha256": [
+      "9b30f65f8b0dce87190461349d2673d1333cc07a9fafe5eeba4a0933b8151a15"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "d20c6980e8ac3d78a836f94c": {
+    "raw_text": "{\"class_name\": \"Felis catus\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:45.0964442Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Felis catus\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 298083300,
+      "load_duration": 2575300,
+      "prompt_eval_count": 338,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 144292000,
+      "eval_count": 11,
+      "eval_duration": 121056000
+    },
+    "seconds": 0.29862259997753426,
+    "image_sha256": [
+      "9064b6c12d6c6e896d550fb341bdc704aff4236736cc106753e7480ac5441ae1"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "b27df4106c4085a7f1172143": {
+    "raw_text": "{\"class_name\": \"Felis catus\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:45.3864857Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Felis catus\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 286435600,
+      "load_duration": 3556300,
+      "prompt_eval_count": 280,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 129734000,
+      "eval_count": 11,
+      "eval_duration": 120780000
+    },
+    "seconds": 0.2869965999852866,
+    "image_sha256": [
+      "510c9a264535be9968bfa79ef21c4732281d23a488cecba12df4fdd4417d020b"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "4e0e229cac42a3c0df5121fb": {
+    "raw_text": "{\"class_name\": \"Boxer\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:45.6462973Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Boxer\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 256036800,
+      "load_duration": 4074000,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 124518000,
+      "eval_count": 9,
+      "eval_duration": 97722000
+    },
+    "seconds": 0.25675140001112595,
+    "image_sha256": [
+      "823e071f101791dc9f93bf5c4c6dd4a86569bbcc0671416c9e3c2db5ec9f608b"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "4469530022aba11752575866": {
+    "raw_text": "{\"class_name\": \"Boxer\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:45.9074362Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Boxer\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 257528100,
+      "load_duration": 3726800,
+      "prompt_eval_count": 248,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 126031000,
+      "eval_count": 9,
+      "eval_duration": 97152000
+    },
+    "seconds": 0.25825920002534986,
+    "image_sha256": [
+      "72b418494a073d9e9043f93e63cb3dfc5bdfcc8024f62bb2722c6aae12ea9ba1"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "43ac1db4ac6cb0d811ad42d5": {
+    "raw_text": "{\"class_name\": \"Boxer\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:46.1686256Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Boxer\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 257557200,
+      "load_duration": 3560000,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 123642000,
+      "eval_count": 9,
+      "eval_duration": 98066000
+    },
+    "seconds": 0.25851070001954213,
+    "image_sha256": [
+      "77b675f9437fa8d27b842079894188735b876b17b5502b45792e9bcee9ed672c"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "b14317ab4efc4b173404cc25": {
+    "raw_text": "{\"class_name\": \"British Shorthair\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:46.4513632Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"British Shorthair\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 278916100,
+      "load_duration": 3032600,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 123939000,
+      "eval_count": 11,
+      "eval_duration": 120823000
+    },
+    "seconds": 0.2798522000084631,
+    "image_sha256": [
+      "aace1cd0d1ae62465676a1a4a614b5d2f02544e2a41745d1d669f68024c88def"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "9ea1fb775eeb8754b05375cb": {
+    "raw_text": "{\"class_name\": \"British Shorthair\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:46.75516Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"British Shorthair\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 300048400,
+      "load_duration": 4619700,
+      "prompt_eval_count": 296,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 139333000,
+      "eval_count": 11,
+      "eval_duration": 121390000
+    },
+    "seconds": 0.300489799992647,
+    "image_sha256": [
+      "d95f283fe1b8181dce60358637e6453333b3166cb136bb94fb1ab12aa2f5611e"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "c9e629e70c3f8bfee3b410a9": {
+    "raw_text": "{\"class_name\": \"British Shorthair\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:47.0559373Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"British Shorthair\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 297545000,
+      "load_duration": 3584600,
+      "prompt_eval_count": 280,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 138384000,
+      "eval_count": 11,
+      "eval_duration": 120254000
+    },
+    "seconds": 0.2980857999646105,
+    "image_sha256": [
+      "057cb4b63d6a5ee825214c6e339f3135a66be1b17e191a1e2c23c0a6b8bd2505"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "554e996aa341160d21560fb4": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:47.337536Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 278536500,
+      "load_duration": 2042000,
+      "prompt_eval_count": 135,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 105784000,
+      "eval_count": 13,
+      "eval_duration": 145787000
+    },
+    "seconds": 0.2804783000028692,
+    "image_sha256": [
+      "9bf76389671c8e3d7a64861ecede02e5048c587f726eea34fd95af5103812b15"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "a17ba70b8992e20d5e0ac94b": {
+    "raw_text": "{\"class_name\": \"Chihuahua\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:47.5848746Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Chihuahua\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 242732400,
+      "load_duration": 2045700,
+      "prompt_eval_count": 135,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 108033000,
+      "eval_count": 10,
+      "eval_duration": 108961000
+    },
+    "seconds": 0.24343289999524131,
+    "image_sha256": [
+      "5cf9c0e4ca81cde06ba8954340849218d825be28305a303d8659c46a1cdc84b6"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "544a5c6b187c0b467fa161c3": {
+    "raw_text": "{\"class_name\":\"Domestic cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:47.8407188Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\":\"Domestic cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 250937400,
+      "load_duration": 4699700,
+      "prompt_eval_count": 168,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 113026000,
+      "eval_count": 9,
+      "eval_duration": 96647000
+    },
+    "seconds": 0.25239089998649433,
+    "image_sha256": [
+      "b9a3a2eb335dd3be06b692ba443c1052ed3a5ce7c6b442f2895e53c1e54fada2"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "64c4c164477df682201347f2": {
+    "raw_text": "{\"class_name\": \"Felis catus\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:48.114679Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Felis catus\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 270065700,
+      "load_duration": 3069200,
+      "prompt_eval_count": 180,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 115840000,
+      "eval_count": 11,
+      "eval_duration": 120380000
+    },
+    "seconds": 0.2705802000127733,
+    "image_sha256": [
+      "a2529e10bb1c7e0dae5e01ce4c9f398c001e1524c2610b72e9b641c916d22746"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "5930b03ef09ffee3edbd48e1": {
+    "raw_text": "{\"class_name\":\"Domestic cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:48.4029298Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\":\"Domestic cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 284471100,
+      "load_duration": 2529500,
+      "prompt_eval_count": 352,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 150976000,
+      "eval_count": 9,
+      "eval_duration": 97576000
+    },
+    "seconds": 0.2853892999701202,
+    "image_sha256": [
+      "39412909e8db01ee3872ea914bbba15a6793dcf8e96f3b89303f972118ae02c0"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "a95fbf4731c8cf279e50eeeb": {
+    "raw_text": "{\"class_name\": \"Cocker Spaniel\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:48.733308Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Cocker Spaniel\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 326227100,
+      "load_duration": 4079900,
+      "prompt_eval_count": 312,
+      "prompt_eval_cached_count": 40,
+      "prompt_eval_duration": 162934000,
+      "eval_count": 11,
+      "eval_duration": 120906000
+    },
+    "seconds": 0.3269748000311665,
+    "image_sha256": [
+      "ca4ded79e941b7e0e7d2f1f54c567e949f5de72b72dfdf4f4141e9ffa39ac607"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "163215589466f7997d6f10e1": {
+    "raw_text": "{\"class_name\": \"canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:49.0509399Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 312834500,
+      "load_duration": 3536800,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 126091000,
+      "eval_count": 13,
+      "eval_duration": 145608000
+    },
+    "seconds": 0.3138504000380635,
+    "image_sha256": [
+      "75fe003568c236128ec952001ad16a793152225d677b6403e99a51aa8fc29011"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "c13d5bc4fc15c56b1225c759": {
+    "raw_text": "{\"class_name\": \"Cocker Spaniel\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:49.345745Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Cocker Spaniel\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 290740500,
+      "load_duration": 3669400,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 118668000,
+      "eval_count": 11,
+      "eval_duration": 121843000
+    },
+    "seconds": 0.29217170004267246,
+    "image_sha256": [
+      "6e7ed40630e654169455891c7370d2b63108eb5ff3e312d6285e42c8e4d8ddab"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "0bcc3ced0e45f9467376e9b3": {
+    "raw_text": "{\"class_name\": \"English Setter\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:49.6110691Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"English Setter\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 260987500,
+      "load_duration": 3609000,
+      "prompt_eval_count": 248,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117924000,
+      "eval_count": 9,
+      "eval_duration": 98260000
+    },
+    "seconds": 0.2615533000207506,
+    "image_sha256": [
+      "22a9732babf6a50c717c3ce15d679ba5a3e7ba27092f1a230192b5d1d8a3e9e2"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "d9424663bd6866298e5f46a9": {
+    "raw_text": "{\"class_name\": \"English Setter\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:49.8690236Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"English Setter\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 253523900,
+      "load_duration": 3083200,
+      "prompt_eval_count": 248,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117148000,
+      "eval_count": 9,
+      "eval_duration": 97973000
+    },
+    "seconds": 0.25448230002075434,
+    "image_sha256": [
+      "12d9d74c1848a5a5fc3c3fa8fba5562b62568bb861391221d3ecfbcd0dbbacfd"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "5bd90bbb05870cd6686c776b": {
+    "raw_text": "{\"class_name\": \"German Shorthaired Pointer\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:50.1653398Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"German Shorthaired Pointer\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 292224600,
+      "load_duration": 4139300,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 118963000,
+      "eval_count": 12,
+      "eval_duration": 134066000
+    },
+    "seconds": 0.29330670001218095,
+    "image_sha256": [
+      "6dae35478fe8ce18962aab8a253f55fc3724753c40cd5d3dcda15e6708557ae9"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "ff825da9fdedf6114f1de621": {
+    "raw_text": "{\"class_name\": \"German shorthaired pointer\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:50.4597776Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"German shorthaired pointer\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 290039800,
+      "load_duration": 4202600,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117788000,
+      "eval_count": 12,
+      "eval_duration": 133045999
+    },
+    "seconds": 0.2909766999655403,
+    "image_sha256": [
+      "1c6326a7aec97043311a72cb391feca624a4298950743b9b8ea2852d787771c1"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "06e9cec39630f4bccf3d09aa": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:50.7679319Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 303998200,
+      "load_duration": 4108800,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 118284000,
+      "eval_count": 13,
+      "eval_duration": 144208000
+    },
+    "seconds": 0.3047750999685377,
+    "image_sha256": [
+      "69a999dbf0825c41e0eca53f6574de410baac8844f1878793d829df4aff03206"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "11a98c97d7e64891a27e322c": {
+    "raw_text": "{\"class_name\": \"Great Pyrenees\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:51.0632847Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Great Pyrenees\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 290611900,
+      "load_duration": 4223600,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117422000,
+      "eval_count": 11,
+      "eval_duration": 120694000
+    },
+    "seconds": 0.29162200004793704,
+    "image_sha256": [
+      "585754d884aaade7ee8acd5a85fef247bc4369286f2d4135e3f85de5078ef164"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "364761b4b982abea128e2ab3": {
+    "raw_text": "{\"class_name\": \"Golden Retriever\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:51.3594772Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Golden Retriever\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 291971400,
+      "load_duration": 5251300,
+      "prompt_eval_count": 296,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 124851000,
+      "eval_count": 11,
+      "eval_duration": 121566000
+    },
+    "seconds": 0.2928799000219442,
+    "image_sha256": [
+      "74b77053111d7b9d5be2c1afbf09ab80cbd567bba0d360e4a43f4b6fb478208e"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "b33fe8b01167b7e8c50a816f": {
+    "raw_text": "{\"class_name\": \"Great Pyrenees\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:51.6396814Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Great Pyrenees\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 275913200,
+      "load_duration": 3229300,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117565000,
+      "eval_count": 11,
+      "eval_duration": 120737000
+    },
+    "seconds": 0.27661570004420355,
+    "image_sha256": [
+      "c9467eb01f92ddbe04a2733116f206a6a273f691f4d61450489dbce774d4c79b"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "6e7d913cc2d538506ba59182": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:51.9448842Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 301021600,
+      "load_duration": 3541200,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 116673000,
+      "eval_count": 13,
+      "eval_duration": 145822000
+    },
+    "seconds": 0.30229409999446943,
+    "image_sha256": [
+      "dce885360a343dce3638b842145e13482d9f726a8dadae3d4a723dfaf7057357"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "deae0a7b76db9a0043c3955f": {
+    "raw_text": "{\"class_name\": \"Havanese\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:52.2201794Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Havanese\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 270548900,
+      "load_duration": 3547400,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 118947000,
+      "eval_count": 10,
+      "eval_duration": 109065000
+    },
+    "seconds": 0.2714888000045903,
+    "image_sha256": [
+      "02efee2537d74f72c50faeb2079d70e1099bc6894e49867f565e823bb6dbfc4e"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "8dad8e377dcd743e871a2d51": {
+    "raw_text": "{\"class_name\": \"Japanese Chin\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:52.5045466Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Japanese Chin\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 280216800,
+      "load_duration": 4870100,
+      "prompt_eval_count": 328,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 124301000,
+      "eval_count": 9,
+      "eval_duration": 98036000
+    },
+    "seconds": 0.2806978999869898,
+    "image_sha256": [
+      "7f822cde63d3b3a81d6c52ccc8c9737f9bd4c2a0d042072663720fc4f0f85abb"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "c31130251dc9d8d5fffcf221": {
+    "raw_text": "{\"class_name\": \"Japanese Chin\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:52.7693004Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Japanese Chin\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 260109700,
+      "load_duration": 3577900,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 123764000,
+      "eval_count": 9,
+      "eval_duration": 98008000
+    },
+    "seconds": 0.2610827999887988,
+    "image_sha256": [
+      "56dda604d64b5fcec60a825ea68cc5fc4c5840401f4b4f2b247156392b85fca4"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "ffef71e467b0a176b0490d1a": {
+    "raw_text": "{\"class_name\": \"Japanese Chin\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:53.0380207Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Japanese Chin\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 264673600,
+      "load_duration": 3048600,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 123387000,
+      "eval_count": 9,
+      "eval_duration": 99523000
+    },
+    "seconds": 0.26584639999782667,
+    "image_sha256": [
+      "e7ff4552377de3d68b03b83533e907a34fef1634e63aab75a9bd245424aa926a"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "b5c48cea74a450164456e13d": {
+    "raw_text": "{\"class_name\": \"Keeshond\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:53.3244613Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Keeshond\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 282016500,
+      "load_duration": 3558500,
+      "prompt_eval_count": 280,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 127609000,
+      "eval_count": 10,
+      "eval_duration": 109286000
+    },
+    "seconds": 0.28293879999546334,
+    "image_sha256": [
+      "b6458d4e8a98392d723f8cf71b54585e3faa79e5b1f1dc9616826ca24d521047"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "b6260e3fc9a7c641ab53ca5f": {
+    "raw_text": "{\"class_name\": \"Keeshond\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:53.6037463Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Keeshond\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 274693900,
+      "load_duration": 4392300,
+      "prompt_eval_count": 280,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 122047000,
+      "eval_count": 10,
+      "eval_duration": 108969000
+    },
+    "seconds": 0.27555150003172457,
+    "image_sha256": [
+      "773d1f4761eafabea2bb89c46969e8e54bcf3a9b27e439db92618524e5d1d363"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "e7a2b039f905119f716d3971": {
+    "raw_text": "{\"class_name\": \"Keeshond\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:53.8759259Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Keeshond\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 268120800,
+      "load_duration": 3546900,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 118612000,
+      "eval_count": 10,
+      "eval_duration": 109750000
+    },
+    "seconds": 0.26889020000817254,
+    "image_sha256": [
+      "688ba4d077126fef88ecd41be9b76722946bb1a1759eccce09672096c6bbe720"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "b266b57fbd53c5b65d4078b3": {
+    "raw_text": "{\"class_name\": \"Leonberger\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:54.1447376Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Leonberger\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 264791500,
+      "load_duration": 3277500,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 120157000,
+      "eval_count": 9,
+      "eval_duration": 98303000
+    },
+    "seconds": 0.26569490000838414,
+    "image_sha256": [
+      "83041ebdcf574157df7ba2c7db9b395fdcc24b1f222799390c5e411cedcc5f0a"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "776670279b5e7a9f46c10838": {
+    "raw_text": "{\"class_name\": \"Levantine Mastiff\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:54.4450151Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Levantine Mastiff\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 295569200,
+      "load_duration": 4135800,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 119488000,
+      "eval_count": 12,
+      "eval_duration": 132995000
+    },
+    "seconds": 0.2966012000106275,
+    "image_sha256": [
+      "6ce8e5e0564b74fee11b10226beac16c68b8d782be2e22f9766b432cd1b27822"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "ec6bd0a5beeebc12df99afa6": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:54.7576199Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 307912100,
+      "load_duration": 4087700,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 121651000,
+      "eval_count": 13,
+      "eval_duration": 143060000
+    },
+    "seconds": 0.3090162000153214,
+    "image_sha256": [
+      "70f850568b8f5989c6b919fca97393897f7966a422e693cbb6e15bfdc89e39da"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "028acf1b71f8e159f75d31e6": {
+    "raw_text": "{\"class_name\": \"Maine Coon\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:55.0461975Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Maine Coon\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 284417100,
+      "load_duration": 3569200,
+      "prompt_eval_count": 280,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 123912000,
+      "eval_count": 11,
+      "eval_duration": 120358000
+    },
+    "seconds": 0.28572310000890866,
+    "image_sha256": [
+      "5a0c1ee5cede643fff6138fbf6f6e4f296e758f70509f2e93ead5345db7c145e"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "ec9ffbc7891bc222a62a95e0": {
+    "raw_text": "{\"class_name\": \"Maine Coon\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:55.331782Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Maine Coon\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 280651000,
+      "load_duration": 4098500,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117787000,
+      "eval_count": 11,
+      "eval_duration": 120003000
+    },
+    "seconds": 0.2817434999742545,
+    "image_sha256": [
+      "1ef66c8c854e7c7e7b0f95885f94bbac45aae4d667e8a870217dea34522948ea"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "590a8acd6ccecc7bfff8e267": {
+    "raw_text": "{\"class_name\": \"Miniature Pinscher\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:55.5974641Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Miniature Pinscher\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 262150800,
+      "load_duration": 2024800,
+      "prompt_eval_count": 135,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 98883000,
+      "eval_count": 11,
+      "eval_duration": 121780000
+    },
+    "seconds": 0.2630242999875918,
+    "image_sha256": [
+      "05757d6a8cafd29e923aa0630d778829790b353d9ac0f7deba5cd6c03c9be514"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "b22b5a1cd004284a628613eb": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:55.8604437Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 259773700,
+      "load_duration": 2546200,
+      "prompt_eval_count": 135,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 89532000,
+      "eval_count": 13,
+      "eval_duration": 145226000
+    },
+    "seconds": 0.2601398000260815,
+    "image_sha256": [
+      "deb2f0375fa714a4ff1f1351c43e9ce387dbe9ce3fc0fb002a4f81163c988827"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "e9df436cce977ed2582f83d5": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:56.126919Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 263426500,
+      "load_duration": 2030700,
+      "prompt_eval_count": 135,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 91617000,
+      "eval_count": 13,
+      "eval_duration": 146646000
+    },
+    "seconds": 0.26423650002107024,
+    "image_sha256": [
+      "124c07c263414a002008717bde561459b11bb6f206d0a88a9c8982e3e8392ad5"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "366839179c30390e72f6360e": {
+    "raw_text": "{\"class_name\": \"Newfoundland\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:56.3980976Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Newfoundland\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 265850700,
+      "load_duration": 5130000,
+      "prompt_eval_count": 328,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 121108000,
+      "eval_count": 9,
+      "eval_duration": 98206000
+    },
+    "seconds": 0.2670843999949284,
+    "image_sha256": [
+      "3246d9df32b36db0b6c180afc416998d6c6b7a5efb07facdeb97cfa81914e8e4"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "6af8ea34f417436a695a463f": {
+    "raw_text": "{\"class_name\": \"Newfoundland dog\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:56.6721578Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Newfoundland dog\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 269391700,
+      "load_duration": 3546500,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 121320000,
+      "eval_count": 10,
+      "eval_duration": 108536000
+    },
+    "seconds": 0.2704501000116579,
+    "image_sha256": [
+      "ba40177fc702c685b0d2eebca2414a846a591da4991dd41e1b1a5c0b486265e0"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "d96c92dd950a9e7e263e916c": {
+    "raw_text": "{\"class_name\": \"Labrador Retriever\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:56.961855Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Labrador Retriever\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 285503100,
+      "load_duration": 3562200,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 118821000,
+      "eval_count": 12,
+      "eval_duration": 132169000
+    },
+    "seconds": 0.2861669000121765,
+    "image_sha256": [
+      "468669310f3734581e0c744a856b49c6b98f4e7d178fcf83f75710d77a6138a7"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "3bb4642dbc294639c2a43f22": {
+    "raw_text": "{\"class_name\": \"Persian cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:57.2255273Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Persian cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 259597100,
+      "load_duration": 3062300,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117242000,
+      "eval_count": 10,
+      "eval_duration": 108977000
+    },
+    "seconds": 0.2606260000029579,
+    "image_sha256": [
+      "cc19a55e95fdeea98040d845320476563e6358e0846cac43f9ce448b90ab5626"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "c6f8bee7e7588be857ca3531": {
+    "raw_text": "{\"class_name\": \"Persian cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:57.5066282Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Persian cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 276869000,
+      "load_duration": 3564000,
+      "prompt_eval_count": 312,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 131407000,
+      "eval_count": 10,
+      "eval_duration": 109612000
+    },
+    "seconds": 0.2776413999963552,
+    "image_sha256": [
+      "e15e40387fe575077280f7b44870e4d9b34ec59b75b3d936a925cc8696d66ae7"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "6525c95a1dfd7ac627ea0468": {
+    "raw_text": "{\"class_name\": \"Pomeranian\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:57.778706Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Pomeranian\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 267744000,
+      "load_duration": 4046400,
+      "prompt_eval_count": 248,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 116792000,
+      "eval_count": 10,
+      "eval_duration": 113381000
+    },
+    "seconds": 0.26832490001106635,
+    "image_sha256": [
+      "b741d99234266a98251327ec7368d991c8513acf99b45efee172c67a8e27578c"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "d1dbb0f0da3f939a509cee99": {
+    "raw_text": "{\"class_name\": \"Pomeranian\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:58.0398821Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Pomeranian\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 257028700,
+      "load_duration": 3566700,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 112706000,
+      "eval_count": 10,
+      "eval_duration": 108880000
+    },
+    "seconds": 0.25759009999455884,
+    "image_sha256": [
+      "14792290cb7da0832fa141c73ad786fcbf03b97be771a1b4f36462d284b17ec7"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "901d9d3c3f39b1c8dc5bdd3a": {
+    "raw_text": "{\"class_name\": \"Pomeranian\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:58.2759818Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Pomeranian\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 232542200,
+      "load_duration": 2063400,
+      "prompt_eval_count": 153,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 97773000,
+      "eval_count": 10,
+      "eval_duration": 110667000
+    },
+    "seconds": 0.23307499999646097,
+    "image_sha256": [
+      "6779c9d1f7ca96448b3ac71c59fbda76ae135f7be8219ecf3b8a59a5aa5a0a26"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "212f39039a68e7f324e6e514": {
+    "raw_text": "{\"class_name\": \"Pug\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:58.5291831Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Pug\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 249593100,
+      "load_duration": 4178800,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117941000,
+      "eval_count": 9,
+      "eval_duration": 97913000
+    },
+    "seconds": 0.25004579999949783,
+    "image_sha256": [
+      "8fd3e81b195b99a50ee6187a96df4214c68563aefb74e7e56ea36e9716433e6e"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "5849dd8dba39c469282cf927": {
+    "raw_text": "{\"class_name\": \"Pug\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:58.8048498Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Pug\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 271082800,
+      "load_duration": 4042700,
+      "prompt_eval_count": 328,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 123681000,
+      "eval_count": 9,
+      "eval_duration": 97143000
+    },
+    "seconds": 0.27211439999518916,
+    "image_sha256": [
+      "bc66020b6d469b3b59678d7d990e6a0c0fed36e56fdac41716883dc896926c11"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "cb2d927effa0c8bb20f5e6e0": {
+    "raw_text": "{\"class_name\": \"Pug\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:59.0255042Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Pug\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 217429900,
+      "load_duration": 3058300,
+      "prompt_eval_count": 135,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 93259000,
+      "eval_count": 9,
+      "eval_duration": 98238000
+    },
+    "seconds": 0.21764180000172928,
+    "image_sha256": [
+      "8643a9a842312a0e9ca723f3b8474d3cc1be777c83b1d9cb0133995db45374ad"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "02bf4c028f0ac763c233c3c4": {
+    "raw_text": "{\"class_name\": \"Ragdoll\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:59.2857921Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Ragdoll\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 256206400,
+      "load_duration": 3041400,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 114270000,
+      "eval_count": 10,
+      "eval_duration": 108982000
+    },
+    "seconds": 0.25714329996844754,
+    "image_sha256": [
+      "b109f307a5f42434c8fcf588de6604a65f850f67b4f6e9e85b31075594c2631a"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "f8b6e1126ca624f70dcdb85e": {
+    "raw_text": "{\"class_name\": \"Ragdoll\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:59.5396254Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Ragdoll\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 249773100,
+      "load_duration": 3576500,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 110589000,
+      "eval_count": 10,
+      "eval_duration": 108540000
+    },
+    "seconds": 0.25057259999448434,
+    "image_sha256": [
+      "0ed79ac6e3803790f9b156739676879ef5a70ca5d640d694a112e723beedda5e"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "abee8cb1efa52db455fc65f2": {
+    "raw_text": "{\"class_name\": \"European Shorthair\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:06:59.8052618Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"European Shorthair\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 261895100,
+      "load_duration": 3037200,
+      "prompt_eval_count": 216,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 109336000,
+      "eval_count": 11,
+      "eval_duration": 121199000
+    },
+    "seconds": 0.26243370003066957,
+    "image_sha256": [
+      "bf84764cb18128ed42cae08760fb6376f5bfb37c07a3c4e4dc4bd63701feb496"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "e2a61358460b362e0935a53d": {
+    "raw_text": "{\"class_name\": \"Russian Blue\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:00.062496Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Russian Blue\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 253054400,
+      "load_duration": 3055900,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117961000,
+      "eval_count": 9,
+      "eval_duration": 99590000
+    },
+    "seconds": 0.2537620000075549,
+    "image_sha256": [
+      "e2149c86104b4048516a4125e0242d6be402c3727f9d4685da0fd8f1389b16a1"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "50f4ba81a0d2c580bd0f9709": {
+    "raw_text": "{\"class_name\": \"European Shorthair\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:00.3418889Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"European Shorthair\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 275325000,
+      "load_duration": 3038700,
+      "prompt_eval_count": 248,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117299000,
+      "eval_count": 11,
+      "eval_duration": 125373000
+    },
+    "seconds": 0.27632679999805987,
+    "image_sha256": [
+      "5d96a663bd7e03c339f4a3a40cb0c83a8d20ceb213ae5563723a37d73166bb48"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "ed95beef9dc59f51c863699e": {
+    "raw_text": "{\"class_name\": \"Saint Bernard\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:00.5891865Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Saint Bernard\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 242468800,
+      "load_duration": 3560500,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 110979000,
+      "eval_count": 9,
+      "eval_duration": 97768000
+    },
+    "seconds": 0.24346079997485504,
+    "image_sha256": [
+      "4692f6af9932c73f4458d7b53504bc5ba096a47d8a5ab56d4dd5011073e71ba3"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "f40ae0a69d02cb3826c4297b": {
+    "raw_text": "{\"class_name\": \"Saint Bernard\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:00.843423Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Saint Bernard\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 249467600,
+      "load_duration": 4087500,
+      "prompt_eval_count": 248,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 115057000,
+      "eval_count": 9,
+      "eval_duration": 97696000
+    },
+    "seconds": 0.25037290004547685,
+    "image_sha256": [
+      "62876cba56383c81c5f1b05d3a1053d02a4b1a38e2b418b12d78fdbe5eb8735e"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "ea84e7a91f9ea795e9e32510": {
+    "raw_text": "{\"class_name\": \"Saint Bernard\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:01.0966483Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Saint Bernard\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 248655200,
+      "load_duration": 3032000,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 118207000,
+      "eval_count": 9,
+      "eval_duration": 96968000
+    },
+    "seconds": 0.24960189999546856,
+    "image_sha256": [
+      "46940089f5eecc36baad72840c4e7e2a0231ac961bb882243d22bd586a440d84"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "930fcb479a07f678377b1a9b": {
+    "raw_text": "{\"class_name\": \"Samoyed\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:01.3585452Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Samoyed\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 257307400,
+      "load_duration": 3539400,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 113639000,
+      "eval_count": 10,
+      "eval_duration": 109073000
+    },
+    "seconds": 0.25792090001050383,
+    "image_sha256": [
+      "20f4f44dd0690488073dd3e15435b6678300cc1e028adffa60c3ff11f72e040c"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "7321993a9bdf40b8bcafe49e": {
+    "raw_text": "{\"class_name\": \"Samoyed\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:01.6144215Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Samoyed\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 251670300,
+      "load_duration": 3658200,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 109962000,
+      "eval_count": 10,
+      "eval_duration": 108750000
+    },
+    "seconds": 0.25266940001165494,
+    "image_sha256": [
+      "0091d8060bc5460c57de0308ed666a79487f94c83475ec61438b68c380e08913"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "65fc679f166cd186e8ba70d3": {
+    "raw_text": "{\"class_name\": \"Samoyed\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:01.8785487Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Samoyed\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 258888600,
+      "load_duration": 3706700,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 110688000,
+      "eval_count": 10,
+      "eval_duration": 110212000
+    },
+    "seconds": 0.2594138999702409,
+    "image_sha256": [
+      "eddb6062f27bbdf4897950bae5881854c9060b1e08e9e4aaa3fa10859c1f8460"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "b8cdffeac79bd86c75609373": {
+    "raw_text": "{\"class_name\": \"Scottish Terrier\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:02.1524037Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Scottish Terrier\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 269273500,
+      "load_duration": 3579200,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 112163000,
+      "eval_count": 11,
+      "eval_duration": 121007000
+    },
+    "seconds": 0.2701270999968983,
+    "image_sha256": [
+      "78819448de5fffd784a5e3720ffdd3341f15dc6f77846fb0a0e64b77a2f61702"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "c5fa6766b990798d6a9985e0": {
+    "raw_text": "{\"class_name\": \"Scottish Terrier\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:02.4445653Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Scottish Terrier\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 286841500,
+      "load_duration": 5360300,
+      "prompt_eval_count": 296,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 126103000,
+      "eval_count": 11,
+      "eval_duration": 120962000
+    },
+    "seconds": 0.28771449998021126,
+    "image_sha256": [
+      "64057ba72bc245bebc5847ff17e94b4c1aec3ad63144964764358279724b11bc"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "65dce30462ac8a3d280e97a5": {
+    "raw_text": "{\"class_name\": \"Shiba Inu\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:02.7196019Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Shiba Inu\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 269745800,
+      "load_duration": 3811500,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 111685000,
+      "eval_count": 11,
+      "eval_duration": 119908000
+    },
+    "seconds": 0.2707702000043355,
+    "image_sha256": [
+      "bd765404f10c95974da24fb1bf24a45e7747ec915069cacb1a7464313fd8149a"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "7964a33271a12d9ca879a758": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:03.023191Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 299536000,
+      "load_duration": 4125900,
+      "prompt_eval_count": 248,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 114460000,
+      "eval_count": 13,
+      "eval_duration": 149712000
+    },
+    "seconds": 0.3001710000098683,
+    "image_sha256": [
+      "9571b343f83ef8808357b1a68281e916bff307ed66c51bdb3ab004c0af5b2d92"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "c22cae07dda02d6d2c535805": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:03.3339265Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 305403800,
+      "load_duration": 4558500,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 119241000,
+      "eval_count": 13,
+      "eval_duration": 145555000
+    },
+    "seconds": 0.30632440000772476,
+    "image_sha256": [
+      "93463c8a32bb2ba7c31c74100f53822b42badb981055841e687721d39f608c5a"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "d114f874fe81d2463a309615": {
+    "raw_text": "{\"class_name\": \"Siamese cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:03.6138169Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Siamese cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 274661200,
+      "load_duration": 3157100,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 119739000,
+      "eval_count": 11,
+      "eval_duration": 120641000
+    },
+    "seconds": 0.2755407000076957,
+    "image_sha256": [
+      "cc083a5873ada3b5c11d004eae355fc91990e2f9d001f3c3871b67f63ab42a72"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "c77765d44602bac6b9d01991": {
+    "raw_text": "{\"class_name\": \"Siamese cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:03.9076964Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Siamese cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 289138500,
+      "load_duration": 3184500,
+      "prompt_eval_count": 296,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 130150000,
+      "eval_count": 11,
+      "eval_duration": 123926000
+    },
+    "seconds": 0.29024249996291474,
+    "image_sha256": [
+      "6b8bc55e91781b0863829997ce94753f6a0d3292d5aaeeba4c4f48712b792554"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "628ea2e3853f046ea2871652": {
+    "raw_text": "{\"class_name\": \"Siamese cat\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:04.1847777Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Siamese cat\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 272333300,
+      "load_duration": 3588600,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 118077000,
+      "eval_count": 11,
+      "eval_duration": 119721000
+    },
+    "seconds": 0.2733060999889858,
+    "image_sha256": [
+      "0a6c1d30f1082acbbd72036af84e2e72bd93e468edda8b28ca588185258ad838"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "ad42d9debb6a7ac8df2c2844": {
+    "raw_text": "{\"class_name\": \"Sphynx\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:04.4626871Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Sphynx\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 273648000,
+      "load_duration": 3091300,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 122204000,
+      "eval_count": 11,
+      "eval_duration": 119381000
+    },
+    "seconds": 0.27414589998079464,
+    "image_sha256": [
+      "e66fa9f7590fefa0b7d4fab6e96635bd3f4bfb177488792a91c3f7fcc3b14757"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "cb146578ede62a6255831c7c": {
+    "raw_text": "{\"class_name\": \"Sphynx\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:04.7514746Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Sphynx\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 284297300,
+      "load_duration": 4105200,
+      "prompt_eval_count": 296,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 128162000,
+      "eval_count": 11,
+      "eval_duration": 121224000
+    },
+    "seconds": 0.2850648000021465,
+    "image_sha256": [
+      "ce08039e9ea571a0c28430a0f4798ea5338c4a3e172b913e6fd2363fd9ef449b"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "723c88481f95936d7b954795": {
+    "raw_text": "{\"class_name\": \"American Pit Bull Terrier\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:05.0452378Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"American Pit Bull Terrier\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 288588000,
+      "load_duration": 3738900,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 121770000,
+      "eval_count": 12,
+      "eval_duration": 132007000
+    },
+    "seconds": 0.2910969000076875,
+    "image_sha256": [
+      "846c5d439923abe3a26706d05719dfcf1a9cce2f667e151927bb75dce11dceaa"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "4355ef30a31a38ff28552b22": {
+    "raw_text": "{\"class_name\": \"American Staffordshire Terrier\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:05.3413211Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"American Staffordshire Terrier\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 290234400,
+      "load_duration": 3789600,
+      "prompt_eval_count": 248,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 119450000,
+      "eval_count": 12,
+      "eval_duration": 136443000
+    },
+    "seconds": 0.2910877999966033,
+    "image_sha256": [
+      "126fb7ffc37a600e458266baf6d92d80a77c2599b142457a9893287f3b0770e1"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "fc5ff24dea60dfb659aee9f7": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:05.6381526Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 292555900,
+      "load_duration": 3736000,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 114055000,
+      "eval_count": 13,
+      "eval_duration": 145094000
+    },
+    "seconds": 0.29303970001637936,
+    "image_sha256": [
+      "eae4787adff9a1565d05d45b5cb7533bcac77f67b697cee3f3b8bb11960623f8"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "81b59372ac9902f687b0164a": {
+    "raw_text": "{\"class_name\": \"Bearded Collie\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:05.9178158Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Bearded Collie\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 275057100,
+      "load_duration": 4680100,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 117261000,
+      "eval_count": 11,
+      "eval_duration": 120690000
+    },
+    "seconds": 0.2759321000194177,
+    "image_sha256": [
+      "6e31e025710d2a80941e3c1e480d0250cf5882681cfb76742500c6963340d206"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "2ef362eb25f958cf7f0adc5d": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:06.2225942Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 300155100,
+      "load_duration": 4150000,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 121505000,
+      "eval_count": 13,
+      "eval_duration": 143763000
+    },
+    "seconds": 0.300855599984061,
+    "image_sha256": [
+      "242567e53690147f02974b5505f1d3e9db7338fa1f4ec26715abf22fc37a5294"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "ee6a498adf1113ab687516c1": {
+    "raw_text": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:06.5194773Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Canis lupus familiaris\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 292241600,
+      "load_duration": 3093400,
+      "prompt_eval_count": 232,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 114790000,
+      "eval_count": 13,
+      "eval_duration": 144103000
+    },
+    "seconds": 0.29331290000118315,
+    "image_sha256": [
+      "eda2266535a2c2aa5e923a0c305057581da535f0adcc28c41d2e0a8444992712"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "48bab08c74410627f566795e": {
+    "raw_text": "{\"class_name\": \"Yorkshire Terrier\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:06.8055968Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Yorkshire Terrier\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 280751900,
+      "load_duration": 3572000,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 119469000,
+      "eval_count": 11,
+      "eval_duration": 121786000
+    },
+    "seconds": 0.28157970000756904,
+    "image_sha256": [
+      "03afb267e310a7d17ccb42b4bd1e4e44de12bde697ce0338e9a2b1ab8beb0d06"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  },
+  "fe1ba011f21a8ba633f22832": {
+    "raw_text": "{\"class_name\": \"Yorkshire Terrier\"}",
+    "response": {
+      "model": "nexus-qwen35-9b-q8",
+      "created_at": "2026-11-12T23:07:07.1007443Z",
+      "message": {
+        "role": "assistant",
+        "content": "{\"class_name\": \"Yorkshire Terrier\"}"
+      },
+      "done": true,
+      "done_reason": "stop",
+      "total_duration": 289289500,
+      "load_duration": 5123700,
+      "prompt_eval_count": 264,
+      "prompt_eval_cached_count": 56,
+      "prompt_eval_duration": 122433000,
+      "eval_count": 11,
+      "eval_duration": 121402000
+    },
+    "seconds": 0.290498899994418,
+    "image_sha256": [
+      "b0093756af3661c6d3fb78ed41c419d39e51d5d2f1f94bbdad65786f0c47233d"
+    ],
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "model": "Qwen/Qwen3.5-9B",
+    "provider": "local_ollama",
+    "quantization": "q8"
+  }
+}

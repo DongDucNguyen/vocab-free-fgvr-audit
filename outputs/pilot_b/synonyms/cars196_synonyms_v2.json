@@ -1,0 +1,4131 @@
+{
+  "dataset": "cars",
+  "version": "v2",
+  "classes": 196,
+  "source_class_order": "upstream data_stats.py CAR_STATS",
+  "author": "Claude (AI), chưa đối chiếu Wikidata/chuyên gia",
+  "entries": [
+    {
+      "class": "AM General Hummer SUV 2000",
+      "body": "suv",
+      "years": [
+        1992,
+        2006
+      ],
+      "names": [
+        "hummerh1",
+        "amgeneralhummer"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Hummer H1 SUV 2000"
+      ],
+      "note": "bản dân sự của Humvee",
+      "confidence": "high"
+    },
+    {
+      "class": "Acura RL Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2005,
+        2012
+      ],
+      "names": [
+        "acurarl"
+      ],
+      "broader": [],
+      "twins": [
+        "hondalegend"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Honda Legend Sedan 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Acura TL Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2009,
+        2014
+      ],
+      "names": [
+        "acuratl"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\btype s\\b",
+        "\\btypes\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Acura TL Type-S 2008",
+      "body": "sedan",
+      "years": [
+        2004,
+        2008
+      ],
+      "names": [
+        "acuratltypes"
+      ],
+      "broader": [
+        "acuratl"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Acura TSX Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2009,
+        2014
+      ],
+      "names": [
+        "acuratsx"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Acura Integra Type R 2001",
+      "body": "coupe",
+      "years": [
+        1995,
+        2001
+      ],
+      "names": [
+        "acuraintegratyper"
+      ],
+      "broader": [
+        "acuraintegra",
+        "hondaintegra"
+      ],
+      "twins": [
+        "hondaintegratyper"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "sedan"
+      ],
+      "alt_names": [
+        "Honda Integra Type R 2001"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Acura ZDX Hatchback 2012",
+      "body": "hatchback",
+      "years": [
+        2010,
+        2013
+      ],
+      "names": [
+        "acurazdx"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "suv"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Aston Martin V8 Vantage Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2005,
+        2017
+      ],
+      "names": [
+        "astonmartinv8vantage"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Aston Martin V8 Vantage Roadster 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Aston Martin V8 Vantage Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2005,
+        2017
+      ],
+      "names": [
+        "astonmartinv8vantage"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Aston Martin Virage Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2011,
+        2012
+      ],
+      "names": [
+        "astonmartinvirage"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Aston Martin Virage Volante 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Aston Martin Virage Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2011,
+        2012
+      ],
+      "names": [
+        "astonmartinvirage"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi RS 4 Convertible 2008",
+      "body": "convertible",
+      "years": [
+        2005,
+        2008
+      ],
+      "names": [
+        "audirs4"
+      ],
+      "broader": [
+        "audia4"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Audi RS4 Cabriolet 2008"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi A5 Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2007,
+        2016
+      ],
+      "names": [
+        "audia5"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi TTS Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2006,
+        2014
+      ],
+      "names": [
+        "auditts"
+      ],
+      "broader": [
+        "auditt"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi R8 Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2006,
+        2015
+      ],
+      "names": [
+        "audir8"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi V8 Sedan 1994",
+      "body": "sedan",
+      "years": [
+        1988,
+        1994
+      ],
+      "names": [
+        "audiv8"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi 100 Sedan 1994",
+      "body": "sedan",
+      "years": [
+        1990,
+        1994
+      ],
+      "names": [
+        "audi100"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "C4; đời 1994 cũng bán dưới tên A6",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi 100 Wagon 1994",
+      "body": "wagon",
+      "years": [
+        1991,
+        1994
+      ],
+      "names": [
+        "audi100"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Audi 100 Avant 1994"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi TT Hatchback 2011",
+      "body": "hatchback",
+      "years": [
+        2006,
+        2014
+      ],
+      "names": [
+        "auditt"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\btt ?s\\b",
+        "\\btt ?rs\\b"
+      ],
+      "cab": null,
+      "body_alt": [
+        "coupe"
+      ],
+      "alt_names": [],
+      "note": "TT coupe về kỹ thuật là liftback",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi S6 Sedan 2011",
+      "body": "sedan",
+      "years": [
+        2006,
+        2011
+      ],
+      "names": [
+        "audis6"
+      ],
+      "broader": [
+        "audia6"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi S5 Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2009,
+        2016
+      ],
+      "names": [
+        "audis5"
+      ],
+      "broader": [
+        "audia5",
+        "audirs5"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Audi S5 Cabriolet 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi S5 Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2007,
+        2016
+      ],
+      "names": [
+        "audis5"
+      ],
+      "broader": [
+        "audia5",
+        "audirs5"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi S4 Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2009,
+        2016
+      ],
+      "names": [
+        "audis4"
+      ],
+      "broader": [
+        "audia4",
+        "audirs4"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi S4 Sedan 2007",
+      "body": "sedan",
+      "years": [
+        2005,
+        2008
+      ],
+      "names": [
+        "audis4"
+      ],
+      "broader": [
+        "audia4",
+        "audirs4"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Audi TT RS Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2009,
+        2014
+      ],
+      "names": [
+        "audittrs"
+      ],
+      "broader": [
+        "auditt"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW ActiveHybrid 5 Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2010,
+        2016
+      ],
+      "names": [
+        "bmwactivehybrid5"
+      ],
+      "broader": [
+        "bmw5series",
+        "bmw535i",
+        "bmw550i",
+        "bmw528i"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW 1 Series Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "bmw1series",
+        "bmw128i",
+        "bmw135i",
+        "bmw125i",
+        "bmw120i",
+        "bmw118i"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW 1 Series Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "bmw1series",
+        "bmw128i",
+        "bmw135i",
+        "bmw125i",
+        "bmw120d",
+        "bmw123d"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW 3 Series Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2012,
+        2019
+      ],
+      "names": [
+        "bmw3series",
+        "bmw328i",
+        "bmw335i",
+        "bmw320i",
+        "bmw320d"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "giả định F30; MY2012 cũng có E90 cuối đời",
+      "confidence": "medium"
+    },
+    {
+      "class": "BMW 3 Series Wagon 2012",
+      "body": "wagon",
+      "years": [
+        2005,
+        2012
+      ],
+      "names": [
+        "bmw3series",
+        "bmw328i"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "BMW 3 Series Touring 2012"
+      ],
+      "note": "E91 Touring",
+      "confidence": "medium"
+    },
+    {
+      "class": "BMW 6 Series Convertible 2007",
+      "body": "convertible",
+      "years": [
+        2004,
+        2010
+      ],
+      "names": [
+        "bmw6series",
+        "bmw650i",
+        "bmw645ci",
+        "bmw630i"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW X5 SUV 2007",
+      "body": "suv",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "bmwx5"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW X6 SUV 2012",
+      "body": "suv",
+      "years": [
+        2008,
+        2014
+      ],
+      "names": [
+        "bmwx6"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW M3 Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "bmwm3"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW M5 Sedan 2010",
+      "body": "sedan",
+      "years": [
+        2005,
+        2010
+      ],
+      "names": [
+        "bmwm5"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW M6 Convertible 2010",
+      "body": "convertible",
+      "years": [
+        2006,
+        2010
+      ],
+      "names": [
+        "bmwm6"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW X3 SUV 2012",
+      "body": "suv",
+      "years": [
+        2011,
+        2017
+      ],
+      "names": [
+        "bmwx3"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "BMW Z4 Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2009,
+        2016
+      ],
+      "names": [
+        "bmwz4"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "BMW Z4 Roadster 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bentley Continental Supersports Conv. Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2003,
+        2012
+      ],
+      "names": [
+        "bentleycontinentalsupersports"
+      ],
+      "broader": [
+        "bentleycontinentalgt",
+        "bentleycontinental"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Bentley Continental Supersports Convertible 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bentley Arnage Sedan 2009",
+      "body": "sedan",
+      "years": [
+        1998,
+        2009
+      ],
+      "names": [
+        "bentleyarnage"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bentley Mulsanne Sedan 2011",
+      "body": "sedan",
+      "years": [
+        2010,
+        2020
+      ],
+      "names": [
+        "bentleymulsanne"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bentley Continental GT Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2011,
+        2018
+      ],
+      "names": [
+        "bentleycontinentalgt"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\bspeed\\b",
+        "\\bsupersports\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bentley Continental GT Coupe 2007",
+      "body": "coupe",
+      "years": [
+        2003,
+        2011
+      ],
+      "names": [
+        "bentleycontinentalgt"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\bspeed\\b",
+        "\\bsupersports\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bentley Continental Flying Spur Sedan 2007",
+      "body": "sedan",
+      "years": [
+        2005,
+        2013
+      ],
+      "names": [
+        "bentleycontinentalflyingspur",
+        "bentleyflyingspur"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Bugatti Veyron 16.4 Convertible 2009",
+      "body": "convertible",
+      "years": [
+        2009,
+        2015
+      ],
+      "names": [
+        "bugattiveyron"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Bugatti Veyron Grand Sport 2009"
+      ],
+      "note": "bản mui trần là Grand Sport",
+      "confidence": "high"
+    },
+    {
+      "class": "Bugatti Veyron 16.4 Coupe 2009",
+      "body": "coupe",
+      "years": [
+        2005,
+        2011
+      ],
+      "names": [
+        "bugattiveyron"
+      ],
+      "broader": [
+        "bugattiveyron"
+      ],
+      "twins": [],
+      "exclude": [
+        "\\bgrand sport\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Buick Regal GS 2012",
+      "body": "sedan",
+      "years": [
+        2011,
+        2017
+      ],
+      "names": [
+        "buickregalgs"
+      ],
+      "broader": [
+        "buickregal"
+      ],
+      "twins": [
+        "opelinsignia",
+        "vauxhallinsignia"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Buick Rainier SUV 2007",
+      "body": "suv",
+      "years": [
+        2004,
+        2007
+      ],
+      "names": [
+        "buickrainier"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Buick Verano Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2012,
+        2017
+      ],
+      "names": [
+        "buickverano"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Buick Enclave SUV 2012",
+      "body": "suv",
+      "years": [
+        2008,
+        2017
+      ],
+      "names": [
+        "buickenclave"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Cadillac CTS-V Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2008,
+        2014
+      ],
+      "names": [
+        "cadillacctsv"
+      ],
+      "broader": [
+        "cadillaccts"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Cadillac SRX SUV 2012",
+      "body": "suv",
+      "years": [
+        2010,
+        2016
+      ],
+      "names": [
+        "cadillacsrx"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Cadillac Escalade EXT Crew Cab 2007",
+      "body": "pickup",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "cadillacescaladeext"
+      ],
+      "broader": [
+        "cadillacescalade"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": "crew",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Silverado 1500 Hybrid Crew Cab 2012",
+      "body": "pickup",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "chevroletsilverado1500hybrid",
+        "chevroletsilveradohybrid"
+      ],
+      "broader": [
+        "chevroletsilverado1500",
+        "chevroletsilverado"
+      ],
+      "twins": [],
+      "exclude": [
+        "\\b2500",
+        "\\bhd\\b"
+      ],
+      "cab": "crew",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Corvette Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2005,
+        2013
+      ],
+      "names": [
+        "chevroletcorvette"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Corvette ZR1 2012",
+      "body": "coupe",
+      "years": [
+        2005,
+        2013
+      ],
+      "names": [
+        "chevroletcorvettezr1"
+      ],
+      "broader": [
+        "chevroletcorvette"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Corvette Ron Fellows Edition Z06 2007",
+      "body": "coupe",
+      "years": [
+        2005,
+        2013
+      ],
+      "names": [
+        "chevroletcorvetteronfellows"
+      ],
+      "broader": [
+        "chevroletcorvettez06",
+        "chevroletcorvette"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Traverse SUV 2012",
+      "body": "suv",
+      "years": [
+        2009,
+        2017
+      ],
+      "names": [
+        "chevrolettraverse"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Camaro Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2010,
+        2015
+      ],
+      "names": [
+        "chevroletcamaro"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet HHR SS 2010",
+      "body": "wagon",
+      "years": [
+        2006,
+        2011
+      ],
+      "names": [
+        "chevrolethhrss"
+      ],
+      "broader": [
+        "chevrolethhr"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "suv",
+        "hatchback"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Impala Sedan 2007",
+      "body": "sedan",
+      "years": [
+        2006,
+        2013
+      ],
+      "names": [
+        "chevroletimpala"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Tahoe Hybrid SUV 2012",
+      "body": "suv",
+      "years": [
+        2007,
+        2014
+      ],
+      "names": [
+        "chevrolettahoehybrid"
+      ],
+      "broader": [
+        "chevrolettahoe"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Sonic Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2012,
+        2020
+      ],
+      "names": [
+        "chevroletsonic"
+      ],
+      "broader": [],
+      "twins": [
+        "holdenbarina"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Express Cargo Van 2007",
+      "body": "van",
+      "years": [
+        2003,
+        2026
+      ],
+      "names": [
+        "chevroletexpresscargo"
+      ],
+      "broader": [
+        "chevroletexpress"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "lớp passenger \"Express Van 2007\" là lớp riêng",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Avalanche Crew Cab 2012",
+      "body": "pickup",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "chevroletavalanche"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": "crew",
+      "body_alt": [
+        "suv"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Cobalt SS 2010",
+      "body": "coupe",
+      "years": [
+        2005,
+        2010
+      ],
+      "names": [
+        "chevroletcobaltss"
+      ],
+      "broader": [
+        "chevroletcobalt"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "sedan"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Malibu Hybrid Sedan 2010",
+      "body": "sedan",
+      "years": [
+        2008,
+        2012
+      ],
+      "names": [
+        "chevroletmalibuhybrid"
+      ],
+      "broader": [
+        "chevroletmalibu"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet TrailBlazer SS 2009",
+      "body": "suv",
+      "years": [
+        2002,
+        2009
+      ],
+      "names": [
+        "chevrolettrailblazerss"
+      ],
+      "broader": [
+        "chevrolettrailblazer"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Silverado 2500HD Regular Cab 2012",
+      "body": "pickup",
+      "years": [
+        2007,
+        2014
+      ],
+      "names": [
+        "chevroletsilverado2500hd",
+        "chevroletsilverado2500"
+      ],
+      "broader": [
+        "chevroletsilverado"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": "regular",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Silverado 1500 Classic Extended Cab 2007",
+      "body": "pickup",
+      "years": [
+        1999,
+        2007
+      ],
+      "names": [
+        "chevroletsilverado1500classic",
+        "chevroletsilveradoclassic"
+      ],
+      "broader": [
+        "chevroletsilverado1500",
+        "chevroletsilverado"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": "extended",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Express Van 2007",
+      "body": "van",
+      "years": [
+        2003,
+        2026
+      ],
+      "names": [
+        "chevroletexpress"
+      ],
+      "broader": [
+        "chevroletexpress"
+      ],
+      "twins": [],
+      "exclude": [
+        "\\bcargo\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Monte Carlo Coupe 2007",
+      "body": "coupe",
+      "years": [
+        2000,
+        2007
+      ],
+      "names": [
+        "chevroletmontecarlo"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "v2: enwiki Chevrolet Monte Carlo: thế hệ thứ sáu 2000–2007 (2006 chỉ là facelift); v1 ghi 2006–2007 là sai",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Malibu Sedan 2007",
+      "body": "sedan",
+      "years": [
+        2004,
+        2007
+      ],
+      "names": [
+        "chevroletmalibu"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\bhybrid\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Silverado 1500 Extended Cab 2012",
+      "body": "pickup",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "chevroletsilverado1500"
+      ],
+      "broader": [
+        "chevroletsilverado"
+      ],
+      "twins": [],
+      "exclude": [
+        "\\bclassic\\b",
+        "\\bhybrid\\b",
+        "\\bhd\\b",
+        "\\b2500",
+        "\\b3500"
+      ],
+      "cab": "extended",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chevrolet Silverado 1500 Regular Cab 2012",
+      "body": "pickup",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "chevroletsilverado1500"
+      ],
+      "broader": [
+        "chevroletsilverado"
+      ],
+      "twins": [],
+      "exclude": [
+        "\\bclassic\\b",
+        "\\bhybrid\\b",
+        "\\bhd\\b",
+        "\\b2500",
+        "\\b3500"
+      ],
+      "cab": "regular",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chrysler Aspen SUV 2009",
+      "body": "suv",
+      "years": [
+        2007,
+        2009
+      ],
+      "names": [
+        "chrysleraspen"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chrysler Sebring Convertible 2010",
+      "body": "convertible",
+      "years": [
+        2008,
+        2010
+      ],
+      "names": [
+        "chryslersebring"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chrysler Town and Country Minivan 2012",
+      "body": "van",
+      "years": [
+        2008,
+        2016
+      ],
+      "names": [
+        "chryslertownandcountry",
+        "chryslertowncountry"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chrysler 300 SRT-8 2010",
+      "body": "sedan",
+      "years": [
+        2005,
+        2010
+      ],
+      "names": [
+        "chrysler300srt8",
+        "chrysler300csrt8"
+      ],
+      "broader": [
+        "chrysler300"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chrysler Crossfire Convertible 2008",
+      "body": "convertible",
+      "years": [
+        2004,
+        2008
+      ],
+      "names": [
+        "chryslercrossfire"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Chrysler Crossfire Roadster 2008"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Chrysler PT Cruiser Convertible 2008",
+      "body": "convertible",
+      "years": [
+        2005,
+        2008
+      ],
+      "names": [
+        "chryslerptcruiser"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Daewoo Nubira Wagon 2002",
+      "body": "wagon",
+      "years": [
+        1997,
+        2003
+      ],
+      "names": [
+        "daewoonubira"
+      ],
+      "broader": [],
+      "twins": [
+        "chevroletnubira"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Caliber Wagon 2012",
+      "body": "wagon",
+      "years": [
+        2007,
+        2012
+      ],
+      "names": [
+        "dodgecaliber"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "hatchback"
+      ],
+      "alt_names": [],
+      "note": "cùng một thế hệ 2007–2012 với lớp Caliber còn lại; tên không phân biệt được hai lớp. cùng đời với lớp 2007; tách theo facelift 2010; v2: enwiki Dodge Caliber: một thế hệ 2007–2012; v1 tách theo facelift không có căn cứ",
+      "confidence": "low"
+    },
+    {
+      "class": "Dodge Caliber Wagon 2007",
+      "body": "wagon",
+      "years": [
+        2007,
+        2012
+      ],
+      "names": [
+        "dodgecaliber"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "hatchback"
+      ],
+      "alt_names": [],
+      "note": "cùng một thế hệ 2007–2012 với lớp Caliber còn lại; tên không phân biệt được hai lớp. cùng đời với lớp 2012; tách theo facelift 2010; v2: enwiki Dodge Caliber: một thế hệ 2007–2012; v1 tách theo facelift không có căn cứ",
+      "confidence": "low"
+    },
+    {
+      "class": "Dodge Caravan Minivan 1997",
+      "body": "van",
+      "years": [
+        1996,
+        2000
+      ],
+      "names": [
+        "dodgecaravan"
+      ],
+      "broader": [],
+      "twins": [
+        "plymouthvoyager"
+      ],
+      "exclude": [
+        "\\bgrand\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Ram Pickup 3500 Crew Cab 2010",
+      "body": "pickup",
+      "years": [
+        2010,
+        2018
+      ],
+      "names": [
+        "dodgeram3500",
+        "ram3500"
+      ],
+      "broader": [
+        "dodgeram"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": "crew",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Ram Pickup 3500 Quad Cab 2009",
+      "body": "pickup",
+      "years": [
+        2003,
+        2009
+      ],
+      "names": [
+        "dodgeram3500",
+        "ram3500"
+      ],
+      "broader": [
+        "dodgeram"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": "extended",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Sprinter Cargo Van 2009",
+      "body": "van",
+      "years": [
+        2006,
+        2018
+      ],
+      "names": [
+        "dodgesprinter"
+      ],
+      "broader": [],
+      "twins": [
+        "mercedessprinter",
+        "freightlinersprinter"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Mercedes-Benz Sprinter Van 2009",
+        "Freightliner Sprinter Van 2009"
+      ],
+      "note": "cùng xe với lớp Mercedes-Benz Sprinter Van 2012 (rebadge)",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Journey SUV 2012",
+      "body": "suv",
+      "years": [
+        2009,
+        2020
+      ],
+      "names": [
+        "dodgejourney"
+      ],
+      "broader": [],
+      "twins": [
+        "fiatfreemont"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Dakota Crew Cab 2010",
+      "body": "pickup",
+      "years": [
+        2005,
+        2011
+      ],
+      "names": [
+        "dodgedakota"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": "crew",
+      "body_alt": [
+        "quad"
+      ],
+      "alt_names": [],
+      "note": "Quad Cab 2005–2007 là bản 4 cửa, đổi tên Crew Cab từ 2008",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Dakota Club Cab 2007",
+      "body": "pickup",
+      "years": [
+        2005,
+        2011
+      ],
+      "names": [
+        "dodgedakota"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": "extended",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Magnum Wagon 2008",
+      "body": "wagon",
+      "years": [
+        2005,
+        2008
+      ],
+      "names": [
+        "dodgemagnum"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Challenger SRT8 2011",
+      "body": "coupe",
+      "years": [
+        2008,
+        2023
+      ],
+      "names": [
+        "dodgechallengersrt8"
+      ],
+      "broader": [
+        "dodgechallenger"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Durango SUV 2012",
+      "body": "suv",
+      "years": [
+        2011,
+        2025
+      ],
+      "names": [
+        "dodgedurango"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Durango SUV 2007",
+      "body": "suv",
+      "years": [
+        2004,
+        2009
+      ],
+      "names": [
+        "dodgedurango"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Charger Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2011,
+        2023
+      ],
+      "names": [
+        "dodgecharger"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Dodge Charger SRT-8 2009",
+      "body": "sedan",
+      "years": [
+        2006,
+        2010
+      ],
+      "names": [
+        "dodgechargersrt8"
+      ],
+      "broader": [
+        "dodgecharger"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Eagle Talon Hatchback 1998",
+      "body": "hatchback",
+      "years": [
+        1995,
+        1999
+      ],
+      "names": [
+        "eagletalon"
+      ],
+      "broader": [],
+      "twins": [
+        "mitsubishieclipse"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "coupe"
+      ],
+      "alt_names": [
+        "Mitsubishi Eclipse 1998"
+      ],
+      "note": "cùng nền tảng Mitsubishi Eclipse đời 2",
+      "confidence": "high"
+    },
+    {
+      "class": "FIAT 500 Abarth 2012",
+      "body": "hatchback",
+      "years": [
+        2008,
+        2019
+      ],
+      "names": [
+        "fiat500abarth",
+        "abarth500"
+      ],
+      "broader": [
+        "fiat500"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "coupe"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "FIAT 500 Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2009,
+        2019
+      ],
+      "names": [
+        "fiat500"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\babarth\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Fiat 500C 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ferrari FF Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2011,
+        2016
+      ],
+      "names": [
+        "ferrariff"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ferrari California Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2008,
+        2013
+      ],
+      "names": [
+        "ferraricalifornia"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "coupe"
+      ],
+      "alt_names": [],
+      "note": "mui cứng xếp; California T (2014) là bản nâng cấp lớn",
+      "confidence": "high"
+    },
+    {
+      "class": "Ferrari 458 Italia Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2011,
+        2015
+      ],
+      "names": [
+        "ferrari458"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Ferrari 458 Spider 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ferrari 458 Italia Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2009,
+        2015
+      ],
+      "names": [
+        "ferrari458"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Fisker Karma Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2010,
+        2012
+      ],
+      "names": [
+        "fiskerkarma"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford F-450 Super Duty Crew Cab 2012",
+      "body": "pickup",
+      "years": [
+        2011,
+        2016
+      ],
+      "names": [
+        "fordf450"
+      ],
+      "broader": [
+        "superduty"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": "crew",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford Mustang Convertible 2007",
+      "body": "convertible",
+      "years": [
+        2005,
+        2014
+      ],
+      "names": [
+        "fordmustang"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford Freestar Minivan 2007",
+      "body": "van",
+      "years": [
+        2004,
+        2007
+      ],
+      "names": [
+        "fordfreestar"
+      ],
+      "broader": [],
+      "twins": [
+        "mercurymonterey"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford Expedition EL SUV 2009",
+      "body": "suv",
+      "years": [
+        2007,
+        2017
+      ],
+      "names": [
+        "fordexpeditionel",
+        "fordexpeditionmax"
+      ],
+      "broader": [
+        "fordexpedition"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford Edge SUV 2012",
+      "body": "suv",
+      "years": [
+        2007,
+        2014
+      ],
+      "names": [
+        "fordedge"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford Ranger SuperCab 2011",
+      "body": "pickup",
+      "years": [
+        1998,
+        2012
+      ],
+      "names": [
+        "fordranger"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": "extended",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford GT Coupe 2006",
+      "body": "coupe",
+      "years": [
+        2005,
+        2006
+      ],
+      "names": [
+        "fordgt"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford F-150 Regular Cab 2012",
+      "body": "pickup",
+      "years": [
+        2009,
+        2014
+      ],
+      "names": [
+        "fordf150"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": "regular",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford F-150 Regular Cab 2007",
+      "body": "pickup",
+      "years": [
+        2004,
+        2008
+      ],
+      "names": [
+        "fordf150"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": "regular",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford Focus Sedan 2007",
+      "body": "sedan",
+      "years": [
+        2000,
+        2007
+      ],
+      "names": [
+        "fordfocus"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford E-Series Wagon Van 2012",
+      "body": "van",
+      "years": [
+        1992,
+        2014
+      ],
+      "names": [
+        "fordeseries",
+        "fordeconoline",
+        "forde150",
+        "forde250",
+        "forde350"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "wagon"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ford Fiesta Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2011,
+        2019
+      ],
+      "names": [
+        "fordfiesta"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "GMC Terrain SUV 2012",
+      "body": "suv",
+      "years": [
+        2010,
+        2017
+      ],
+      "names": [
+        "gmcterrain"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "GMC Savana Van 2012",
+      "body": "van",
+      "years": [
+        2003,
+        2026
+      ],
+      "names": [
+        "gmcsavana"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "cùng xe với Chevrolet Express (lớp riêng)",
+      "confidence": "high"
+    },
+    {
+      "class": "GMC Yukon Hybrid SUV 2012",
+      "body": "suv",
+      "years": [
+        2007,
+        2014
+      ],
+      "names": [
+        "gmcyukonhybrid"
+      ],
+      "broader": [
+        "gmcyukon"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "GMC Acadia SUV 2012",
+      "body": "suv",
+      "years": [
+        2007,
+        2016
+      ],
+      "names": [
+        "gmcacadia"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "GMC Canyon Extended Cab 2012",
+      "body": "pickup",
+      "years": [
+        2004,
+        2012
+      ],
+      "names": [
+        "gmccanyon"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": "extended",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Geo Metro Convertible 1993",
+      "body": "convertible",
+      "years": [
+        1989,
+        1994
+      ],
+      "names": [
+        "geometro"
+      ],
+      "broader": [],
+      "twins": [
+        "chevroletmetro",
+        "suzukiswift",
+        "suzukicultus"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Suzuki Swift Convertible 1993"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "HUMMER H3T Crew Cab 2010",
+      "body": "pickup",
+      "years": [
+        2009,
+        2010
+      ],
+      "names": [
+        "hummerh3t"
+      ],
+      "broader": [
+        "hummerh3"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": "crew",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "HUMMER H2 SUT Crew Cab 2009",
+      "body": "pickup",
+      "years": [
+        2005,
+        2009
+      ],
+      "names": [
+        "hummerh2sut"
+      ],
+      "broader": [
+        "hummerh2"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": "crew",
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Honda Odyssey Minivan 2012",
+      "body": "van",
+      "years": [
+        2011,
+        2017
+      ],
+      "names": [
+        "hondaodyssey"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Honda Odyssey Minivan 2007",
+      "body": "van",
+      "years": [
+        2005,
+        2010
+      ],
+      "names": [
+        "hondaodyssey"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Honda Accord Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2008,
+        2012
+      ],
+      "names": [
+        "hondaaccord"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Honda Accord Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2008,
+        2012
+      ],
+      "names": [
+        "hondaaccord"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Veloster Hatchback 2012",
+      "body": "hatchback",
+      "years": [
+        2011,
+        2017
+      ],
+      "names": [
+        "hyundaiveloster"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "coupe"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Santa Fe SUV 2012",
+      "body": "suv",
+      "years": [
+        2007,
+        2012
+      ],
+      "names": [
+        "hyundaisantafe"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Tucson SUV 2012",
+      "body": "suv",
+      "years": [
+        2010,
+        2015
+      ],
+      "names": [
+        "hyundaitucson",
+        "hyundaiix35"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Veracruz SUV 2012",
+      "body": "suv",
+      "years": [
+        2007,
+        2012
+      ],
+      "names": [
+        "hyundaiveracruz",
+        "hyundaiix55"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Sonata Hybrid Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2011,
+        2015
+      ],
+      "names": [
+        "hyundaisonatahybrid"
+      ],
+      "broader": [
+        "hyundaisonata"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Elantra Sedan 2007",
+      "body": "sedan",
+      "years": [
+        2007,
+        2010
+      ],
+      "names": [
+        "hyundaielantra"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\btouring\\b",
+        "\\bgt\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Accent Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2012,
+        2017
+      ],
+      "names": [
+        "hyundaiaccent"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Genesis Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2008,
+        2014
+      ],
+      "names": [
+        "hyundaigenesis"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\bcoupe\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Sonata Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2011,
+        2014
+      ],
+      "names": [
+        "hyundaisonata"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\bhybrid\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Elantra Touring Hatchback 2012",
+      "body": "hatchback",
+      "years": [
+        2007,
+        2012
+      ],
+      "names": [
+        "hyundaielantratouring",
+        "hyundaii30cw",
+        "hyundaii30"
+      ],
+      "broader": [
+        "hyundaielantra"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "wagon"
+      ],
+      "alt_names": [
+        "Hyundai i30cw 2012",
+        "Hyundai Elantra Touring Wagon 2012"
+      ],
+      "note": "Elantra Touring là i30 wagon (i30cw)",
+      "confidence": "high"
+    },
+    {
+      "class": "Hyundai Azera Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2012,
+        2017
+      ],
+      "names": [
+        "hyundaiazera",
+        "hyundaigrandeur"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Hyundai Grandeur Sedan 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Infiniti G Coupe IPL 2012",
+      "body": "coupe",
+      "years": [
+        2008,
+        2013
+      ],
+      "names": [
+        "infinitigcoupeipl",
+        "infinitig37ipl",
+        "infinitiipl"
+      ],
+      "broader": [
+        "infinitig37",
+        "infinitigcoupe"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Infiniti QX56 SUV 2011",
+      "body": "suv",
+      "years": [
+        2011,
+        2024
+      ],
+      "names": [
+        "infinitiqx56"
+      ],
+      "broader": [],
+      "twins": [
+        "infinitiqx80"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Infiniti QX80 SUV 2011"
+      ],
+      "note": "đổi tên thành QX80 từ 2014, cùng đời Z62; v2: enwiki Infiniti QX80: đời Z62 2011–2024",
+      "confidence": "high"
+    },
+    {
+      "class": "Isuzu Ascender SUV 2008",
+      "body": "suv",
+      "years": [
+        2003,
+        2008
+      ],
+      "names": [
+        "isuzuascender"
+      ],
+      "broader": [],
+      "twins": [
+        "gmcenvoy"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "GMC Envoy SUV 2008"
+      ],
+      "note": "cùng nền GMT360 với Buick Rainier, Chevrolet TrailBlazer (lớp riêng)",
+      "confidence": "high"
+    },
+    {
+      "class": "Jaguar XK XKR 2012",
+      "body": "coupe",
+      "years": [
+        2007,
+        2014
+      ],
+      "names": [
+        "jaguarxkr"
+      ],
+      "broader": [
+        "jaguarxk"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "convertible"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Jeep Patriot SUV 2012",
+      "body": "suv",
+      "years": [
+        2007,
+        2017
+      ],
+      "names": [
+        "jeeppatriot"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Jeep Wrangler SUV 2012",
+      "body": "suv",
+      "years": [
+        2007,
+        2018
+      ],
+      "names": [
+        "jeepwrangler"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Jeep Wrangler JK 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Jeep Liberty SUV 2012",
+      "body": "suv",
+      "years": [
+        2008,
+        2012
+      ],
+      "names": [
+        "jeepliberty"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Jeep Cherokee KK SUV 2012"
+      ],
+      "note": "ngoài Bắc Mỹ bán dưới tên Cherokee (KK); không dùng \"cherokee\" làm mẫu khớp vì trùng Grand Cherokee",
+      "confidence": "medium"
+    },
+    {
+      "class": "Jeep Grand Cherokee SUV 2012",
+      "body": "suv",
+      "years": [
+        2011,
+        2021
+      ],
+      "names": [
+        "jeepgrandcherokee"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Jeep Compass SUV 2012",
+      "body": "suv",
+      "years": [
+        2007,
+        2017
+      ],
+      "names": [
+        "jeepcompass"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Lamborghini Reventon Coupe 2008",
+      "body": "coupe",
+      "years": [
+        2007,
+        2009
+      ],
+      "names": [
+        "lamborghinireventon"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Lamborghini Aventador Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2011,
+        2022
+      ],
+      "names": [
+        "lamborghiniaventador"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Lamborghini Gallardo LP 570-4 Superleggera 2012",
+      "body": "coupe",
+      "years": [
+        2008,
+        2013
+      ],
+      "names": [
+        "lamborghinigallardolp5704superleggera",
+        "lamborghinigallardolp5704",
+        "lamborghinigallardosuperleggera"
+      ],
+      "broader": [
+        "lamborghinigallardo"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Lamborghini Diablo Coupe 2001",
+      "body": "coupe",
+      "years": [
+        1990,
+        2001
+      ],
+      "names": [
+        "lamborghinidiablo"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Land Rover Range Rover SUV 2012",
+      "body": "suv",
+      "years": [
+        2002,
+        2012
+      ],
+      "names": [
+        "landroverrangerover",
+        "rangerover"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\bsport\\b",
+        "\\bevoque\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Land Rover LR2 SUV 2012",
+      "body": "suv",
+      "years": [
+        2007,
+        2015
+      ],
+      "names": [
+        "landroverlr2",
+        "landroverfreelander"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Land Rover Freelander 2 SUV 2012"
+      ],
+      "note": "LR2 là tên Bắc Mỹ của Freelander 2",
+      "confidence": "high"
+    },
+    {
+      "class": "Lincoln Town Car Sedan 2011",
+      "body": "sedan",
+      "years": [
+        1998,
+        2011
+      ],
+      "names": [
+        "lincolntowncar"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "MINI Cooper Roadster Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2012,
+        2015
+      ],
+      "names": [
+        "minicooperroadster",
+        "miniroadster",
+        "minicoopersroadster"
+      ],
+      "broader": [
+        "minicooper"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Maybach Landaulet Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2009,
+        2012
+      ],
+      "names": [
+        "maybachlandaulet",
+        "maybach62slandaulet"
+      ],
+      "broader": [
+        "maybach62",
+        "maybach57",
+        "maybach"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Mazda Tribute SUV 2011",
+      "body": "suv",
+      "years": [
+        2008,
+        2011
+      ],
+      "names": [
+        "mazdatribute"
+      ],
+      "broader": [],
+      "twins": [
+        "fordescape",
+        "mercurymariner"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "McLaren MP4-12C Coupe 2012",
+      "body": "coupe",
+      "years": [
+        2011,
+        2014
+      ],
+      "names": [
+        "mclarenmp412c",
+        "mclaren12c"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Mercedes-Benz 300-Class Convertible 1993",
+      "body": "convertible",
+      "years": [
+        1991,
+        1997
+      ],
+      "names": [
+        "mercedes300ce",
+        "mercedes300class",
+        "mercedese320",
+        "mercedes320ce"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Mercedes-Benz 300CE Cabriolet 1993",
+        "Mercedes-Benz E320 Cabriolet 1993"
+      ],
+      "note": "giả định là W124 (A124) cabriolet; đổi tên E320 từ 1994",
+      "confidence": "medium"
+    },
+    {
+      "class": "Mercedes-Benz C-Class Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2008,
+        2014
+      ],
+      "names": [
+        "mercedescclass",
+        "mercedesc250",
+        "mercedesc300",
+        "mercedesc350",
+        "mercedesc63"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Mercedes-Benz SL-Class Coupe 2009",
+      "body": "coupe",
+      "years": [
+        2003,
+        2012
+      ],
+      "names": [
+        "mercedesslclass",
+        "mercedessl"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\bslk\\b",
+        "\\bsls\\b",
+        "\\bslr\\b",
+        "\\bslk\\d"
+      ],
+      "cab": null,
+      "body_alt": [
+        "convertible"
+      ],
+      "alt_names": [],
+      "note": "SL là roadster mui cứng xếp",
+      "confidence": "high"
+    },
+    {
+      "class": "Mercedes-Benz E-Class Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2010,
+        2016
+      ],
+      "names": [
+        "mercedeseclass",
+        "mercedese350",
+        "mercedese550",
+        "mercedese63"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Mercedes-Benz S-Class Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "mercedessclass",
+        "mercedess550",
+        "mercedess600",
+        "mercedess63",
+        "mercedess65",
+        "mercedess400"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Mercedes-Benz Sprinter Van 2012",
+      "body": "van",
+      "years": [
+        2006,
+        2018
+      ],
+      "names": [
+        "mercedessprinter"
+      ],
+      "broader": [],
+      "twins": [
+        "dodgesprinter",
+        "freightlinersprinter"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Dodge Sprinter Van 2012",
+        "Freightliner Sprinter Van 2012"
+      ],
+      "note": "cùng xe với lớp Dodge Sprinter Cargo Van 2009 (rebadge)",
+      "confidence": "high"
+    },
+    {
+      "class": "Mitsubishi Lancer Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2007,
+        2019
+      ],
+      "names": [
+        "mitsubishilancer"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "v2: enwiki Mitsubishi Lancer: đời CY 2007–2019",
+      "confidence": "high"
+    },
+    {
+      "class": "Nissan Leaf Hatchback 2012",
+      "body": "hatchback",
+      "years": [
+        2010,
+        2017
+      ],
+      "names": [
+        "nissanleaf"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Nissan NV Passenger Van 2012",
+      "body": "van",
+      "years": [
+        2012,
+        2021
+      ],
+      "names": [
+        "nissannv"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\bnv ?200\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Nissan Juke Hatchback 2012",
+      "body": "hatchback",
+      "years": [
+        2011,
+        2019
+      ],
+      "names": [
+        "nissanjuke"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\bjuke r\\b"
+      ],
+      "cab": null,
+      "body_alt": [
+        "suv"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Nissan 240SX Coupe 1998",
+      "body": "coupe",
+      "years": [
+        1995,
+        1998
+      ],
+      "names": [
+        "nissan240sx"
+      ],
+      "broader": [],
+      "twins": [
+        "nissansilvia"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Nissan Silvia S14 Coupe 1998"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Plymouth Neon Coupe 1999",
+      "body": "coupe",
+      "years": [
+        1995,
+        1999
+      ],
+      "names": [
+        "plymouthneon"
+      ],
+      "broader": [],
+      "twins": [
+        "dodgeneon"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Porsche Panamera Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2010,
+        2016
+      ],
+      "names": [
+        "porschepanamera"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "hatchback"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Ram CV Cargo Van Minivan 2012",
+      "body": "van",
+      "years": [
+        2012,
+        2015
+      ],
+      "names": [
+        "ramcv",
+        "dodgeramcv",
+        "dodgegrandcaravancv"
+      ],
+      "broader": [
+        "dodgegrandcaravan"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Ram C/V 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Rolls-Royce Phantom Drophead Coupe Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2007,
+        2016
+      ],
+      "names": [
+        "rollsroycephantomdrophead"
+      ],
+      "broader": [
+        "rollsroycephantom"
+      ],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Rolls-Royce Ghost Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2009,
+        2020
+      ],
+      "names": [
+        "rollsroyceghost"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Rolls-Royce Phantom Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2003,
+        2017
+      ],
+      "names": [
+        "rollsroycephantom"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [
+        "\\bdrophead\\b"
+      ],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Scion xD Hatchback 2012",
+      "body": "hatchback",
+      "years": [
+        2008,
+        2014
+      ],
+      "names": [
+        "scionxd"
+      ],
+      "broader": [],
+      "twins": [
+        "toyotaist"
+      ],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Toyota ist 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Spyker C8 Convertible 2009",
+      "body": "convertible",
+      "years": [
+        2000,
+        2012
+      ],
+      "names": [
+        "spykerc8"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Spyker C8 Spyder 2009"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Spyker C8 Coupe 2009",
+      "body": "coupe",
+      "years": [
+        2000,
+        2012
+      ],
+      "names": [
+        "spykerc8"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Suzuki Aerio Sedan 2007",
+      "body": "sedan",
+      "years": [
+        2002,
+        2007
+      ],
+      "names": [
+        "suzukiaerio",
+        "suzukiliana"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "Suzuki Liana Sedan 2007"
+      ],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Suzuki Kizashi Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2010,
+        2015
+      ],
+      "names": [
+        "suzukikizashi"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Suzuki SX4 Hatchback 2012",
+      "body": "hatchback",
+      "years": [
+        2007,
+        2014
+      ],
+      "names": [
+        "suzukisx4"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "suv"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Suzuki SX4 Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2007,
+        2014
+      ],
+      "names": [
+        "suzukisx4"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Tesla Model S Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2012,
+        2026
+      ],
+      "names": [
+        "teslamodels"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "hatchback"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Toyota Sequoia SUV 2012",
+      "body": "suv",
+      "years": [
+        2008,
+        2022
+      ],
+      "names": [
+        "toyotasequoia"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Toyota Camry Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2012,
+        2017
+      ],
+      "names": [
+        "toyotacamry"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Toyota Corolla Sedan 2012",
+      "body": "sedan",
+      "years": [
+        2009,
+        2013
+      ],
+      "names": [
+        "toyotacorolla"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Toyota 4Runner SUV 2012",
+      "body": "suv",
+      "years": [
+        2010,
+        2024
+      ],
+      "names": [
+        "toyota4runner"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Volkswagen Golf Hatchback 2012",
+      "body": "hatchback",
+      "years": [
+        2009,
+        2014
+      ],
+      "names": [
+        "volkswagengolf"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Volkswagen Golf Hatchback 1991",
+      "body": "hatchback",
+      "years": [
+        1983,
+        1992
+      ],
+      "names": [
+        "volkswagengolf"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Volkswagen Beetle Hatchback 2012",
+      "body": "hatchback",
+      "years": [
+        2012,
+        2019
+      ],
+      "names": [
+        "volkswagenbeetle"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [
+        "coupe"
+      ],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Volvo C30 Hatchback 2012",
+      "body": "hatchback",
+      "years": [
+        2007,
+        2013
+      ],
+      "names": [
+        "volvoc30"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Volvo 240 Sedan 1993",
+      "body": "sedan",
+      "years": [
+        1974,
+        1993
+      ],
+      "names": [
+        "volvo240",
+        "volvo244"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "Volvo XC90 SUV 2007",
+      "body": "suv",
+      "years": [
+        2003,
+        2014
+      ],
+      "names": [
+        "volvoxc90"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [],
+      "note": "",
+      "confidence": "high"
+    },
+    {
+      "class": "smart fortwo Convertible 2012",
+      "body": "convertible",
+      "years": [
+        2007,
+        2014
+      ],
+      "names": [
+        "smartfortwo"
+      ],
+      "broader": [],
+      "twins": [],
+      "exclude": [],
+      "cab": null,
+      "body_alt": [],
+      "alt_names": [
+        "smart fortwo cabrio 2012"
+      ],
+      "note": "",
+      "confidence": "high"
+    }
+  ]
+}

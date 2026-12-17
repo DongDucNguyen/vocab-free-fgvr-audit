@@ -1,0 +1,16 @@
+pets longtail llm {'cACC': 77.24, 'sACC': 81.9, 'NMI': 86.15}
+pets longtail lexical_llm {'cACC': 77.98, 'sACC': 81.97, 'NMI': 86.28}
+pets longtail_missing20 llm {'cACC': 67.98, 'sACC': 76.05, 'NMI': 80.91}
+pets longtail_missing20 lexical_llm {'cACC': 68.75, 'sACC': 76.13, 'NMI': 81.04}
+birds longtail llm {'cACC': 57.35, 'sACC': 76.86, 'NMI': 79.77}
+birds longtail lexical_llm {'cACC': 57.49, 'sACC': 76.93, 'NMI': 79.77}
+birds longtail_missing20 llm {'cACC': 51.69, 'sACC': 73.7, 'NMI': 77.73}
+birds longtail_missing20 lexical_llm {'cACC': 51.84, 'sACC': 73.78, 'NMI': 77.73}
+plantnet balanced3 llm {'cACC': 42.86, 'sACC': 52.65, 'NMI': 67.2}
+plantnet balanced3 lexical_llm {'cACC': 42.86, 'sACC': 52.65, 'NMI': 67.2}
+plantnet longtail llm {'cACC': 46.13, 'sACC': 54.97, 'NMI': 69.59}
+plantnet longtail lexical_llm {'cACC': 46.15, 'sACC': 55.11, 'NMI': 69.6}
+vnmed balanced3 llm {'cACC': 27.09, 'sACC': 43.19, 'NMI': 50.07}
+vnmed balanced3 lexical_llm {'cACC': 27.15, 'sACC': 43.18, 'NMI': 49.99}
+vnmed longtail llm {'cACC': 28.45, 'sACC': 43.28, 'NMI': 51.79}
+vnmed longtail lexical_llm {'cACC': 28.45, 'sACC': 43.28, 'NMI': 51.79}

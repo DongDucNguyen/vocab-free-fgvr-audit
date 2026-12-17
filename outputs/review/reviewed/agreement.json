@@ -1,0 +1,402 @@
+{
+  "flowers": {
+    "rows": 481,
+    "reviewers": {
+      "Claude-AI tra cứu, Nguyên kiểm tra": 481
+    },
+    "by_priority": {
+      "1": {
+        "dung": 125,
+        "chuyen": 24,
+        "sai": 15,
+        "khong_chac": 3
+      },
+      "2": {
+        "dung": 274,
+        "chuyen": 21,
+        "sai": 17,
+        "khong_chac": 2
+      }
+    },
+    "by_field": {
+      "ambiguous": {
+        "chuyen": 17,
+        "sai": 9,
+        "dung": 10
+      },
+      "broader": {
+        "dung": 110,
+        "chuyen": 4,
+        "khong_chac": 2,
+        "sai": 4
+      },
+      "common": {
+        "dung": 150,
+        "chuyen": 20,
+        "sai": 10,
+        "khong_chac": 1
+      },
+      "narrower": {
+        "dung": 14,
+        "chuyen": 1
+      },
+      "same_genus": {
+        "dung": 7
+      },
+      "scientific": {
+        "dung": 108,
+        "sai": 9,
+        "chuyen": 3,
+        "khong_chac": 2
+      }
+    },
+    "by_wiki_status": {
+      "chua_kiem": {
+        "dung": 107,
+        "chuyen": 18,
+        "sai": 16,
+        "khong_chac": 1
+      },
+      "cung_muc": {
+        "sai": 9,
+        "dung": 113,
+        "chuyen": 13
+      },
+      "khong_tim_thay": {
+        "dung": 27,
+        "sai": 3,
+        "chuyen": 4,
+        "khong_chac": 1
+      },
+      "muc_khac": {
+        "dung": 47,
+        "khong_chac": 1,
+        "chuyen": 2,
+        "sai": 1
+      },
+      "ten_dong_nghia_wikidata": {
+        "dung": 3,
+        "khong_chac": 1
+      },
+      "to_tien": {
+        "dung": 69,
+        "chuyen": 4,
+        "sai": 2,
+        "khong_chac": 1
+      },
+      "v2_them": {
+        "chuyen": 4,
+        "dung": 33,
+        "sai": 1
+      }
+    },
+    "image_based": {
+      "rows": 62,
+      "verdicts": {
+        "sai": 30,
+        "chuyen": 20,
+        "khong_chac": 4,
+        "dung": 8
+      },
+      "classes": [
+        "Ball Moss",
+        "Bromelia",
+        "Geranium",
+        "Mallow",
+        "Orange Dahlia",
+        "Pelargonium",
+        "Pink-yellow Dahlia",
+        "Prince Of Wales Feathers",
+        "Thorn Apple",
+        "Tree Mallow",
+        "Tree Poppy",
+        "Watercress"
+      ]
+    },
+    "kept_unchanged": {
+      "n": 399,
+      "percent": 82.95218295218295,
+      "ci95": [
+        79.33354657402086,
+        86.0486318529128
+      ]
+    },
+    "pending": [
+      {
+        "class": "Bishop of Llandaff",
+        "field": "broader",
+        "name": "Dahlia pinnata"
+      },
+      {
+        "class": "Tree Mallow",
+        "field": "common",
+        "name": "sea mallow"
+      },
+      {
+        "class": "Tree Mallow",
+        "field": "broader",
+        "name": "tree lavatera"
+      },
+      {
+        "class": "Tree Mallow",
+        "field": "scientific",
+        "name": "Malva arborea"
+      },
+      {
+        "class": "Tree Mallow",
+        "field": "scientific",
+        "name": "Lavatera arborea"
+      }
+    ]
+  },
+  "cars": {
+    "rows": 196,
+    "reviewers": {
+      "Chien/Claude (uy quyen)": 68,
+      "(chưa duyệt)": 128
+    },
+    "by_priority": {
+      "1": {
+        "classes": 36,
+        "reviewed": 36,
+        "dung": 32,
+        "sai": 4,
+        "error_percent": 11.11111111111111,
+        "ci95": [
+          4.406568908741834,
+          25.31512901503632
+        ],
+        "expected_errors_unreviewed": 0.0
+      },
+      "2": {
+        "classes": 160,
+        "reviewed": 32,
+        "dung": 30,
+        "sai": 2,
+        "error_percent": 6.25,
+        "ci95": [
+          1.7310203195157234,
+          20.14746724800358
+        ],
+        "expected_errors_unreviewed": 8.0
+      }
+    },
+    "changed": [
+      {
+        "class": "Chevrolet Express Cargo Van 2007",
+        "edit": "twins_rebadge=gmcsavana"
+      },
+      {
+        "class": "Chevrolet Express Van 2007",
+        "edit": "twins_rebadge=gmcsavana"
+      },
+      {
+        "class": "GMC Savana Van 2012",
+        "edit": "twins_rebadge=chevroletexpress"
+      },
+      {
+        "class": "Infiniti G Coupe IPL 2012",
+        "edit": "years_v2=2008-2015; alt_names thêm: Infiniti Q60 IPL Coupe 2014"
+      },
+      {
+        "class": "Daewoo Nubira Wagon 2002",
+        "edit": "years_v2=1997-2002"
+      },
+      {
+        "class": "Fisker Karma Sedan 2012",
+        "edit": "years_v2=2011-2012"
+      }
+    ]
+  },
+  "audit": {
+    "rows": 184,
+    "reviewers": {
+      "Quỳnh": 184
+    },
+    "datasets": {
+      "pets": {
+        "strata": {
+          "chua_ro": {
+            "stratum_size": 2,
+            "sampled": 2,
+            "verdicts": {
+              "dung": 2
+            },
+            "agree_percent": 100.0,
+            "agree_ci95": [
+              34.23719528896193,
+              100.0
+            ]
+          },
+          "dung": {
+            "stratum_size": 84,
+            "sampled": 40,
+            "verdicts": {
+              "dung": 40
+            },
+            "agree_percent": 100.0,
+            "agree_ci95": [
+              91.23754607496078,
+              100.0
+            ]
+          },
+          "rong_hon": {
+            "stratum_size": 4,
+            "sampled": 4,
+            "verdicts": {
+              "dung": 4
+            },
+            "agree_percent": 100.0,
+            "agree_ci95": [
+              51.009997959600085,
+              100.0
+            ]
+          },
+          "sai": {
+            "stratum_size": 21,
+            "sampled": 21,
+            "verdicts": {
+              "dung": 21
+            },
+            "agree_percent": 100.0,
+            "agree_ci95": [
+              84.5356176735798,
+              99.99999999999999
+            ]
+          }
+        },
+        "images": 111,
+        "weighted_agree_percent": 100.0,
+        "weighted_unsure_percent": 0.0,
+        "ai_correct_or_synonym_percent": 75.67567567567568,
+        "reviewed_correct_or_synonym_percent": 75.67567567567568,
+        "estimated_gt_noise_images": 0.0,
+        "unweighted_agree": {
+          "n": 67,
+          "of": 67
+        },
+        "disagreements": []
+      },
+      "birds": {
+        "strata": {
+          "chua_ro": {
+            "stratum_size": 8,
+            "sampled": 8,
+            "verdicts": {
+              "dung": 8
+            },
+            "agree_percent": 100.0,
+            "agree_ci95": [
+              67.55843804891231,
+              100.0
+            ]
+          },
+          "dong_nghia": {
+            "stratum_size": 24,
+            "sampled": 24,
+            "verdicts": {
+              "dung": 23,
+              "khong_chac": 1
+            },
+            "agree_percent": 95.83333333333333,
+            "agree_ci95": [
+              79.75777375115779,
+              99.2606734645195
+            ]
+          },
+          "dung": {
+            "stratum_size": 307,
+            "sampled": 40,
+            "verdicts": {
+              "dung": 40
+            },
+            "agree_percent": 100.0,
+            "agree_ci95": [
+              91.23754607496078,
+              100.0
+            ]
+          },
+          "rong_hon": {
+            "stratum_size": 5,
+            "sampled": 5,
+            "verdicts": {
+              "dung": 5
+            },
+            "agree_percent": 100.0,
+            "agree_ci95": [
+              56.550850524791905,
+              100.00000000000003
+            ]
+          },
+          "sai": {
+            "stratum_size": 256,
+            "sampled": 40,
+            "verdicts": {
+              "dung": 36,
+              "sai": 2,
+              "khong_chac": 2
+            },
+            "agree_percent": 90.0,
+            "agree_ci95": [
+              76.94792561952612,
+              96.04211124044252
+            ]
+          }
+        },
+        "images": 600,
+        "weighted_agree_percent": 95.56666666666666,
+        "weighted_unsure_percent": 2.3,
+        "ai_correct_or_synonym_percent": 55.166666666666664,
+        "reviewed_correct_or_synonym_percent": 57.3,
+        "estimated_gt_noise_images": 12.8,
+        "unweighted_agree": {
+          "n": 112,
+          "of": 117
+        },
+        "disagreements": [
+          {
+            "image_path": "datasets/birds/CUB_200_2011/images/185.Bohemian_Waxwing/Bohemian_Waxwing_0121_796658.jpg",
+            "ground_truth": "Bohemian Waxwing",
+            "prediction": "Eurasian Waxwing",
+            "ai_category": "dong_nghia",
+            "reviewer_verdict": "khong_chac",
+            "reviewer_correct_name": ""
+          },
+          {
+            "image_path": "datasets/birds/CUB_200_2011/images/071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0024_60915.jpg",
+            "ground_truth": "Long-tailed Jaeger",
+            "prediction": "Laughing Gull",
+            "ai_category": "sai",
+            "reviewer_verdict": "sai",
+            "reviewer_correct_name": "Laughing Gull (đúng theo ảnh, GT nhiễu) "
+          },
+          {
+            "image_path": "datasets/birds/CUB_200_2011/images/167.Hooded_Warbler/Hooded_Warbler_0050_164662.jpg",
+            "ground_truth": "Hooded Warbler",
+            "prediction": "Grey Hooded Warbler",
+            "ai_category": "sai",
+            "reviewer_verdict": "sai",
+            "reviewer_correct_name": "Grey Hooded Warbler (đúng theo ảnh, GT nhiễu) "
+          },
+          {
+            "image_path": "datasets/birds/CUB_200_2011/images/119.Field_Sparrow/Field_Sparrow_0060_114177.jpg",
+            "ground_truth": "Field Sparrow",
+            "prediction": "Song Sparrow",
+            "ai_category": "sai",
+            "reviewer_verdict": "khong_chac",
+            "reviewer_correct_name": ""
+          },
+          {
+            "image_path": "datasets/birds/CUB_200_2011/images/167.Hooded_Warbler/Hooded_Warbler_0036_164779.jpg",
+            "ground_truth": "Hooded Warbler",
+            "prediction": "Mourning Warbler",
+            "ai_category": "sai",
+            "reviewer_verdict": "khong_chac",
+            "reviewer_correct_name": ""
+          }
+        ]
+      }
+    }
+  },
+  "api_calls": 0
+}

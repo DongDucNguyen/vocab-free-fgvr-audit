@@ -1,0 +1,4434 @@
+{
+  "plantnet/1363778/train/13cc9fbc9fa44d1e18b43c51e726c51af12c3850.jpg": {
+    "guessed_classnames": {
+      "1": "Acacia dealbata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Acacia dealbata\"}"
+  },
+  "plantnet/1363778/train/1556602f888eed7ecc1c1ae3cba2fa2d8253b4c3.jpg": {
+    "guessed_classnames": {
+      "1": "Acacia dealbata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acacia dealbata\"}"
+  },
+  "plantnet/1363778/train/382da0705da19c91705032a47fb2e045cca1c5ca.jpg": {
+    "guessed_classnames": {
+      "1": "Acacia saligna"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Acacia saligna\"\n}"
+  },
+  "plantnet/1363778/train/4eed08aa30efcdd76f6e580ea0e1e0d15b91b594.jpg": {
+    "guessed_classnames": {
+      "1": "Acacia dealbata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Acacia dealbata\"}"
+  },
+  "plantnet/1405685/train/79e7717b6c7ac0bc1122ca19e4b6f1a939528214.jpg": {
+    "guessed_classnames": {
+      "1": "Aucuba japonica 'Variegata'"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aucuba japonica 'Variegata'\"\n}"
+  },
+  "plantnet/1405685/train/8fd5c1ea555721d0f11123363803276d26cc69aa.jpg": {
+    "guessed_classnames": {
+      "1": "Begonia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Begonia\"}"
+  },
+  "plantnet/1405685/train/d2191c655051364a07e9929a5f3071e5c9cab128.jpg": {
+    "guessed_classnames": {
+      "1": "Rubus saxatilis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Rubus saxatilis\"\n}"
+  },
+  "plantnet/1398111/train/36456b70b8034ea6ab9a3e74e586b2eb8c7366d0.jpg": {
+    "guessed_classnames": {
+      "1": "Senecio smithii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Senecio smithii\"\n}"
+  },
+  "plantnet/1398111/train/8364ecfec1f583815b402bd72761166068d2ee1c.jpg": {
+    "guessed_classnames": {
+      "1": "Petasites hybridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Petasites hybridus\"}"
+  },
+  "plantnet/1398111/train/bbea2b3a884dd2a0c7f80283f217d9b3a0953e99.jpg": {
+    "guessed_classnames": {
+      "1": "Eupatorium cannabinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Eupatorium cannabinum\"}"
+  },
+  "plantnet/1398111/train/f0ca3b478e901ebf53b490460749d861fc5a5e80.jpg": {
+    "guessed_classnames": {
+      "1": "Adenostyles glabra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Adenostyles glabra\"}"
+  },
+  "plantnet/1397303/train/21eea544e908ef295d0c70a7143d72e880d6fd03.jpg": {
+    "guessed_classnames": {
+      "1": "Ligularia dentata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ligularia dentata\"}"
+  },
+  "plantnet/1397303/train/2e44735a63406e417d3319448e2583207dfef6fc.jpg": {
+    "guessed_classnames": {
+      "1": "Petasites hybridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Petasites hybridus\"}"
+  },
+  "plantnet/1397303/train/6d4f250acdcc8fbcc3009efa0e24437bfad9f58c.jpg": {
+    "guessed_classnames": {
+      "1": "Eutrochium purpureum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Eutrochium purpureum\"}"
+  },
+  "plantnet/1397303/train/9a7da94484c9b36c0a2ece0c255bf45f593a3c1c.jpg": {
+    "guessed_classnames": {
+      "1": "Valeriana officinalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Valeriana officinalis\"\n}"
+  },
+  "plantnet/1397303/train/9c945f3eafbbb652129635bdca74e9b7bde5f4e5.jpg": {
+    "guessed_classnames": {
+      "1": "Veratrum nigrum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Veratrum nigrum\"\n}"
+  },
+  "plantnet/1389510/train/4d26f63819504f67b211ac59f6ec74e1e154f273.jpg": {
+    "guessed_classnames": {
+      "1": "Oenanthe javanica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Oenanthe javanica\"\n}"
+  },
+  "plantnet/1389510/train/6f80478d2686b368a9c39508902469f4364fa771.jpg": {
+    "guessed_classnames": {
+      "1": "Angelica archangelica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Angelica archangelica\"\n}"
+  },
+  "plantnet/1389510/train/a5e88a11a225407492f52a9abf65f903d1e21957.jpg": {
+    "guessed_classnames": {
+      "1": "Angelica archangelica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Angelica archangelica\"}"
+  },
+  "plantnet/1389510/train/c18e3846d728d6595f75e424753dd6105fcfb31e.jpg": {
+    "guessed_classnames": {
+      "1": "Cow parsley"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cow parsley\"}"
+  },
+  "plantnet/1420795/train/af6508d48967367b7fad631c1e86d9d265d48e7e.jpg": {
+    "guessed_classnames": {
+      "1": "Alocasia reginula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Alocasia reginula\"\n}"
+  },
+  "plantnet/1420795/train/e631cfe8373a01fdb74b59a7fbce48f4036b1eac.jpg": {
+    "guessed_classnames": {
+      "1": "Alocasia regal shield"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Alocasia regal shield\"\n}"
+  },
+  "plantnet/1420795/train/f7bd9399d583c973ec3128357221277c4fc1d755.jpg": {
+    "guessed_classnames": {
+      "1": "Alocasia amazonica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Alocasia amazonica\"\n}"
+  },
+  "plantnet/1359622/train/34ca50a3c8f26e974202ea91e09ca78b06e39dcb.jpg": {
+    "guessed_classnames": {
+      "1": "Alcea rosea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Alcea rosea\"}"
+  },
+  "plantnet/1359622/train/40f11e93b814bdf4e01bec19d55a525f6ded1e18.jpg": {
+    "guessed_classnames": {
+      "1": "Malva sylvestris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Malva sylvestris\"}"
+  },
+  "plantnet/1359622/train/54b0525d2d2fb5c83fd51eb29555395f5bdc712e.jpg": {
+    "guessed_classnames": {
+      "1": "Malva sylvestris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Malva sylvestris\"}"
+  },
+  "plantnet/1359622/train/97b97c41c31235892653c95c2a1583aeb77892fb.jpg": {
+    "guessed_classnames": {
+      "1": "Malva sylvestris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Malva sylvestris\"\n}"
+  },
+  "plantnet/1359622/train/ab2b979f3b523f68b9350d280555f6a5a400b41f.jpg": {
+    "guessed_classnames": {
+      "1": "Malva sylvestris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Malva sylvestris\"}"
+  },
+  "plantnet/1359622/train/b7c844fc89453a228b91e684500c00733af77fdb.jpg": {
+    "guessed_classnames": {
+      "1": "Verbena bonariensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Verbena bonariensis\"}"
+  },
+  "plantnet/1359622/train/c85e8ef5ba8b7961c4e31e0b16f36d8dba60577b.jpg": {
+    "guessed_classnames": {
+      "1": "Malva sylvestris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Malva sylvestris\"}"
+  },
+  "plantnet/1359622/train/e5699c351b13b4df06ca625cb135f1d43e08031c.jpg": {
+    "guessed_classnames": {
+      "1": "Geranium palustre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Geranium palustre\"}"
+  },
+  "plantnet/1359622/train/e5b0af7bd13cdd9c526ec1b050e0a08965b31252.jpg": {
+    "guessed_classnames": {
+      "1": "Malva moschata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Malva moschata\"}"
+  },
+  "plantnet/1394394/train/1c100c1128697da700442733b2485b3ebc77d96d.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone blanda"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Anemone blanda\"}"
+  },
+  "plantnet/1394394/train/214eb8b0ed62c82a840feb76c31e247b8fc6eef5.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone blanda"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Anemone blanda\"}"
+  },
+  "plantnet/1394394/train/31cc76cff17ddf59f505dd620698dad1f2b7e84b.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone blanda"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Anemone blanda\"}"
+  },
+  "plantnet/1394394/train/9d9fc01d13ff5325523243554e6897220b62ce9f.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone blanda"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Anemone blanda\"}"
+  },
+  "plantnet/1360153/train/1b17bdb6ae51a1a24a1059971bfc8d876400723d.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone coronaria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Anemone coronaria\"}"
+  },
+  "plantnet/1360153/train/ea585819155d24560097351569e0bbe5cebc062f.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone hortensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Anemone hortensis\"}"
+  },
+  "plantnet/1360153/train/ed5fe34e2ca5820a27cc0f236f01245c3d6dfedd.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone blanda"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Anemone blanda\"}"
+  },
+  "plantnet/1394420/train/0933b51d781983f47e5b267209ba8521224b01c4.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone blanda"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Anemone blanda\"}"
+  },
+  "plantnet/1394420/train/95b60bd24558168d218a8338d5991ff221fad803.jpg": {
+    "guessed_classnames": {
+      "1": "Hepatica nobilis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hepatica nobilis\"}"
+  },
+  "plantnet/1394420/train/ae7d6bd8fb08853a67021d7958e6c9c80cbd36b3.jpg": {
+    "guessed_classnames": {
+      "1": "Hepatica nobilis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hepatica nobilis\"}"
+  },
+  "plantnet/1394420/train/c50e86c69d719de05c1593d7037b8b6b0063607c.jpg": {
+    "guessed_classnames": {
+      "1": "Hepatica nobilis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hepatica nobilis\"}"
+  },
+  "plantnet/1394420/train/d07509959dc5da7f3625918489c1e592da34e556.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone hepatica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Anemone hepatica\"}"
+  },
+  "plantnet/1397268/train/3ede4c76c3ffa8198a7eafc24249adfa61153296.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone hupehensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Anemone hupehensis\"}"
+  },
+  "plantnet/1397268/train/673eaae2e6aaf5a997f682c2d122b5bd4728a5c0.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone hupehensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Anemone hupehensis\"}"
+  },
+  "plantnet/1397268/train/77f6f6026c2a5283fcd3f9626d63a5b76b9220c9.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone hupehensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Anemone hupehensis\"}"
+  },
+  "plantnet/1397268/train/d14833e45ae860e7101ac0ebd3c8e9ee05762fa4.jpg": {
+    "guessed_classnames": {
+      "1": "Japanese Anemone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Japanese Anemone\"}"
+  },
+  "plantnet/1397268/train/ece8755e7366188a2183415b9bcfcc2316b17717.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone hupehensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Anemone hupehensis\"\n}"
+  },
+  "plantnet/1394489/train/40ddfd80a7ed8410c7d64d4cec21a2b20d3de903.jpg": {
+    "guessed_classnames": {
+      "1": "Pulsatilla vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pulsatilla vulgaris\"}"
+  },
+  "plantnet/1394489/train/450ba4269b8585174a2973e745c0f7d6e8551284.jpg": {
+    "guessed_classnames": {
+      "1": "Artemisia absinthium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Artemisia absinthium\"\n}"
+  },
+  "plantnet/1394489/train/86383130eb84e6eb37e9cdf1ce7b321d935d05ad.jpg": {
+    "guessed_classnames": {
+      "1": "Pasqueflower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pasqueflower\"\n}"
+  },
+  "plantnet/1394489/train/deca25484421eb59c108b015bf2df7799797fd34.jpg": {
+    "guessed_classnames": {
+      "1": "Pasqueflower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pasqueflower\"}"
+  },
+  "plantnet/1394489/train/e9622420571753bdc5ff1be1bea13243529c66a2.jpg": {
+    "guessed_classnames": {
+      "1": "Pulsatilla vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pulsatilla vulgaris\"}"
+  },
+  "plantnet/1394489/train/fde9dff745b225c0fac513fe6a8e7198c9a7e104.jpg": {
+    "guessed_classnames": {
+      "1": "Pulsatilla vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pulsatilla vulgaris\"}"
+  },
+  "plantnet/1394513/train/3079f5ca81c29da268830eeab92119c3e140608c.jpg": {
+    "guessed_classnames": {
+      "1": "Pulsatilla vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pulsatilla vulgaris\"}"
+  },
+  "plantnet/1394513/train/4bde40919b17b978d1874237b809514108966024.jpg": {
+    "guessed_classnames": {
+      "1": "Pulsatilla vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pulsatilla vulgaris\"}"
+  },
+  "plantnet/1394513/train/8afc378270c03ef93beae6de9b8ba095ec2de435.jpg": {
+    "guessed_classnames": {
+      "1": "Pulsatilla vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pulsatilla vulgaris\"}"
+  },
+  "plantnet/1397313/train/01acff3d5a5a70d56017c516b693a116a050111b.jpg": {
+    "guessed_classnames": {
+      "1": "Cow parsley"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cow parsley\"\n}"
+  },
+  "plantnet/1397313/train/0cd52675ea5c6d8949d57b0928f5c65a02bfffba.jpg": {
+    "guessed_classnames": {
+      "1": "Angelica archangelica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Angelica archangelica\"}"
+  },
+  "plantnet/1397313/train/8f1098fb01b8de05d97ea26072d9dde9f00f492f.jpg": {
+    "guessed_classnames": {
+      "1": "Angelica archangelica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Angelica archangelica\"}"
+  },
+  "plantnet/1397313/train/f5ad1da5e017a46b0ee01cbc448949de00d5e249.jpg": {
+    "guessed_classnames": {
+      "1": "Angelica archangelica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Angelica archangelica\"\n}"
+  },
+  "plantnet/1360998/train/79043ce324002a176a39149ac6ebc1106621f790.jpg": {
+    "guessed_classnames": {
+      "1": "Anthericum liliago"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Anthericum liliago\"\n}"
+  },
+  "plantnet/1360998/train/83416b3c90868cf72ddc4a53326dd4ca2b52dc69.jpg": {
+    "guessed_classnames": {
+      "1": "Asphodelus tenuifolius"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Asphodelus tenuifolius\"}"
+  },
+  "plantnet/1360998/train/adb6815a0506ae152342ced8a2ce31f710c0ddd7.jpg": {
+    "guessed_classnames": {
+      "1": "Ornithogalum umbellatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ornithogalum umbellatum\"\n}"
+  },
+  "plantnet/1360998/train/e6effed0907d765f1e36f1efd5b8f4eff5361cec.jpg": {
+    "guessed_classnames": {
+      "1": "Zephyranthes candida"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Zephyranthes candida\"}"
+  },
+  "plantnet/1409238/train/0127aef2c5b8b8d4b9e6071543289ffc947681e5.jpg": {
+    "guessed_classnames": {
+      "1": "Anthurium andraeanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Anthurium andraeanum\"\n}"
+  },
+  "plantnet/1409238/train/1efdb0375c9274f126e6038e0d3862e5b0706848.jpg": {
+    "guessed_classnames": {
+      "1": "Anthurium andraeanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Anthurium andraeanum\"\n}"
+  },
+  "plantnet/1409238/train/49ad218aec0541ad7c2d81b059e17eba166c55f0.jpg": {
+    "guessed_classnames": {
+      "1": "Peace Lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Peace Lily\"}"
+  },
+  "plantnet/1409238/train/7434156ada38c5e8d6dfd97ccfb9566ae9ceb0c8.jpg": {
+    "guessed_classnames": {
+      "1": "Anthurium andraeanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Anthurium andraeanum\"\n}"
+  },
+  "plantnet/1409238/train/747ade49cc915b84f0d70e725a22bba0f6c88090.jpg": {
+    "guessed_classnames": {
+      "1": "Anthurium andraeanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Anthurium andraeanum\"}"
+  },
+  "plantnet/1409238/train/7a26368a20730a022cfd769d843ab3e8973ae93e.jpg": {
+    "guessed_classnames": {
+      "1": "Anthurium andraeanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Anthurium andraeanum\"\n}"
+  },
+  "plantnet/1409238/train/e69b9f29a2343f79c2f3f8691648bca2f3feaf97.jpg": {
+    "guessed_classnames": {
+      "1": "Anthurium andraeanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Anthurium andraeanum\"}"
+  },
+  "plantnet/1409185/train/41df81c15e0f7bb822733d7f6005d176af708ecf.jpg": {
+    "guessed_classnames": {
+      "1": "Maranta leuconeura"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Maranta leuconeura\"}"
+  },
+  "plantnet/1409185/train/566350d1fec3b1a66ae942b9645a295d1ca2e8f5.jpg": {
+    "guessed_classnames": {
+      "1": "Maranta leuconeura"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Maranta leuconeura\"}"
+  },
+  "plantnet/1409185/train/83c3fe816c56d0b74839b8bc1a92e3556a5afb61.jpg": {
+    "guessed_classnames": {
+      "1": "Maranta leuconeura"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Maranta leuconeura\"}"
+  },
+  "plantnet/1413002/train/7cbe1bde80c51b2f1210404bff9d02b733061d21.jpg": {
+    "guessed_classnames": {
+      "1": "Queen Anne's lace"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Queen Anne's lace\"}"
+  },
+  "plantnet/1413002/train/84510bce3ad5aec473ab230c6d00b6d4702f3c67.jpg": {
+    "guessed_classnames": {
+      "1": "Aralia nudicaulis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aralia nudicaulis\"\n}"
+  },
+  "plantnet/1413002/train/9094bf57a805311946732b78bdb6a766ec8b4802.jpg": {
+    "guessed_classnames": {
+      "1": "Carya glabra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Carya glabra\"\n}"
+  },
+  "plantnet/1413002/train/b6625d6be9847d0c90d54a6fb371dda5ad2125c7.jpg": {
+    "guessed_classnames": {
+      "1": "Aronia melanocarpa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aronia melanocarpa\"\n}"
+  },
+  "plantnet/1413002/train/d24f927b5525edd876a03ae564420993d3f8cc84.jpg": {
+    "guessed_classnames": {
+      "1": "Actaea racemosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Actaea racemosa\"\n}"
+  },
+  "plantnet/1363871/train/2ef478aa4fc082dd5e1655ffb49d01ee0b217b3f.jpg": {
+    "guessed_classnames": {
+      "1": "Barbarea vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Barbarea vulgaris\"\n}"
+  },
+  "plantnet/1363871/train/38d4d0e3eb05dfb29039ca46ff5e4c0575f69c6d.jpg": {
+    "guessed_classnames": {
+      "1": "Barbarea vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Barbarea vulgaris\"}"
+  },
+  "plantnet/1363871/train/aa22270212875874445fa06becc4282356f9609a.jpg": {
+    "guessed_classnames": {
+      "1": "Barbarea vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Barbarea vulgaris\"}"
+  },
+  "plantnet/1405686/train/16a892d61376222b06c504d75ffca38d82e68082.jpg": {
+    "guessed_classnames": {
+      "1": "Euonymus fortunei"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Euonymus fortunei\"}"
+  },
+  "plantnet/1405686/train/40c8ad834820293518cbc679571906c6a9aaee47.jpg": {
+    "guessed_classnames": {
+      "1": "Cotinus coggygria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cotinus coggygria\"}"
+  },
+  "plantnet/1405686/train/fa45db01e5d73eed98e8e77490ec5411b6a04eea.jpg": {
+    "guessed_classnames": {
+      "1": "Lagerstroemia indica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lagerstroemia indica\"\n}"
+  },
+  "plantnet/1398326/train/280f2625972f9393e31cbbc89423df13228df446.jpg": {
+    "guessed_classnames": {
+      "1": "Vaccinium corymbosum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Vaccinium corymbosum\"\n}"
+  },
+  "plantnet/1398326/train/2b815176ad02c4597a9382999cf19e8070a1f57e.jpg": {
+    "guessed_classnames": {
+      "1": "Magnolia grandiflora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Magnolia grandiflora\"}"
+  },
+  "plantnet/1398326/train/359af7cd05af987a413398d811ccdf25bf4cb2d2.jpg": {
+    "guessed_classnames": {
+      "1": "Liriodendron tulipifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Liriodendron tulipifera\"\n}"
+  },
+  "plantnet/1398326/train/3a02e3caddc09d9ec1d29071a1d045f0e897e91a.jpg": {
+    "guessed_classnames": {
+      "1": "Lonicera involucrata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lonicera involucrata\"\n}"
+  },
+  "plantnet/1398326/train/3e20fb9fc205ecd91912e5b00f956567ca1201c7.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/562f50fcbe695f2e9bf0f42426534aabdd269821.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/5657ddd3aae18dfb0e82cfd4d0001c171d7aa4a3.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/6ade15a85a2d6ba448a92e676c529ec2a33d3bae.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/6b32224f63b2973dc994437aa6072fac4407dcf8.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/7e6dcf7e229947a4cb36b58e530dd6dbc99cfd8f.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/82ca190310d877acfccd3084ad02385925c3ef45.jpg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Carissa carandas\"\n}"
+  },
+  "plantnet/1398326/train/8a175342e26f11964fc47f0cbcc13df98e656dc6.jpg": {
+    "guessed_classnames": {
+      "1": "Passiflora coccinea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Passiflora coccinea\"\n}"
+  },
+  "plantnet/1398326/train/8d522b9335f4323ce79da016e0efa133f5a4d4f6.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/942481e6c83b585d819c2f3a74a19add49c38886.jpg": {
+    "guessed_classnames": {
+      "1": "Paulownia tomentosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Paulownia tomentosa\"}"
+  },
+  "plantnet/1398326/train/a5d76fbde793d0693ca827607c4780894de5fd08.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/be0c6b4659258e98cb7065402a19eca551abd0aa.jpg": {
+    "guessed_classnames": {
+      "1": "Balsam Apple"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Balsam Apple\"}"
+  },
+  "plantnet/1398326/train/ccc35ef9776b9853909091e21e4fb74143276b95.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/da149777574abb3cd092e0fb733112ff874d2730.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/e6190faa99e4d8796a6b6df439c783415298fc1b.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Calycanthus floridus\"}"
+  },
+  "plantnet/1398326/train/f27cc266adcf282ff2b8a6de823e028c7f111a16.jpg": {
+    "guessed_classnames": {
+      "1": "Lonicera japonica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lonicera japonica\"\n}"
+  },
+  "plantnet/1398326/train/f78f45f52bf133dc732ff452832f6f30d1ab4d5d.jpg": {
+    "guessed_classnames": {
+      "1": "Calycanthus floridus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Calycanthus floridus\"}"
+  },
+  "plantnet/1357379/train/066a253f51882780e10aec7b3da6bbedb00c8ed3.jpg": {
+    "guessed_classnames": {
+      "1": "Cirsium horridulum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cirsium horridulum\"}"
+  },
+  "plantnet/1357379/train/8ca365303919b5e1a4b5b3387daec76f562bae0f.jpg": {
+    "guessed_classnames": {
+      "1": "Scolymus hispanicus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Scolymus hispanicus\"}"
+  },
+  "plantnet/1357379/train/9c90c0b23b12def57cdf366b9471979e371550dc.jpg": {
+    "guessed_classnames": {
+      "1": "Silybum marianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Silybum marianum\"}"
+  },
+  "plantnet/1357379/train/c83e38a33c54bd0e3932492d18b636f297991164.jpg": {
+    "guessed_classnames": {
+      "1": "Saffron thistle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Saffron thistle\"}"
+  },
+  "plantnet/1362434/train/2595e0148d4c98da450104db4f2f2b6744f7ed84.jpg": {
+    "guessed_classnames": {
+      "1": "Centranthus ruber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Centranthus ruber\"}"
+  },
+  "plantnet/1362434/train/2a272ca5c5fa301d15a16ed0f76dcdbffe5d4ee2.jpg": {
+    "guessed_classnames": {
+      "1": "Ferula communis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferula communis\"}"
+  },
+  "plantnet/1362434/train/2cfb73d2f75c281dc3059ebfadfcb640a1ebb9f4.jpg": {
+    "guessed_classnames": {
+      "1": "Valeriana officinalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Valeriana officinalis\"}"
+  },
+  "plantnet/1362434/train/35e69fc04c3051204ff09255e0be9dde9e1a3f41.jpg": {
+    "guessed_classnames": {
+      "1": "Centranthus ruber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Centranthus ruber\"\n}"
+  },
+  "plantnet/1362434/train/60616b32431adf653a468b30ba9d20b7dff6ea46.jpg": {
+    "guessed_classnames": {
+      "1": "Centranthus ruber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Centranthus ruber\"\n}"
+  },
+  "plantnet/1362434/train/62d989da4d85784237bd037789b7d1b3e7d9f3e3.jpg": {
+    "guessed_classnames": {
+      "1": "Pentas lanceolata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pentas lanceolata\"}"
+  },
+  "plantnet/1362434/train/6323de59ed5d6cb6fbcf0eb5e293d58aafb66b9c.jpg": {
+    "guessed_classnames": {
+      "1": "Valeriana officinalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Valeriana officinalis\"}"
+  },
+  "plantnet/1362434/train/82a3fd4c996fb003e4d44bf1dbb88025e281ebec.jpg": {
+    "guessed_classnames": {
+      "1": "Centranthus ruber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Centranthus ruber\"}"
+  },
+  "plantnet/1362434/train/93c2dc06d2f55b4430ef6ba56cd24571a14f89c5.jpg": {
+    "guessed_classnames": {
+      "1": "Centranthus ruber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Centranthus ruber\"\n}"
+  },
+  "plantnet/1362434/train/a50b5b3fee286ce9bfdf63d41a72e8be2341e17c.jpg": {
+    "guessed_classnames": {
+      "1": "Clerodendrum trichotomum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Clerodendrum trichotomum\"\n}"
+  },
+  "plantnet/1362434/train/b55a05f5a49c2b0e6656e31d2ce4ba06f7107138.jpg": {
+    "guessed_classnames": {
+      "1": "Centranthus ruber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Centranthus ruber\"}"
+  },
+  "plantnet/1362434/train/d727a40a834fdd5e13dddf80a320361099e07803.jpg": {
+    "guessed_classnames": {
+      "1": "Centranthus ruber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Centranthus ruber\"\n}"
+  },
+  "plantnet/1362434/train/f172fbe32c45b2db71f4da2fec8f06aa15c5fdd5.jpg": {
+    "guessed_classnames": {
+      "1": "Centranthus ruber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Centranthus ruber\"}"
+  },
+  "plantnet/1397351/train/0e3eef7b05709e3669525fd1165d714f901f0ee5.jpg": {
+    "guessed_classnames": {
+      "1": "Cirsium vulgare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cirsium vulgare\"}"
+  },
+  "plantnet/1397351/train/3c17a070019d34dfcb50c50cf8190d6198dd8ce0.jpg": {
+    "guessed_classnames": {
+      "1": "Cirsium arvense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cirsium arvense\"}"
+  },
+  "plantnet/1397351/train/d55e51b9b685a7118b6e107aee34ed21af4d36b9.jpg": {
+    "guessed_classnames": {
+      "1": "Cirsium acaule"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cirsium acaule\"}"
+  },
+  "plantnet/1397351/train/e06c0ea580dd41ef1ab8928cbbd7ba648d25b0ea.jpg": {
+    "guessed_classnames": {
+      "1": "Centaurea calcitrapa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Centaurea calcitrapa\"}"
+  },
+  "plantnet/1397351/train/f41b86792ccac27a3563eea067a08bf7fcca83f2.jpg": {
+    "guessed_classnames": {
+      "1": "Carduus nutans"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Carduus nutans\"}"
+  },
+  "plantnet/1391192/train/27daf9f665db9194ef078ea0ba79a42d9e70fa7a.jpg": {
+    "guessed_classnames": {
+      "1": "Carduus nutans"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Carduus nutans\"}"
+  },
+  "plantnet/1391192/train/6ad90f512da66ec56a8cfc17c28289cc7ef6bc3a.jpg": {
+    "guessed_classnames": {
+      "1": "Carduus nutans"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Carduus nutans\"}"
+  },
+  "plantnet/1391192/train/b878d92a109c6349d9d48831f45a808e811e0423.jpg": {
+    "guessed_classnames": {
+      "1": "Cirsium vulgare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cirsium vulgare\"}"
+  },
+  "plantnet/1411524/train/298bb53c65b5fc98756519f034b8ff7175a790f1.jpg": {
+    "guessed_classnames": {
+      "1": "Ageratum houstonianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ageratum houstonianum\"\n}"
+  },
+  "plantnet/1411524/train/3c4f7406a53a7e2cdc29bba7ec55b836795f1d79.jpg": {
+    "guessed_classnames": {
+      "1": "Ageratum houstonianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ageratum houstonianum\"}"
+  },
+  "plantnet/1411524/train/e5f872fed2c8edc6722dd03b6842e51ed7a330de.jpg": {
+    "guessed_classnames": {
+      "1": "Ageratum houstonianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ageratum houstonianum\"}"
+  },
+  "plantnet/1385701/train/9770336f9d3afcbdbcb00a02454e483086752761.jpg": {
+    "guessed_classnames": {
+      "1": "Bombax ceiba"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bombax ceiba\"}"
+  },
+  "plantnet/1385701/train/b224840706003e6b7bab99997f3c9d158f5560b9.jpg": {
+    "guessed_classnames": {
+      "1": "Terminalia catappa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Terminalia catappa\"}"
+  },
+  "plantnet/1385701/train/b48055bf459cbe85157caad7bcc9953abbfc9080.jpg": {
+    "guessed_classnames": {
+      "1": "Bombax ceiba"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bombax ceiba\"\n}"
+  },
+  "plantnet/1385701/train/dd6b1a5b30bda3de044c10fb8f2d418a52a07686.jpg": {
+    "guessed_classnames": {
+      "1": "Cannonball Tree"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cannonball Tree\"}"
+  },
+  "plantnet/1385701/train/f99d63d49d0fada86826841eaf1432939116e8a8.jpg": {
+    "guessed_classnames": {
+      "1": "Cannonball Tree"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cannonball Tree\"}"
+  },
+  "plantnet/1391483/train/78c40ce23ba81f5be340c1ff400bd745a3d1263e.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cucurbita pepo\"}"
+  },
+  "plantnet/1391483/train/c32985a4cc53465e76536f6abff90a0b01c94da6.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Cucurbita pepo\"\n}"
+  },
+  "plantnet/1391483/train/eb9421b0f203fa874b3df7d61b17130a909bc710.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cucurbita pepo\"}"
+  },
+  "plantnet/1399145/train/69ac087df2f77806af5bc067de91a391147a6f12.jpg": {
+    "guessed_classnames": {
+      "1": "Butternut squash"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Butternut squash\"}"
+  },
+  "plantnet/1399145/train/87af23d5df1932ac58201207eff1c50ce702d270.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Cucurbita pepo\"\n}"
+  },
+  "plantnet/1399145/train/b4d136befdc4c23c624ab4badd18c6733a35edea.jpg": {
+    "guessed_classnames": {
+      "1": "Zucchini"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Zucchini\"}"
+  },
+  "plantnet/1384485/train/3d35ff6d71dc8be738ca3d805e0aeae6efda5009.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cucurbita pepo\"\n}"
+  },
+  "plantnet/1384485/train/7b0692be0d95b3403f606f73436fd6e51085adf6.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cucurbita pepo\"\n}"
+  },
+  "plantnet/1384485/train/809f93323e9f4721856305093ba9e51b9eda7f98.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cucurbita pepo\"\n}"
+  },
+  "plantnet/1384485/train/9f938486b317aec44942defd817e93f0d069eb8f.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cucurbita pepo\"}"
+  },
+  "plantnet/1384485/train/be810ef856b4d78c8e776038af0c8706add33f3b.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cucurbita pepo\"}"
+  },
+  "plantnet/1384485/train/efd6be1b4a8ea848b4037a506cf07fcb59769312.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cucurbita pepo\"}"
+  },
+  "plantnet/1384485/train/f360fa9b21ac9fcb523e8bc3512fcb60d1d10e45.jpg": {
+    "guessed_classnames": {
+      "1": "Cucurbita pepo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Cucurbita pepo\"\n}"
+  },
+  "plantnet/1391529/train/ac4e0c6f2cdcb6716b20c2c3c0a9a80c27859088.jpg": {
+    "guessed_classnames": {
+      "1": "Cytinus hypocistis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cytinus hypocistis\"}"
+  },
+  "plantnet/1391529/train/b68fd36191d738a1ada258d68b6ee89abfd77064.jpg": {
+    "guessed_classnames": {
+      "1": "Cytinus hypocistis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cytinus hypocistis\"}"
+  },
+  "plantnet/1391529/train/f926654b487fe1fefc5d2c433557f9cbb566ea0b.jpg": {
+    "guessed_classnames": {
+      "1": "Strawberry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Strawberry\"}"
+  },
+  "plantnet/1391649/train/8d73e8d6dddc7880023565505b644ab131634c5d.jpg": {
+    "guessed_classnames": {
+      "1": "Daphne cneorum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Daphne cneorum\"}"
+  },
+  "plantnet/1391649/train/ca17b56aaa7f8058c71e8a3a8312f2db81371acb.jpg": {
+    "guessed_classnames": {
+      "1": "Dianthus deltoides"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dianthus deltoides\"}"
+  },
+  "plantnet/1391649/train/e3a4a2156e3a5fec74b2e68b8663cc0e219d7eb2.jpg": {
+    "guessed_classnames": {
+      "1": "Daphne mezereum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Daphne mezereum\"}"
+  },
+  "plantnet/1391649/train/e81588c8102f73aa2d6b3cd90b3ab4ccf7fbe571.jpg": {
+    "guessed_classnames": {
+      "1": "Daphne cneorum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Daphne cneorum\"\n}"
+  },
+  "plantnet/1391652/train/2fe21e3e574b897de757500f6d97cd2415b73785.jpg": {
+    "guessed_classnames": {
+      "1": "Daphne odora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Daphne odora\"}"
+  },
+  "plantnet/1391652/train/37064acc1637d4f15ef1acbcdfc3c9f457b81ddc.jpg": {
+    "guessed_classnames": {
+      "1": "Daphne odora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Daphne odora\"}"
+  },
+  "plantnet/1391652/train/a4d48c2fba829aa32eff044e19473afc3a2fd0fb.jpg": {
+    "guessed_classnames": {
+      "1": "Daphne mezereum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Daphne mezereum\"}"
+  },
+  "plantnet/1391652/train/e44660853f0f8174959298d0d973b700cb2db094.jpg": {
+    "guessed_classnames": {
+      "1": "Daphne mezereum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Daphne mezereum\"}"
+  },
+  "plantnet/1363227/train/316af885dbf4584c41dcca30986efd56d3193683.jpg": {
+    "guessed_classnames": {
+      "1": "Carum carvi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Carum carvi\"}"
+  },
+  "plantnet/1363227/train/6c3d51c28ca73d5a4915640ee384356d9fefa73b.jpg": {
+    "guessed_classnames": {
+      "1": "Queen Anne's Lace"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Queen Anne's Lace\"}"
+  },
+  "plantnet/1363227/train/81ef9ce26453aa4311ef51b6abf6a66cadc91565.jpg": {
+    "guessed_classnames": {
+      "1": "Daucus carota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Daucus carota\"}"
+  },
+  "plantnet/1363227/train/e8b871e0a3e21eb50a8a615e8d68d9e6505c02e8.jpg": {
+    "guessed_classnames": {
+      "1": "Queen Anne's Lace"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Queen Anne's Lace\"}"
+  },
+  "plantnet/1391797/train/0544d097408b91829b414a7adaeb740685bc9a6f.jpg": {
+    "guessed_classnames": {
+      "1": "Betula pendula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Betula pendula\"}"
+  },
+  "plantnet/1391797/train/0d977d92cf4d8f777fbfb4103fd34f492019ae74.jpg": {
+    "guessed_classnames": {
+      "1": "Dryas integrifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dryas integrifolia\"}"
+  },
+  "plantnet/1391797/train/23d779c3ee595dff4b221f68d378d649d07dc8eb.jpg": {
+    "guessed_classnames": {
+      "1": "Saxifraga granulata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Saxifraga granulata\"}"
+  },
+  "plantnet/1391797/train/3080ac666f4a2702d298bdab7051d8011587b3d3.jpg": {
+    "guessed_classnames": {
+      "1": "Dryas octopetala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dryas octopetala\"\n}"
+  },
+  "plantnet/1391797/train/815d6a5461cf8dbdba9b99dc420a57d951661139.jpg": {
+    "guessed_classnames": {
+      "1": "Dryas octopetala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dryas octopetala\"\n}"
+  },
+  "plantnet/1391797/train/8e2c0e6240fb66ff4bfede1700dbbf39bd1d37e4.jpg": {
+    "guessed_classnames": {
+      "1": "Potentilla sterilis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Potentilla sterilis\"\n}"
+  },
+  "plantnet/1391797/train/923e46911d25437b2a669e6fdd94564b0ec76a9b.jpg": {
+    "guessed_classnames": {
+      "1": "Dryas integrifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dryas integrifolia\"}"
+  },
+  "plantnet/1391797/train/d86e0b71120a87a0c8caa85e093834a46a7a08d8.jpg": {
+    "guessed_classnames": {
+      "1": "Rosa roxburghii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Rosa roxburghii\"\n}"
+  },
+  "plantnet/1391797/train/e1b75c6ff0ee656292c453690802032a54e86508.jpg": {
+    "guessed_classnames": {
+      "1": "Dryas octopetala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dryas octopetala\"}"
+  },
+  "plantnet/1362294/train/08f2d71fcf773d02d52100705389873ed3940ccf.jpg": {
+    "guessed_classnames": {
+      "1": "Verbascum nigrum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Verbascum nigrum\"}"
+  },
+  "plantnet/1362294/train/37e10d472a037fe9f78b8cccfd21c72710dfe34b.jpg": {
+    "guessed_classnames": {
+      "1": "Epipactis helleborine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Epipactis helleborine\"}"
+  },
+  "plantnet/1362294/train/6543c2d98c69eaf9de50def40084c2bf227531f9.jpg": {
+    "guessed_classnames": {
+      "1": "Epipactis palustris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Epipactis palustris\"\n}"
+  },
+  "plantnet/1362294/train/aec090bb552e4c122b78c8ffdd690dd1e993bf70.jpg": {
+    "guessed_classnames": {
+      "1": "Epipactis helleborine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Epipactis helleborine\"\n}"
+  },
+  "plantnet/1362294/train/e8b8adb6078f160f4fb07e7b561445e65b618349.jpg": {
+    "guessed_classnames": {
+      "1": "Epipactis palustris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Epipactis palustris\"}"
+  },
+  "plantnet/1362294/train/f07ebc466ef7f379e695a4f0dca36f89849bc97a.jpg": {
+    "guessed_classnames": {
+      "1": "Maianthemum bifolium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Maianthemum bifolium\"\n}"
+  },
+  "plantnet/1392094/train/15916635479bd65b74dc9bae697b913ac345f741.jpg": {
+    "guessed_classnames": {
+      "1": "Sisymbrium loeselii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sisymbrium loeselii\"}"
+  },
+  "plantnet/1392094/train/367f8a25b938d7305d1b83d1e0a6e9f33e5ecc94.jpg": {
+    "guessed_classnames": {
+      "1": "Sisymbrium loeselii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Sisymbrium loeselii\"\n}"
+  },
+  "plantnet/1392094/train/42f9c03586d6e30cbbaa4045e6f05cc957eea6ff.jpg": {
+    "guessed_classnames": {
+      "1": "Brassica rapa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Brassica rapa\"}"
+  },
+  "plantnet/1392094/train/86c9eb215db8d33cdd4db4876e4383352898c36e.jpg": {
+    "guessed_classnames": {
+      "1": "Sisymbrium loeselii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sisymbrium loeselii\"}"
+  },
+  "plantnet/1392094/train/ae41f4a6bf660da815ed579e146812063398eb7f.jpg": {
+    "guessed_classnames": {
+      "1": "Sisymbrium irio"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sisymbrium irio\"}"
+  },
+  "plantnet/1392094/train/d3676e5fc0657169823dec96f65bd3afe84db97c.jpg": {
+    "guessed_classnames": {
+      "1": "Brassica nigra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Brassica nigra\"}"
+  },
+  "plantnet/1361891/train/0cfcb41768c04da2141bdc389f0e298101c75d7c.jpg": {
+    "guessed_classnames": {
+      "1": "Chamaemelum nobile"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chamaemelum nobile\"}"
+  },
+  "plantnet/1361891/train/7500ca5aea794b2a37b36e7bb140fcb4ecfd06f1.jpg": {
+    "guessed_classnames": {
+      "1": "Cow parsley"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cow parsley\"}"
+  },
+  "plantnet/1361891/train/7b002197c2eeed4e3ae1503ae93eddf0397fee76.jpg": {
+    "guessed_classnames": {
+      "1": "Allium tuberosum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Allium tuberosum\"\n}"
+  },
+  "plantnet/1361891/train/875c8345c099a198aaf3216fda251035d87ee373.jpg": {
+    "guessed_classnames": {
+      "1": "Cow parsley"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cow parsley\"\n}"
+  },
+  "plantnet/1361891/train/c255c7686f78d37d8ce4579a87a724fd5b481437.jpg": {
+    "guessed_classnames": {
+      "1": "Babingtonia stricta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Babingtonia stricta\"\n}"
+  },
+  "plantnet/1363991/train/665cd8545499409d0ee9b4f06a3a25b96cbdab08.jpg": {
+    "guessed_classnames": {
+      "1": "Fragaria virginiana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fragaria virginiana\"}"
+  },
+  "plantnet/1363991/train/b224a836db31bba77a1c659c14040742cd0d47b9.jpg": {
+    "guessed_classnames": {
+      "1": "Fragaria vesca"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fragaria vesca\"}"
+  },
+  "plantnet/1363991/train/f2bbfec34e94b88407cf2925c03095cd1d867e9f.jpg": {
+    "guessed_classnames": {
+      "1": "Fragaria vesca"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fragaria vesca\"}"
+  },
+  "plantnet/1397387/train/1500b3a05026c18d7b0ece11d208b7150f2fd99f.jpg": {
+    "guessed_classnames": {
+      "1": "Fragaria vesca"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fragaria vesca\"}"
+  },
+  "plantnet/1397387/train/645ae2eb90e0dadd6aa31df68dc63dfb52f96516.jpg": {
+    "guessed_classnames": {
+      "1": "Strawberry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Strawberry\"}"
+  },
+  "plantnet/1397387/train/fe73b1f5d2918b8047e990e56970bf15af8b5cf0.jpg": {
+    "guessed_classnames": {
+      "1": "Fragaria vesca"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fragaria vesca\"}"
+  },
+  "plantnet/1359197/train/709eea22f19acf59847467f4fdaed3ba4eb4d826.jpg": {
+    "guessed_classnames": {
+      "1": "Galega officinalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Galega officinalis\"\n}"
+  },
+  "plantnet/1359197/train/8fd3fb6646b9b83a74fd5bebab58145fced91e5e.jpg": {
+    "guessed_classnames": {
+      "1": "Goat's rue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Goat's rue\"}"
+  },
+  "plantnet/1359197/train/95abfb3c66aac737bff1258979070fad019893fb.jpg": {
+    "guessed_classnames": {
+      "1": "Galega officinalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Galega officinalis\"\n}"
+  },
+  "plantnet/1359197/train/ace42927631db35f54b9ccf62e6bd83c1de77bec.jpg": {
+    "guessed_classnames": {
+      "1": "Astragalus sinicus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Astragalus sinicus\"}"
+  },
+  "plantnet/1359197/train/ae1803d7dcfbe53bc2334fb8f147e5989d147bf9.jpg": {
+    "guessed_classnames": {
+      "1": "Galega officinalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Galega officinalis\"\n}"
+  },
+  "plantnet/1359197/train/c1238be23934b9c57bbfc0ced9f8a24d7816f305.jpg": {
+    "guessed_classnames": {
+      "1": "Lupinus polyphyllus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lupinus polyphyllus\"}"
+  },
+  "plantnet/1359197/train/ddd5609213098cf252714d40ce4705442054e5bb.jpg": {
+    "guessed_classnames": {
+      "1": "Goat's rue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Goat's rue\"\n}"
+  },
+  "plantnet/1392695/train/83e75984151add84799ef5a739451f72bbce91d2.jpg": {
+    "guessed_classnames": {
+      "1": "Hebe speciosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hebe speciosa\"}"
+  },
+  "plantnet/1392695/train/bf5aa1cc49f0841fb1aa4ce631ef90c00f2756da.jpg": {
+    "guessed_classnames": {
+      "1": "Myrica gale"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Myrica gale\"}"
+  },
+  "plantnet/1392695/train/e1d0f4fa399848f7e8207a24f57cbea24c775b9b.jpg": {
+    "guessed_classnames": {
+      "1": "Lavender"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lavender\"}"
+  },
+  "plantnet/1357635/train/955c20653b637b0536a5f2fc5dc5731a669711fe.jpg": {
+    "guessed_classnames": {
+      "1": "Hawkweed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hawkweed\"}"
+  },
+  "plantnet/1357635/train/9a27c2dd35ca404cdb624f20d019bf7a901d1bdd.jpg": {
+    "guessed_classnames": {
+      "1": "Crepis alpina"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Crepis alpina\"}"
+  },
+  "plantnet/1357635/train/dba564dd7ed5db595924d5c00a06c324ca4d8f6b.jpg": {
+    "guessed_classnames": {
+      "1": "Taraxacum officinale"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Taraxacum officinale\"}"
+  },
+  "plantnet/1356781/train/246b5db496768a2867b2f00d17d306fa4fa9ff9c.jpg": {
+    "guessed_classnames": {
+      "1": "Humulus lupulus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Humulus lupulus\"\n}"
+  },
+  "plantnet/1356781/train/29cf840b429f05d4473a9988db2a9f90fba2911c.jpg": {
+    "guessed_classnames": {
+      "1": "Humulus lupulus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Humulus lupulus\"\n}"
+  },
+  "plantnet/1356781/train/37f5912af01546cdb1395876df70c5b129f06203.jpg": {
+    "guessed_classnames": {
+      "1": "Humulus lupulus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Humulus lupulus\"}"
+  },
+  "plantnet/1356781/train/963741768609fc3dca1579bc151538305f1a56df.jpg": {
+    "guessed_classnames": {
+      "1": "Humulus lupulus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Humulus lupulus\"}"
+  },
+  "plantnet/1360550/train/13c4d8afde52744ebcbf925e6f89ace2d71d59df.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360550/train/1c21f0edd26628ede6cda6e06cda535e052f267e.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360550/train/ea9dd3f88013127aaa0e472e2bbdbb52f8a7eec1.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/08333be62e60a7ee4073c9c0efb25e755f569364.jpg": {
+    "guessed_classnames": {
+      "1": "Atropa belladonna"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Atropa belladonna\"\n}"
+  },
+  "plantnet/1360555/train/0ba46f500249cd890e8d208059ec54ba175fa664.jpg": {
+    "guessed_classnames": {
+      "1": "Atropa belladonna"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Atropa belladonna\"}"
+  },
+  "plantnet/1360555/train/1254af79cbb8756809a8b85743faed02e2a7568d.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyoscyamus niger\"\n}"
+  },
+  "plantnet/1360555/train/26067429ab4e3c67088c209565680341614338b9.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/31cf4425452fd8f01cca120097aa3c65fd395f77.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/330b42ae2ee5f7c908f8fa3aef26d3a760d16be3.jpg": {
+    "guessed_classnames": {
+      "1": "Atropa belladonna"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Atropa belladonna\"}"
+  },
+  "plantnet/1360555/train/33c55cf410e88e0456bf63c4972669aa3f22a547.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/364cffe4443ed7bcc5da109783389f093f5b8fe2.jpg": {
+    "guessed_classnames": {
+      "1": "Atropa belladonna"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Atropa belladonna\"}"
+  },
+  "plantnet/1360555/train/4763e4c0874df692cc5a4bd3d6390d1068d87149.jpg": {
+    "guessed_classnames": {
+      "1": "Henbane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Henbane\"}"
+  },
+  "plantnet/1360555/train/4c4707ca452d99606849c8813c7667d1a48017ac.jpg": {
+    "guessed_classnames": {
+      "1": "Henbane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Henbane\"\n}"
+  },
+  "plantnet/1360555/train/58e28d21dc784daee9ce2a41760bf8c88029a2aa.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/5b40e9a9619b6bb5a88fe2ad5f9e89db057751f1.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/66797c15df9ece0d0b9b8afd28f2a12f8bf196ad.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/70e7ae8fce1d2648d187ac6b01a3580753f9b586.jpg": {
+    "guessed_classnames": {
+      "1": "Henbane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Henbane\"}"
+  },
+  "plantnet/1360555/train/80496688d108810bbe463cba996ae715915d843b.jpg": {
+    "guessed_classnames": {
+      "1": "Atropa belladonna"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Atropa belladonna\"}"
+  },
+  "plantnet/1360555/train/9144d1bfb467c1513f67402c6b1371fbaca314b5.jpg": {
+    "guessed_classnames": {
+      "1": "Aconitum napellus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aconitum napellus\"\n}"
+  },
+  "plantnet/1360555/train/92ed09e0c44bb23b2f03492c4092022475ae9de1.jpg": {
+    "guessed_classnames": {
+      "1": "Henbane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Henbane\"}"
+  },
+  "plantnet/1360555/train/93e3d416e8f520678b1ce562839c8de1824d195c.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/9be8682cbc7d0399d1ced9ae77c09af5f80b437d.jpg": {
+    "guessed_classnames": {
+      "1": "Henbane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Henbane\"\n}"
+  },
+  "plantnet/1360555/train/a07ca16e627b56c3f01850c5de63c0f09450bcd4.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/b00686c2e858722a3569f6424dc5a9f527c8ad62.jpg": {
+    "guessed_classnames": {
+      "1": "Digitalis purpurea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Digitalis purpurea\"\n}"
+  },
+  "plantnet/1360555/train/b356292302ac3a96134fd508907d9509b0dc76f3.jpg": {
+    "guessed_classnames": {
+      "1": "Henbane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Henbane\"}"
+  },
+  "plantnet/1360555/train/b3f73def524cea078e6c04aa9c9bc081d9e9dc92.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyoscyamus niger\"\n}"
+  },
+  "plantnet/1360555/train/b60ea18319d32f555e3c9610bb0cdd117d2fc51a.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/b890c912866964f60dca2484c5b9b0de6cd9a781.jpg": {
+    "guessed_classnames": {
+      "1": "Hibiscus trionum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hibiscus trionum\"\n}"
+  },
+  "plantnet/1360555/train/c0a02a6f1e2e69f3feef6c825efaa473a4b132c2.jpg": {
+    "guessed_classnames": {
+      "1": "Lamium purpureum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamium purpureum\"}"
+  },
+  "plantnet/1360555/train/c6ed064529170d4b2ea018b1efd9c43c771ba889.jpg": {
+    "guessed_classnames": {
+      "1": "Solanum nigrum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Solanum nigrum\"}"
+  },
+  "plantnet/1360555/train/e77f69cf22a49a5726a2ff2b3ab6642054f75187.jpg": {
+    "guessed_classnames": {
+      "1": "Brugmansia sanguinea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Brugmansia sanguinea\"\n}"
+  },
+  "plantnet/1360555/train/e7a94a16b85b2c47f4cc68bbbd0c6ae719a86eb4.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyoscyamus niger\"}"
+  },
+  "plantnet/1360555/train/fe70b4cacdf2606b924e8a718717356368e15132.jpg": {
+    "guessed_classnames": {
+      "1": "Hyoscyamus niger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyoscyamus niger\"}"
+  },
+  "plantnet/1357652/train/14fc016f0a328a3cb6f173d35e7f43bae5ba6155.jpg": {
+    "guessed_classnames": {
+      "1": "Hawkbit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hawkbit\"}"
+  },
+  "plantnet/1357652/train/6998099860ca51e8204f331c0217113bee022800.jpg": {
+    "guessed_classnames": {
+      "1": "Taraxacum officinale"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Taraxacum officinale\"\n}"
+  },
+  "plantnet/1357652/train/b76131d261a282e04824175e371dab6c9c2f4138.jpg": {
+    "guessed_classnames": {
+      "1": "Taraxacum officinale"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Taraxacum officinale\"}"
+  },
+  "plantnet/1357652/train/f7e95e338615bc7de189f573801d12dba8cdb906.jpg": {
+    "guessed_classnames": {
+      "1": "Dandelion"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dandelion\"}"
+  },
+  "plantnet/1393241/train/0112974b1715edacda71a403321e58e50f8a577b.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum calycinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum calycinum\"}"
+  },
+  "plantnet/1393241/train/2615b0fd886ddda1a76d619c5360ec8205a0b13c.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum calycinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum calycinum\"}"
+  },
+  "plantnet/1393241/train/29c0fb1e698971250fef49110621748aec3f644a.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum calycinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hypericum calycinum\"}"
+  },
+  "plantnet/1393241/train/8efb7e8ed91959afe018eec4bbfb2d01d82fa4dc.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1393241/train/9116a396044481c9863044a42cb1684efc9fdfca.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum calycinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum calycinum\"}"
+  },
+  "plantnet/1356022/train/347e94d704245addf8c53c0b73e84783d5b11181.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hypericum perforatum\"\n}"
+  },
+  "plantnet/1356022/train/3dfe4cd46ff78a12bb778875b6d6b5644f270e4e.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hypericum perforatum\"}"
+  },
+  "plantnet/1356022/train/6c59ca6b79ff15b7ae50eab1ddf85f0418278d0d.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1356022/train/e53facaf8b79afdbd5f6cf794cacfab8b492b7a9.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hypericum perforatum\"}"
+  },
+  "plantnet/1356022/train/fc30b56c284850837ee60e750c87153ea9051591.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1358710/train/03c200b0230001c367f3a1c68e5589338e6b4f41.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hypericum perforatum\"\n}"
+  },
+  "plantnet/1358710/train/07f9c1f4ebd7849eb570d1763a84937edfb670d3.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1358710/train/17c05201a9487c3024001ab1be6ab8d109790225.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1358710/train/7db99d8d99c79c1c49d7bf67b257ebb38d8b2677.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1358710/train/8f7e42739ce6103c6abfda180f35ba557ecd8631.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1358710/train/93cf0816e81394a50e9185d1c00c465d60ebec75.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1358710/train/9a284c187bc992b03722a89311767a3b77e59cb1.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hypericum perforatum\"\n}"
+  },
+  "plantnet/1358710/train/9cae47f3251f1fe33634e007548d7aab62952977.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Hypericum perforatum\"\n}"
+  },
+  "plantnet/1358710/train/a273a0ea701142bc7050cf542d07d1500b62f8d4.jpg": {
+    "guessed_classnames": {
+      "1": "Mentha spicata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mentha spicata\"}"
+  },
+  "plantnet/1358710/train/c7aca8a21131246c45f279ac6c9b9e9918df9cc4.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hypericum perforatum\"}"
+  },
+  "plantnet/1358710/train/f6bb8c13a32747e1343fde5061d7c0a66b4ad3b3.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1398515/train/3369526bbc540d9bef16ce6da7386a6e81fcaae2.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum calycinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hypericum calycinum\"}"
+  },
+  "plantnet/1398515/train/4fdc9530a67321a2a2dc236462ed127323154f4e.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum patulum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hypericum patulum\"}"
+  },
+  "plantnet/1398515/train/6a845536cc5082d43ac3399c92509572a50b9a54.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1398515/train/71c27fc62f7875a801d46483859de8db5fdbbcb1.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hypericum perforatum\"\n}"
+  },
+  "plantnet/1398515/train/7d53dbbbd0c3deada51533b25a6247c2b78d2739.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum calycinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum calycinum\"}"
+  },
+  "plantnet/1398515/train/981deb05943086d5caadac1597514c45aafd25c9.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum calycinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum calycinum\"}"
+  },
+  "plantnet/1398515/train/b41f09ea54b1128debf39ecbc017b8fb202e1fe1.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hypericum perforatum\"}"
+  },
+  "plantnet/1398515/train/bf74671b51f181eeaca1b8c26980be317db39fe8.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hypericum perforatum\"}"
+  },
+  "plantnet/1398515/train/cd5f3c9b6375a05a5cd6eca648adab24c0513a64.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hypericum perforatum\"\n}"
+  },
+  "plantnet/1398515/train/d454ba7fa6861d2736f4df7a03acc3e0adf49233.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum patulum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hypericum patulum\"}"
+  },
+  "plantnet/1398515/train/de134d824d9b7e244c6e7f54f4aaa8c1e6fd4645.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hypericum perforatum\"}"
+  },
+  "plantnet/1398515/train/e3b5f93546bd3e45d0f6e348f822c569ec465a11.jpg": {
+    "guessed_classnames": {
+      "1": "Hypericum perforatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hypericum perforatum\"\n}"
+  },
+  "plantnet/1397420/train/000e35d1530f746c92bf8e555ec967fc24f82766.jpg": {
+    "guessed_classnames": {
+      "1": "Lactuca perennis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lactuca perennis\"}"
+  },
+  "plantnet/1397420/train/24cfeb65ef36939bdf63c635a5d52716b0bfda5c.jpg": {
+    "guessed_classnames": {
+      "1": "Cichorium intybus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cichorium intybus\"}"
+  },
+  "plantnet/1397420/train/bda1b85582ad3dd50bb30f8f9c46109cd9870f69.jpg": {
+    "guessed_classnames": {
+      "1": "Arugula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Arugula\"}"
+  },
+  "plantnet/1397420/train/fdd4e192d4d29cc5daee0202882f76021c07ca8c.jpg": {
+    "guessed_classnames": {
+      "1": "Chicory"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chicory\"}"
+  },
+  "plantnet/1364173/train/473372d5c64a006c10d87ae188c53474c2a0d824.jpg": {
+    "guessed_classnames": {
+      "1": "Taraxacum officinale"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Taraxacum officinale\"}"
+  },
+  "plantnet/1364173/train/7bb9b171a08795372a987dc14c9730e37cda731f.jpg": {
+    "guessed_classnames": {
+      "1": "Lactuca serriola"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lactuca serriola\"}"
+  },
+  "plantnet/1364173/train/7c3ee30711d97e3d5fc040263ea9fe77ab24f672.jpg": {
+    "guessed_classnames": {
+      "1": "Plantago major"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Plantago major\"}"
+  },
+  "plantnet/1364173/train/997a4ab43bfe680a2963f47abbbd8c6860ca5420.jpg": {
+    "guessed_classnames": {
+      "1": "Lactuca serriola"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lactuca serriola\"\n}"
+  },
+  "plantnet/1364173/train/c108f18e43386d5a252ffc9e0c10221182ed35e5.jpg": {
+    "guessed_classnames": {
+      "1": "Lactuca serriola"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lactuca serriola\"\n}"
+  },
+  "plantnet/1356111/train/16874543fe809e2a250a55611340b2c4007cf61e.jpg": {
+    "guessed_classnames": {
+      "1": "Henbit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Henbit\"}"
+  },
+  "plantnet/1356111/train/51112715c0c65b0de101d9727732cc8021cd14f7.jpg": {
+    "guessed_classnames": {
+      "1": "Lamium amplexicaule"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Lamium amplexicaule\"\n}"
+  },
+  "plantnet/1356111/train/e0396c5654e03e000d9cb993dcfa6d749a1704d0.jpg": {
+    "guessed_classnames": {
+      "1": "Henbit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Henbit\"}"
+  },
+  "plantnet/1393449/train/8aca93239c6b803fcd1276a9ab066c6be4338a45.jpg": {
+    "guessed_classnames": {
+      "1": "Lathraea squamaria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lathraea squamaria\"}"
+  },
+  "plantnet/1393449/train/9814ab99d3a19c1f5828a0d4f19d5863ea252a62.jpg": {
+    "guessed_classnames": {
+      "1": "Lathraea clandestina"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lathraea clandestina\"}"
+  },
+  "plantnet/1393449/train/b384e945b487a37ad9fd6f5d46d4651426810584.jpg": {
+    "guessed_classnames": {
+      "1": "Lathraea clandestina"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lathraea clandestina\"}"
+  },
+  "plantnet/1393449/train/effc3628d21017f27bd1c9cfe3e90c70b68a11b4.jpg": {
+    "guessed_classnames": {
+      "1": "Lathraea clandestina"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lathraea clandestina\"\n}"
+  },
+  "plantnet/1393450/train/5aab2da991322b73b5d4f7e17f1359d95fa7095a.jpg": {
+    "guessed_classnames": {
+      "1": "Listera cordata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Listera cordata\"}"
+  },
+  "plantnet/1393450/train/c10a65b27fb0c2d2c1cd617fdb1ce557065dd768.jpg": {
+    "guessed_classnames": {
+      "1": "Lathraea squamaria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lathraea squamaria\"}"
+  },
+  "plantnet/1393450/train/c13a31f816e1292b0b35bc7de1e8c03ccb24f861.jpg": {
+    "guessed_classnames": {
+      "1": "Conopholis americana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Conopholis americana\"}"
+  },
+  "plantnet/1393450/train/ff9aabe44242a1cc061bc9a6579388a8d7f1921d.jpg": {
+    "guessed_classnames": {
+      "1": "Lathraea squamaria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lathraea squamaria\"}"
+  },
+  "plantnet/1356126/train/5f649a30ab951965c87b58ff9922cb675fb40d22.jpg": {
+    "guessed_classnames": {
+      "1": "Lavandula angustifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lavandula angustifolia\"}"
+  },
+  "plantnet/1356126/train/8c72ff748a1d925cadc7723765809ebf29be569e.jpg": {
+    "guessed_classnames": {
+      "1": "Lavandula stoechas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lavandula stoechas\"\n}"
+  },
+  "plantnet/1356126/train/d4b518cda3e58fb394ddc03c40b59ba008b542d0.jpg": {
+    "guessed_classnames": {
+      "1": "Unknown"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Unknown\"}"
+  },
+  "plantnet/1393466/train/0bdd4e5a6681647c469fcfc3906c8f67609cade5.jpg": {
+    "guessed_classnames": {
+      "1": "Lavandula angustifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lavandula angustifolia\"\n}"
+  },
+  "plantnet/1393466/train/35580d3fb47a68321c6c5ca823457e4b1eddfcf7.jpg": {
+    "guessed_classnames": {
+      "1": "Lavandula angustifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lavandula angustifolia\"}"
+  },
+  "plantnet/1393466/train/5c39a4cf16f3399a49d6821c490d8b1c3b8edf88.jpg": {
+    "guessed_classnames": {
+      "1": "Lavandula angustifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lavandula angustifolia\"}"
+  },
+  "plantnet/1393466/train/a33cef913bed8a7d7158ab4aadc1de0858d1dd47.jpg": {
+    "guessed_classnames": {
+      "1": "Artemisia tridentata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Artemisia tridentata\"}"
+  },
+  "plantnet/1393466/train/c124bf100e00b5ae35c52f7b097e58ec208d6bab.jpg": {
+    "guessed_classnames": {
+      "1": "Artemisia absinthium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Artemisia absinthium\"\n}"
+  },
+  "plantnet/1393466/train/f48c649e001bcf1250fd71e3183831ed621d3e68.jpg": {
+    "guessed_classnames": {
+      "1": "Lavandula angustifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lavandula angustifolia\"}"
+  },
+  "plantnet/1356692/train/307bb76cfb8df2cc4f1af2009ed53f6065e7b1a6.jpg": {
+    "guessed_classnames": {
+      "1": "Lithodora diffusa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lithodora diffusa\"}"
+  },
+  "plantnet/1356692/train/96f6dba81fba3b58ae3fec082127182df29c5b43.jpg": {
+    "guessed_classnames": {
+      "1": "Echium plantagineum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Echium plantagineum\"}"
+  },
+  "plantnet/1356692/train/a302a9dd09f45aa93a090fb94b0e81004706ea2d.jpg": {
+    "guessed_classnames": {
+      "1": "Echium plantagineum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Echium plantagineum\"}"
+  },
+  "plantnet/1356692/train/a475f8e5ca31aa2b7be60247bbfa5e13e9f65241.jpg": {
+    "guessed_classnames": {
+      "1": "Pulmonaria officinalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pulmonaria officinalis\"}"
+  },
+  "plantnet/1356692/train/e8e3d0dea1646352a659c112ba3c3a083a86907b.jpg": {
+    "guessed_classnames": {
+      "1": "Echium plantagineum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Echium plantagineum\"}"
+  },
+  "plantnet/1356692/train/f423acf0727b3f91ac32a43b496b63ccb13116c8.jpg": {
+    "guessed_classnames": {
+      "1": "Echium plantagineum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Echium plantagineum\"}"
+  },
+  "plantnet/1393725/train/0ea98a20361676652e667461244853b6491c775d.jpg": {
+    "guessed_classnames": {
+      "1": "Maianthemum canadense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Maianthemum canadense\"}"
+  },
+  "plantnet/1393725/train/61a92b110509f4734a9d5b6caac5d99e8b0c25c5.jpg": {
+    "guessed_classnames": {
+      "1": "Maianthemum bifolium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Maianthemum bifolium\"}"
+  },
+  "plantnet/1393725/train/9a94e412c9be71cd706992aefc3b416759b2dcd5.jpg": {
+    "guessed_classnames": {
+      "1": "Maianthemum bifolium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Maianthemum bifolium\"}"
+  },
+  "plantnet/1393725/train/c6851aa1faa3ea37ec2cd8292dda5d8c1d7a5bd7.jpg": {
+    "guessed_classnames": {
+      "1": "Maianthemum dilatatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Maianthemum dilatatum\"}"
+  },
+  "plantnet/1393846/train/35c2f031ad9414caa958ec45b8cf896c227e436a.jpg": {
+    "guessed_classnames": {
+      "1": "Stellaria media"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Stellaria media\"}"
+  },
+  "plantnet/1393846/train/469f5ed4b98e45bf88243874b0681d7370c76512.jpg": {
+    "guessed_classnames": {
+      "1": "Cerastium fontanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cerastium fontanum\"}"
+  },
+  "plantnet/1393846/train/52fc755fb17e3596b5408c2d4200e176d6fce14f.jpg": {
+    "guessed_classnames": {
+      "1": "Stellaria media"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Stellaria media\"}"
+  },
+  "plantnet/1372016/train/1973fa5e596676fc35fe51e8bf632c79e2a4c229.jpg": {
+    "guessed_classnames": {
+      "1": "Morinda citrifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Morinda citrifolia\"}"
+  },
+  "plantnet/1372016/train/4949b92b598d9d4a3535065dda25555ae8aaa76d.jpg": {
+    "guessed_classnames": {
+      "1": "Morinda citrifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Morinda citrifolia\"}"
+  },
+  "plantnet/1372016/train/a3b4094dfa5aab4317996e49d94748424684916e.jpg": {
+    "guessed_classnames": {
+      "1": "Morinda citrifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Morinda citrifolia\"}"
+  },
+  "plantnet/1372016/train/a7932e1099538345b43661de4213a731f12256e6.jpg": {
+    "guessed_classnames": {
+      "1": "Ficus carica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ficus carica\"\n}"
+  },
+  "plantnet/1398041/train/4f14d87073592ede30eb3a5aaf88b06090d20ef0.jpg": {
+    "guessed_classnames": {
+      "1": "Anacamptis pyramidalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Anacamptis pyramidalis\"}"
+  },
+  "plantnet/1398041/train/5cc00f89f2bebe3cf186c3c35e4cf688f00e3bf6.jpg": {
+    "guessed_classnames": {
+      "1": "Orchis militaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Orchis militaris\"}"
+  },
+  "plantnet/1398041/train/5e0ffa57259d03f2951459339a0f82f7770cb94d.jpg": {
+    "guessed_classnames": {
+      "1": "Anacamptis pyramidalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Anacamptis pyramidalis\"}"
+  },
+  "plantnet/1398041/train/7b3a7e5a1c4da81d9de8ad686c7ed40f9352b6c7.jpg": {
+    "guessed_classnames": {
+      "1": "Orchis militaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Orchis militaris\"}"
+  },
+  "plantnet/1398041/train/869b0c37c921f8ab4e3938bca6abe91978b7c20c.jpg": {
+    "guessed_classnames": {
+      "1": "Pyramidal Orchid"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pyramidal Orchid\"}"
+  },
+  "plantnet/1398041/train/8d5eb2601200871c648e4f618a798ccfb4a56669.jpg": {
+    "guessed_classnames": {
+      "1": "Orchis militaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Orchis militaris\"}"
+  },
+  "plantnet/1398041/train/91e0b3e689d05d22482fd20f93c921cb824fe787.jpg": {
+    "guessed_classnames": {
+      "1": "Neotinea tridentata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Neotinea tridentata\"}"
+  },
+  "plantnet/1398041/train/96c4bddc89a948669ea458a2f1b6c1a8c7eae8e9.jpg": {
+    "guessed_classnames": {
+      "1": "Orchis militaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Orchis militaris\"}"
+  },
+  "plantnet/1398041/train/a0da84ff559e09581248e02398fd3129acaa751a.jpg": {
+    "guessed_classnames": {
+      "1": "Orchis simia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Orchis simia\"}"
+  },
+  "plantnet/1398041/train/daa9af15212213fdf2a117428325a9d49075f1b8.jpg": {
+    "guessed_classnames": {
+      "1": "Orchis italica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Orchis italica\"\n}"
+  },
+  "plantnet/1398041/train/fd5d531d2cb0df149828cd8cd271ac592fe476f8.jpg": {
+    "guessed_classnames": {
+      "1": "Dactylorhiza fuchsii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dactylorhiza fuchsii\"}"
+  },
+  "plantnet/1393946/train/052a17d935874fd3d8baec4cf225f99002eaaeba.jpg": {
+    "guessed_classnames": {
+      "1": "Orchis purpurea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Orchis purpurea\"}"
+  },
+  "plantnet/1393946/train/327a935433fc9a0a607c02721aab5775fa144c8f.jpg": {
+    "guessed_classnames": {
+      "1": "Neotinea ustulata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Neotinea ustulata\"\n}"
+  },
+  "plantnet/1393946/train/a0bdd2099d2259a115d71b101d6922fa7b6f5365.jpg": {
+    "guessed_classnames": {
+      "1": "Orchis papilionacea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Orchis papilionacea\"}"
+  },
+  "plantnet/1393946/train/eac896def4760df0e0be3adb3ff724d079503736.jpg": {
+    "guessed_classnames": {
+      "1": "Neotinea ustulata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Neotinea ustulata\"}"
+  },
+  "plantnet/1394120/train/1de0d70f705cf75e883cff30faf1051df743e7d0.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys insectifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ophrys insectifera\"}"
+  },
+  "plantnet/1394120/train/32597cc29e84806da9771a87e2bd644a90130491.jpg": {
+    "guessed_classnames": {
+      "1": "Fuchsia magellanica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fuchsia magellanica\"}"
+  },
+  "plantnet/1394120/train/3380b5d53884cb8523169d0108f95677ecf65e6a.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys apifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ophrys apifera\"}"
+  },
+  "plantnet/1394120/train/9da45c0805ba8668f17fa8672abe20e715d88f43.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys tenthredinifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ophrys tenthredinifera\"}"
+  },
+  "plantnet/1394120/train/e2fd3402c729de9530cfc4de0da2319aaf6ddd7d.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys apifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ophrys apifera\"}"
+  },
+  "plantnet/1394120/train/f2e4e334c6f715ec305647e78c5571daef29629d.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys apifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ophrys apifera\"}"
+  },
+  "plantnet/1361666/train/2b475d1238e22141a48e41421f3661d81ec087bd.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys apifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ophrys apifera\"}"
+  },
+  "plantnet/1361666/train/41d6ad4631950a36292bd54d20a6adcfa0ae7827.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys apifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ophrys apifera\"}"
+  },
+  "plantnet/1361666/train/6b7918af448a4a141e72f857f9c7a2ca0d603119.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys apifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ophrys apifera\"}"
+  },
+  "plantnet/1361666/train/8a53f4e8900c99dcdff515c9170c9d4426474ca7.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys apifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ophrys apifera\"}"
+  },
+  "plantnet/1361666/train/91e488c7f5fe0317512cfbe7037b1029cab01449.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys tenthredinifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ophrys tenthredinifera\"}"
+  },
+  "plantnet/1361666/train/a01658614bd6f24faef5326d3ec84935082d79c6.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys apifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ophrys apifera\"}"
+  },
+  "plantnet/1361666/train/edca106fb149b37345b50f7bb0b69dd86184ec26.jpg": {
+    "guessed_classnames": {
+      "1": "Ophrys insectifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ophrys insectifera\"}"
+  },
+  "plantnet/1363126/train/4b4141eaccd0d46baa39104de835d7081c8d291a.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Papaver rhoeas\"}"
+  },
+  "plantnet/1363126/train/59eebe25a30e1483ca152d8267c6a912bc3f8b45.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Papaver rhoeas\"}"
+  },
+  "plantnet/1363126/train/77411aabd5aecc4d59acd5333f7e918ccb561671.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Papaver rhoeas\"}"
+  },
+  "plantnet/1363126/train/7ccc919cc198016b1088e7b29aa6e5f8f2324a99.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Papaver rhoeas\"}"
+  },
+  "plantnet/1363126/train/dd038af8cc9aba7906d02a15891282f0521e31a2.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Papaver rhoeas\"}"
+  },
+  "plantnet/1363128/train/97904f7be30517494892de6be278ee3ea1ad36bb.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Papaver rhoeas\"}"
+  },
+  "plantnet/1363128/train/ef30d51055dec89bce15fb9ced8a61c42b2d4150.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Papaver rhoeas\"}"
+  },
+  "plantnet/1363128/train/f9772e4c593c20e3fdc54485db96593faafef7b5.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver somniferum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Papaver somniferum\"\n}"
+  },
+  "plantnet/1363130/train/1dd0704746c63e31469524829578b9111db59c40.jpg": {
+    "guessed_classnames": {
+      "1": "Lactuca sativa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lactuca sativa\"\n}"
+  },
+  "plantnet/1363130/train/30ea7e5dc61a8d9b99332b49c2a0458a24206960.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Papaver rhoeas\"}"
+  },
+  "plantnet/1363130/train/7d79ecec363f58d8ddd640a5c0adafd12cee4ff1.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Papaver rhoeas\"\n}"
+  },
+  "plantnet/1363130/train/87dc6b819493725600867a6c42b6df7b7808658e.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver somniferum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Papaver somniferum\"\n}"
+  },
+  "plantnet/1363130/train/acd2d72716d82b1dd221a16894cbec9c9dae2e34.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver somniferum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Papaver somniferum\"\n}"
+  },
+  "plantnet/1363130/train/b8114f9b65e74507ebe82c952d589389b8a0f3f3.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver somniferum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Papaver somniferum\"}"
+  },
+  "plantnet/1363130/train/d57d4c1610ff294a475fb51cf6a9c396ad0ea1bb.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver somniferum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Papaver somniferum\"\n}"
+  },
+  "plantnet/1363130/train/dd9aa57236fd1b3e65600b346377d5709fe28ac1.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Papaver rhoeas\"}"
+  },
+  "plantnet/1363130/train/e78c342a2bb7dc640d7e91da20fedc1089e88632.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver somniferum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Papaver somniferum\"\n}"
+  },
+  "plantnet/1363130/train/f19cc595029d719108f8ad1ee71595c0d1f50303.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver somniferum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Papaver somniferum\"}"
+  },
+  "plantnet/1355932/train/117ae7f2bf8cf463ee02317b91cb99b60bd0c7f1.jpg": {
+    "guessed_classnames": {
+      "1": "Pelargonium graveolens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pelargonium graveolens\"}"
+  },
+  "plantnet/1355932/train/1f58e18c57ea9f1fdfa8e83a83675c6f8eaecec1.jpg": {
+    "guessed_classnames": {
+      "1": "Pelargonium graveolens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pelargonium graveolens\"\n}"
+  },
+  "plantnet/1355932/train/bf41e421e37ac1ec602877c21e4bbd09995a74a7.jpg": {
+    "guessed_classnames": {
+      "1": "Pelargonium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pelargonium\"}"
+  },
+  "plantnet/1394454/train/29107e0bdde8280275020a5c595224a0654755f8.jpg": {
+    "guessed_classnames": {
+      "1": "Pelargonium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pelargonium\"}"
+  },
+  "plantnet/1394454/train/46b2994ce6806545d67596e188733c0537c04bd6.jpg": {
+    "guessed_classnames": {
+      "1": "Pelargonium x hortorum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pelargonium x hortorum\"\n}"
+  },
+  "plantnet/1394454/train/a5583d36a0df432794beff2c171d4bac552dedcd.jpg": {
+    "guessed_classnames": {
+      "1": "Pelargonium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pelargonium\"}"
+  },
+  "plantnet/1394454/train/c33a289c9c8cc9d7d5a3a7c233249a5a17ddd447.jpg": {
+    "guessed_classnames": {
+      "1": "Pelargonium zonale"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pelargonium zonale\"\n}"
+  },
+  "plantnet/1409215/train/1f5e9a7ea31c660f2c44b4343bd7b3e4f63accc3.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia argyreia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Peperomia argyreia\"}"
+  },
+  "plantnet/1409215/train/41a8f17b50cda2de5118685e090f540e7d07f9ab.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia polybotrya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Peperomia polybotrya\"\n}"
+  },
+  "plantnet/1409215/train/59c8bb50b671f1a576274d870d31555ee75d68b2.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia argyreia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peperomia argyreia\"}"
+  },
+  "plantnet/1409215/train/5f7aff9a0b347b7aec801280d922e11b71fd9681.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia caperata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Peperomia caperata\"}"
+  },
+  "plantnet/1409215/train/aa0c2e73fef8cc4f342dc807dda9202fa45db88a.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia caperata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Peperomia caperata\"}"
+  },
+  "plantnet/1409215/train/ac37b7aa6aaca6742a84a7f5c8e64426ec5c17b2.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia polybotrya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peperomia polybotrya\"}"
+  },
+  "plantnet/1402920/train/4d6ff926d497c595ad302e4809a674bfe063f1fa.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia obtusifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Peperomia obtusifolia\"}"
+  },
+  "plantnet/1402920/train/625462285a75182747f1ef7f769891b3db0c4b13.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia polybotrya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Peperomia polybotrya\"}"
+  },
+  "plantnet/1402920/train/86686951efd77aaf1cfac727508ad4b01184a18d.jpg": {
+    "guessed_classnames": {
+      "1": "Cotyledon tomentosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cotyledon tomentosa\"}"
+  },
+  "plantnet/1402920/train/97bb2cb29e10c1a03f02f27e4816a13e0a48d153.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia obtusifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Peperomia obtusifolia\"\n}"
+  },
+  "plantnet/1402920/train/9e13d36a5b63a8d16c204fc013619c1983cac78c.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia obtusifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Peperomia obtusifolia\"\n}"
+  },
+  "plantnet/1402920/train/9f5d51e97ccc1640bc95a59f6be292906a38e502.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia obtusifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Peperomia obtusifolia\"}"
+  },
+  "plantnet/1402920/train/a94be2a524385fb7e0dd8cd3231df9d7e1605eaf.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia obtusifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peperomia obtusifolia\"}"
+  },
+  "plantnet/1402920/train/f58a672a9902931bbe631ac026825e9dfc43628b.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia polybotrya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Peperomia polybotrya\"\n}"
+  },
+  "plantnet/1376726/train/01dd28bdc198c3617562d1b4c9478e67f068b43d.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia polybotrya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peperomia polybotrya\"}"
+  },
+  "plantnet/1376726/train/21880887d3d3178c5e1a7544d820995017333a6a.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia polybotrya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peperomia polybotrya\"}"
+  },
+  "plantnet/1376726/train/5c8a112cde10c25fb29f29a7ae872c5e96c67eb3.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia polybotrya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Peperomia polybotrya\"\n}"
+  },
+  "plantnet/1376726/train/b5df3ddff865f7a2a0b4409d446d6a0a2f5cf545.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia polybotrya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peperomia polybotrya\"}"
+  },
+  "plantnet/1376726/train/ee8096d936bd8d13ac204bfed11535caf6f53b75.jpg": {
+    "guessed_classnames": {
+      "1": "Peperomia polybotrya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peperomia polybotrya\"}"
+  },
+  "plantnet/1398592/train/1937b759d37abb9809309b0ec74172cd5f593230.jpg": {
+    "guessed_classnames": {
+      "1": "Russian Sage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Russian Sage\"}"
+  },
+  "plantnet/1398592/train/1a6b680faeb403fed5cf9bff49243c147cb62aae.jpg": {
+    "guessed_classnames": {
+      "1": "Artemisia schmidtiana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Artemisia schmidtiana\"\n}"
+  },
+  "plantnet/1398592/train/381bc4fb0eaad0728e15ed6cd91a5e5d5f4ecc46.jpg": {
+    "guessed_classnames": {
+      "1": "Artemisia absinthium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Artemisia absinthium\"}"
+  },
+  "plantnet/1398592/train/deb0576ecb42f722738ae8d98ea692c9297859fa.jpg": {
+    "guessed_classnames": {
+      "1": "Salvia leucantha"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Salvia leucantha\"}"
+  },
+  "plantnet/1363490/train/09a6cdfe079913023c79140023a80769813fe524.jpg": {
+    "guessed_classnames": {
+      "1": "Miscanthus sinensis 'Variegatus'"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Miscanthus sinensis 'Variegatus'\"\n}"
+  },
+  "plantnet/1363490/train/13385f256f39595b523173e25d3a585b84e6327a.jpg": {
+    "guessed_classnames": {
+      "1": "Miscanthus sinensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Miscanthus sinensis\"}"
+  },
+  "plantnet/1363490/train/63188d5365c304b076aa2928d510d3026e1a6225.jpg": {
+    "guessed_classnames": {
+      "1": "Phalaris arundinacea 'Picta'"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Phalaris arundinacea 'Picta'\"\n}"
+  },
+  "plantnet/1363490/train/63dfd8009b75cf3d6a028ffcc95baf6d540d42da.jpg": {
+    "guessed_classnames": {
+      "1": "Dracaena reflexa 'Song of India'"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dracaena reflexa 'Song of India'\"\n}"
+  },
+  "plantnet/1363490/train/9410e48eb19142e06c51303baf3b986a3c49a792.jpg": {
+    "guessed_classnames": {
+      "1": "Phalaris arundinacea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Phalaris arundinacea\"}"
+  },
+  "plantnet/1363490/train/9523bcbcbe941b42bc60783a653b69ae29dbce33.jpg": {
+    "guessed_classnames": {
+      "1": "Liriope muscari 'Variegata'"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Liriope muscari 'Variegata'\"}"
+  },
+  "plantnet/1363490/train/b31e444fc0af213ba948d75a7d7e6dc208ddbc3a.jpg": {
+    "guessed_classnames": {
+      "1": "Dracaena reflexa 'Song of India'"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dracaena reflexa 'Song of India'\"}"
+  },
+  "plantnet/1363490/train/c4e4cde156042807b010745db7aa39e7eb48d021.jpg": {
+    "guessed_classnames": {
+      "1": "Phalaris arundinacea 'Picta'"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Phalaris arundinacea 'Picta'\"\n}"
+  },
+  "plantnet/1389231/train/0b2d6f441fe050fcc7f8b5abeed53a4d2e48553e.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum spectabile"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum spectabile\"}"
+  },
+  "plantnet/1389231/train/31a0fe64ead0652d92efd231f39827365ca37590.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum spurium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sedum spurium\"\n}"
+  },
+  "plantnet/1389231/train/7c60b7adca95f99c0066909a3ebd957444f98113.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum morganianum\"}"
+  },
+  "plantnet/1389231/train/ddabc394882c3d94b9d3cec5c647ea64545e64dc.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum spectabile"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sedum spectabile\"}"
+  },
+  "plantnet/1408961/train/205eaf79f607cf5e20f1119dd2f575e93eeca36e.jpg": {
+    "guessed_classnames": {
+      "1": "Schefflera actinophylla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Schefflera actinophylla\"\n}"
+  },
+  "plantnet/1408961/train/4be5988085791e3e710574af5f6e5bbff28c8ce3.jpg": {
+    "guessed_classnames": {
+      "1": "Schefflera arboricola"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Schefflera arboricola\"}"
+  },
+  "plantnet/1408961/train/55e6939187098cd2353ce3c07c1ef58cefdf2374.jpg": {
+    "guessed_classnames": {
+      "1": "Schefflera actinophylla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Schefflera actinophylla\"}"
+  },
+  "plantnet/1408961/train/5bc880b2dd2e70478c25d3c0fa19ba61b922867f.jpg": {
+    "guessed_classnames": {
+      "1": "Schefflera actinophylla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Schefflera actinophylla\"}"
+  },
+  "plantnet/1408961/train/649541901efff57e1fc711084a0a197f5de57d6b.jpg": {
+    "guessed_classnames": {
+      "1": "Schefflera actinophylla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Schefflera actinophylla\"\n}"
+  },
+  "plantnet/1408961/train/8e4092e9a8099d677eeac82332db2bab650ffa1a.jpg": {
+    "guessed_classnames": {
+      "1": "Schefflera actinophylla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Schefflera actinophylla\"\n}"
+  },
+  "plantnet/1408961/train/ecaedbc74056f68358200253158bad4853401632.jpg": {
+    "guessed_classnames": {
+      "1": "Schefflera actinophylla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Schefflera actinophylla\"}"
+  },
+  "plantnet/1363451/train/21bea75f40992c8736157d996a6850db52f624d4.jpg": {
+    "guessed_classnames": {
+      "1": "Hordeum vulgare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hordeum vulgare\"}"
+  },
+  "plantnet/1363451/train/2251e29701aee1c43e4aedf90eb018aeb763788f.jpg": {
+    "guessed_classnames": {
+      "1": "Equisetum hyemale"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Equisetum hyemale\"}"
+  },
+  "plantnet/1363451/train/3e986063f537424ab481f94a05298065ca372bf1.jpg": {
+    "guessed_classnames": {
+      "1": "Hordeum vulgare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hordeum vulgare\"}"
+  },
+  "plantnet/1363451/train/b25029cec998fd4ebf58d3e9a5a36d06600fd434.jpg": {
+    "guessed_classnames": {
+      "1": "Triticum aestivum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Triticum aestivum\"}"
+  },
+  "plantnet/1363451/train/d466fbfcede0c73abf48a2201ce85658d3d0dc6f.jpg": {
+    "guessed_classnames": {
+      "1": "Hordeum vulgare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hordeum vulgare\"\n}"
+  },
+  "plantnet/1358095/train/0e4dd0373e5b38cab948b31c35b74e00241fea59.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum morganianum\"}"
+  },
+  "plantnet/1358095/train/3f39e83337890ee286e32b4e8ff753867b1377f4.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum album"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum album\"}"
+  },
+  "plantnet/1358095/train/b060e9fd709969ab4fed012c1e4d8239aea86345.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum album"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sedum album\"\n}"
+  },
+  "plantnet/1358095/train/fb17bcfda48003fd8903687eaad07e35d0adeb2e.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sedum morganianum\"\n}"
+  },
+  "plantnet/1358108/train/3d77d0dea26488cc6419cb97422b25ab51b19833.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum acre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum acre\"}"
+  },
+  "plantnet/1358108/train/c6afe7d1014a4e7d96b75072d149ccd00eb0f038.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Sedum morganianum\"\n}"
+  },
+  "plantnet/1358108/train/fb42eec3d46a44d47a6fc5709b39a0648f74a029.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum morganianum\"}"
+  },
+  "plantnet/1363613/train/04d59ec61d46fbd2665f30f1cea2405f98b751af.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum rubrotinctum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Sedum rubrotinctum\"\n}"
+  },
+  "plantnet/1363613/train/26faa8b7b9eb64f307eadc9a047c498b97240383.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum album"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Sedum album\"\n}"
+  },
+  "plantnet/1363613/train/2dc58fbf3eb375373900d7c74bc078cdd7d8d03f.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum spathulifolium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum spathulifolium\"}"
+  },
+  "plantnet/1363613/train/95f010208d00a64c729b5d763709b5f68c59819f.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum album"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum album\"}"
+  },
+  "plantnet/1363613/train/b739f2a052031b67195d892b9026489e82c8890c.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sedum morganianum\"\n}"
+  },
+  "plantnet/1363613/train/ca5785e6707cdce8330829ae2db2e4ff1976eba4.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum album"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum album\"}"
+  },
+  "plantnet/1363613/train/d0207ad5cc2d9e4df85058a11dbdb55165330466.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum album"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum album\"}"
+  },
+  "plantnet/1363613/train/f728f77751a2252e599836e61765486ff65c197a.jpg": {
+    "guessed_classnames": {
+      "1": "Rumex crispus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rumex crispus\"}"
+  },
+  "plantnet/1418547/train/108d09c87635f2f01e9f8e0b7f32bb05ff065ead.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum morganianum\"}"
+  },
+  "plantnet/1418547/train/4ce2a6029e3759e55ea4aa0896b4a9e2758ab46c.jpg": {
+    "guessed_classnames": {
+      "1": "String of Pearls"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"String of Pearls\"\n}"
+  },
+  "plantnet/1418547/train/8618a8f68132e1fb6bf5855ffc10cefe2fa2a918.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum morganianum\"}"
+  },
+  "plantnet/1418547/train/99ec09499f73fc13fa2c393e0b7de1600fb9e613.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum morganianum\"}"
+  },
+  "plantnet/1418547/train/ad1520bf295f7c19efca05e3d380f392d2c55279.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum morganianum\"}"
+  },
+  "plantnet/1418547/train/ca9e1f04e588a6f5867c5d1d4023fd327ebf58a4.jpg": {
+    "guessed_classnames": {
+      "1": "Senecio rowleyanus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Senecio rowleyanus\"}"
+  },
+  "plantnet/1529265/train/01baadee5c6d20f46d3cfa233d84623abe36be41.jpg": {
+    "guessed_classnames": {
+      "1": "Bryophyllum daigremontianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bryophyllum daigremontianum\"}"
+  },
+  "plantnet/1529265/train/452e226c33e21786122c2f17c5f1f29d1735043c.jpg": {
+    "guessed_classnames": {
+      "1": "Kalanchoe blossfeldiana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Kalanchoe blossfeldiana\"\n}"
+  },
+  "plantnet/1529265/train/4c55a340186e805b3b85803cab4b2f03df4a70bb.jpg": {
+    "guessed_classnames": {
+      "1": "Kalanchoe blossfeldiana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Kalanchoe blossfeldiana\"}"
+  },
+  "plantnet/1529265/train/924aec41facd798a262aec1dba0274c66225bb7d.jpg": {
+    "guessed_classnames": {
+      "1": "Kalanchoe fedtschenkoi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Kalanchoe fedtschenkoi\"}"
+  },
+  "plantnet/1358133/train/aa9224d67a4cea1b213f9971a43cee47bdd6db70.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum acre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum acre\"}"
+  },
+  "plantnet/1358133/train/c4b9fd734e163eedab13f6669cc332365531d638.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum morganianum\"}"
+  },
+  "plantnet/1358133/train/c6fea5f34f1fe4e9c77e06d5fe6050c262b66a72.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sedum morganianum\"}"
+  },
+  "plantnet/1358133/train/e55027d2f380357b7966a61cb871d96f0e347975.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum album"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Sedum album\"\n}"
+  },
+  "plantnet/1358133/train/e80a23b725b4bbe8ebaa3fa90f07a3891c2561af.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum rupestre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sedum rupestre\"\n}"
+  },
+  "plantnet/1396165/train/63704efbb4e40e88ab0d0bc72630211c01352cd3.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum rubrotinctum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sedum rubrotinctum\"\n}"
+  },
+  "plantnet/1396165/train/84246a1e1e620d908c3b66c891c279c9a5b07b22.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum acre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sedum acre\"}"
+  },
+  "plantnet/1396165/train/ad515b656ccc05066e0a2edc068f375fb4d1c91b.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum acre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sedum acre\"}"
+  },
+  "plantnet/1413755/train/3b4fbf2d4e68f8c4da486cb31e5e0287c99f2911.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum spathulifolium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Sedum spathulifolium\"\n}"
+  },
+  "plantnet/1413755/train/3de44cd3ede12b2b6845808b58020c14845dbdb6.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum spathulifolium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sedum spathulifolium\"\n}"
+  },
+  "plantnet/1413755/train/c164cf62c5396f9357fa108ed50591105af22722.jpg": {
+    "guessed_classnames": {
+      "1": "Crassula ovata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Crassula ovata\"}"
+  },
+  "plantnet/1413755/train/d1ff94ec7cb06057bfca97b6bde9e543c34294a1.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum morganianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sedum morganianum\"\n}"
+  },
+  "plantnet/1374048/train/41811c8c3b769ab028a2bdc6ff32077f97b107ac.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes erecta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tagetes erecta\"}"
+  },
+  "plantnet/1374048/train/47e815498705f0ed16ad4194840bf7d1c7af140a.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes patula\"}"
+  },
+  "plantnet/1374048/train/84e2139dfa18e415b1329b644246e7976f82afae.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes erecta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tagetes erecta\"\n}"
+  },
+  "plantnet/1374048/train/abbaa601a37b27d787bd274f99f8348ad1d779b2.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tagetes patula\"}"
+  },
+  "plantnet/1374048/train/ae2081c681a106788e1a5534a15a85cf6847175b.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes erecta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tagetes erecta\"}"
+  },
+  "plantnet/1374048/train/c11d7946c9aaef4267ea76e4b36715751eb8c055.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes erecta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tagetes erecta\"}"
+  },
+  "plantnet/1374048/train/c399d54400317384df96efd45cf6360b1721c659.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes erecta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes erecta\"}"
+  },
+  "plantnet/1374048/train/f312d6739fbf9a8975319be3a404fb3ab6064e05.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tagetes patula\"}"
+  },
+  "plantnet/1364159/train/052e1581bb492906347bed1be5a5036887052e1f.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes patula\"}"
+  },
+  "plantnet/1364159/train/1e8c50f6e0e8c3a0b22bdc8ce9ac0c332abdfce9.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes patula\"}"
+  },
+  "plantnet/1364159/train/1f45280b01928accee9f379f5f5d7f4ee82372fd.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tagetes patula\"\n}"
+  },
+  "plantnet/1364159/train/1f922aa3f283c70190e81709fdcdd79ac03313d7.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes patula\"}"
+  },
+  "plantnet/1364159/train/25b7ee2d429498152f5830559722d2690740851e.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes patula\"}"
+  },
+  "plantnet/1364159/train/27d4e4891921417ea7617cb2d631615edad9b2f4.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes patula\"}"
+  },
+  "plantnet/1364159/train/2b2f9e3f31aab2357dabb0f36e4a9328073f9d87.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tagetes patula\"\n}"
+  },
+  "plantnet/1364159/train/382f442dd8ed1f10aa014188ac14a3aff59cf46a.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes erecta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes erecta\"}"
+  },
+  "plantnet/1364159/train/42f8d54753415d0b410960bdf418a0d50d11e3f2.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tagetes patula\"}"
+  },
+  "plantnet/1364159/train/4497f4dbc85ff3f3e3cc8012347db18a9555d393.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes patula\"}"
+  },
+  "plantnet/1364159/train/685d8563edbca6ec31e3ec77dbd188214f89f08a.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes erecta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tagetes erecta\"}"
+  },
+  "plantnet/1364159/train/aa33da1651e160d844282d9b5659c676befce322.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes erecta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tagetes erecta\"}"
+  },
+  "plantnet/1364159/train/b1928f33bcd0ab9640315999adfff3c599782aa1.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes patula\"}"
+  },
+  "plantnet/1364159/train/b71b48f33ed0d2f7760361e6f15fda8adc831b30.jpg": {
+    "guessed_classnames": {
+      "1": "Rudbeckia laciniata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rudbeckia laciniata\"}"
+  },
+  "plantnet/1364159/train/ca2b2619a1b16ea693df6c77f09cdee5622c1461.jpg": {
+    "guessed_classnames": {
+      "1": "Parsley"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Parsley\"}"
+  },
+  "plantnet/1364159/train/cab432d66e49819898be68af1195bafbad066a32.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes patula\"}"
+  },
+  "plantnet/1364159/train/d6e78d98ce8378e17783632c453ad49cf96bcec6.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes patula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tagetes patula\"}"
+  },
+  "plantnet/1369887/train/1428560e33e82e61c4772c41a55fb20539b346f7.jpg": {
+    "guessed_classnames": {
+      "1": "Ficus benjamini"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ficus benjamini\"}"
+  },
+  "plantnet/1369887/train/76e4ecdcf0e8cafa095911efb32b6de7f97ffc03.jpg": {
+    "guessed_classnames": {
+      "1": "Trachelospermum jasminoides"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trachelospermum jasminoides\"}"
+  },
+  "plantnet/1369887/train/8034ecf3a338118da32f348ba13e2f2eda234670.jpg": {
+    "guessed_classnames": {
+      "1": "Trachelospermum jasminoides"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Trachelospermum jasminoides\"\n}"
+  },
+  "plantnet/1369887/train/90e65ea9704d29695d5310d1df3f760031866a55.jpg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Carissa carandas\"}"
+  },
+  "plantnet/1356075/train/0ca0d5c2a2ab834a81a22f50dc4b87929c544ce8.jpg": {
+    "guessed_classnames": {
+      "1": "Sansevieria trifasciata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sansevieria trifasciata\"}"
+  },
+  "plantnet/1356075/train/358e75444e02b8558b9412bf8411689132349f5e.jpg": {
+    "guessed_classnames": {
+      "1": "Chlorophytum comosum 'Vittatum'"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chlorophytum comosum 'Vittatum'\"}"
+  },
+  "plantnet/1356075/train/3891ef8501f28ccfa057e06605e5d29fe827cf2c.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia spathacea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tradescantia spathacea\"}"
+  },
+  "plantnet/1356075/train/4a8f9f6b1a4344d2c9b32cc14e0f457faaa69d82.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia pallida"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tradescantia pallida\"}"
+  },
+  "plantnet/1356075/train/7eb3428a588b1317bca95900f32062c049d0fc0a.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia fluminensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tradescantia fluminensis\"}"
+  },
+  "plantnet/1356075/train/b36386593800960151fb0adee62f1438707ca1e3.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia spathacea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tradescantia spathacea\"}"
+  },
+  "plantnet/1356075/train/ca8199087ef07ebd263c30b67cd2a8a38fddac62.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia pallida"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tradescantia pallida\"}"
+  },
+  "plantnet/1356075/train/d188e4e3ae410dddfb9ed0a20e50822c67d8519b.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia pallida"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tradescantia pallida\"}"
+  },
+  "plantnet/1356075/train/dc937b143882b822ce5f0de8c2d01b7d6379aa82.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia zebrina"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tradescantia zebrina\"\n}"
+  },
+  "plantnet/1497667/train/36090dc712f96755028d765ec8836797fda0a155.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia zebrina"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tradescantia zebrina\"\n}"
+  },
+  "plantnet/1497667/train/78fcc26cb9d6244fc88ee5f36895672a79b3f482.jpg": {
+    "guessed_classnames": {
+      "1": "Kalanchoe tomentosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Kalanchoe tomentosa\"}"
+  },
+  "plantnet/1497667/train/a4db584687df7d3b6c8a7f44202ce42de4651286.jpg": {
+    "guessed_classnames": {
+      "1": "Stachys byzantina"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Stachys byzantina\"\n}"
+  },
+  "plantnet/1497667/train/ca8c1485c60d4bbfa8492f1c34872f46e0ad1ffc.jpg": {
+    "guessed_classnames": {
+      "1": "Senecio rowleyanus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Senecio rowleyanus\"\n}"
+  },
+  "plantnet/1396842/train/25f838b81d10788f9455a8055794aa54bb64b455.jpg": {
+    "guessed_classnames": {
+      "1": "Red Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Red Clover\"}"
+  },
+  "plantnet/1396842/train/2d9cb3dbc26bcd16edc4ef628efe3b12ab1629e8.jpg": {
+    "guessed_classnames": {
+      "1": "Red Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Red Clover\"}"
+  },
+  "plantnet/1396842/train/5bdb00c43345a1d1b65ab3068d8f3607fb48c7b8.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium medium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trifolium medium\"}"
+  },
+  "plantnet/1396842/train/62b6f1d77792d5eb68604d5647f11adb7aa9b7b9.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium pratense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Trifolium pratense\"}"
+  },
+  "plantnet/1396842/train/68f40b1cf6d802962fce9a0abd07179a72fe3392.jpg": {
+    "guessed_classnames": {
+      "1": "Red Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Red Clover\"}"
+  },
+  "plantnet/1396842/train/69958e608dcc5bb053dece1e62e1ee6d233a071d.jpg": {
+    "guessed_classnames": {
+      "1": "Red Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Red Clover\"}"
+  },
+  "plantnet/1396842/train/737d85598afc24cab7fbb2f8056665c0a59dfc04.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium pratense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Trifolium pratense\"}"
+  },
+  "plantnet/1396842/train/74a2d83fba644f5b4508423d240b93cd076e1f66.jpg": {
+    "guessed_classnames": {
+      "1": "Red Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Red Clover\"\n}"
+  },
+  "plantnet/1396842/train/9633a5d1cc59e0a8a13235715c310f30cd7ab4d1.jpg": {
+    "guessed_classnames": {
+      "1": "Red Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Red Clover\"}"
+  },
+  "plantnet/1396842/train/98fde336148aae29179d9e55d1ef2afeb692882b.jpg": {
+    "guessed_classnames": {
+      "1": "Red Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Red Clover\"}"
+  },
+  "plantnet/1396842/train/b7cf4fe50f7d85e81c53f5aea151e95259c7f40d.jpg": {
+    "guessed_classnames": {
+      "1": "Red Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Red Clover\"}"
+  },
+  "plantnet/1396842/train/c39be71ff75693795204147f0dc2271abd97b404.jpg": {
+    "guessed_classnames": {
+      "1": "Astragalus danicus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Astragalus danicus\"}"
+  },
+  "plantnet/1396842/train/c8d1f9470114aa5b75032bac5cad1eb1625233f8.jpg": {
+    "guessed_classnames": {
+      "1": "Red Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Red Clover\"\n}"
+  },
+  "plantnet/1396842/train/c9adaa685790e29a5f3ff681921c6b31f1c69b64.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium pratense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Trifolium pratense\"\n}"
+  },
+  "plantnet/1396842/train/fca76c73abf871e24faefec2b5c1da8807d919f9.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium pratense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Trifolium pratense\"}"
+  },
+  "plantnet/1396843/train/5ffe57b355824383b6a04493536a874dd70fbbbc.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium pratense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trifolium pratense\"}"
+  },
+  "plantnet/1396843/train/7619f4b4b0f4b0aeae9afb85588cb1b341a351b8.jpg": {
+    "guessed_classnames": {
+      "1": "Astragalus sempervirens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Astragalus sempervirens\"\n}"
+  },
+  "plantnet/1396843/train/e96ebf5c79a574fb674be0268a05a9cf3bda0614.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium repens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trifolium repens\"}"
+  },
+  "plantnet/1396843/train/ff0e8d1f0b88d4c6ac14004a50c1e4ad6c826095.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium pratense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Trifolium pratense\"}"
+  },
+  "plantnet/1359488/train/8cfc9c8047319331a71bbcf37f5135f7f8101150.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium campestre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trifolium campestre\"}"
+  },
+  "plantnet/1359488/train/a3352d7fd2018ec31c36276034b872e86e6a77e7.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium campestre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trifolium campestre\"}"
+  },
+  "plantnet/1359488/train/a904f3d00162e78e8cdf9e8f05ef540ae32d69ec.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium campestre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trifolium campestre\"}"
+  },
+  "plantnet/1359488/train/ece9707c5f021ef4f7dca2dbea46240bccc4b05c.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium campestre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Trifolium campestre\"}"
+  },
+  "plantnet/1363737/train/5ee80bf92cb3ec56146473d587af2fa9b1da0f9e.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium campestre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Trifolium campestre\"}"
+  },
+  "plantnet/1363737/train/855862224118016d704469782f22a4bdb5d1134c.jpg": {
+    "guessed_classnames": {
+      "1": "Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Clover\"}"
+  },
+  "plantnet/1363737/train/a83c5c4f1225e6ab05fe01574afdba1b1f322166.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium dubium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trifolium dubium\"}"
+  },
+  "plantnet/1363737/train/fea43bed8daaf0e5aca216858f032ead256cd4e2.jpg": {
+    "guessed_classnames": {
+      "1": "Black Medick"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Black Medick\"}"
+  },
+  "plantnet/1359517/train/425316b63d5cfe4d01482595a5c54df098cb7f11.jpg": {
+    "guessed_classnames": {
+      "1": "Red Clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Red Clover\"}"
+  },
+  "plantnet/1359517/train/aa3657d7579678f7e01ebd9dfd6b19d0bfff57aa.jpg": {
+    "guessed_classnames": {
+      "1": "Red clover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Red clover\"}"
+  },
+  "plantnet/1359517/train/b5f11c73d3d787493394f352c16cc2cbcc9437ef.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium pratense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Trifolium pratense\"}"
+  },
+  "plantnet/1359525/train/0c061128b341a5fe117136513d3fd4c9b296f80e.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium stellatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Trifolium stellatum\"}"
+  },
+  "plantnet/1359525/train/1d47df23febf540ab408ec35e5b18faf36667649.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium angustifolium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trifolium angustifolium\"}"
+  },
+  "plantnet/1359525/train/729c0a82789d1bd45b55763faa95cab90e811ea8.jpg": {
+    "guessed_classnames": {
+      "1": "Medicago polymorpha"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Medicago polymorpha\"\n}"
+  },
+  "plantnet/1359525/train/a3493bab4fe412cab4125ea5f90dec3477debf3e.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium stellatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Trifolium stellatum\"}"
+  },
+  "plantnet/1359525/train/d6183528bec7779d5d60dd2db509854c3655eee2.jpg": {
+    "guessed_classnames": {
+      "1": "Trifolium stellatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Trifolium stellatum\"\n}"
+  },
+  "plantnet/1356816/train/8bfe1d965dfd08cdfb880d17fd6ee87948b92f3e.jpg": {
+    "guessed_classnames": {
+      "1": "Silene dioica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Silene dioica\"}"
+  },
+  "plantnet/1356816/train/a6e0e4c6656fca5de6bd3f78f54f19f13c2860bd.jpg": {
+    "guessed_classnames": {
+      "1": "Limonium sinuatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Limonium sinuatum\"\n}"
+  },
+  "plantnet/1356816/train/e3ddfc5c425a3d5e1b08c45012394b01c34e7c6f.jpg": {
+    "guessed_classnames": {
+      "1": "Gentiana scabra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Gentiana scabra\"}"
+  },
+  "plantnet/1397209/train/1cb68bc88ada8b9fb33ee5101af3a34494a95c33.jpg": {
+    "guessed_classnames": {
+      "1": "Lychnis flos-cuculi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lychnis flos-cuculi\"\n}"
+  },
+  "plantnet/1397209/train/46763305355aeb2cb8806a7c51747abf2e3d5281.jpg": {
+    "guessed_classnames": {
+      "1": "Silene flos-cuculi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Silene flos-cuculi\"}"
+  },
+  "plantnet/1397209/train/6c491906aa2e45420f1822adf6eb7b1f08dc94d6.jpg": {
+    "guessed_classnames": {
+      "1": "Silene gallica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Silene gallica\"}"
+  }
+}

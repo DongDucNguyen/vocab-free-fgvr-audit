@@ -1,0 +1,105 @@
+{
+  "dataset": "pets",
+  "scenario": "longtail",
+  "candidate_names": 75,
+  "selected_before_merge": 60,
+  "selected_after_merge": 58,
+  "merged_selected_names": [
+    [
+      "Abyssinian cat",
+      "Abyssinian"
+    ],
+    [
+      "Cocker Spaniel",
+      "English Cocker Spaniel"
+    ]
+  ],
+  "runs": [
+    {
+      "seed": 1,
+      "cACC": 77.73235213954756,
+      "sACC": 81.99316263198853,
+      "NMI": 86.20067645730686,
+      "selected_names": 58
+    },
+    {
+      "seed": 2,
+      "cACC": 78.11392750068138,
+      "sACC": 81.93506598472595,
+      "NMI": 86.26930119537565,
+      "selected_names": 58
+    },
+    {
+      "seed": 3,
+      "cACC": 78.11392750068138,
+      "sACC": 82.00417160987854,
+      "NMI": 86.43330085747843,
+      "selected_names": 58
+    },
+    {
+      "seed": 4,
+      "cACC": 77.73235213954756,
+      "sACC": 81.68270587921143,
+      "NMI": 86.07251638741059,
+      "selected_names": 58
+    },
+    {
+      "seed": 5,
+      "cACC": 77.89588443717635,
+      "sACC": 82.09574222564697,
+      "NMI": 86.29252816713463,
+      "selected_names": 58
+    },
+    {
+      "seed": 6,
+      "cACC": 77.65058599073316,
+      "sACC": 81.96850419044495,
+      "NMI": 86.20591200739776,
+      "selected_names": 58
+    },
+    {
+      "seed": 7,
+      "cACC": 77.81411828836195,
+      "sACC": 81.7466139793396,
+      "NMI": 86.13019651161046,
+      "selected_names": 58
+    },
+    {
+      "seed": 8,
+      "cACC": 77.73235213954756,
+      "sACC": 81.65549039840698,
+      "NMI": 86.13102866114284,
+      "selected_names": 58
+    },
+    {
+      "seed": 9,
+      "cACC": 78.03216135186699,
+      "sACC": 81.8335235118866,
+      "NMI": 86.26214929905166,
+      "selected_names": 58
+    },
+    {
+      "seed": 10,
+      "cACC": 78.14118288361952,
+      "sACC": 81.96943402290344,
+      "NMI": 86.3282899787618,
+      "selected_names": 58
+    }
+  ],
+  "metrics": {
+    "cACC": {
+      "mean": 77.89588443717635,
+      "std_sample": 0.18883083211435248
+    },
+    "sACC": {
+      "mean": 81.8884414434433,
+      "std_sample": 0.14988944920412942
+    },
+    "NMI": {
+      "mean": 86.23258995226706,
+      "std_sample": 0.10719155496870596
+    }
+  },
+  "records_sha256": "c49645e0c5c9ee0a59abd74a19e05eb316d03b07f84b807cdab6d8adecd271cc",
+  "manifest_sha256": "002415fe271c063b711cda0af87dc014664589087d2f78e629be4b6a08f4d4b8"
+}

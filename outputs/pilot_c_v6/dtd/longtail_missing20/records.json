@@ -1,0 +1,1726 @@
+{
+  "dtd_v6/banded/banded_0102.jpg": {
+    "guessed_classnames": {
+      "1": "Multicolor Horizontal Stripe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Multicolor Horizontal Stripe\"\n}"
+  },
+  "dtd_v6/banded/banded_0117.jpg": {
+    "guessed_classnames": {
+      "1": "Horizontal Stripe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Horizontal Stripe\"}"
+  },
+  "dtd_v6/banded/banded_0118.jpg": {
+    "guessed_classnames": {
+      "1": "horizontal_stripes"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"horizontal_stripes\"\n}"
+  },
+  "dtd_v6/blotchy/blotchy_0063.jpg": {
+    "guessed_classnames": {
+      "1": "Marble"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Marble\"\n}"
+  },
+  "dtd_v6/blotchy/blotchy_0079.jpg": {
+    "guessed_classnames": {
+      "1": "Distressed Leather"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Distressed Leather\"}"
+  },
+  "dtd_v6/blotchy/blotchy_0094.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Not a fabric pattern\"}"
+  },
+  "dtd_v6/braided/braided_0027.jpg": {
+    "guessed_classnames": {
+      "1": "Cable Knit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cable Knit\"}"
+  },
+  "dtd_v6/braided/braided_0042.jpg": {
+    "guessed_classnames": {
+      "1": "Braided Leather"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Braided Leather\"\n}"
+  },
+  "dtd_v6/braided/braided_0081.jpg": {
+    "guessed_classnames": {
+      "1": "Herringbone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Herringbone\"\n}"
+  },
+  "dtd_v6/braided/braided_0127.jpg": {
+    "guessed_classnames": {
+      "1": "Woven Metal Mesh"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Woven Metal Mesh\"}"
+  },
+  "dtd_v6/braided/braided_0142.jpg": {
+    "guessed_classnames": {
+      "1": "Hair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hair\"\n}"
+  },
+  "dtd_v6/bubbly/bubbly_0073.jpg": {
+    "guessed_classnames": {
+      "1": "Bubble"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bubble\"}"
+  },
+  "dtd_v6/bubbly/bubbly_0091.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Not a fabric pattern\"}"
+  },
+  "dtd_v6/bubbly/bubbly_0095.jpg": {
+    "guessed_classnames": {
+      "1": "Bubble Print"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bubble Print\"\n}"
+  },
+  "dtd_v6/bubbly/bubbly_0134.jpg": {
+    "guessed_classnames": {
+      "1": "Bubble"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bubble\"\n}"
+  },
+  "dtd_v6/bumpy/bumpy_0080.jpg": {
+    "guessed_classnames": {
+      "1": "Quilted Floral Stripe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Quilted Floral Stripe\"}"
+  },
+  "dtd_v6/bumpy/bumpy_0102.jpg": {
+    "guessed_classnames": {
+      "1": "Punched Metal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Punched Metal\"}"
+  },
+  "dtd_v6/bumpy/bumpy_0109.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Not a fabric pattern\"}"
+  },
+  "dtd_v6/bumpy/bumpy_0122.jpg": {
+    "guessed_classnames": {
+      "1": "Bubble Wrap"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bubble Wrap\"}"
+  },
+  "dtd_v6/bumpy/bumpy_0134.jpg": {
+    "guessed_classnames": {
+      "1": "Burnt Honeycomb"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Burnt Honeycomb\"\n}"
+  },
+  "dtd_v6/bumpy/bumpy_0141.jpg": {
+    "guessed_classnames": {
+      "1": "Pebble Texture"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pebble Texture\"}"
+  },
+  "dtd_v6/bumpy/bumpy_0158.jpg": {
+    "guessed_classnames": {
+      "1": "Pineapple"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pineapple\"\n}"
+  },
+  "dtd_v6/bumpy/bumpy_0166.jpg": {
+    "guessed_classnames": {
+      "1": "NotApplicable"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"NotApplicable\"\n}"
+  },
+  "dtd_v6/bumpy/bumpy_0200.jpg": {
+    "guessed_classnames": {
+      "1": "Tactile paving"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tactile paving\"\n}"
+  },
+  "dtd_v6/chequered/chequered_0063.jpg": {
+    "guessed_classnames": {
+      "1": "Checkerboard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Checkerboard\"\n}"
+  },
+  "dtd_v6/chequered/chequered_0177.jpg": {
+    "guessed_classnames": {
+      "1": "Checkerboard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Checkerboard\"}"
+  },
+  "dtd_v6/chequered/chequered_0190.jpg": {
+    "guessed_classnames": {
+      "1": "Diamond Weave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Diamond Weave\"\n}"
+  },
+  "dtd_v6/chequered/chequered_0193.jpg": {
+    "guessed_classnames": {
+      "1": "Checkerboard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Checkerboard\"}"
+  },
+  "dtd_v6/cracked/cracked_0083.jpg": {
+    "guessed_classnames": {
+      "1": "Cracked Earth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cracked Earth\"}"
+  },
+  "dtd_v6/cracked/cracked_0107.jpg": {
+    "guessed_classnames": {
+      "1": "Cracked Earth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cracked Earth\"}"
+  },
+  "dtd_v6/cracked/cracked_0113.jpg": {
+    "guessed_classnames": {
+      "1": "NotApplicable"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"NotApplicable\"}"
+  },
+  "dtd_v6/cracked/cracked_0128.jpg": {
+    "guessed_classnames": {
+      "1": "Cracked Earth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cracked Earth\"}"
+  },
+  "dtd_v6/cracked/cracked_0138.jpg": {
+    "guessed_classnames": {
+      "1": "Cracked Glass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cracked Glass\"\n}"
+  },
+  "dtd_v6/cracked/cracked_0142.jpg": {
+    "guessed_classnames": {
+      "1": "Crackle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Crackle\"}"
+  },
+  "dtd_v6/cracked/cracked_0156.jpg": {
+    "guessed_classnames": {
+      "1": "Wood"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Wood\"}"
+  },
+  "dtd_v6/crosshatched/crosshatched_0048.jpg": {
+    "guessed_classnames": {
+      "1": "Saffiano"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Saffiano\"\n}"
+  },
+  "dtd_v6/crosshatched/crosshatched_0051.jpg": {
+    "guessed_classnames": {
+      "1": "DiamondPlate"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"DiamondPlate\"}"
+  },
+  "dtd_v6/crosshatched/crosshatched_0059.jpg": {
+    "guessed_classnames": {
+      "1": "None"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"None\"\n}"
+  },
+  "dtd_v6/crosshatched/crosshatched_0107.jpg": {
+    "guessed_classnames": {
+      "1": "Herringbone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Herringbone\"}"
+  },
+  "dtd_v6/crosshatched/crosshatched_0115.jpg": {
+    "guessed_classnames": {
+      "1": "Saffiano"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Saffiano\"}"
+  },
+  "dtd_v6/crosshatched/crosshatched_0126.jpg": {
+    "guessed_classnames": {
+      "1": "Saffiano"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Saffiano\"\n}"
+  },
+  "dtd_v6/crosshatched/crosshatched_0131.jpg": {
+    "guessed_classnames": {
+      "1": "Abstract Geometric"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Abstract Geometric\"}"
+  },
+  "dtd_v6/crosshatched/crosshatched_0134.jpg": {
+    "guessed_classnames": {
+      "1": "Diamond Quilted"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Diamond Quilted\"}"
+  },
+  "dtd_v6/dotted/dotted_0102.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Polka Dot\"}"
+  },
+  "dtd_v6/dotted/dotted_0112.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Polka Dot\"}"
+  },
+  "dtd_v6/dotted/dotted_0115.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Polka Dot\"\n}"
+  },
+  "dtd_v6/dotted/dotted_0122.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Polka Dot\"\n}"
+  },
+  "dtd_v6/dotted/dotted_0138.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Polka Dot\"\n}"
+  },
+  "dtd_v6/dotted/dotted_0194.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Polka Dot\"}"
+  },
+  "dtd_v6/fibrous/fibrous_0095.jpg": {
+    "guessed_classnames": {
+      "1": "Coir"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Coir\"}"
+  },
+  "dtd_v6/fibrous/fibrous_0127.jpg": {
+    "guessed_classnames": {
+      "1": "Straw Mat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Straw Mat\"}"
+  },
+  "dtd_v6/fibrous/fibrous_0138.jpg": {
+    "guessed_classnames": {
+      "1": "Faux Fur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Faux Fur\"}"
+  },
+  "dtd_v6/fibrous/fibrous_0171.jpg": {
+    "guessed_classnames": {
+      "1": "Grasscloth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grasscloth\"}"
+  },
+  "dtd_v6/fibrous/fibrous_0194.jpg": {
+    "guessed_classnames": {
+      "1": "Straw"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Straw\"}"
+  },
+  "dtd_v6/flecked/flecked_0077.jpg": {
+    "guessed_classnames": {
+      "1": "Berber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Berber\"\n}"
+  },
+  "dtd_v6/flecked/flecked_0100.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Not a fabric pattern\"}"
+  },
+  "dtd_v6/flecked/flecked_0124.jpg": {
+    "guessed_classnames": {
+      "1": "Confetti"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Confetti\"\n}"
+  },
+  "dtd_v6/flecked/flecked_0132.jpg": {
+    "guessed_classnames": {
+      "1": "Striped Glitter Jersey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Striped Glitter Jersey\"\n}"
+  },
+  "dtd_v6/flecked/flecked_0137.jpg": {
+    "guessed_classnames": {
+      "1": "Herringbone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Herringbone\"}"
+  },
+  "dtd_v6/flecked/flecked_0169.jpg": {
+    "guessed_classnames": {
+      "1": "Hemp Fabric"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hemp Fabric\"}"
+  },
+  "dtd_v6/freckled/freckled_0112.jpg": {
+    "guessed_classnames": {},
+    "model_main_success": false,
+    "model_service_success": false,
+    "model_main_response": "{}"
+  },
+  "dtd_v6/freckled/freckled_0132.jpg": {
+    "guessed_classnames": {
+      "1": "Speckled Velvet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Speckled Velvet\"}"
+  },
+  "dtd_v6/freckled/freckled_0162.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Not a fabric pattern\"}"
+  },
+  "dtd_v6/freckled/freckled_0169.jpg": {
+    "guessed_classnames": {},
+    "model_main_success": false,
+    "model_service_success": false,
+    "model_main_response": "{}"
+  },
+  "dtd_v6/frilly/frilly_0004.jpg": {
+    "guessed_classnames": {
+      "1": "Ruffled Chiffon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Ruffled Chiffon\"\n}"
+  },
+  "dtd_v6/frilly/frilly_0010.jpg": {
+    "guessed_classnames": {
+      "1": "Ornamental Cabbage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ornamental Cabbage\"\n}"
+  },
+  "dtd_v6/frilly/frilly_0022.jpg": {
+    "guessed_classnames": {
+      "1": "Radicchio"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Radicchio\"\n}"
+  },
+  "dtd_v6/grid/grid_0003.jpg": {
+    "guessed_classnames": {
+      "1": "Lattice"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lattice\"\n}"
+  },
+  "dtd_v6/grid/grid_0005.jpg": {
+    "guessed_classnames": {
+      "1": "Grid"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Grid\"}"
+  },
+  "dtd_v6/grid/grid_0021.jpg": {
+    "guessed_classnames": {
+      "1": "Grid"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Grid\"\n}"
+  },
+  "dtd_v6/grid/grid_0022.jpg": {
+    "guessed_classnames": {
+      "1": "Woven Basket Weave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Woven Basket Weave\"}"
+  },
+  "dtd_v6/grid/grid_0104.jpg": {
+    "guessed_classnames": {
+      "1": "Diamond Quilted"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Diamond Quilted\"}"
+  },
+  "dtd_v6/grid/grid_0109.jpg": {
+    "guessed_classnames": {
+      "1": "Metal Grate"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Metal Grate\"\n}"
+  },
+  "dtd_v6/grid/grid_0119.jpg": {
+    "guessed_classnames": {
+      "1": "Grating"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Grating\"}"
+  },
+  "dtd_v6/grid/grid_0124.jpg": {
+    "guessed_classnames": {
+      "1": "Bamboo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bamboo\"\n}"
+  },
+  "dtd_v6/honeycombed/honeycombed_0098.jpg": {
+    "guessed_classnames": {
+      "1": "Honeycomb"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honeycomb\"}"
+  },
+  "dtd_v6/honeycombed/honeycombed_0110.jpg": {
+    "guessed_classnames": {
+      "1": "Honeycomb"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honeycomb\"}"
+  },
+  "dtd_v6/honeycombed/honeycombed_0128.jpg": {
+    "guessed_classnames": {
+      "1": "Honeycomb"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honeycomb\"}"
+  },
+  "dtd_v6/honeycombed/honeycombed_0158.jpg": {
+    "guessed_classnames": {
+      "1": "Honeycomb"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honeycomb\"}"
+  },
+  "dtd_v6/honeycombed/honeycombed_0165.jpg": {
+    "guessed_classnames": {
+      "1": "Honeycomb"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Honeycomb\"\n}"
+  },
+  "dtd_v6/interlaced/interlaced_0060.jpg": {
+    "guessed_classnames": {
+      "1": "Moorish"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Moorish\"}"
+  },
+  "dtd_v6/interlaced/interlaced_0145.jpg": {
+    "guessed_classnames": {
+      "1": "Celtic Knot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Celtic Knot\"\n}"
+  },
+  "dtd_v6/interlaced/interlaced_0161.jpg": {
+    "guessed_classnames": {
+      "1": "Celtic Knotwork"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Celtic Knotwork\"\n}"
+  },
+  "dtd_v6/interlaced/interlaced_0198.jpg": {
+    "guessed_classnames": {
+      "1": "Celtic knot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Celtic knot\"\n}"
+  },
+  "dtd_v6/knitted/knitted_0102.jpg": {
+    "guessed_classnames": {
+      "1": "Striped Knit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Striped Knit\"\n}"
+  },
+  "dtd_v6/knitted/knitted_0115.jpg": {
+    "guessed_classnames": {
+      "1": "Cable Knit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cable Knit\"\n}"
+  },
+  "dtd_v6/knitted/knitted_0129.jpg": {
+    "guessed_classnames": {
+      "1": "Cable Knit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cable Knit\"\n}"
+  },
+  "dtd_v6/knitted/knitted_0149.jpg": {
+    "guessed_classnames": {
+      "1": "Rib Knit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Rib Knit\"\n}"
+  },
+  "dtd_v6/knitted/knitted_0177.jpg": {
+    "guessed_classnames": {
+      "1": "Rib Knit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rib Knit\"}"
+  },
+  "dtd_v6/lined/lined_0033.jpg": {
+    "guessed_classnames": {
+      "1": "Ticking Stripe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ticking Stripe\"\n}"
+  },
+  "dtd_v6/lined/lined_0036.jpg": {
+    "guessed_classnames": {
+      "1": "Striped Weave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Striped Weave\"}"
+  },
+  "dtd_v6/lined/lined_0039.jpg": {
+    "guessed_classnames": {
+      "1": "Ticking Stripe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ticking Stripe\"\n}"
+  },
+  "dtd_v6/lined/lined_0123.jpg": {
+    "guessed_classnames": {
+      "1": "Breton stripe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Breton stripe\"}"
+  },
+  "dtd_v6/lined/lined_0134.jpg": {
+    "guessed_classnames": {
+      "1": "Vertical Stripe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Vertical Stripe\"\n}"
+  },
+  "dtd_v6/lined/lined_0168.jpg": {
+    "guessed_classnames": {
+      "1": "ticking"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\" ticking\"}"
+  },
+  "dtd_v6/matted/matted_0031.jpg": {
+    "guessed_classnames": {
+      "1": "Mohair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Mohair\"\n}"
+  },
+  "dtd_v6/matted/matted_0131.jpg": {
+    "guessed_classnames": {
+      "1": "Not applicable"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Not applicable\"\n}"
+  },
+  "dtd_v6/matted/matted_0135.jpg": {
+    "guessed_classnames": {
+      "1": "Dreadlocks"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dreadlocks\"\n}"
+  },
+  "dtd_v6/matted/matted_0150.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Not a fabric pattern\"}"
+  },
+  "dtd_v6/paisley/paisley_0042.jpg": {
+    "guessed_classnames": {
+      "1": "Paisley"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Paisley\"}"
+  },
+  "dtd_v6/paisley/paisley_0073.jpg": {
+    "guessed_classnames": {
+      "1": "Paisley"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Paisley\"\n}"
+  },
+  "dtd_v6/paisley/paisley_0088.jpg": {
+    "guessed_classnames": {
+      "1": "Paisley"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Paisley\"}"
+  },
+  "dtd_v6/paisley/paisley_0112.jpg": {
+    "guessed_classnames": {
+      "1": "Paisley"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Paisley\"}"
+  },
+  "dtd_v6/perforated/perforated_0046.jpg": {
+    "guessed_classnames": {
+      "1": "Perforated Metal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Perforated Metal\"}"
+  },
+  "dtd_v6/perforated/perforated_0050.jpg": {
+    "guessed_classnames": {
+      "1": "Perforated Metal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Perforated Metal\"\n}"
+  },
+  "dtd_v6/perforated/perforated_0129.jpg": {
+    "guessed_classnames": {
+      "1": "Perforated Metal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Perforated Metal\"}"
+  },
+  "dtd_v6/perforated/perforated_0169.jpg": {
+    "guessed_classnames": {
+      "1": "Perforated Mesh"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Perforated Mesh\"}"
+  },
+  "dtd_v6/pitted/pitted_0007.jpg": {
+    "guessed_classnames": {
+      "1": "Honeycomb"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honeycomb\"}"
+  },
+  "dtd_v6/pitted/pitted_0011.jpg": {
+    "guessed_classnames": {
+      "1": "Faux Fur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Faux Fur\"}"
+  },
+  "dtd_v6/pitted/pitted_0025.jpg": {
+    "guessed_classnames": {
+      "1": "Pique"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pique\"}"
+  },
+  "dtd_v6/pitted/pitted_0054.jpg": {
+    "guessed_classnames": {
+      "1": "Bubble"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Bubble\"\n}"
+  },
+  "dtd_v6/pitted/pitted_0064.jpg": {
+    "guessed_classnames": {
+      "1": "Olive"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Olive\"\n}"
+  },
+  "dtd_v6/pitted/pitted_0074.jpg": {
+    "guessed_classnames": {
+      "1": "Metallic Foil"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Metallic Foil\"}"
+  },
+  "dtd_v6/pitted/pitted_0116.jpg": {
+    "guessed_classnames": {
+      "1": "Speckled"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Speckled\"}"
+  },
+  "dtd_v6/pitted/pitted_0117.jpg": {
+    "guessed_classnames": {
+      "1": "Barkcloth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Barkcloth\"}"
+  },
+  "dtd_v6/pitted/pitted_0124.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Not a fabric\"}"
+  },
+  "dtd_v6/pitted/pitted_0136.jpg": {
+    "guessed_classnames": {
+      "1": "Concrete"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Concrete\"}"
+  },
+  "dtd_v6/pitted/pitted_0153.jpg": {
+    "guessed_classnames": {
+      "1": "Concrete"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Concrete\"}"
+  },
+  "dtd_v6/pitted/pitted_0159.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Not a fabric pattern\"}"
+  },
+  "dtd_v6/pleated/pleated_0047.jpg": {
+    "guessed_classnames": {
+      "1": "Zebra Leather"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Zebra Leather\"\n}"
+  },
+  "dtd_v6/pleated/pleated_0049.jpg": {
+    "guessed_classnames": {
+      "1": "Wood Grain Print"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Wood Grain Print\"}"
+  },
+  "dtd_v6/pleated/pleated_0072.jpg": {
+    "guessed_classnames": {
+      "1": "Plain"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Plain\"}"
+  },
+  "dtd_v6/pleated/pleated_0082.jpg": {
+    "guessed_classnames": {
+      "1": "Pleated Fabric"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pleated Fabric\"}"
+  },
+  "dtd_v6/pleated/pleated_0095.jpg": {
+    "guessed_classnames": {
+      "1": "Pleated Linen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pleated Linen\"}"
+  },
+  "dtd_v6/pleated/pleated_0102.jpg": {
+    "guessed_classnames": {
+      "1": "Paper Craft"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Paper Craft\"\n}"
+  },
+  "dtd_v6/pleated/pleated_0103.jpg": {
+    "guessed_classnames": {
+      "1": "Herringbone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Herringbone\"}"
+  },
+  "dtd_v6/pleated/pleated_0104.jpg": {
+    "guessed_classnames": {
+      "1": "Diamond Quilted"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Diamond Quilted\"\n}"
+  },
+  "dtd_v6/pleated/pleated_0113.jpg": {
+    "guessed_classnames": {
+      "1": "Pleated Velvet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pleated Velvet\"}"
+  },
+  "dtd_v6/pleated/pleated_0130.jpg": {
+    "guessed_classnames": {
+      "1": "Diamond Quilted"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Diamond Quilted\"\n}"
+  },
+  "dtd_v6/polka-dotted/polka-dotted_0128.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Polka Dot\"\n}"
+  },
+  "dtd_v6/polka-dotted/polka-dotted_0162.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Polka Dot\"\n}"
+  },
+  "dtd_v6/polka-dotted/polka-dotted_0218.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Polka Dot\"\n}"
+  },
+  "dtd_v6/polka-dotted/polka-dotted_0229.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Polka Dot\"}"
+  },
+  "dtd_v6/porous/porous_0099.jpg": {
+    "guessed_classnames": {
+      "1": "Concrete"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Concrete\"}"
+  },
+  "dtd_v6/porous/porous_0116.jpg": {
+    "guessed_classnames": {
+      "1": "Concrete"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Concrete\"}"
+  },
+  "dtd_v6/porous/porous_0152.jpg": {
+    "guessed_classnames": {
+      "1": "Faux Fur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Faux Fur\"}"
+  },
+  "dtd_v6/porous/porous_0165.jpg": {
+    "guessed_classnames": {
+      "1": "Striped"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Striped\"}"
+  },
+  "dtd_v6/potholed/potholed_0067.jpg": {
+    "guessed_classnames": {
+      "1": "NotApplicable"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"NotApplicable\"}"
+  },
+  "dtd_v6/potholed/potholed_0076.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Not a fabric pattern\"\n}"
+  },
+  "dtd_v6/potholed/potholed_0092.jpg": {
+    "guessed_classnames": {
+      "1": "Aerial Landscape"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aerial Landscape\"\n}"
+  },
+  "dtd_v6/potholed/potholed_0100.jpg": {
+    "guessed_classnames": {
+      "1": "NotApplicable"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"NotApplicable\"}"
+  },
+  "dtd_v6/potholed/potholed_0139.jpg": {
+    "guessed_classnames": {
+      "1": "NotApplicable"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"NotApplicable\"\n}"
+  },
+  "dtd_v6/scaly/scaly_0106.jpg": {
+    "guessed_classnames": {
+      "1": "Herringbone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Herringbone\"}"
+  },
+  "dtd_v6/scaly/scaly_0155.jpg": {
+    "guessed_classnames": {
+      "1": "Scales"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Scales\"}"
+  },
+  "dtd_v6/scaly/scaly_0173.jpg": {
+    "guessed_classnames": {
+      "1": "Fish_Scale"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fish_Scale\"}"
+  },
+  "dtd_v6/spiralled/spiralled_0018.jpg": {
+    "guessed_classnames": {
+      "1": "Abstract Swirl"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Abstract Swirl\"}"
+  },
+  "dtd_v6/spiralled/spiralled_0056.jpg": {
+    "guessed_classnames": {
+      "1": "Shibori"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Shibori\"\n}"
+  },
+  "dtd_v6/spiralled/spiralled_0099.jpg": {
+    "guessed_classnames": {
+      "1": "Willow"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Willow\"\n}"
+  },
+  "dtd_v6/spiralled/spiralled_0101.jpg": {
+    "guessed_classnames": {
+      "1": "Nautilus Shell"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Nautilus Shell\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0013.jpg": {
+    "guessed_classnames": {
+      "1": "Sprinkle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sprinkle\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0019.jpg": {
+    "guessed_classnames": {
+      "1": "Splatter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Splatter\"}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0030.jpg": {
+    "guessed_classnames": {
+      "1": "Splatter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Splatter\"}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0042.jpg": {
+    "guessed_classnames": {
+      "1": "NotApplicable"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"NotApplicable\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0046.jpg": {
+    "guessed_classnames": {
+      "1": "Sprinkle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sprinkle\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0053.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Not a fabric pattern\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0058.jpg": {
+    "guessed_classnames": {
+      "1": "Sprinkles"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sprinkles\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0062.jpg": {
+    "guessed_classnames": {
+      "1": "Sprinkles"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sprinkles\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0070.jpg": {
+    "guessed_classnames": {
+      "1": "Speckled"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Speckled\"}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0073.jpg": {
+    "guessed_classnames": {
+      "1": "Rainbow Spectrum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rainbow Spectrum\"}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0074.jpg": {
+    "guessed_classnames": {
+      "1": "Sprinkle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sprinkle\"}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0089.jpg": {
+    "guessed_classnames": {
+      "1": "Splatter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Splatter\"}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0090.jpg": {
+    "guessed_classnames": {
+      "1": "Illustrative"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Illustrative\"}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0104.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Not a fabric pattern\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0106.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Not a fabric\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0107.jpg": {
+    "guessed_classnames": {
+      "1": "Speckled"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Speckled\"}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0117.jpg": {
+    "guessed_classnames": {
+      "1": "Rose"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Rose\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0128.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Not a fabric pattern\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0132.jpg": {
+    "guessed_classnames": {
+      "1": "raisin cake"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"raisin cake\"\n}"
+  },
+  "dtd_v6/sprinkled/sprinkled_0133.jpg": {
+    "guessed_classnames": {
+      "1": "Polka Dot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Polka Dot\"\n}"
+  },
+  "dtd_v6/stained/stained_0061.jpg": {
+    "guessed_classnames": {
+      "1": "Tie-dye"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tie-dye\"}"
+  },
+  "dtd_v6/stained/stained_0066.jpg": {
+    "guessed_classnames": {
+      "1": "Crinkled Linen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Crinkled Linen\"}"
+  },
+  "dtd_v6/stained/stained_0069.jpg": {
+    "guessed_classnames": {
+      "1": "Tie-Dye"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tie-Dye\"}"
+  },
+  "dtd_v6/striped/striped_0013.jpg": {
+    "guessed_classnames": {
+      "1": "Zebra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Zebra\"}"
+  },
+  "dtd_v6/striped/striped_0025.jpg": {
+    "guessed_classnames": {
+      "1": "Zebra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Zebra\"}"
+  },
+  "dtd_v6/striped/striped_0070.jpg": {
+    "guessed_classnames": {
+      "1": "Zebra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Zebra\"}"
+  },
+  "dtd_v6/striped/striped_0079.jpg": {
+    "guessed_classnames": {
+      "1": "Tiger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tiger\"}"
+  },
+  "dtd_v6/striped/striped_0080.jpg": {
+    "guessed_classnames": {
+      "1": "Zebra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Zebra\"}"
+  },
+  "dtd_v6/striped/striped_0091.jpg": {
+    "guessed_classnames": {
+      "1": "Pinstripe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pinstripe\"}"
+  },
+  "dtd_v6/striped/striped_0100.jpg": {
+    "guessed_classnames": {
+      "1": "Tigerstripe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tigerstripe\"}"
+  },
+  "dtd_v6/swirly/swirly_0057.jpg": {
+    "guessed_classnames": {
+      "1": "Fractal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fractal\"}"
+  },
+  "dtd_v6/swirly/swirly_0073.jpg": {
+    "guessed_classnames": {
+      "1": "Spiral Print"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Spiral Print\"\n}"
+  },
+  "dtd_v6/swirly/swirly_0085.jpg": {
+    "guessed_classnames": {
+      "1": "Swirly Floral"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Swirly Floral\"\n}"
+  },
+  "dtd_v6/swirly/swirly_0168.jpg": {
+    "guessed_classnames": {
+      "1": "Swirl"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Swirl\"\n}"
+  },
+  "dtd_v6/veined/veined_0071.jpg": {
+    "guessed_classnames": {
+      "1": "Crackle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Crackle\"}"
+  },
+  "dtd_v6/veined/veined_0073.jpg": {
+    "guessed_classnames": {
+      "1": "Plectranthus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Plectranthus\"\n}"
+  },
+  "dtd_v6/veined/veined_0078.jpg": {
+    "guessed_classnames": {
+      "1": "Crackle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Crackle\"}"
+  },
+  "dtd_v6/veined/veined_0087.jpg": {
+    "guessed_classnames": {
+      "1": "Marble"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Marble\"}"
+  },
+  "dtd_v6/veined/veined_0090.jpg": {
+    "guessed_classnames": {
+      "1": "Marble"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Marble\"}"
+  },
+  "dtd_v6/veined/veined_0091.jpg": {
+    "guessed_classnames": {
+      "1": "Crackle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Crackle\"\n}"
+  },
+  "dtd_v6/veined/veined_0128.jpg": {
+    "guessed_classnames": {
+      "1": "Feather"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Feather\"}"
+  },
+  "dtd_v6/veined/veined_0135.jpg": {
+    "guessed_classnames": {
+      "1": "Wood Grain"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Wood Grain\"}"
+  },
+  "dtd_v6/veined/veined_0151.jpg": {
+    "guessed_classnames": {
+      "1": "Vein"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Vein\"}"
+  },
+  "dtd_v6/veined/veined_0163.jpg": {
+    "guessed_classnames": {
+      "1": "Variegated"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Variegated\"\n}"
+  },
+  "dtd_v6/veined/veined_0177.jpg": {
+    "guessed_classnames": {
+      "1": "Iris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Iris\"\n}"
+  },
+  "dtd_v6/veined/veined_0178.jpg": {
+    "guessed_classnames": {
+      "1": "Botanical"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Botanical\"\n}"
+  },
+  "dtd_v6/veined/veined_0179.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Not a fabric pattern\"}"
+  },
+  "dtd_v6/veined/veined_0186.jpg": {
+    "guessed_classnames": {
+      "1": "Pleated"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pleated\"}"
+  },
+  "dtd_v6/waffled/waffled_0100.jpg": {
+    "guessed_classnames": {
+      "1": "Waffle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Waffle\"\n}"
+  },
+  "dtd_v6/waffled/waffled_0105.jpg": {
+    "guessed_classnames": {
+      "1": "Waffle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Waffle\"\n}"
+  },
+  "dtd_v6/waffled/waffled_0111.jpg": {
+    "guessed_classnames": {
+      "1": "Waffle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Waffle\"\n}"
+  },
+  "dtd_v6/waffled/waffled_0168.jpg": {
+    "guessed_classnames": {
+      "1": "Not a fabric pattern"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Not a fabric pattern\"\n}"
+  },
+  "dtd_v6/woven/woven_0038.jpg": {
+    "guessed_classnames": {
+      "1": "Woven Bamboo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Woven Bamboo\"\n}"
+  },
+  "dtd_v6/woven/woven_0102.jpg": {
+    "guessed_classnames": {
+      "1": "Plain Weave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Plain Weave\"}"
+  },
+  "dtd_v6/woven/woven_0104.jpg": {
+    "guessed_classnames": {
+      "1": "Hessian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hessian\"}"
+  },
+  "dtd_v6/woven/woven_0131.jpg": {
+    "guessed_classnames": {
+      "1": "Basketweave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Basketweave\"}"
+  },
+  "dtd_v6/wrinkled/wrinkled_0033.jpg": {
+    "guessed_classnames": {
+      "1": "Crinkled Foil"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Crinkled Foil\"}"
+  },
+  "dtd_v6/wrinkled/wrinkled_0038.jpg": {
+    "guessed_classnames": {
+      "1": "NotApplicable"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"NotApplicable\"}"
+  },
+  "dtd_v6/wrinkled/wrinkled_0062.jpg": {
+    "guessed_classnames": {
+      "1": "Silk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Silk\"}"
+  },
+  "dtd_v6/wrinkled/wrinkled_0064.jpg": {
+    "guessed_classnames": {
+      "1": "Crinkled"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Crinkled\"\n}"
+  },
+  "dtd_v6/wrinkled/wrinkled_0078.jpg": {
+    "guessed_classnames": {
+      "1": "Solid"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Solid\"}"
+  },
+  "dtd_v6/wrinkled/wrinkled_0107.jpg": {
+    "guessed_classnames": {
+      "1": "Crinkled Paper"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Crinkled Paper\"}"
+  },
+  "dtd_v6/zigzagged/zigzagged_0014.jpg": {
+    "guessed_classnames": {
+      "1": "Parquet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Parquet\"}"
+  },
+  "dtd_v6/zigzagged/zigzagged_0035.jpg": {
+    "guessed_classnames": {
+      "1": "Zigzag Crochet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Zigzag Crochet\"\n}"
+  },
+  "dtd_v6/zigzagged/zigzagged_0054.jpg": {
+    "guessed_classnames": {
+      "1": "Chevron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevron\"\n}"
+  },
+  "dtd_v6/zigzagged/zigzagged_0087.jpg": {
+    "guessed_classnames": {
+      "1": "Zigzag"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Zigzag\"\n}"
+  },
+  "dtd_v6/zigzagged/zigzagged_0096.jpg": {
+    "guessed_classnames": {
+      "1": "Zigzag"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Zigzag\"}"
+  }
+}

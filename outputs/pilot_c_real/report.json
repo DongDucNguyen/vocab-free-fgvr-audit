@@ -1,0 +1,186 @@
+{
+  "protocol_sha256": "046d04c6825ae3dc7df7ba7e4ff25ab1fb00b033be105268176ff22eb827433d",
+  "runs": {
+    "pets": {
+      "requests": 547,
+      "cost_usd": 0.1224372,
+      "meta_variety": {
+        "animal / species": 6,
+        "pet / animal": 1,
+        "dog / breed": 2,
+        "cat / breed": 1
+      },
+      "meta_used": {
+        "category_singular": "animal",
+        "category_plural": "animals",
+        "unit_singular": "species",
+        "unit_plural": "species",
+        "expert_name": "zoologist"
+      },
+      "scenarios": {
+        "longtail": {
+          "metrics": {
+            "cACC": {
+              "mean": 75.91441809757426,
+              "std_sample": 0.2427786823769658
+            },
+            "sACC": {
+              "mean": 81.49493455886841,
+              "std_sample": 0.15801193228091198
+            },
+            "NMI": {
+              "mean": 85.84525663687727,
+              "std_sample": 0.1069936325767147
+            },
+            "ARI": {
+              "mean": 70.66010870751296,
+              "std_sample": 0.17728620168832934
+            }
+          },
+          "clip_all_gt": {
+            "cACC": 81.65712728263831,
+            "sACC": 87.79765367507935,
+            "exact_top1_accuracy": 81.65712728263831
+          },
+          "clip_seen": {
+            "classes_seen": 37,
+            "cACC": 81.65712728263831,
+            "sACC": 87.79765367507935,
+            "exact_top1_accuracy": 81.65712728263831
+          },
+          "candidate_names": 75,
+          "selected_names": 60,
+          "discovery_images": 537,
+          "classes_with_images": 37,
+          "summary_sha256": "d2ab017ddb5eee4f65e7a4d2fc58ea68a947fd55ef47a0d215dce9304f47d224"
+        },
+        "longtail_missing20": {
+          "metrics": {
+            "cACC": {
+              "mean": 66.53856636685745,
+              "std_sample": 0.21191924423719116
+            },
+            "sACC": {
+              "mean": 75.54513096809387,
+              "std_sample": 0.12005048665556205
+            },
+            "NMI": {
+              "mean": 80.42721657248833,
+              "std_sample": 0.08633420706898617
+            },
+            "ARI": {
+              "mean": 59.15672944530437,
+              "std_sample": 0.15651858753832915
+            }
+          },
+          "clip_all_gt": {
+            "cACC": 81.65712728263831,
+            "sACC": 87.79765367507935,
+            "exact_top1_accuracy": 81.65712728263831
+          },
+          "clip_seen": {
+            "classes_seen": 29,
+            "cACC": 64.92232215862633,
+            "sACC": 78.61278057098389,
+            "exact_top1_accuracy": 64.92232215862633
+          },
+          "candidate_names": 65,
+          "selected_names": 49,
+          "discovery_images": 468,
+          "classes_with_images": 29,
+          "summary_sha256": "302794e46064bd1d63310952cc62b953743bc960f9bc4c2927a60a274dc4413f"
+        }
+      }
+    },
+    "birds": {
+      "requests": 807,
+      "cost_usd": 0.1905088,
+      "meta_variety": {
+        "bird / species": 9,
+        "animal / species": 1
+      },
+      "meta_used": {
+        "category_singular": "bird",
+        "category_plural": "birds",
+        "unit_singular": "species",
+        "unit_plural": "species",
+        "expert_name": "ornithologist"
+      },
+      "scenarios": {
+        "longtail": {
+          "metrics": {
+            "cACC": {
+              "mean": 57.141870900932,
+              "std_sample": 0.16430049163230054
+            },
+            "sACC": {
+              "mean": 76.87807500362396,
+              "std_sample": 0.09601501564620547
+            },
+            "NMI": {
+              "mean": 79.74431797066153,
+              "std_sample": 0.0753795742179823
+            },
+            "ARI": {
+              "mean": 43.50362520997971,
+              "std_sample": 0.16033800255970224
+            }
+          },
+          "clip_all_gt": {
+            "cACC": 57.317915084570245,
+            "sACC": 80.62831163406372,
+            "exact_top1_accuracy": 56.38591646530894
+          },
+          "clip_seen": {
+            "classes_seen": 200,
+            "cACC": 57.317915084570245,
+            "sACC": 80.62831163406372,
+            "exact_top1_accuracy": 56.38591646530894
+          },
+          "candidate_names": 241,
+          "selected_names": 196,
+          "discovery_images": 797,
+          "classes_with_images": 200,
+          "summary_sha256": "46b7500f19a7ab015686e1d739a7e5899ce554c3fed69617e2bd0e695fab5bf3"
+        },
+        "longtail_missing20": {
+          "metrics": {
+            "cACC": {
+              "mean": 51.468760787021054,
+              "std_sample": 0.13818169762684282
+            },
+            "sACC": {
+              "mean": 73.71149718761444,
+              "std_sample": 0.07185283616047623
+            },
+            "NMI": {
+              "mean": 77.69271905960936,
+              "std_sample": 0.07449220897205248
+            },
+            "ARI": {
+              "mean": 39.031020030697725,
+              "std_sample": 0.1767471850687982
+            }
+          },
+          "clip_all_gt": {
+            "cACC": 57.317915084570245,
+            "sACC": 80.62831163406372,
+            "exact_top1_accuracy": 56.38591646530894
+          },
+          "clip_seen": {
+            "classes_seen": 160,
+            "cACC": 49.689333793579564,
+            "sACC": 76.53284668922424,
+            "exact_top1_accuracy": 47.77355885398688
+          },
+          "candidate_names": 217,
+          "selected_names": 172,
+          "discovery_images": 717,
+          "classes_with_images": 160,
+          "summary_sha256": "a9255fb113fafe2b81a9227f912bd423804c784dcfaa8a1c590349a027288cad"
+        }
+      }
+    }
+  },
+  "total_cost_usd": 0.312946
+}

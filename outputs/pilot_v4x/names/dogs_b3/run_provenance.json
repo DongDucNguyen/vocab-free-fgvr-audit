@@ -1,0 +1,6 @@
+{
+  "model": "qwen/qwen2.5-vl-72b-instruct",
+  "system": "You are a professional canine behaviorist and an expert in dog classification.\n    ",
+  "prompt": "What is the exact dog breed in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+  "protocol_sha256": "207a4513de8bef2679ead3c9850798a30cab0823850c01d0f9a11a0761b11ce0"
+}

@@ -1,0 +1,101 @@
+{
+  "dataset": "plantnet",
+  "scenario": "balanced3",
+  "candidate_names": 184,
+  "selected_before_merge": 119,
+  "selected_after_merge": 118,
+  "merged_selected_names": [
+    [
+      "Hypericum perforatum",
+      "St. Johns wort"
+    ]
+  ],
+  "runs": [
+    {
+      "seed": 1,
+      "cACC": 42.9089966295048,
+      "sACC": 52.67933011054993,
+      "NMI": 67.16706461556504,
+      "selected_names": 118
+    },
+    {
+      "seed": 2,
+      "cACC": 42.83121597096189,
+      "sACC": 52.52818465232849,
+      "NMI": 67.129477763888,
+      "selected_names": 118
+    },
+    {
+      "seed": 3,
+      "cACC": 43.16826549131449,
+      "sACC": 52.86335349082947,
+      "NMI": 67.30947839865279,
+      "selected_names": 118
+    },
+    {
+      "seed": 4,
+      "cACC": 42.857142857142854,
+      "sACC": 52.5854766368866,
+      "NMI": 67.28272974629785,
+      "selected_names": 118
+    },
+    {
+      "seed": 5,
+      "cACC": 42.857142857142854,
+      "sACC": 52.63665318489075,
+      "NMI": 67.17575640134068,
+      "selected_names": 118
+    },
+    {
+      "seed": 6,
+      "cACC": 42.701581540057035,
+      "sACC": 52.713555097579956,
+      "NMI": 67.1458372220236,
+      "selected_names": 118
+    },
+    {
+      "seed": 7,
+      "cACC": 42.857142857142854,
+      "sACC": 52.67983078956604,
+      "NMI": 67.16647900227575,
+      "selected_names": 118
+    },
+    {
+      "seed": 8,
+      "cACC": 42.80528908478092,
+      "sACC": 52.41287350654602,
+      "NMI": 67.11892118242501,
+      "selected_names": 118
+    },
+    {
+      "seed": 9,
+      "cACC": 42.77936219859995,
+      "sACC": 52.80263423919678,
+      "NMI": 67.20946093843185,
+      "selected_names": 118
+    },
+    {
+      "seed": 10,
+      "cACC": 42.88306974332382,
+      "sACC": 52.56115198135376,
+      "NMI": 67.26954170891169,
+      "selected_names": 118
+    }
+  ],
+  "metrics": {
+    "cACC": {
+      "mean": 42.86492092299714,
+      "std_sample": 0.1216385807294228
+    },
+    "sACC": {
+      "mean": 52.64630436897278,
+      "std_sample": 0.13240218740275375
+    },
+    "NMI": {
+      "mean": 67.19747469798122,
+      "std_sample": 0.0674688682954098
+    }
+  },
+  "records_sha256": "87beefbe02eb5b6c32b36c11eb492106e23ece5df5633a7381efd8967ded4881",
+  "manifest_sha256": "5731bb06f1d23ff146464bb911d02564e7443ba4654a50d9a0edb42d471170c9"
+}

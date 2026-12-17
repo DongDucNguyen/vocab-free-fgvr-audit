@@ -1,0 +1,16 @@
+pets longtail v1 {'cACC': 75.91, 'sACC': 81.49, 'NMI': 85.85} selected 60 -> 60
+pets longtail lexical {'cACC': 77.9, 'sACC': 81.89, 'NMI': 86.23} selected 60 -> 58
+pets longtail_missing20 v1 {'cACC': 66.54, 'sACC': 75.55, 'NMI': 80.43} selected 49 -> 49
+pets longtail_missing20 lexical {'cACC': 68.51, 'sACC': 75.95, 'NMI': 80.79} selected 49 -> 47
+birds longtail v1 {'cACC': 57.14, 'sACC': 76.88, 'NMI': 79.74} selected 196 -> 196
+birds longtail lexical {'cACC': 57.29, 'sACC': 76.94, 'NMI': 79.74} selected 196 -> 195
+birds longtail_missing20 v1 {'cACC': 51.47, 'sACC': 73.71, 'NMI': 77.69} selected 172 -> 172
+birds longtail_missing20 lexical {'cACC': 51.61, 'sACC': 73.79, 'NMI': 77.69} selected 172 -> 171
+plantnet balanced3 v1 {'cACC': 42.75, 'sACC': 52.58, 'NMI': 66.92} selected 119 -> 119
+plantnet balanced3 lexical {'cACC': 42.75, 'sACC': 52.58, 'NMI': 66.92} selected 119 -> 119
+plantnet longtail v1 {'cACC': 46.13, 'sACC': 54.97, 'NMI': 69.59} selected 161 -> 161
+plantnet longtail lexical {'cACC': 46.15, 'sACC': 55.11, 'NMI': 69.6} selected 161 -> 159
+vnmed balanced3 v1 {'cACC': 27.75, 'sACC': 43.51, 'NMI': 50.72} selected 116 -> 116
+vnmed balanced3 lexical {'cACC': 27.72, 'sACC': 43.49, 'NMI': 50.58} selected 116 -> 115
+vnmed longtail v1 {'cACC': 28.58, 'sACC': 44.26, 'NMI': 52.96} selected 176 -> 176
+vnmed longtail lexical {'cACC': 28.63, 'sACC': 44.29, 'NMI': 52.91} selected 176 -> 174

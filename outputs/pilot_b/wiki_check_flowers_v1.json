@@ -1,0 +1,4542 @@
+[
+  {
+    "class": "Pink Primrose",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q7078668",
+    "anchor_label": "Oenothera speciosa",
+    "names": [
+      {
+        "name": "Pink Primrose",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q7078668",
+        "item_label": "Oenothera speciosa"
+      },
+      {
+        "name": "pink evening primrose",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q2919117",
+        "item_label": "Oenothera rosea"
+      },
+      {
+        "name": "showy evening primrose",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q138935502",
+        "item_label": "Showy evening primrose"
+      },
+      {
+        "name": "pinkladies",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q7078668",
+        "item_label": "Oenothera speciosa"
+      },
+      {
+        "name": "pink ladies",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q267721",
+        "item_label": "Q267721"
+      },
+      {
+        "name": "Mexican evening primrose",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "evening primrose",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q157658",
+        "item_label": "Oenothera"
+      },
+      {
+        "name": "Oenothera",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q157658",
+        "item_label": "Oenothera"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Mexican primrose",
+        "clashes_with_class": []
+      },
+      {
+        "name": "amapola",
+        "clashes_with_class": []
+      },
+      {
+        "name": "buttercups",
+        "clashes_with_class": [
+          "Buttercup"
+        ]
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Hard-leaved Pocket Orchid",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q1942763",
+    "anchor_label": "Paphiopedilum micranthum",
+    "names": [
+      {
+        "name": "Hard-leaved Pocket Orchid",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q1942763",
+        "item_label": "Paphiopedilum micranthum"
+      },
+      {
+        "name": "silver slipper orchid",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q1942763",
+        "item_label": "Paphiopedilum micranthum"
+      },
+      {
+        "name": "slipper orchid",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q132226",
+        "item_label": "Cypripedioideae"
+      },
+      {
+        "name": "lady's slipper orchid",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q132226",
+        "item_label": "Cypripedioideae"
+      },
+      {
+        "name": "lady slipper orchid",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q132226",
+        "item_label": "Cypripedioideae"
+      },
+      {
+        "name": "Paphiopedilum",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q131523",
+        "item_label": "Paphiopedilum"
+      },
+      {
+        "name": "paphiopedilum orchid",
+        "kind": "broader",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Canterbury Bells",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q127555",
+    "anchor_label": "Campanula medium",
+    "names": [
+      {
+        "name": "Canterbury Bells",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q127555",
+        "item_label": "Campanula medium"
+      },
+      {
+        "name": "cup and saucer",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q5194409",
+        "item_label": "Cup and saucer"
+      },
+      {
+        "name": "bellflower",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q251298",
+        "item_label": "Bellflower"
+      },
+      {
+        "name": "Campanula",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q157069",
+        "item_label": "Campanula"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Sweet Pea",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q163944",
+    "anchor_label": "sweet pea",
+    "names": [
+      {
+        "name": "Sweet Pea",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q7655441",
+        "item_label": "Sweet Pea"
+      },
+      {
+        "name": "Lathyrus",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q157209",
+        "item_label": "Lathyrus"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Guisante de Olor",
+        "clashes_with_class": []
+      },
+      {
+        "name": "sweet pea 'Millennium'",
+        "clashes_with_class": []
+      },
+      {
+        "name": "sweetpea",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "English Marigold",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q145930",
+    "anchor_label": "Calendula officinalis",
+    "names": [
+      {
+        "name": "English Marigold",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q145930",
+        "item_label": "Calendula officinalis"
+      },
+      {
+        "name": "pot marigold",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q145930",
+        "item_label": "Calendula officinalis"
+      },
+      {
+        "name": "common marigold",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q16865711",
+        "item_label": "Common marigold"
+      },
+      {
+        "name": "Scotch marigold",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q145930",
+        "item_label": "Calendula officinalis"
+      },
+      {
+        "name": "calendula",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q147281",
+        "item_label": "Calendula"
+      },
+      {
+        "name": "ruddles",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q7376850",
+        "item_label": "Ruddles Brewery"
+      },
+      {
+        "name": "Calendula",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q147281",
+        "item_label": "Calendula"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Marygold",
+        "clashes_with_class": []
+      },
+      {
+        "name": "pot marry gold",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Tiger Lily",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q266317",
+    "anchor_label": "Lilium lancifolium",
+    "names": [
+      {
+        "name": "Tiger Lily",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q7801530",
+        "item_label": "Tiger lily"
+      },
+      {
+        "name": "Lilium tigrinum",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q24852807",
+        "item_label": "Lilium tigrinum"
+      },
+      {
+        "name": "lily",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q5194627",
+        "item_label": "Q5194627"
+      },
+      {
+        "name": "Lilium",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q5194627",
+        "item_label": "Q5194627"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Moon Orchid",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q1069597",
+    "anchor_label": "Phalaenopsis amabilis",
+    "names": [
+      {
+        "name": "Moon Orchid",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q1069597",
+        "item_label": "Phalaenopsis amabilis"
+      },
+      {
+        "name": "moth orchid",
+        "kind": "broader",
+        "status": "cung_muc",
+        "item": "Q133897",
+        "item_label": "Phalaenopsis"
+      },
+      {
+        "name": "Phalaenopsis",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q133897",
+        "item_label": "Phalaenopsis"
+      },
+      {
+        "name": "phalaenopsis orchid",
+        "kind": "broader",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Bird Of Paradise",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q148904",
+    "anchor_label": "Strelitzia reginae",
+    "names": [
+      {
+        "name": "Bird Of Paradise",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q179333",
+        "item_label": "birds-of-paradise"
+      },
+      {
+        "name": "bird of paradise flower",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q147888",
+        "item_label": "Strelitzia"
+      },
+      {
+        "name": "crane flower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q147888",
+        "item_label": "Strelitzia"
+      },
+      {
+        "name": "Strelitzia",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q147888",
+        "item_label": "Strelitzia"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Bird of paradise plant",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Monkshood",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q155904",
+    "anchor_label": "Aconitum",
+    "names": [
+      {
+        "name": "Monkshood",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q155904",
+        "item_label": "Aconitum"
+      },
+      {
+        "name": "monk's hood",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "aconite",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q342086",
+        "item_label": "Aconite"
+      },
+      {
+        "name": "wolfsbane",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q398852",
+        "item_label": "Wolfsbane"
+      },
+      {
+        "name": "wolf's bane",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q155904",
+        "item_label": "Aconitum"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "blue rocket",
+        "clashes_with_class": []
+      },
+      {
+        "name": "devil's helmet",
+        "clashes_with_class": []
+      },
+      {
+        "name": "leopard's bane",
+        "clashes_with_class": []
+      },
+      {
+        "name": "mousebane",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Globe Thistle",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q650106",
+    "anchor_label": "Echinops",
+    "names": [
+      {
+        "name": "Globe Thistle",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q650106",
+        "item_label": "Echinops"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Achinops",
+        "clashes_with_class": []
+      },
+      {
+        "name": "globethistle",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Snapdragon",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q156843",
+    "anchor_label": "Antirrhinum majus",
+    "names": [
+      {
+        "name": "Snapdragon",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q157646",
+        "item_label": "Antirrhinum"
+      },
+      {
+        "name": "common snapdragon",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q156843",
+        "item_label": "Antirrhinum majus"
+      },
+      {
+        "name": "dragon flower",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q157646",
+        "item_label": "Antirrhinum"
+      },
+      {
+        "name": "antirrhinum",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q157646",
+        "item_label": "Antirrhinum"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Common snapdragon; garden snapdragon; snapdragon",
+        "clashes_with_class": []
+      },
+      {
+        "name": "garden snapdragon",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Colt'S Foot",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q26302",
+    "anchor_label": "Tussilago farfara",
+    "names": [
+      {
+        "name": "Colt'S Foot",
+        "kind": "class",
+        "status": "muc_khac",
+        "item": "Q29078178",
+        "item_label": "Coltsfoot"
+      },
+      {
+        "name": "coltsfoot",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q29078178",
+        "item_label": "Coltsfoot"
+      },
+      {
+        "name": "colt's foot",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q29078178",
+        "item_label": "Coltsfoot"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Tussilago",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Tussilago Farfarus",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "King Protea",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q1930962",
+    "anchor_label": "Protea cynaroides",
+    "names": [
+      {
+        "name": "King Protea",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q1930962",
+        "item_label": "Protea cynaroides"
+      },
+      {
+        "name": "giant protea",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "honeypot sugarbush",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "protea",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q227822",
+        "item_label": "Protea"
+      },
+      {
+        "name": "Protea",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q227822",
+        "item_label": "Protea"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "King protea flower",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Mountain rose",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Spear Thistle",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q21177",
+    "anchor_label": "Cirsium vulgare",
+    "names": [
+      {
+        "name": "Spear Thistle",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q21177",
+        "item_label": "Cirsium vulgare"
+      },
+      {
+        "name": "bull thistle",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q21177",
+        "item_label": "Cirsium vulgare"
+      },
+      {
+        "name": "common thistle",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q21177",
+        "item_label": "Cirsium vulgare"
+      },
+      {
+        "name": "thistle",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q538906",
+        "item_label": "thistle"
+      },
+      {
+        "name": "Cirsium",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q1638558",
+        "item_label": "Cirsium"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Cirsium lanceolatum",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Scottish thistle",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Yellow Iris",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q21173",
+    "anchor_label": "Iris pseudacorus",
+    "names": [
+      {
+        "name": "Yellow Iris",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q21173",
+        "item_label": "Iris pseudacorus"
+      },
+      {
+        "name": "yellow flag",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q8051879",
+        "item_label": "yellow flag"
+      },
+      {
+        "name": "yellow flag iris",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q21173",
+        "item_label": "Iris pseudacorus"
+      },
+      {
+        "name": "yellow water iris",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "iris",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q156901",
+        "item_label": "Iris"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "water flag",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Globe-Flower",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q161636",
+    "anchor_label": "Trollius europaeus",
+    "names": [
+      {
+        "name": "Globe-Flower",
+        "kind": "class",
+        "status": "to_tien",
+        "item": "Q161588",
+        "item_label": "Trollius"
+      },
+      {
+        "name": "globeflower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q161588",
+        "item_label": "Trollius"
+      },
+      {
+        "name": "globe flower",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q161588",
+        "item_label": "Trollius"
+      },
+      {
+        "name": "European globeflower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q161636",
+        "item_label": "Trollius europaeus"
+      },
+      {
+        "name": "European globe flower",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Trollius",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q161588",
+        "item_label": "Trollius"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Purple Coneflower",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q272661",
+    "anchor_label": "Echinacea purpurea",
+    "names": [
+      {
+        "name": "Purple Coneflower",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q272661",
+        "item_label": "Echinacea purpurea"
+      },
+      {
+        "name": "eastern purple coneflower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q272661",
+        "item_label": "Echinacea purpurea"
+      },
+      {
+        "name": "echinacea",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q1642983",
+        "item_label": "Echinacea"
+      },
+      {
+        "name": "coneflower",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q5159477",
+        "item_label": "Coneflower"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Brauneria purpurea",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Helichroa purpurea",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Rudbeckia purpurea",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Steyerm.",
+        "clashes_with_class": []
+      },
+      {
+        "name": "hedgehog coneflower",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Peruvian Lily",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q917833",
+    "anchor_label": "Alstroemeria",
+    "names": [
+      {
+        "name": "Peruvian Lily",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q917833",
+        "item_label": "Alstroemeria"
+      },
+      {
+        "name": "lily of the Incas",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q1580322",
+        "item_label": "Alstroemeria psittacina"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Balloon Flower",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q805322",
+    "anchor_label": "Platycodon grandiflorus",
+    "names": [
+      {
+        "name": "Balloon Flower",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q805322",
+        "item_label": "Platycodon grandiflorus"
+      },
+      {
+        "name": "Platycodon grandiflorum",
+        "kind": "scientific",
+        "status": "ten_dong_nghia_wikidata",
+        "item": "Q104386792",
+        "item_label": "Platycodon grandiflorum"
+      },
+      {
+        "name": "Chinese bellflower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q805322",
+        "item_label": "Platycodon grandiflorus"
+      },
+      {
+        "name": "balloonflower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q805322",
+        "item_label": "Platycodon grandiflorus"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Platycodon",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Giant White Arum Lily",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q1945905",
+    "anchor_label": "Zantedeschia aethiopica",
+    "names": [
+      {
+        "name": "Giant White Arum Lily",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q1945905",
+        "item_label": "Zantedeschia aethiopica"
+      },
+      {
+        "name": "arum lily",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q147043",
+        "item_label": "Zantedeschia"
+      },
+      {
+        "name": "calla lily",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q28699150",
+        "item_label": "Calla lily"
+      },
+      {
+        "name": "white arum lily",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "white calla",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "calla",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q1945962",
+        "item_label": "Calla"
+      },
+      {
+        "name": "lily of the Nile",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q6548590",
+        "item_label": "Lily of the Nile"
+      },
+      {
+        "name": "Zantedeschia",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q147043",
+        "item_label": "Zantedeschia"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "White or common arum lily",
+        "clashes_with_class": []
+      },
+      {
+        "name": "common arum lily",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Fire Lily",
+    "rank": "species",
+    "confidence_v1": "medium",
+    "anchor": "Q2175092",
+    "anchor_label": "Gloriosa superba",
+    "names": [
+      {
+        "name": "Fire Lily",
+        "kind": "class",
+        "status": "muc_khac",
+        "item": "Q5451615",
+        "item_label": "Fire lily"
+      },
+      {
+        "name": "Gloriosa rothschildiana",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q10718650",
+        "item_label": "Gloriosa rothschildiana"
+      },
+      {
+        "name": "flame lily",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q126008492",
+        "item_label": "Flame lily"
+      },
+      {
+        "name": "glory lily",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q1454851",
+        "item_label": "Gloriosa"
+      },
+      {
+        "name": "gloriosa lily",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q1454851",
+        "item_label": "Gloriosa"
+      },
+      {
+        "name": "climbing lily",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q1454851",
+        "item_label": "Gloriosa"
+      },
+      {
+        "name": "gloriosa",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q1182232",
+        "item_label": "Gloriosa"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Tiger claw",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Pincushion Flower",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q147772",
+    "anchor_label": "Scabiosa",
+    "names": [
+      {
+        "name": "Pincushion Flower",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q7194975",
+        "item_label": "Pincushion"
+      },
+      {
+        "name": "scabious",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q147772",
+        "item_label": "Scabiosa"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "pincushions",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Fritillary",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q157503",
+    "anchor_label": "Fritillaria",
+    "names": [
+      {
+        "name": "Fritillary",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q5504793",
+        "item_label": "Fritillary"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Red Ginger",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q311172",
+    "anchor_label": "Alpinia purpurata",
+    "names": [
+      {
+        "name": "Red Ginger",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q311172",
+        "item_label": "Alpinia purpurata"
+      },
+      {
+        "name": "ostrich plume ginger",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "pink cone ginger",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q311172",
+        "item_label": "Alpinia purpurata"
+      },
+      {
+        "name": "red ginger lily",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "jungle king",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Alpinia",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q150572",
+        "item_label": "Alpinia"
+      },
+      {
+        "name": "ginger",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q35625",
+        "item_label": "ginger"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Grape Hyacinth",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q161151",
+    "anchor_label": "Muscari",
+    "names": [
+      {
+        "name": "Grape Hyacinth",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q161151",
+        "item_label": "Muscari"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Corn Poppy",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q130201",
+    "anchor_label": "Papaver rhoeas",
+    "names": [
+      {
+        "name": "Corn Poppy",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q130201",
+        "item_label": "Papaver rhoeas"
+      },
+      {
+        "name": "common poppy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q130201",
+        "item_label": "Papaver rhoeas"
+      },
+      {
+        "name": "field poppy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q130201",
+        "item_label": "Papaver rhoeas"
+      },
+      {
+        "name": "Flanders poppy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q130201",
+        "item_label": "Papaver rhoeas"
+      },
+      {
+        "name": "red poppy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q130201",
+        "item_label": "Papaver rhoeas"
+      },
+      {
+        "name": "corn rose",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q5171062",
+        "item_label": "Corn rose"
+      },
+      {
+        "name": "poppy",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q967457",
+        "item_label": "poppy"
+      },
+      {
+        "name": "Papaver",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q146391",
+        "item_label": "Papaver"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Prince Of Wales Feathers",
+    "rank": "species",
+    "confidence_v1": "low",
+    "anchor": "Q159611",
+    "anchor_label": "Amaranthus hypochondriacus",
+    "names": [
+      {
+        "name": "Prince Of Wales Feathers",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "prince's feather",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q159611",
+        "item_label": "Amaranthus hypochondriacus"
+      },
+      {
+        "name": "Amaranthus",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q156344",
+        "item_label": "Amaranthus"
+      },
+      {
+        "name": "amaranth",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q156344",
+        "item_label": "Amaranthus"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Stemless Gentian",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q163785",
+    "anchor_label": "Gentiana acaulis",
+    "names": [
+      {
+        "name": "Stemless Gentian",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q7607315",
+        "item_label": "Stemless gentian"
+      },
+      {
+        "name": "trumpet gentian",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q159969",
+        "item_label": "Gentiana clusii"
+      },
+      {
+        "name": "gentian",
+        "kind": "broader",
+        "status": "cung_muc",
+        "item": "Q144682",
+        "item_label": "Gentiana"
+      },
+      {
+        "name": "Gentiana",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q144682",
+        "item_label": "Gentiana"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Artichoke",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q23043615",
+    "anchor_label": "Cynara cardunculus var. scolymus",
+    "names": [
+      {
+        "name": "Artichoke",
+        "kind": "class",
+        "status": "muc_khac",
+        "item": "Q23041430",
+        "item_label": "globe artichoke"
+      },
+      {
+        "name": "Cynara scolymus",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q134609",
+        "item_label": "Cynara scolymus"
+      },
+      {
+        "name": "globe artichoke",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q23041430",
+        "item_label": "globe artichoke"
+      },
+      {
+        "name": "French artichoke",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Cynara cardunculus",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q7186137",
+        "item_label": "Cynara cardunculus"
+      },
+      {
+        "name": "Cynara",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q19070",
+        "item_label": "Cynara"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Cynara cardunculus scolymus",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Sweet William",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q161745",
+    "anchor_label": "Dianthus barbatus",
+    "names": [
+      {
+        "name": "Sweet William",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q64624286",
+        "item_label": "Sweet William"
+      },
+      {
+        "name": "Dianthus",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q156099",
+        "item_label": "Dianthus"
+      },
+      {
+        "name": "pinks",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q49294",
+        "item_label": "Pink"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "sweetwilliam",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Carnation",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q158984",
+    "anchor_label": "Dianthus caryophyllus",
+    "names": [
+      {
+        "name": "Carnation",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q158984",
+        "item_label": "Dianthus caryophyllus"
+      },
+      {
+        "name": "clove pink",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q158984",
+        "item_label": "Dianthus caryophyllus"
+      },
+      {
+        "name": "gillyflower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q5562333",
+        "item_label": "gilliflower"
+      },
+      {
+        "name": "Dianthus",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q156099",
+        "item_label": "Dianthus"
+      },
+      {
+        "name": "pink",
+        "kind": "broader",
+        "status": "cung_muc",
+        "item": "Q429220",
+        "item_label": "pink"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "clavell",
+        "clashes_with_class": []
+      },
+      {
+        "name": "clove gilly-flower",
+        "clashes_with_class": []
+      },
+      {
+        "name": "wild carnation",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Garden Phlox",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q164553",
+    "anchor_label": "Phlox paniculata",
+    "names": [
+      {
+        "name": "Garden Phlox",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q164553",
+        "item_label": "Phlox paniculata"
+      },
+      {
+        "name": "summer phlox",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q164553",
+        "item_label": "Phlox paniculata"
+      },
+      {
+        "name": "fall phlox",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q164553",
+        "item_label": "Phlox paniculata"
+      },
+      {
+        "name": "perennial phlox",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "tall phlox",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "phlox",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q652016",
+        "item_label": "Phlox"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Love In The Mist",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q158338",
+    "anchor_label": "Nigella damascena",
+    "names": [
+      {
+        "name": "Love In The Mist",
+        "kind": "class",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "love in a mist",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q6691851",
+        "item_label": "Love in a mist"
+      },
+      {
+        "name": "ragged lady",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q158338",
+        "item_label": "Nigella damascena"
+      },
+      {
+        "name": "devil in the bush",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q158338",
+        "item_label": "Nigella damascena"
+      },
+      {
+        "name": "Nigella",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q161065",
+        "item_label": "Nigella"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Bishop wort",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Bishop's wort",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Devil-in-a-bush",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Mexican Aster",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q575748",
+    "anchor_label": "Cosmos bipinnatus",
+    "names": [
+      {
+        "name": "Mexican Aster",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q575748",
+        "item_label": "Cosmos bipinnatus"
+      },
+      {
+        "name": "garden cosmos",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q575748",
+        "item_label": "Cosmos bipinnatus"
+      },
+      {
+        "name": "cosmos",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q1059081",
+        "item_label": "cosmos"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "cosmea",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Alpine Sea Holly",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q1753054",
+    "anchor_label": "Eryngium alpinum",
+    "names": [
+      {
+        "name": "Alpine Sea Holly",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q1753054",
+        "item_label": "Eryngium alpinum"
+      },
+      {
+        "name": "queen of the Alps",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "alpine eryngo",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "sea holly",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q7439914",
+        "item_label": "Sea holly"
+      },
+      {
+        "name": "Eryngium",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q729143",
+        "item_label": "Eryngium"
+      },
+      {
+        "name": "eryngo",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q729143",
+        "item_label": "Eryngium"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Ruby-lipped Cattleya",
+    "rank": "species",
+    "confidence_v1": "medium",
+    "anchor": "Q935165",
+    "anchor_label": "Cattleya labiata",
+    "names": [
+      {
+        "name": "Ruby-lipped Cattleya",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q935165",
+        "item_label": "Cattleya labiata"
+      },
+      {
+        "name": "Cattleya",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q133733",
+        "item_label": "Cattleya"
+      },
+      {
+        "name": "cattleya orchid",
+        "kind": "broader",
+        "status": "cung_muc",
+        "item": null,
+        "item_label": null
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Cattleya labiata",
+        "clashes_with_class": []
+      },
+      {
+        "name": "crimson cattleya",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Cape Flower",
+    "rank": "species",
+    "confidence_v1": "low",
+    "anchor": "Q2366602",
+    "anchor_label": "Nerine bowdenii",
+    "names": [
+      {
+        "name": "Cape Flower",
+        "kind": "class",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Cornish lily",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q83175",
+        "item_label": "Nerine"
+      },
+      {
+        "name": "Bowden lily",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Nerine",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q83175",
+        "item_label": "Nerine"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Large Pink Nerine",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Great Masterwort",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q158066",
+    "anchor_label": "Astrantia major",
+    "names": [
+      {
+        "name": "Great Masterwort",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q18346061",
+        "item_label": "Great masterwort"
+      },
+      {
+        "name": "masterwort",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q20726904",
+        "item_label": "Masterwort"
+      },
+      {
+        "name": "Astrantia",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q158975",
+        "item_label": "Astrantia"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "greater masterwort",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Siam Tulip",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q633124",
+    "anchor_label": "Curcuma alismatifolia",
+    "names": [
+      {
+        "name": "Siam Tulip",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q633124",
+        "item_label": "Curcuma alismatifolia"
+      },
+      {
+        "name": "summer tulip",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q633124",
+        "item_label": "Curcuma alismatifolia"
+      },
+      {
+        "name": "Curcuma",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q33551",
+        "item_label": "Curcuma"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Lenten Rose",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q937300",
+    "anchor_label": "Helleborus orientalis",
+    "names": [
+      {
+        "name": "Lenten Rose",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q147289",
+        "item_label": "Helleborus"
+      },
+      {
+        "name": "Helleborus x hybridus",
+        "kind": "scientific",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Helleborus hybridus",
+        "kind": "scientific",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "oriental hellebore",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "hellebore",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q147289",
+        "item_label": "Helleborus"
+      },
+      {
+        "name": "Helleborus",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q147289",
+        "item_label": "Helleborus"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Barbeton Daisy",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q746928",
+    "anchor_label": "Gerbera jamesonii",
+    "names": [
+      {
+        "name": "Barbeton Daisy",
+        "kind": "class",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Barberton daisy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q746928",
+        "item_label": "Gerbera jamesonii"
+      },
+      {
+        "name": "Transvaal daisy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q746928",
+        "item_label": "Gerbera jamesonii"
+      },
+      {
+        "name": "gerbera",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q310654",
+        "item_label": "Gerbera"
+      },
+      {
+        "name": "gerbera daisy",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q310654",
+        "item_label": "Gerbera"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Gerbera jemesonii",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Daffodil",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q29465",
+    "anchor_label": "Narcissus",
+    "names": [
+      {
+        "name": "Daffodil",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q29465",
+        "item_label": "Narcissus"
+      },
+      {
+        "name": "narcissus",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q223967",
+        "item_label": "Narcissus"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Narcissus (plant)",
+        "clashes_with_class": []
+      },
+      {
+        "name": "jonquils",
+        "clashes_with_class": []
+      },
+      {
+        "name": "narcissi",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Sword Lily",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q156207",
+    "anchor_label": "Gladiolus",
+    "names": [
+      {
+        "name": "Sword Lily",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q156207",
+        "item_label": "Gladiolus"
+      },
+      {
+        "name": "gladioli",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q156207",
+        "item_label": "Gladiolus"
+      },
+      {
+        "name": "glads",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Poinsettia",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q208253",
+    "anchor_label": "Euphorbia pulcherrima",
+    "names": [
+      {
+        "name": "Poinsettia",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q208253",
+        "item_label": "Euphorbia pulcherrima"
+      },
+      {
+        "name": "Christmas star",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q98432033",
+        "item_label": "Christmas Star"
+      },
+      {
+        "name": "Christmas flower",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q968519",
+        "item_label": "Cattleya maxima"
+      },
+      {
+        "name": "lobster flower",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Euphorbia",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q146567",
+        "item_label": "Euphorbia"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Bolero Deep Blue",
+    "rank": "unknown",
+    "confidence_v1": "low",
+    "anchor": "Q3061088",
+    "anchor_label": "Eustoma russellianum",
+    "names": [
+      {
+        "name": "Bolero Deep Blue",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q3061088",
+        "item_label": "Eustoma russellianum"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Eustoma russellianum",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Lisianthus",
+        "clashes_with_class": []
+      },
+      {
+        "name": "prairie gentian",
+        "clashes_with_class": []
+      }
+    ],
+    "status": "on"
+  },
+  {
+    "class": "Wallflower",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q165206",
+    "anchor_label": "Erysimum",
+    "names": [
+      {
+        "name": "Wallflower",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q165206",
+        "item_label": "Erysimum"
+      },
+      {
+        "name": "Cheiranthus cheiri",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q11111735",
+        "item_label": "Cheiranthus cheiri"
+      },
+      {
+        "name": "English wallflower",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "common wallflower",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q159370",
+        "item_label": "Erysimum cheiri"
+      },
+      {
+        "name": "Erysimum",
+        "kind": "broader",
+        "status": "cung_muc",
+        "item": "Q165206",
+        "item_label": "Erysimum"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "wall flower",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Marigold",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q147552",
+    "anchor_label": "Tagetes",
+    "names": [
+      {
+        "name": "Marigold",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q416548",
+        "item_label": "Marigold"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Buttercup",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q146130",
+    "anchor_label": "Ranunculus",
+    "names": [
+      {
+        "name": "Buttercup",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q146130",
+        "item_label": "Ranunculus"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "`awa Kanaloa genus",
+        "clashes_with_class": []
+      },
+      {
+        "name": "buttercup genus",
+        "clashes_with_class": []
+      },
+      {
+        "name": "crowfoot genus",
+        "clashes_with_class": []
+      },
+      {
+        "name": "makou genus",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Oxeye Daisy",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q27164",
+    "anchor_label": "Leucanthemum vulgare",
+    "names": [
+      {
+        "name": "Oxeye Daisy",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q27164",
+        "item_label": "Leucanthemum vulgare"
+      },
+      {
+        "name": "Chrysanthemum leucanthemum",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q21872332",
+        "item_label": "Chrysanthemum leucanthemum"
+      },
+      {
+        "name": "ox-eye daisy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q27164",
+        "item_label": "Leucanthemum vulgare"
+      },
+      {
+        "name": "moon daisy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q27164",
+        "item_label": "Leucanthemum vulgare"
+      },
+      {
+        "name": "dog daisy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q27164",
+        "item_label": "Leucanthemum vulgare"
+      },
+      {
+        "name": "marguerite",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q2776751",
+        "item_label": "Marguerite"
+      },
+      {
+        "name": "Leucanthemum",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q21040",
+        "item_label": "Leucanthemum"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "blossom",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Common Dandelion",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q131219",
+    "anchor_label": "common dandelion",
+    "names": [
+      {
+        "name": "Common Dandelion",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q131219",
+        "item_label": "common dandelion"
+      },
+      {
+        "name": "dandelion",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q30024",
+        "item_label": "Taraxacum"
+      },
+      {
+        "name": "Taraxacum",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q30024",
+        "item_label": "Taraxacum"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Petunia",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q161103",
+    "anchor_label": "Petunia",
+    "names": [
+      {
+        "name": "Petunia",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q161103",
+        "item_label": "Petunia"
+      },
+      {
+        "name": "garden petunia",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "nightshade family",
+        "clashes_with_class": []
+      },
+      {
+        "name": "solnaceae",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Wild Pansy",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q190326",
+    "anchor_label": "Viola tricolor",
+    "names": [
+      {
+        "name": "Wild Pansy",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q190326",
+        "item_label": "Viola tricolor"
+      },
+      {
+        "name": "heartsease",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q190326",
+        "item_label": "Viola tricolor"
+      },
+      {
+        "name": "heart's ease",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q190326",
+        "item_label": "Viola tricolor"
+      },
+      {
+        "name": "Johnny jump up",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q6267013",
+        "item_label": "Johnny Jump Up"
+      },
+      {
+        "name": "Viola",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q146095",
+        "item_label": "Viola"
+      },
+      {
+        "name": "violet",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q257659",
+        "item_label": "Violet"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Three-colored Violet",
+        "clashes_with_class": []
+      },
+      {
+        "name": "johnny jumpup",
+        "clashes_with_class": []
+      },
+      {
+        "name": "pansy violet",
+        "clashes_with_class": []
+      },
+      {
+        "name": "three-colored violet",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Primula",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q158974",
+    "anchor_label": "Primula",
+    "names": [
+      {
+        "name": "Primula",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q158974",
+        "item_label": "Primula"
+      },
+      {
+        "name": "primrose",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q293368",
+        "item_label": "Primrose"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "cowslip",
+        "clashes_with_class": []
+      },
+      {
+        "name": "prvosenka",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Sunflower",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q171497",
+    "anchor_label": "common sunflower",
+    "names": [
+      {
+        "name": "Sunflower",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q171497",
+        "item_label": "common sunflower"
+      },
+      {
+        "name": "common sunflower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q171497",
+        "item_label": "common sunflower"
+      },
+      {
+        "name": "Helianthus",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q26949",
+        "item_label": "Helianthus"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Pelargonium",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q146118",
+    "anchor_label": "Pelargonium",
+    "names": [
+      {
+        "name": "Pelargonium",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q146118",
+        "item_label": "Pelargonium"
+      },
+      {
+        "name": "storksbill",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q162920",
+        "item_label": "Erodium"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "angel eyes",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Bishop of Llandaff",
+    "rank": "cultivar",
+    "confidence_v1": "high",
+    "anchor": "Q458634",
+    "anchor_label": "Anglican Bishop of Llandaff",
+    "names": [
+      {
+        "name": "Bishop of Llandaff",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q458634",
+        "item_label": "Anglican Bishop of Llandaff"
+      },
+      {
+        "name": "Dahlia Bishop of Llandaff",
+        "kind": "scientific",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "bishop of llandaff dahlia",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "dahlia",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q130918",
+        "item_label": "Dahlia"
+      },
+      {
+        "name": "Dahlia pinnata",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q1549236",
+        "item_label": "Dahlia pinnata"
+      },
+      {
+        "name": "red dahlia",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q1804715",
+        "item_label": "Dahlia coccinea"
+      },
+      {
+        "name": "Dahlia hybrida",
+        "kind": "broader",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Anglican Bishop of Llandaff",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Bishop of the Diocese of Llandaff",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khong_khop",
+    "status": "on"
+  },
+  {
+    "class": "Gaura",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q27651974",
+    "anchor_label": "Oenothera lindheimeri",
+    "names": [
+      {
+        "name": "Gaura",
+        "kind": "class",
+        "status": "muc_khac",
+        "item": "Q2619458",
+        "item_label": "Gaura"
+      },
+      {
+        "name": "Gaura lindheimeri",
+        "kind": "scientific",
+        "status": "ten_dong_nghia_wikidata",
+        "item": "Q1114174",
+        "item_label": "Gaura lindheimeri"
+      },
+      {
+        "name": "whirling butterflies",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Lindheimer's beeblossom",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q27651974",
+        "item_label": "Oenothera lindheimeri"
+      },
+      {
+        "name": "white gaura",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q27651974",
+        "item_label": "Oenothera lindheimeri"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khong_khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Geranium",
+    "rank": "genus",
+    "confidence_v1": "medium",
+    "anchor": "Q157211",
+    "anchor_label": "Geranium",
+    "names": [
+      {
+        "name": "Geranium",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q157211",
+        "item_label": "Geranium"
+      },
+      {
+        "name": "cranesbill",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q157211",
+        "item_label": "Geranium"
+      },
+      {
+        "name": "crane's bill",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q157211",
+        "item_label": "Geranium"
+      },
+      {
+        "name": "hardy geranium",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q157211",
+        "item_label": "Geranium"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "cranesbill genus",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Orange Dahlia",
+    "rank": "cultivar",
+    "confidence_v1": "high",
+    "anchor": null,
+    "anchor_label": null,
+    "names": [],
+    "wikidata_new_names": [],
+    "status": "khong_neo_duoc"
+  },
+  {
+    "class": "Pink-yellow Dahlia",
+    "rank": "cultivar",
+    "confidence_v1": "high",
+    "anchor": null,
+    "anchor_label": null,
+    "names": [],
+    "wikidata_new_names": [],
+    "status": "khong_neo_duoc"
+  },
+  {
+    "class": "Cautleya Spicata",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q15246135",
+    "anchor_label": "Cautleya spicata",
+    "names": [
+      {
+        "name": "Cautleya Spicata",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q15246135",
+        "item_label": "Cautleya spicata"
+      },
+      {
+        "name": "Cautleya",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q138608",
+        "item_label": "Cautleya"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Japanese Anemone",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q1237805",
+    "anchor_label": "Anemone hupehensis",
+    "names": [
+      {
+        "name": "Japanese Anemone",
+        "kind": "class",
+        "status": "muc_khac",
+        "item": "Q105043918",
+        "item_label": "Japanese anemone"
+      },
+      {
+        "name": "Anemone x hybrida",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q89116338",
+        "item_label": "Eriocapitella ×hybrida"
+      },
+      {
+        "name": "Anemone hybrida",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q49602682",
+        "item_label": "Japanese Anemone"
+      },
+      {
+        "name": "Eriocapitella hupehensis",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q89116313",
+        "item_label": "Eriocapitella hupehensis"
+      },
+      {
+        "name": "Japanese thimbleweed",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q89116313",
+        "item_label": "Eriocapitella hupehensis"
+      },
+      {
+        "name": "anemone",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q158286",
+        "item_label": "Q158286"
+      },
+      {
+        "name": "Anemone",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q158286",
+        "item_label": "Q158286"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Hubei Anemone",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Black-eyed Susan",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q2532820",
+    "anchor_label": "Rudbeckia hirta",
+    "names": [
+      {
+        "name": "Black-eyed Susan",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q4920101",
+        "item_label": "Black-eyed Susan"
+      },
+      {
+        "name": "brown-eyed susan",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q7376820",
+        "item_label": "Rudbeckia triloba"
+      },
+      {
+        "name": "gloriosa daisy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q2532820",
+        "item_label": "Rudbeckia hirta"
+      },
+      {
+        "name": "Rudbeckia",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q320510",
+        "item_label": "Rudbeckia"
+      },
+      {
+        "name": "coneflower",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q5159477",
+        "item_label": "Coneflower"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "blackeyed Susan",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Silverbush",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q149738",
+    "anchor_label": "Convolvulus cneorum",
+    "names": [
+      {
+        "name": "Silverbush",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q7516651",
+        "item_label": "Silverbush"
+      },
+      {
+        "name": "silver bush",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q7516651",
+        "item_label": "Silverbush"
+      },
+      {
+        "name": "shrubby bindweed",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q149738",
+        "item_label": "Convolvulus cneorum"
+      },
+      {
+        "name": "Convolvulus",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q147507",
+        "item_label": "Convolvulus"
+      },
+      {
+        "name": "bindweed",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q957750",
+        "item_label": "bindweed"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Californian Poppy",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q158795",
+    "anchor_label": "Eschscholzia californica",
+    "names": [
+      {
+        "name": "Californian Poppy",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q158795",
+        "item_label": "Eschscholzia californica"
+      },
+      {
+        "name": "California poppy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q158795",
+        "item_label": "Eschscholzia californica"
+      },
+      {
+        "name": "golden poppy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q158795",
+        "item_label": "Eschscholzia californica"
+      },
+      {
+        "name": "cup of gold",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q3207868",
+        "item_label": "Cup of Gold: A Life of Sir Henry Morgan, Buccaneer, with Occasional Reference to History"
+      },
+      {
+        "name": "Eschscholzia",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q161926",
+        "item_label": "Q161926"
+      },
+      {
+        "name": "poppy",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q967457",
+        "item_label": "poppy"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "California sunlight",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Osteospermum",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q942384",
+    "anchor_label": "Osteospermum",
+    "names": [
+      {
+        "name": "Osteospermum",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q942384",
+        "item_label": "Osteospermum"
+      },
+      {
+        "name": "African daisy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q4689993",
+        "item_label": "African daisy"
+      },
+      {
+        "name": "Cape daisy",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q13036412",
+        "item_label": "Dimorphotheca pluvialis"
+      },
+      {
+        "name": "daisybush",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q942384",
+        "item_label": "Osteospermum"
+      },
+      {
+        "name": "African daisies osteospermum",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "cape diasy",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Spring Crocus",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q165077",
+    "anchor_label": "Crocus vernus",
+    "names": [
+      {
+        "name": "Spring Crocus",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q165077",
+        "item_label": "Crocus vernus"
+      },
+      {
+        "name": "giant crocus",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Dutch crocus",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q165077",
+        "item_label": "Crocus vernus"
+      },
+      {
+        "name": "crocus",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q157806",
+        "item_label": "Crocus"
+      },
+      {
+        "name": "Crocus",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q157806",
+        "item_label": "Crocus"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "dutch crocus, spring crocus",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Bearded Iris",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q156901",
+    "anchor_label": "Iris",
+    "names": [
+      {
+        "name": "Bearded Iris",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q156901",
+        "item_label": "Iris"
+      },
+      {
+        "name": "Iris x germanica",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q161734",
+        "item_label": "Iris x germanica"
+      },
+      {
+        "name": "German iris",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q161734",
+        "item_label": "Iris x germanica"
+      },
+      {
+        "name": "iris",
+        "kind": "broader",
+        "status": "cung_muc",
+        "item": "Q156901",
+        "item_label": "Iris"
+      },
+      {
+        "name": "Iris",
+        "kind": "broader",
+        "status": "cung_muc",
+        "item": "Q156901",
+        "item_label": "Iris"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Iris (plant)",
+        "clashes_with_class": []
+      },
+      {
+        "name": "blackberry-lily",
+        "clashes_with_class": [
+          "Blackberry Lily"
+        ]
+      },
+      {
+        "name": "irises",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Windflower",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q158286",
+    "anchor_label": "Q158286",
+    "names": [
+      {
+        "name": "Windflower",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q8024164",
+        "item_label": "Windflower"
+      },
+      {
+        "name": "anemone",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q158286",
+        "item_label": "Q158286"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Tree Poppy",
+    "rank": "species",
+    "confidence_v1": "medium",
+    "anchor": "Q5256765",
+    "anchor_label": "Dendromecon rigida",
+    "names": [
+      {
+        "name": "Tree Poppy",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q15945500",
+        "item_label": "Tree poppy"
+      },
+      {
+        "name": "Romneya coulteri",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q3018989",
+        "item_label": "Romneya coulteri"
+      },
+      {
+        "name": "bush poppy",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q5256765",
+        "item_label": "Dendromecon rigida"
+      },
+      {
+        "name": "Matilija poppy",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q2535357",
+        "item_label": "Romneya"
+      },
+      {
+        "name": "California tree poppy",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q3018989",
+        "item_label": "Romneya coulteri"
+      },
+      {
+        "name": "matilija",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "poppy",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q967457",
+        "item_label": "poppy"
+      }
+    ],
+    "wikidata_new_names": [],
+    "status": "can_xem"
+  },
+  {
+    "class": "Gazania",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q858999",
+    "anchor_label": "Gazania",
+    "names": [
+      {
+        "name": "Gazania",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q858999",
+        "item_label": "Gazania"
+      },
+      {
+        "name": "treasure flower",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q20727173",
+        "item_label": "Treasureflower"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "african diasy",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Azalea",
+    "rank": "group",
+    "confidence_v1": "high",
+    "anchor": "Q189393",
+    "anchor_label": "Rhododendron",
+    "names": [
+      {
+        "name": "Azalea",
+        "kind": "class",
+        "status": "muc_khac",
+        "item": "Q118353099",
+        "item_label": "azalea"
+      },
+      {
+        "name": "rhododendron",
+        "kind": "broader",
+        "status": "cung_muc",
+        "item": "Q189393",
+        "item_label": "Rhododendron"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Water Lily",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q146628",
+    "anchor_label": "Nymphaea",
+    "names": [
+      {
+        "name": "Water Lily",
+        "kind": "class",
+        "status": "muc_khac",
+        "item": "Q2016187",
+        "item_label": "Waterlelies"
+      },
+      {
+        "name": "waterlily",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q2016187",
+        "item_label": "Waterlelies"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "lily pad genus",
+        "clashes_with_class": []
+      },
+      {
+        "name": "water lily genus",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Rose",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q34687",
+    "anchor_label": "Rosa",
+    "names": [
+      {
+        "name": "Rose",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q34687",
+        "item_label": "Rosa"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "rose bush",
+        "clashes_with_class": []
+      },
+      {
+        "name": "rose flower",
+        "clashes_with_class": []
+      },
+      {
+        "name": "the rose genus",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Thorn Apple",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q30959",
+    "anchor_label": "Datura stramonium",
+    "names": [
+      {
+        "name": "Thorn Apple",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q3990805",
+        "item_label": "Thornapple"
+      },
+      {
+        "name": "thornapple",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q3990805",
+        "item_label": "Thornapple"
+      },
+      {
+        "name": "jimsonweed",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q30959",
+        "item_label": "Datura stramonium"
+      },
+      {
+        "name": "jimson weed",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q30959",
+        "item_label": "Datura stramonium"
+      },
+      {
+        "name": "devil's snare",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q30959",
+        "item_label": "Datura stramonium"
+      },
+      {
+        "name": "devil's trumpet",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q192497",
+        "item_label": "Datura"
+      },
+      {
+        "name": "Datura",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q192497",
+        "item_label": "Datura"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Datura tatula",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Devil’s cucumber",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Devil’s weed",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Hell's bells",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Jamestown weed",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Locoweed",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Malpitte",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Moon flower",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Pricklyburr",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Stinkweed",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Tolguacha",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Morning Glory",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q161173",
+    "anchor_label": "Ipomoea",
+    "names": [
+      {
+        "name": "Morning Glory",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q401193",
+        "item_label": "Morning Glory"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "bush morning glory",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Passion Flower",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q161185",
+    "anchor_label": "Passiflora",
+    "names": [
+      {
+        "name": "Passion Flower",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q161185",
+        "item_label": "Passiflora"
+      },
+      {
+        "name": "passionflower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q161185",
+        "item_label": "Passiflora"
+      },
+      {
+        "name": "passion vine",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q161185",
+        "item_label": "Passiflora"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "bitter-gourd-shaped passion fruit",
+        "clashes_with_class": []
+      },
+      {
+        "name": "passion flower genus",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Lotus",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q16528",
+    "anchor_label": "Nelumbo nucifera",
+    "names": [
+      {
+        "name": "Lotus",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q217407",
+        "item_label": "Lotus"
+      },
+      {
+        "name": "sacred lotus",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q7397343",
+        "item_label": "Sacred lotus"
+      },
+      {
+        "name": "Indian lotus",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q16528",
+        "item_label": "Nelumbo nucifera"
+      },
+      {
+        "name": "Nelumbo",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q207427",
+        "item_label": "Nelumbo"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Bean of India",
+        "clashes_with_class": []
+      },
+      {
+        "name": "East Indian Lotus",
+        "clashes_with_class": []
+      },
+      {
+        "name": "Pudma",
+        "clashes_with_class": []
+      },
+      {
+        "name": "lotus flower",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Toad Lily",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q2716935",
+    "anchor_label": "Tricyrtis",
+    "names": [
+      {
+        "name": "Toad Lily",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q2716935",
+        "item_label": "Tricyrtis"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Anthurium",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q239835",
+    "anchor_label": "Anthurium",
+    "names": [
+      {
+        "name": "Anthurium",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q239835",
+        "item_label": "Anthurium"
+      },
+      {
+        "name": "flamingo flower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q239835",
+        "item_label": "Anthurium"
+      },
+      {
+        "name": "laceleaf",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q239835",
+        "item_label": "Anthurium"
+      },
+      {
+        "name": "tailflower",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "boy flower",
+        "clashes_with_class": []
+      },
+      {
+        "name": "painted tongue",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Frangipani",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q218123",
+    "anchor_label": "Plumeria",
+    "names": [
+      {
+        "name": "Frangipani",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q218123",
+        "item_label": "Plumeria"
+      },
+      {
+        "name": "plumeria",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q218123",
+        "item_label": "Plumeria"
+      },
+      {
+        "name": "temple tree",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q1097328",
+        "item_label": "Plumeria rubra"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Clematis",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q157634",
+    "anchor_label": "Clematis",
+    "names": [
+      {
+        "name": "Clematis",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q157634",
+        "item_label": "Clematis"
+      },
+      {
+        "name": "leather flower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q157634",
+        "item_label": "Clematis"
+      },
+      {
+        "name": "virgin's bower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q157634",
+        "item_label": "Clematis"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Traveller's Joy",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Hibiscus",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q157124",
+    "anchor_label": "Hibiscus",
+    "names": [
+      {
+        "name": "Hibiscus",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q157124",
+        "item_label": "Hibiscus"
+      },
+      {
+        "name": "rose mallow",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q7367840",
+        "item_label": "Rose mallow"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "rosemallow",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Columbine",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q147641",
+    "anchor_label": "Aquilegia",
+    "names": [
+      {
+        "name": "Columbine",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q444127",
+        "item_label": "Columbine"
+      },
+      {
+        "name": "granny's bonnet",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q147641",
+        "item_label": "Aquilegia"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "columbine, Granny's Bonnet",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Desert Rose",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q311994",
+    "anchor_label": "Adenium obesum",
+    "names": [
+      {
+        "name": "Desert Rose",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q5264088",
+        "item_label": "Desert rose"
+      },
+      {
+        "name": "impala lily",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q4682225",
+        "item_label": "Adenium multiflorum"
+      },
+      {
+        "name": "mock azalea",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q17244682",
+        "item_label": "Rhododendron menziesii"
+      },
+      {
+        "name": "Sabi star",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "adenium",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q913594",
+        "item_label": "Adenium"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Tree Mallow",
+    "rank": "species",
+    "confidence_v1": "medium",
+    "anchor": "Q12210226",
+    "anchor_label": "Malva arborea",
+    "names": [
+      {
+        "name": "Tree Mallow",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q147325",
+        "item_label": "Malva"
+      },
+      {
+        "name": "Lavatera arborea",
+        "kind": "scientific",
+        "status": "ten_dong_nghia_wikidata",
+        "item": "Q811549",
+        "item_label": "Lavatera arborea"
+      },
+      {
+        "name": "tree lavatera",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q147325",
+        "item_label": "Malva"
+      },
+      {
+        "name": "sea mallow",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "lavatera",
+        "kind": "common",
+        "status": "to_tien",
+        "item": "Q147325",
+        "item_label": "Malva"
+      },
+      {
+        "name": "mallow",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q537935",
+        "item_label": "Mallow"
+      },
+      {
+        "name": "Malva",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q147325",
+        "item_label": "Malva"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Magnolia",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q157017",
+    "anchor_label": "Magnolia",
+    "names": [
+      {
+        "name": "Magnolia",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q157017",
+        "item_label": "Magnolia"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "magnolia tree",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Cyclamen",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q147295",
+    "anchor_label": "Cyclamen",
+    "names": [
+      {
+        "name": "Cyclamen",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q147295",
+        "item_label": "Cyclamen"
+      },
+      {
+        "name": "sowbread",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q147295",
+        "item_label": "Cyclamen"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Watercress",
+    "rank": "species",
+    "confidence_v1": "medium",
+    "anchor": "Q150452",
+    "anchor_label": "Nasturtium officinale",
+    "names": [
+      {
+        "name": "Watercress",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q150452",
+        "item_label": "Nasturtium officinale"
+      },
+      {
+        "name": "Rorippa nasturtium-aquaticum",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q87585431",
+        "item_label": "Q87585431"
+      },
+      {
+        "name": "water cress",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q150452",
+        "item_label": "Nasturtium officinale"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "yellowcress",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Canna Lily",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q161182",
+    "anchor_label": "Canna",
+    "names": [
+      {
+        "name": "Canna Lily",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q161182",
+        "item_label": "Canna"
+      },
+      {
+        "name": "canna",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q295881",
+        "item_label": "Canna"
+      },
+      {
+        "name": "Indian shot",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q163559",
+        "item_label": "Canna indica"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Canna (plant)",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Hippeastrum",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q757257",
+    "anchor_label": "Hippeastrum",
+    "names": [
+      {
+        "name": "Hippeastrum",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q757257",
+        "item_label": "Hippeastrum"
+      },
+      {
+        "name": "amaryllis",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q161577",
+        "item_label": "Amaryllis"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Bee Balm",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q157665",
+    "anchor_label": "Monarda",
+    "names": [
+      {
+        "name": "Bee Balm",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q157665",
+        "item_label": "Monarda"
+      },
+      {
+        "name": "bergamot",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q1219375",
+        "item_label": "Bergamot"
+      },
+      {
+        "name": "wild bergamot",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q1521039",
+        "item_label": "Monarda fistulosa"
+      },
+      {
+        "name": "Oswego tea",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q164010",
+        "item_label": "Monarda didyma"
+      },
+      {
+        "name": "horsemint",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q5905850",
+        "item_label": "Horsemint"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "bee balm flower",
+        "clashes_with_class": []
+      },
+      {
+        "name": "beebalm",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Ball Moss",
+    "rank": "species",
+    "confidence_v1": "medium",
+    "anchor": "Q2709996",
+    "anchor_label": "Tillandsia recurvata",
+    "names": [
+      {
+        "name": "Ball Moss",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q2709996",
+        "item_label": "Tillandsia recurvata"
+      },
+      {
+        "name": "ballmoss",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Tillandsia",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q157270",
+        "item_label": "Tillandsia"
+      },
+      {
+        "name": "air plant",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q157270",
+        "item_label": "Tillandsia"
+      },
+      {
+        "name": "bromeliad",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q156529",
+        "item_label": "Bromeliaceae"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "small ballmoss",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Foxglove",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q157555",
+    "anchor_label": "Digitalis purpurea",
+    "names": [
+      {
+        "name": "Foxglove",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q156533",
+        "item_label": "Digitalis"
+      },
+      {
+        "name": "common foxglove",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q157555",
+        "item_label": "Digitalis purpurea"
+      },
+      {
+        "name": "purple foxglove",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q157555",
+        "item_label": "Digitalis purpurea"
+      },
+      {
+        "name": "Digitalis",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q156533",
+        "item_label": "Digitalis"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Fairy bells",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Bougainvillea",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q156996",
+    "anchor_label": "Bougainvillea",
+    "names": [
+      {
+        "name": "Bougainvillea",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q156996",
+        "item_label": "Bougainvillea"
+      },
+      {
+        "name": "paper flower",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q7132696",
+        "item_label": "Paper flower"
+      },
+      {
+        "name": "paperflower",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q2712323",
+        "item_label": "Psilostrophe"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Camellia",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q212815",
+    "anchor_label": "Camellia",
+    "names": [
+      {
+        "name": "Camellia",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q212815",
+        "item_label": "Camellia"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Mallow",
+    "rank": "genus",
+    "confidence_v1": "low",
+    "anchor": "Q147325",
+    "anchor_label": "Malva",
+    "names": [
+      {
+        "name": "Mallow",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q537935",
+        "item_label": "Mallow"
+      }
+    ],
+    "wikidata_new_names": [
+      {
+        "name": "Malva species",
+        "clashes_with_class": []
+      },
+      {
+        "name": "mealwe",
+        "clashes_with_class": []
+      }
+    ],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Mexican Petunia",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q1902176",
+    "anchor_label": "Ruellia simplex",
+    "names": [
+      {
+        "name": "Mexican Petunia",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q1902176",
+        "item_label": "Ruellia simplex"
+      },
+      {
+        "name": "Ruellia brittoniana",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q50861963",
+        "item_label": "Ruellia brittoniana"
+      },
+      {
+        "name": "Ruellia tweediana",
+        "kind": "scientific",
+        "status": "muc_khac",
+        "item": "Q15357978",
+        "item_label": "Ruellia tweediana"
+      },
+      {
+        "name": "Britton's wild petunia",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q1902176",
+        "item_label": "Ruellia simplex"
+      },
+      {
+        "name": "purple showers",
+        "kind": "common",
+        "status": "khong_tim_thay",
+        "item": null,
+        "item_label": null
+      },
+      {
+        "name": "Mexican bluebell",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q1902176",
+        "item_label": "Ruellia simplex"
+      },
+      {
+        "name": "Ruellia",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q1280862",
+        "item_label": "Ruellia"
+      },
+      {
+        "name": "wild petunia",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q1280862",
+        "item_label": "Ruellia"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Bromelia",
+    "rank": "genus",
+    "confidence_v1": "low",
+    "anchor": "Q131432",
+    "anchor_label": "Bromelia",
+    "names": [
+      {
+        "name": "Bromelia",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q131432",
+        "item_label": "Bromelia"
+      },
+      {
+        "name": "bromeliad",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q156529",
+        "item_label": "Bromeliaceae"
+      },
+      {
+        "name": "Bromeliaceae",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q156529",
+        "item_label": "Bromeliaceae"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  },
+  {
+    "class": "Blanket Flower",
+    "rank": "genus",
+    "confidence_v1": "high",
+    "anchor": "Q732510",
+    "anchor_label": "Gaillardia",
+    "names": [
+      {
+        "name": "Blanket Flower",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q732510",
+        "item_label": "Gaillardia"
+      },
+      {
+        "name": "blanketflower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q732510",
+        "item_label": "Gaillardia"
+      },
+      {
+        "name": "Indian blanket",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q2701210",
+        "item_label": "Gaillardia pulchella"
+      },
+      {
+        "name": "firewheel",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q2701210",
+        "item_label": "Gaillardia pulchella"
+      },
+      {
+        "name": "gaillardia",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q732510",
+        "item_label": "Gaillardia"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Trumpet Creeper",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q468778",
+    "anchor_label": "Campsis radicans",
+    "names": [
+      {
+        "name": "Trumpet Creeper",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q468778",
+        "item_label": "Campsis radicans"
+      },
+      {
+        "name": "trumpet vine",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q1148029",
+        "item_label": "Campsis"
+      },
+      {
+        "name": "cow itch vine",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q468778",
+        "item_label": "Campsis radicans"
+      },
+      {
+        "name": "hummingbird vine",
+        "kind": "common",
+        "status": "muc_khac",
+        "item": "Q5941064",
+        "item_label": "Hummingbird vine"
+      },
+      {
+        "name": "Campsis",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q1148029",
+        "item_label": "Campsis"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "can_xem"
+  },
+  {
+    "class": "Blackberry Lily",
+    "rank": "species",
+    "confidence_v1": "high",
+    "anchor": "Q1190377",
+    "anchor_label": "Iris domestica",
+    "names": [
+      {
+        "name": "Blackberry Lily",
+        "kind": "class",
+        "status": "cung_muc",
+        "item": "Q1190377",
+        "item_label": "Iris domestica"
+      },
+      {
+        "name": "Belamcanda chinensis",
+        "kind": "scientific",
+        "status": "ten_dong_nghia_wikidata",
+        "item": "Q10957184",
+        "item_label": "Belamcanda chinensis"
+      },
+      {
+        "name": "leopard lily",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q6526861",
+        "item_label": "Leopard lily"
+      },
+      {
+        "name": "leopard flower",
+        "kind": "common",
+        "status": "cung_muc",
+        "item": "Q1190377",
+        "item_label": "Iris domestica"
+      },
+      {
+        "name": "Iris",
+        "kind": "broader",
+        "status": "to_tien",
+        "item": "Q156901",
+        "item_label": "Iris"
+      },
+      {
+        "name": "Belamcanda",
+        "kind": "broader",
+        "status": "muc_khac",
+        "item": "Q19286980",
+        "item_label": "Belamcanda"
+      }
+    ],
+    "wikidata_new_names": [],
+    "genus_check": "khop",
+    "status": "on"
+  }
+]

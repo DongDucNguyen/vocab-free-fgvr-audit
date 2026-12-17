@@ -1,0 +1,555 @@
+﻿image_key,latin_gt,english_gt,prediction,category
+vnmed/3056259/original_123.jpeg,Acalypha indica,Indian Copperleaf,Rorippa aquatilis,khac
+vnmed/3056259/original_41.jpg,Acalypha indica,Indian Copperleaf,Amaranthus viridis,khac
+vnmed/3056259/original_56.jpeg,Acalypha indica,Indian Copperleaf,Acalypha indica,dung_latin
+vnmed/3056259/original_68.jpg,Acalypha indica,Indian Copperleaf,Acalypha indica,dung_latin
+vnmed/3085175/original_122.jpg,Achyranthes bidentata,Ruderal chaff flower,Bidens alba,khac
+vnmed/3085175/original_125.jpg,Achyranthes bidentata,Ruderal chaff flower,Amaranthus viridis,khac
+vnmed/3085175/original_19.jpeg,Achyranthes bidentata,Ruderal chaff flower,Senna occidentalis,khac
+vnmed/8414553/original_100.jpg,Acriopsis liliifolia,,Tolumnia variegata,khac
+vnmed/8414553/original_37.jpg,Acriopsis liliifolia,,Rhipsalis baccifera,khac
+vnmed/8414553/original_44.jpeg,Acriopsis liliifolia,,Dendrobium,khac
+vnmed/8414553/original_45.jpeg,Acriopsis liliifolia,,Liparis reflexa,khac
+vnmed/2651706/original_109.jpg,Acrostichum aureum,Golden Leatherfern,Acacia auriculiformis,khac
+vnmed/2651706/original_110.jpg,Acrostichum aureum,Golden Leatherfern,Acacia,khac
+vnmed/2651706/original_31.jpeg,Acrostichum aureum,Golden Leatherfern,Licuala,khac
+vnmed/2651706/original_44.jpg,Acrostichum aureum,Golden Leatherfern,Nephrolepis cordifolia,khac
+vnmed/2651706/original_96.jpg,Acrostichum aureum,Golden Leatherfern,Avicennia germinans,khac
+vnmed/8254182/original_103.jpg,Actaea dahurica,Dahurian bugbane,Actaea pachypoda,dung_chi
+vnmed/8254182/original_26.jpg,Actaea dahurica,Dahurian bugbane,Actaea racemosa,dung_chi
+vnmed/8254182/original_46.jpg,Actaea dahurica,Dahurian bugbane,Mitella diphylla,khac
+vnmed/8254182/original_59.jpeg,Actaea dahurica,Dahurian bugbane,Astilbe chinensis,khac
+vnmed/3189694/original_103.jpg,Actinidia chinensis,Kiwi,Actinidia deliciosa,dung_chi
+vnmed/3189694/original_129.jpg,Actinidia chinensis,Kiwi,Actinidia deliciosa,dung_chi
+vnmed/3189694/original_14.jpeg,Actinidia chinensis,Kiwi,Actinidia deliciosa,dung_chi
+vnmed/5358297/original_108.jpeg,Afzelia xylocarpa,,Cassia javanica,khac
+vnmed/5358297/original_110.jpeg,Afzelia xylocarpa,,Ceratonia siliqua,khac
+vnmed/5358297/original_12.jpeg,Afzelia xylocarpa,,Albizia julibrissin,khac
+vnmed/5358297/original_13.jpg,Afzelia xylocarpa,,Parkia speciosa,khac
+vnmed/5358297/original_2.jpeg,Afzelia xylocarpa,,Ceratonia siliqua,khac
+vnmed/5358297/original_53.jpg,Afzelia xylocarpa,,Unknown,khac
+vnmed/5358297/original_75.jpg,Afzelia xylocarpa,,Crescentia cujete,khac
+vnmed/5358297/original_82.jpeg,Afzelia xylocarpa,,Citrus aurantiifolia,khac
+vnmed/5358297/original_91.jpg,Afzelia xylocarpa,,Cleome rutidosperma,khac
+vnmed/2767031/original_54.jpeg,Agave americana,Centuryplant,Agave americana,dung_latin
+vnmed/2767031/original_86.jpeg,Agave americana,Centuryplant,Agave americana,dung_latin
+vnmed/2767031/original_94.jpg,Agave americana,Centuryplant,Agave americana,dung_latin
+vnmed/2767031/original_98.jpg,Agave americana,Centuryplant,Agave americana,dung_latin
+vnmed/3190653/original_109.jpeg,Ailanthus altissima,Tree-of-heaven,Ailanthus altissima,dung_latin
+vnmed/3190653/original_20.jpeg,Ailanthus altissima,Tree-of-heaven,Rhus typhina,khac
+vnmed/3190653/original_63.jpeg,Ailanthus altissima,Tree-of-heaven,Acer negundo,khac
+vnmed/5406789/original_10.jpg,Alcea rosea,Hollyhock,Grapevine,khac
+vnmed/5406789/original_19.jpg,Alcea rosea,Hollyhock,Hollyhock,dung_ten_anh
+vnmed/5406789/original_25.jpg,Alcea rosea,Hollyhock,Tropaeolum majus,khac
+vnmed/5406789/original_46.jpg,Alcea rosea,Hollyhock,Hollyhock,dung_ten_anh
+vnmed/5406789/original_59.jpg,Alcea rosea,Hollyhock,Lamium maculatum,khac
+vnmed/2871533/original_107.jpg,Amorphophallus paeoniifolius,Whitespot Giant Arum,Alpinia purpurata,khac
+vnmed/2871533/original_121.jpg,Amorphophallus paeoniifolius,Whitespot Giant Arum,Amorphophallus titanum,dung_chi
+vnmed/2871533/original_29.jpg,Amorphophallus paeoniifolius,Whitespot Giant Arum,Amorphophallus titanum,dung_chi
+vnmed/2871533/original_36.jpg,Amorphophallus paeoniifolius,Whitespot Giant Arum,Rafflesia arnoldii,khac
+vnmed/2871533/original_73.jpg,Amorphophallus paeoniifolius,Whitespot Giant Arum,Amorphophallus,dung_chi
+vnmed/3829613/original_11.jpeg,Anamirta cocculus,Levantnut,Ficus religiosa,khac
+vnmed/3829613/original_19.jpeg,Anamirta cocculus,Levantnut,Ipomoea obscura,khac
+vnmed/3829613/original_20.jpeg,Anamirta cocculus,Levantnut,Lolium perenne,khac
+vnmed/3829613/original_28.jpg,Anamirta cocculus,Levantnut,Rhipsalis baccifera,khac
+vnmed/3829613/original_29.jpg,Anamirta cocculus,Levantnut,Vitis vinifera,khac
+vnmed/3829613/original_68.jpeg,Anamirta cocculus,Levantnut,Ficus,khac
+vnmed/5274878/original_103.jpeg,Angiopteris evecta,Mule's-foot fern,Nephrolepis cordifolia,khac
+vnmed/5274878/original_47.jpg,Angiopteris evecta,Mule's-foot fern,Cyathea cooperi,khac
+vnmed/5274878/original_80.jpg,Angiopteris evecta,Mule's-foot fern,Nephrolepis cordifolia,khac
+vnmed/5558282/original_1.jpg,Ardisia hanceana,,Ardisia elliptica,dung_chi
+vnmed/5558282/original_22.jpg,Ardisia hanceana,,Fuchsia magellanica,khac
+vnmed/5558282/original_29.jpeg,Ardisia hanceana,,Ardisia elliptica,dung_chi
+vnmed/5558282/original_36.jpg,Ardisia hanceana,,Ardisia elliptica,dung_chi
+vnmed/7147896/original_102.jpg,Balanophora fungosa,,Sclerocarya birrea,khac
+vnmed/7147896/original_29.jpg,Balanophora fungosa,,Sclerocarya birrea,khac
+vnmed/7147896/original_45.jpg,Balanophora fungosa,,Sclerodermus citrinus,khac
+vnmed/7147896/original_58.jpg,Balanophora fungosa,,Scleroderma citrinum,khac
+vnmed/5392065/original_11.jpg,Bidens biternata,Yellow-flower spanish needle,Bidens tripartita,dung_chi
+vnmed/5392065/original_30.jpeg,Bidens biternata,Yellow-flower spanish needle,Bidens pilosa,dung_chi
+vnmed/5392065/original_40.jpeg,Bidens biternata,Yellow-flower spanish needle,Bidens pilosa,dung_chi
+vnmed/5392065/original_58.jpg,Bidens biternata,Yellow-flower spanish needle,Bidens pilosa,dung_chi
+vnmed/5392065/original_71.jpeg,Bidens biternata,Yellow-flower spanish needle,Bidens pilosa,dung_chi
+vnmed/5392065/original_74.jpg,Bidens biternata,Yellow-flower spanish needle,Bidens pilosa,dung_chi
+vnmed/5392065/original_83.jpg,Bidens biternata,Yellow-flower spanish needle,Coreopsis auriculata,khac
+vnmed/3173333/original_26.jpeg,Buddleja asiatica,Dog tail,Eupatorium cannabinum,khac
+vnmed/3173333/original_53.jpg,Buddleja asiatica,Dog tail,Ageratina altissima,khac
+vnmed/3173333/original_75.jpg,Buddleja asiatica,Dog tail,Gooseneck loosestrife,khac
+vnmed/7285992/original_34.jpeg,Buxus sinica,Chinese boxwood,Ilex crenata,khac
+vnmed/7285992/original_41.jpeg,Buxus sinica,Chinese boxwood,Quercus ilex,khac
+vnmed/7285992/original_58.jpeg,Buxus sinica,Chinese boxwood,Ilex crenata,khac
+vnmed/7285992/original_61.jpeg,Buxus sinica,Chinese boxwood,Citrus reticulata,khac
+vnmed/7285992/original_62.jpeg,Buxus sinica,Chinese boxwood,Lonicera japonica,khac
+vnmed/2795128/original_12.jpg,Calanthe alismifolia,,Trichopilia fragrans,khac
+vnmed/2795128/original_34.jpg,Calanthe alismifolia,,Begonia,khac
+vnmed/2795128/original_54.jpeg,Calanthe alismifolia,,Impatiens walleriana,khac
+vnmed/6412107/original_39.jpg,Callicarpa candicans,,Viburnum dilatatum,khac
+vnmed/6412107/original_56.jpeg,Callicarpa candicans,,Callicarpa japonica,dung_chi
+vnmed/6412107/original_92.jpeg,Callicarpa candicans,,Viburnum tinus,khac
+vnmed/5635838/original_103.jpg,Canarium subulatum,,Ficus benjamini,khac
+vnmed/5635838/original_107.jpeg,Canarium subulatum,,Cinnamomum camphora,khac
+vnmed/5635838/original_109.jpeg,Canarium subulatum,,Unknown,khac
+vnmed/5635838/original_121.jpg,Canarium subulatum,,Clerodendrum trichotomum,khac
+vnmed/5635838/original_124.jpg,Canarium subulatum,,Melia azedarach,khac
+vnmed/5635838/original_125.jpg,Canarium subulatum,,Mangifera indica,khac
+vnmed/5635838/original_13.jpg,Canarium subulatum,,Annona muricata,khac
+vnmed/5635838/original_19.jpeg,Canarium subulatum,,Ficus benjamini,khac
+vnmed/5635838/original_43.jpg,Canarium subulatum,,Terminalia catappa,khac
+vnmed/5635838/original_55.jpg,Canarium subulatum,,Magnolia grandiflora,khac
+vnmed/5635838/original_62.jpg,Canarium subulatum,,Ailanthus altissima,khac
+vnmed/5635838/original_63.jpg,Canarium subulatum,,Carissa carandas,khac
+vnmed/5635838/original_69.jpg,Canarium subulatum,,Ficus,khac
+vnmed/5635838/original_71.jpg,Canarium subulatum,,Ficus,khac
+vnmed/5635838/original_77.jpg,Canarium subulatum,,Mangifera indica,khac
+vnmed/5635838/original_79.jpg,Canarium subulatum,,Canarium ovatum,dung_chi
+vnmed/5635838/original_8.jpeg,Canarium subulatum,,Terminalia catappa,khac
+vnmed/5635838/original_84.jpg,Canarium subulatum,,Toona sinensis,khac
+vnmed/5635838/original_88.jpg,Canarium subulatum,,Ficus,khac
+vnmed/5635838/original_89.jpg,Canarium subulatum,,Unknown,khac
+vnmed/5635838/original_92.jpg,Canarium subulatum,,Toona ciliata,khac
+vnmed/4106183/original_18.jpeg,Capillipedium assimile,,Pennisetum purpureum,khac
+vnmed/4106183/original_33.jpg,Capillipedium assimile,,Saccharum officinarum,khac
+vnmed/4106183/original_35.jpg,Capillipedium assimile,,Pennisetum purpureum,khac
+vnmed/4106183/original_4.jpeg,Capillipedium assimile,,Bamboo,khac
+vnmed/2874484/original_10.jpg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_106.jpg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_115.jpeg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_12.jpg,Carica papaya,Papaya,Cereus peruvianus,khac
+vnmed/2874484/original_14.jpg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_4.jpg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_63.jpeg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_64.jpeg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_72.jpg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_76.jpeg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_85.jpeg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_87.jpg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2874484/original_95.jpg,Carica papaya,Papaya,Carica papaya,dung_latin
+vnmed/2910886/original_112.jpg,Catunaregam spinosa,emetic-nut,Carissa bispinosa,khac
+vnmed/2910886/original_118.jpg,Catunaregam spinosa,emetic-nut,Carissa carandas,khac
+vnmed/2910886/original_35.jpg,Catunaregam spinosa,emetic-nut,Ziziphus jujuba,khac
+vnmed/2910886/original_57.jpeg,Catunaregam spinosa,emetic-nut,Ligustrum sinense,khac
+vnmed/2910886/original_90.jpg,Catunaregam spinosa,emetic-nut,Carissa carandas,khac
+vnmed/10995009/original_0.jpg,Causonis trifolia,,Cordia alliodora,khac
+vnmed/10995009/original_103.jpeg,Causonis trifolia,,Impatiens noli-tangere,khac
+vnmed/10995009/original_70.jpg,Causonis trifolia,,Vitis vinifera,khac
+vnmed/4160107/original_34.jpeg,Celtis timorensis,,Carissa carandas,khac
+vnmed/4160107/original_61.jpeg,Celtis timorensis,,Lichen,khac
+vnmed/4160107/original_84.jpeg,Celtis timorensis,,Carissa carandas,khac
+vnmed/2949769/original_100.jpg,Chamaecrista mimosoides,"Five-leaf cassia, Fishbone cassia, Japanese-tea",Cassia fistula,khac
+vnmed/2949769/original_121.jpeg,Chamaecrista mimosoides,"Five-leaf cassia, Fishbone cassia, Japanese-tea",Desmanthus illinoensis,khac
+vnmed/2949769/original_18.jpeg,Chamaecrista mimosoides,"Five-leaf cassia, Fishbone cassia, Japanese-tea",Cassia fistula,khac
+vnmed/2949769/original_38.jpeg,Chamaecrista mimosoides,"Five-leaf cassia, Fishbone cassia, Japanese-tea",Crotalaria juncea,khac
+vnmed/2949769/original_63.jpeg,Chamaecrista mimosoides,"Five-leaf cassia, Fishbone cassia, Japanese-tea",Mimosa pudica,khac
+vnmed/7277589/original_7.jpeg,Clematis uncinata,,Smilax glauca,khac
+vnmed/7277589/original_71.jpg,Clematis uncinata,,Cissus sicyoides,khac
+vnmed/7277589/original_77.jpg,Clematis uncinata,,Cissus sicyoides,khac
+vnmed/7307233/original_112.jpg,Clinopodium chinense,,Clinopodium nepeta,dung_chi
+vnmed/7307233/original_3.jpg,Clinopodium chinense,,Mentha spicata,khac
+vnmed/7307233/original_95.jpg,Clinopodium chinense,,Mentha spicata,khac
+vnmed/3829341/original_1.jpg,Cocculus laurifolius,Laurel-leaf snailseed,Cinnamomum camphora,khac
+vnmed/3829341/original_18.jpg,Cocculus laurifolius,Laurel-leaf snailseed,Mahonia japonica,khac
+vnmed/3829341/original_20.jpg,Cocculus laurifolius,Laurel-leaf snailseed,Cinnamomum camphora,khac
+vnmed/3829341/original_24.jpeg,Cocculus laurifolius,Laurel-leaf snailseed,Cinnamomum camphora,khac
+vnmed/3829341/original_27.jpeg,Cocculus laurifolius,Laurel-leaf snailseed,Cinnamomum camphora,khac
+vnmed/3829341/original_34.jpeg,Cocculus laurifolius,Laurel-leaf snailseed,Fatsia japonica,khac
+vnmed/3829341/original_57.jpeg,Cocculus laurifolius,Laurel-leaf snailseed,Laurus nobilis,khac
+vnmed/3884974/original_50.jpeg,Colebrookea oppositifolia,Indian squirrel tail,Vitex negundo,khac
+vnmed/3884974/original_58.jpeg,Colebrookea oppositifolia,Indian squirrel tail,Macaranga tanarius,khac
+vnmed/3884974/original_88.jpeg,Colebrookea oppositifolia,Indian squirrel tail,Amaranthus,khac
+vnmed/5415080/original_102.jpg,Crescentia alata,Morrito,Ocotillo,khac
+vnmed/5415080/original_113.jpeg,Crescentia alata,Morrito,Ceropegia sandersonii,khac
+vnmed/5415080/original_124.jpeg,Crescentia alata,Morrito,Citrus maxima,khac
+vnmed/5415080/original_99.jpg,Crescentia alata,Morrito,Carissa carandas,khac
+vnmed/2942208/original_3.jpeg,Crotalaria chinensis,,Crotalaria juncea,dung_chi
+vnmed/2942208/original_51.jpeg,Crotalaria chinensis,,Lotus corniculatus,khac
+vnmed/2942208/original_7.jpeg,Crotalaria chinensis,,Lathyrus odoratus,khac
+vnmed/2942208/original_72.jpeg,Crotalaria chinensis,,Pediomelum argophyllum,khac
+vnmed/5303388/original_50.jpeg,Cyanotis arachnoidea,,Tradescantia pallida,khac
+vnmed/5303388/original_51.jpeg,Cyanotis arachnoidea,,Globularia bisnagarica,khac
+vnmed/5303388/original_95.jpeg,Cyanotis arachnoidea,,Commelina communis,khac
+vnmed/5303388/original_98.jpeg,Cyanotis arachnoidea,,Bidens pilosa,khac
+vnmed/8544796/original_101.jpeg,Cyanotis axillaris,,Commelina communis,khac
+vnmed/8544796/original_109.jpeg,Cyanotis axillaris,,Tradescantia virginiana,khac
+vnmed/8544796/original_20.jpg,Cyanotis axillaris,,Commelina communis,khac
+vnmed/8544796/original_27.jpg,Cyanotis axillaris,,Commelina communis,khac
+vnmed/8544796/original_47.jpg,Cyanotis axillaris,,Tradescantia spathacea,khac
+vnmed/8544796/original_54.jpg,Cyanotis axillaris,,Tradescantia fluminensis,khac
+vnmed/8544796/original_57.jpg,Cyanotis axillaris,,Commelina erecta,khac
+vnmed/8544796/original_58.jpg,Cyanotis axillaris,,Commelina erecta,khac
+vnmed/8544796/original_6.jpg,Cyanotis axillaris,,Commelina communis,khac
+vnmed/2874725/original_0.jpeg,Datisca cannabina,akalbir,Artemisia vulgaris,khac
+vnmed/2874725/original_105.jpg,Datisca cannabina,akalbir,Cannabis sativa,khac
+vnmed/2874725/original_127.jpeg,Datisca cannabina,akalbir,Reseda luteola,khac
+vnmed/2874725/original_17.jpg,Datisca cannabina,akalbir,Reseda lutea,khac
+vnmed/2874725/original_22.jpg,Datisca cannabina,akalbir,Artemisia dracunculus,khac
+vnmed/2874725/original_40.jpeg,Datisca cannabina,akalbir,Sumac,khac
+vnmed/2946831/original_22.jpeg,Dendrolobium triangulare,,Mitragyna speciosa,khac
+vnmed/2946831/original_51.jpeg,Dendrolobium triangulare,,Mitragyna speciosa,khac
+vnmed/2946831/original_66.jpeg,Dendrolobium triangulare,,Desmodium incanum,khac
+vnmed/2946831/original_68.jpeg,Dendrolobium triangulare,,Korthalsia arborescens,khac
+vnmed/2946831/original_70.jpeg,Dendrolobium triangulare,,Kummerowia striata,khac
+vnmed/2946831/original_89.jpeg,Dendrolobium triangulare,,Moringa oleifera,khac
+vnmed/5350305/original_13.jpg,Derris elliptica,oiltree,Piper nigrum,khac
+vnmed/5350305/original_17.jpeg,Derris elliptica,oiltree,Ficus,khac
+vnmed/5350305/original_46.jpeg,Derris elliptica,oiltree,Albizia julibrissin,khac
+vnmed/5350305/original_53.jpeg,Derris elliptica,oiltree,Koelreuteria paniculata,khac
+vnmed/5350305/original_8.jpg,Derris elliptica,oiltree,Senna siamea,khac
+vnmed/6363496/original_21.jpg,Dianthus superbus,Intermediate fringed pink,Dianthus superbus,dung_latin
+vnmed/6363496/original_24.jpg,Dianthus superbus,Intermediate fringed pink,Dianthus superbus,dung_latin
+vnmed/6363496/original_83.jpg,Dianthus superbus,Intermediate fringed pink,Dianthus deltoides,dung_chi
+vnmed/3190008/original_106.jpg,Dimocarpus longan,Longan,Ailanthus altissima,khac
+vnmed/3190008/original_55.jpeg,Dimocarpus longan,Longan,Acacia confusa,khac
+vnmed/3190008/original_93.jpeg,Dimocarpus longan,Longan,Litchi chinensis,khac
+vnmed/2755784/original_0.jpg,Dioscorea hispida,Asiatic bitter yam,Piper betle,khac
+vnmed/2755784/original_26.jpeg,Dioscorea hispida,Asiatic bitter yam,Piper betle,khac
+vnmed/2755784/original_39.jpg,Dioscorea hispida,Asiatic bitter yam,Piper betle,khac
+vnmed/2755784/original_57.jpeg,Dioscorea hispida,Asiatic bitter yam,Disporum sessile,khac
+vnmed/2755784/original_59.jpeg,Dioscorea hispida,Asiatic bitter yam,Sambucus nigra,khac
+vnmed/2755784/original_76.jpeg,Dioscorea hispida,Asiatic bitter yam,Aristolochia serpentaria,khac
+vnmed/2755784/original_78.jpeg,Dioscorea hispida,Asiatic bitter yam,Dioscorea bulbifera,dung_chi
+vnmed/3032960/original_81.jpeg,Diospyros ferrea,,Ficus microcarpa,khac
+vnmed/3032960/original_96.jpg,Diospyros ferrea,,Carissa ovata,khac
+vnmed/3032960/original_99.jpeg,Diospyros ferrea,,Ficus microcarpa,khac
+vnmed/2868272/original_106.jpeg,Epipremnum pinnatum,Centipede tongavine,Monstera deliciosa,khac
+vnmed/2868272/original_68.jpeg,Epipremnum pinnatum,Centipede tongavine,Monstera deliciosa,khac
+vnmed/2868272/original_87.jpg,Epipremnum pinnatum,Centipede tongavine,Monstera deliciosa,khac
+vnmed/2705394/original_32.jpg,Eragrostis japonica,Pond lovegrass,Elodea canadensis,khac
+vnmed/2705394/original_45.jpeg,Eragrostis japonica,Pond lovegrass,Lolium perenne,khac
+vnmed/2705394/original_52.jpeg,Eragrostis japonica,Pond lovegrass,Miscanthus sinensis,khac
+vnmed/2705394/original_9.jpeg,Eragrostis japonica,Pond lovegrass,Phragmites australis,khac
+vnmed/2705400/original_119.jpg,Eragrostis pilosa,Jersey Love-grass,Poa annua,khac
+vnmed/2705400/original_129.jpeg,Eragrostis pilosa,Jersey Love-grass,Pennisetum purpureum,khac
+vnmed/2705400/original_99.jpg,Eragrostis pilosa,Jersey Love-grass,Poa annua,khac
+vnmed/5403117/original_0.jpg,Eupatorium chinense,,Eupatorium perfoliatum,dung_chi
+vnmed/5403117/original_10.jpg,Eupatorium chinense,,Bidens tripartita,khac
+vnmed/5403117/original_105.jpeg,Eupatorium chinense,,Eupatorium cannabinum,dung_chi
+vnmed/5403117/original_107.jpeg,Eupatorium chinense,,Eupatorium cannabinum,dung_chi
+vnmed/5403117/original_117.jpeg,Eupatorium chinense,,Eupatorium perfoliatum,dung_chi
+vnmed/5403117/original_126.jpeg,Eupatorium chinense,,White snakeroot,khac
+vnmed/5403117/original_19.jpg,Eupatorium chinense,,Eupatorium cannabinum,dung_chi
+vnmed/5403117/original_2.jpg,Eupatorium chinense,,Eupatorium cannabinum,dung_chi
+vnmed/5403117/original_22.jpg,Eupatorium chinense,,White snakeroot,khac
+vnmed/5403117/original_23.jpg,Eupatorium chinense,,Eupatorium fistulosum,dung_chi
+vnmed/5403117/original_26.jpg,Eupatorium chinense,,Pilea pumila,khac
+vnmed/5403117/original_3.jpg,Eupatorium chinense,,Gooseneck loosestrife,khac
+vnmed/5403117/original_36.jpg,Eupatorium chinense,,Ageratina altissima,khac
+vnmed/5403117/original_37.jpg,Eupatorium chinense,,White Snakeroot,khac
+vnmed/5403117/original_40.jpg,Eupatorium chinense,,White Snakeroot,khac
+vnmed/5403117/original_44.jpg,Eupatorium chinense,,Pipturus argenteus,khac
+vnmed/5403117/original_47.jpg,Eupatorium chinense,,Impatiens parviflora,khac
+vnmed/5403117/original_48.jpg,Eupatorium chinense,,Eupatorium perfoliatum,dung_chi
+vnmed/5403117/original_54.jpg,Eupatorium chinense,,Ageratina altissima,khac
+vnmed/5403117/original_55.jpg,Eupatorium chinense,,Eupatorium perfoliatum,dung_chi
+vnmed/5403117/original_56.jpg,Eupatorium chinense,,Ageratina altissima,khac
+vnmed/5403117/original_63.jpeg,Eupatorium chinense,,Eupatorium cannabinum,dung_chi
+vnmed/5403117/original_65.jpeg,Eupatorium chinense,,Eupatorium perfoliatum,dung_chi
+vnmed/5403117/original_7.jpg,Eupatorium chinense,,White Snakeroot,khac
+vnmed/5403117/original_73.jpeg,Eupatorium chinense,,Eupatorium perfoliatum,dung_chi
+vnmed/5403117/original_80.jpeg,Eupatorium chinense,,Eupatorium cannabinum,dung_chi
+vnmed/5403117/original_84.jpeg,Eupatorium chinense,,Eupatorium fortunei,dung_chi
+vnmed/5403117/original_87.jpeg,Eupatorium chinense,,Eupatorium cannabinum,dung_chi
+vnmed/5403117/original_90.jpeg,Eupatorium chinense,,Eupatorium cannabinum,dung_chi
+vnmed/5403117/original_93.jpeg,Eupatorium chinense,,Eupatorium cannabinum,dung_chi
+vnmed/5361907/original_20.jpg,Ficus altissima,Council tree,Ficus microcarpa,dung_chi
+vnmed/5361907/original_25.jpg,Ficus altissima,Council tree,Unknown,khac
+vnmed/5361907/original_8.jpg,Ficus altissima,Council tree,Ficus benghalensis,dung_chi
+vnmed/5361907/original_92.jpg,Ficus altissima,Council tree,Ficus microcarpa,dung_chi
+vnmed/3189571/original_114.jpeg,Garcinia mangostana,Mangosteen,Ficus elastica,khac
+vnmed/3189571/original_25.jpg,Garcinia mangostana,Mangosteen,Ficus elastica,khac
+vnmed/3189571/original_50.jpeg,Garcinia mangostana,Mangosteen,Cinnamomum camphora,khac
+vnmed/3189571/original_57.jpeg,Garcinia mangostana,Mangosteen,Ficus elastica,khac
+vnmed/3189571/original_87.jpg,Garcinia mangostana,Mangosteen,Mangosteen,dung_ten_anh
+vnmed/8404220/original_1.jpg,Glehnia littoralis,Beach silvertop,Beach strawberry,khac
+vnmed/8404220/original_113.jpg,Glehnia littoralis,Beach silvertop,Rosa rugosa,khac
+vnmed/8404220/original_114.jpg,Glehnia littoralis,Beach silvertop,Spartina alterniflora,khac
+vnmed/8404220/original_42.jpg,Glehnia littoralis,Beach silvertop,Angelica lucida,khac
+vnmed/8404220/original_88.jpg,Glehnia littoralis,Beach silvertop,Sea Holly,khac
+vnmed/3139958/original_108.jpeg,Gynura bicolor,red-vegetable,Ageratum conyzoides,khac
+vnmed/3139958/original_110.jpeg,Gynura bicolor,red-vegetable,Ficus benjamini,khac
+vnmed/3139958/original_113.jpg,Gynura bicolor,red-vegetable,Sphagneticola trilobata,khac
+vnmed/3139958/original_114.jpg,Gynura bicolor,red-vegetable,Impatiens walleriana,khac
+vnmed/3139958/original_2.jpg,Gynura bicolor,red-vegetable,Bidens tripartita,khac
+vnmed/3139958/original_41.jpg,Gynura bicolor,red-vegetable,Safflower,khac
+vnmed/3139958/original_46.jpg,Gynura bicolor,red-vegetable,Bidens pilosa,khac
+vnmed/3139958/original_56.jpeg,Gynura bicolor,red-vegetable,Perilla frutescens,khac
+vnmed/3139958/original_63.jpeg,Gynura bicolor,red-vegetable,Sonchus oleraceus,khac
+vnmed/3139958/original_74.jpg,Gynura bicolor,red-vegetable,Ocimum basilicum,khac
+vnmed/3139958/original_85.jpeg,Gynura bicolor,red-vegetable,Persicaria capitata,khac
+vnmed/7326414/original_106.jpg,Gyrocarpus americanus,Coolamon-tree,Eucalyptus,khac
+vnmed/7326414/original_108.jpg,Gyrocarpus americanus,Coolamon-tree,Eucalyptus,khac
+vnmed/7326414/original_127.jpeg,Gyrocarpus americanus,Coolamon-tree,Acacia,khac
+vnmed/7326414/original_15.jpg,Gyrocarpus americanus,Coolamon-tree,Liriodendron tulipifera,khac
+vnmed/7326414/original_40.jpg,Gyrocarpus americanus,Coolamon-tree,Paulownia tomentosa,khac
+vnmed/7326414/original_5.jpg,Gyrocarpus americanus,Coolamon-tree,Paulownia tomentosa,khac
+vnmed/7326414/original_58.jpg,Gyrocarpus americanus,Coolamon-tree,Catalpa bignonioides,khac
+vnmed/7326414/original_64.jpg,Gyrocarpus americanus,Coolamon-tree,Eucalyptus,khac
+vnmed/7326414/original_71.jpg,Gyrocarpus americanus,Coolamon-tree,Cordia dichotoma,khac
+vnmed/7326414/original_77.jpeg,Gyrocarpus americanus,Coolamon-tree,Acer negundo,khac
+vnmed/7326414/original_9.jpeg,Gyrocarpus americanus,Coolamon-tree,Ceiba speciosa,khac
+vnmed/7326414/original_93.jpeg,Gyrocarpus americanus,Coolamon-tree,Fucus,khac
+vnmed/2650123/original_4.jpeg,Helminthostachys zeylanica,Kamraj,Asplenium scolopendrium,khac
+vnmed/2650123/original_48.jpg,Helminthostachys zeylanica,Kamraj,Gooseneck loosestrife,khac
+vnmed/2650123/original_60.jpeg,Helminthostachys zeylanica,Kamraj,Schefflera actinophylla,khac
+vnmed/2650123/original_68.jpeg,Helminthostachys zeylanica,Kamraj,Schefflera actinophylla,khac
+vnmed/5549147/original_1.jpg,Hewittia malabarica,,Thunbergia alata,khac
+vnmed/5549147/original_105.jpeg,Hewittia malabarica,,Ipomoea obscura,khac
+vnmed/5549147/original_30.jpeg,Hewittia malabarica,,Plantago major,khac
+vnmed/5549147/original_34.jpeg,Hewittia malabarica,,Ipomoea obscura,khac
+vnmed/5549147/original_50.jpg,Hewittia malabarica,,Abelmoschus moschatus,khac
+vnmed/3852273/original_29.jpeg,Heynea trijuga,,Melia azedarach,khac
+vnmed/3852273/original_41.jpeg,Heynea trijuga,,Melia azedarach,khac
+vnmed/3852273/original_6.jpeg,Heynea trijuga,,Toxicodendron radicans,khac
+vnmed/3152583/original_27.jpg,Hibiscus syriacus,Rose of sharon,Cercis canadensis,khac
+vnmed/3152583/original_84.jpg,Hibiscus syriacus,Rose of sharon,Lamium album,khac
+vnmed/3152583/original_91.jpeg,Hibiscus syriacus,Rose of sharon,Hibiscus syriacus,dung_latin
+vnmed/3152583/original_92.jpeg,Hibiscus syriacus,Rose of sharon,Hibiscus rosa-sinensis,dung_chi
+vnmed/2705781/original_126.jpg,Hymenachne amplexicaulis,West Indian Marsh Grass,Cenchrus spinifex,khac
+vnmed/2705781/original_40.jpg,Hymenachne amplexicaulis,West Indian Marsh Grass,Miscanthus sinensis,khac
+vnmed/2705781/original_71.jpg,Hymenachne amplexicaulis,West Indian Marsh Grass,Eleocharis dulcis,khac
+vnmed/2705781/original_89.jpg,Hymenachne amplexicaulis,West Indian Marsh Grass,Eucalyptus,khac
+vnmed/2972043/original_118.jpg,Indigofera tinctoria,True indigo,Indigofera tinctoria,dung_latin
+vnmed/2972043/original_16.jpg,Indigofera tinctoria,True indigo,Grass,khac
+vnmed/2972043/original_70.jpeg,Indigofera tinctoria,True indigo,Indigofera suffruticosa,dung_ten_dong_nghia_latin
+vnmed/2928699/original_10.jpeg,Ipomoea campanulata,,Ipomoea carnea,dung_chi
+vnmed/2928699/original_25.jpeg,Ipomoea campanulata,,Piper nigrum,khac
+vnmed/2928699/original_39.jpeg,Ipomoea campanulata,,Ipomoea obscura,dung_chi
+vnmed/2928699/original_43.jpeg,Ipomoea campanulata,,Clerodendrum trichotomum,khac
+vnmed/2928699/original_45.jpeg,Ipomoea campanulata,,Ceiba speciosa,khac
+vnmed/2928699/original_61.jpg,Ipomoea campanulata,,Clerodendrum trichotomum,khac
+vnmed/2928565/original_0.jpg,Ipomoea obscura,Obscure morning-glory,Ipomoea obscura,dung_latin
+vnmed/2928565/original_107.jpeg,Ipomoea obscura,Obscure morning-glory,Ipomoea obscura,dung_latin
+vnmed/2928565/original_126.jpg,Ipomoea obscura,Obscure morning-glory,Ipomoea obscura,dung_latin
+vnmed/2928565/original_46.jpg,Ipomoea obscura,Obscure morning-glory,Ipomoea obscura,dung_latin
+vnmed/2928565/original_85.jpg,Ipomoea obscura,Obscure morning-glory,Ipomoea obscura,dung_latin
+vnmed/2928565/original_95.jpg,Ipomoea obscura,Obscure morning-glory,Ipomoea obscura,dung_latin
+vnmed/7587215/original_64.jpg,Jasminum sambac,Arabian jasmine,Jasminum sambac,dung_latin
+vnmed/7587215/original_74.jpeg,Jasminum sambac,Arabian jasmine,Jasminum officinale,dung_chi
+vnmed/7587215/original_80.jpg,Jasminum sambac,Arabian jasmine,Jasminum sambac,dung_latin
+vnmed/7587215/original_83.jpg,Jasminum sambac,Arabian jasmine,Trachelospermum jasminoides,khac
+vnmed/3072953/original_1.jpg,Jatropha curcas,Barbados nut,Clematis vitalba,khac
+vnmed/3072953/original_68.jpeg,Jatropha curcas,Barbados nut,Ficus religiosa,khac
+vnmed/3072953/original_99.jpeg,Jatropha curcas,Barbados nut,Catalpa bignonioides,khac
+vnmed/5536040/original_11.jpeg,Kopsia arborea,,Mangifera indica,khac
+vnmed/5536040/original_24.jpg,Kopsia arborea,,Leucanthemum maximum,khac
+vnmed/5536040/original_51.jpg,Kopsia arborea,,Carissa carandas,khac
+vnmed/5536040/original_52.jpg,Kopsia arborea,,Carissa carandas,khac
+vnmed/2952236/original_102.jpg,Lablab purpureus,Hyacinthbean,Kudzu,khac
+vnmed/2952236/original_104.jpg,Lablab purpureus,Hyacinthbean,Vigna unguiculata,khac
+vnmed/2952236/original_106.jpg,Lablab purpureus,Hyacinthbean,Kudzu,khac
+vnmed/2952236/original_11.jpeg,Lablab purpureus,Hyacinthbean,Albizia julibrissin,khac
+vnmed/2952236/original_110.jpg,Lablab purpureus,Hyacinthbean,Ipomoea batatas,khac
+vnmed/2952236/original_113.jpg,Lablab purpureus,Hyacinthbean,Cowpea,khac
+vnmed/2952236/original_114.jpg,Lablab purpureus,Hyacinthbean,Cowpea,khac
+vnmed/2952236/original_48.jpg,Lablab purpureus,Hyacinthbean,Vigna unguiculata,khac
+vnmed/2952236/original_52.jpeg,Lablab purpureus,Hyacinthbean,Phaseolus vulgaris,khac
+vnmed/2952236/original_70.jpeg,Lablab purpureus,Hyacinthbean,Kangaroo Vine,khac
+vnmed/2952236/original_72.jpg,Lablab purpureus,Hyacinthbean,Lablab purpureus,dung_latin
+vnmed/3152873/original_122.jpeg,Liriodendron chinense,Chinese Tulip Tree,Sassafras albidum,khac
+vnmed/3152873/original_27.jpg,Liriodendron chinense,Chinese Tulip Tree,Paulownia tomentosa,khac
+vnmed/3152873/original_38.jpeg,Liriodendron chinense,Chinese Tulip Tree,Liquidambar styraciflua,khac
+vnmed/3152873/original_78.jpeg,Liriodendron chinense,Chinese Tulip Tree,Platanus occidentalis,khac
+vnmed/5409093/original_101.jpeg,Lobelia chinensis,Chinese lobelia,Sarcochilus ceciliae,khac
+vnmed/5409093/original_11.jpg,Lobelia chinensis,Chinese lobelia,Tripterospermum alatum,khac
+vnmed/5409093/original_119.jpg,Lobelia chinensis,Chinese lobelia,Stellaria media,khac
+vnmed/5409093/original_33.jpg,Lobelia chinensis,Chinese lobelia,Bidens bipinnata,khac
+vnmed/5409093/original_35.jpg,Lobelia chinensis,Chinese lobelia,Saururus chinensis,khac
+vnmed/5409093/original_9.jpeg,Lobelia chinensis,Chinese lobelia,Sisyrinchium micranthum,khac
+vnmed/7461054/original_16.jpeg,Mitragyna speciosa,,Cordia dichotoma,khac
+vnmed/7461054/original_18.jpeg,Mitragyna speciosa,,Mitragyna speciosa,dung_latin
+vnmed/7461054/original_19.jpeg,Mitragyna speciosa,,Mitragyna speciosa,dung_latin
+vnmed/7461054/original_23.jpg,Mitragyna speciosa,,Mitragyna speciosa,dung_latin
+vnmed/7461054/original_24.jpg,Mitragyna speciosa,,Mitragyna speciosa,dung_latin
+vnmed/7461054/original_25.jpeg,Mitragyna speciosa,,Polygonum cuspidatum,khac
+vnmed/7461054/original_27.jpg,Mitragyna speciosa,,Mitragyna speciosa,dung_latin
+vnmed/5415356/original_122.jpeg,Nelsonia canescens,Blue Pussyleaf,Cotula hispida,khac
+vnmed/5415356/original_31.jpeg,Nelsonia canescens,Blue Pussyleaf,Sideritis lanata,khac
+vnmed/5415356/original_65.jpg,Nelsonia canescens,Blue Pussyleaf,Quercus,khac
+vnmed/5415356/original_71.jpg,Nelsonia canescens,Blue Pussyleaf,Veronica persica,khac
+vnmed/5415356/original_74.jpg,Nelsonia canescens,Blue Pussyleaf,Lamium purpureum,khac
+vnmed/2650930/original_117.jpeg,Nephrolepis cordifolia,Narrow swordfern,Nephrolepis cordifolia,dung_latin
+vnmed/2650930/original_81.jpg,Nephrolepis cordifolia,Narrow swordfern,Nephrolepis cordifolia,dung_latin
+vnmed/2650930/original_93.jpeg,Nephrolepis cordifolia,Narrow swordfern,Nephrolepis cordifolia,dung_latin
+vnmed/2836663/original_103.jpeg,Nervilia plicata,,Begonia,khac
+vnmed/2836663/original_106.jpeg,Nervilia plicata,,Heartleaf Philodendron,khac
+vnmed/2836663/original_109.jpeg,Nervilia plicata,,Heartleaf Philodendron,khac
+vnmed/2836663/original_117.jpeg,Nervilia plicata,,Begonia,khac
+vnmed/2836663/original_123.jpg,Nervilia plicata,,Begonia,khac
+vnmed/2836663/original_17.jpg,Nervilia plicata,,Calanthe discolor,khac
+vnmed/2836663/original_23.jpg,Nervilia plicata,,Anemone quinquefolia,khac
+vnmed/2836663/original_38.jpg,Nervilia plicata,,Cyclamen hederifolium,khac
+vnmed/2836663/original_5.jpg,Nervilia plicata,,Angraecum eburneum,khac
+vnmed/2836663/original_50.jpg,Nervilia plicata,,Asarum europaeum,khac
+vnmed/2927096/original_109.jpg,Ocimum basilicum,Sweet basil,Ocimum basilicum,dung_latin
+vnmed/2927096/original_18.jpg,Ocimum basilicum,Sweet basil,Ocimum tenuiflorum,dung_chi
+vnmed/2927096/original_19.jpg,Ocimum basilicum,Sweet basil,Holy Basil,khac
+vnmed/2774158/original_110.jpeg,Ophiopogon japonicus,Dwarf lilyturf,Liriope muscari,khac
+vnmed/2774158/original_30.jpg,Ophiopogon japonicus,Dwarf lilyturf,Liriope muscari,khac
+vnmed/2774158/original_51.jpeg,Ophiopogon japonicus,Dwarf lilyturf,Liriope muscari,khac
+vnmed/2774158/original_87.jpg,Ophiopogon japonicus,Dwarf lilyturf,Grass,khac
+vnmed/2703459/original_10.jpg,Oryza sativa,Rice,Oryza sativa,dung_latin
+vnmed/2703459/original_13.jpeg,Oryza sativa,Rice,Oryza sativa,dung_latin
+vnmed/2703459/original_46.jpg,Oryza sativa,Rice,Oryza sativa,dung_latin
+vnmed/2703459/original_56.jpeg,Oryza sativa,Rice,Oryza sativa,dung_latin
+vnmed/2703459/original_60.jpeg,Oryza sativa,Rice,Phragmites australis,khac
+vnmed/2703459/original_96.jpg,Oryza sativa,Rice,Oryza sativa,dung_latin
+vnmed/5290168/original_106.jpg,Phyllostachys edulis,Tortoise shell bamboo,Bambusa vulgaris,khac
+vnmed/5290168/original_107.jpg,Phyllostachys edulis,Tortoise shell bamboo,Bambusa vulgaris,khac
+vnmed/5290168/original_116.jpg,Phyllostachys edulis,Tortoise shell bamboo,Bambusa vulgaris,khac
+vnmed/5290168/original_129.jpeg,Phyllostachys edulis,Tortoise shell bamboo,Phyllostachys edulis,dung_latin
+vnmed/5290168/original_3.jpeg,Phyllostachys edulis,Tortoise shell bamboo,Phyllostachys edulis,dung_latin
+vnmed/5290168/original_47.jpeg,Phyllostachys edulis,Tortoise shell bamboo,Phyllostachys edulis,dung_latin
+vnmed/5290168/original_64.jpg,Phyllostachys edulis,Tortoise shell bamboo,Bambusa vulgaris,khac
+vnmed/5290168/original_73.jpeg,Phyllostachys edulis,Tortoise shell bamboo,Phyllostachys aureosulcata,dung_chi
+vnmed/7310193/original_0.jpg,Pteris cadieri,,Pteris ensiformis,dung_chi
+vnmed/7310193/original_10.jpg,Pteris cadieri,,Pteris ensiformis,dung_chi
+vnmed/7310193/original_34.jpeg,Pteris cadieri,,Fatsia japonica,khac
+vnmed/7310193/original_38.jpeg,Pteris cadieri,,Adiantum capillus-veneris,khac
+vnmed/7310193/original_94.jpeg,Pteris cadieri,,Nephrolepis cordifolia,khac
+vnmed/11253557/original_43.jpeg,Pteris fauriei,Faurie's brake,Adiantum capillus-veneris,khac
+vnmed/11253557/original_6.jpg,Pteris fauriei,Faurie's brake,Adiantum raddianum,khac
+vnmed/11253557/original_79.jpg,Pteris fauriei,Faurie's brake,Pteris ensiformis,dung_chi
+vnmed/11253557/original_88.jpg,Pteris fauriei,Faurie's brake,Pteris tremula,dung_chi
+vnmed/2977636/original_0.jpeg,Pueraria montana,Kudzu,Kudzu,dung_ten_anh
+vnmed/2977636/original_128.jpeg,Pueraria montana,Kudzu,Salix nigra,khac
+vnmed/2977636/original_17.jpg,Pueraria montana,Kudzu,Kudzu,dung_ten_anh
+vnmed/2977636/original_57.jpeg,Pueraria montana,Kudzu,Pueraria montana var. lobata,dung_chi
+vnmed/2977636/original_64.jpeg,Pueraria montana,Kudzu,English Ivy,khac
+vnmed/2977636/original_87.jpeg,Pueraria montana,Kudzu,Pueraria montana,dung_latin
+vnmed/2977636/original_95.jpg,Pueraria montana,Kudzu,Kudzu,dung_ten_anh
+vnmed/2977636/original_97.jpeg,Pueraria montana,Kudzu,Kudzu,dung_ten_anh
+vnmed/7290072/original_28.jpeg,Pyrrosia lingua,Tongue fern,Elaphoglossum,khac
+vnmed/7290072/original_45.jpeg,Pyrrosia lingua,Tongue fern,Staghorn Fern,khac
+vnmed/7290072/original_60.jpg,Pyrrosia lingua,Tongue fern,Asplenium scolopendrium,khac
+vnmed/7290072/original_62.jpeg,Pyrrosia lingua,Tongue fern,Asplenium scolopendrium,khac
+vnmed/7329102/original_102.jpg,Rhodoleia championii,,Rhododendron indicum,khac
+vnmed/7329102/original_117.jpg,Rhodoleia championii,,Callistemon viminalis,khac
+vnmed/7329102/original_118.jpg,Rhodoleia championii,,Lagerstroemia indica,khac
+vnmed/7329102/original_21.jpeg,Rhodoleia championii,,Bombax ceiba,khac
+vnmed/7329102/original_26.jpg,Rhodoleia championii,,Enkianthus quinqueflorus,khac
+vnmed/7329102/original_90.jpeg,Rhodoleia championii,,Enkianthus perulatus,khac
+vnmed/7329102/original_98.jpeg,Rhodoleia championii,,Syzygium malaccense,khac
+vnmed/3114400/original_23.jpeg,Rhynchospermum verticillatum,Verticillate rhynchospermum,Solidago altissima,khac
+vnmed/3114400/original_56.jpg,Rhynchospermum verticillatum,Verticillate rhynchospermum,Ageratina adenophora,khac
+vnmed/3114400/original_60.jpg,Rhynchospermum verticillatum,Verticillate rhynchospermum,Impatiens glandulifera,khac
+vnmed/3114400/original_78.jpeg,Rhynchospermum verticillatum,Verticillate rhynchospermum,Euphorbia graminea,khac
+vnmed/3114400/original_81.jpeg,Rhynchospermum verticillatum,Verticillate rhynchospermum,Asparagus cochinchinensis,khac
+vnmed/7339073/original_118.jpg,Sarcandra glabra,Glabrous sarcandra herb,Ardisia crenata,khac
+vnmed/7339073/original_64.jpeg,Sarcandra glabra,Glabrous sarcandra herb,Sarcandra glabra,dung_latin
+vnmed/7339073/original_71.jpeg,Sarcandra glabra,Glabrous sarcandra herb,Sarcandra glabra,dung_latin
+vnmed/7339073/original_73.jpeg,Sarcandra glabra,Glabrous sarcandra herb,Impatiens parviflora,khac
+vnmed/2712534/original_19.jpeg,Scleria lithosperma,Florida Keys Nutrush,Carex,khac
+vnmed/2712534/original_21.jpeg,Scleria lithosperma,Florida Keys Nutrush,Scleria ciliata,dung_chi
+vnmed/2712534/original_85.jpg,Scleria lithosperma,Florida Keys Nutrush,Carex,khac
+vnmed/4940390/original_102.jpg,Selaginella tamariscina,Little club-moss,Polypodium glycyrrhiza,khac
+vnmed/4940390/original_104.jpg,Selaginella tamariscina,Little club-moss,Unknown,khac
+vnmed/4940390/original_109.jpg,Selaginella tamariscina,Little club-moss,Selaginella,dung_chi
+vnmed/4940390/original_113.jpg,Selaginella tamariscina,Little club-moss,Selaginella kraussiana,dung_chi
+vnmed/4940390/original_13.jpeg,Selaginella tamariscina,Little club-moss,Selaginella kraussiana,dung_chi
+vnmed/4940390/original_31.jpeg,Selaginella tamariscina,Little club-moss,Selaginella,dung_chi
+vnmed/4940390/original_70.jpg,Selaginella tamariscina,Little club-moss,Selaginella,dung_chi
+vnmed/4940390/original_8.jpeg,Selaginella tamariscina,Little club-moss,Selaginella,dung_chi
+vnmed/8688934/original_102.jpg,Selaginella willdenowii,Willdenow's spikemoss,Selaginella uncinata,dung_chi
+vnmed/8688934/original_104.jpeg,Selaginella willdenowii,Willdenow's spikemoss,Selaginella,dung_chi
+vnmed/8688934/original_114.jpg,Selaginella willdenowii,Willdenow's spikemoss,Pteris cretica,khac
+vnmed/8688934/original_14.jpg,Selaginella willdenowii,Willdenow's spikemoss,Selaginella uncinata,dung_chi
+vnmed/8688934/original_19.jpg,Selaginella willdenowii,Willdenow's spikemoss,Selaginella uncinata,dung_chi
+vnmed/8688934/original_75.jpeg,Selaginella willdenowii,Willdenow's spikemoss,Selaginella uncinata,dung_chi
+vnmed/3172622/original_12.jpg,Sesamum indicum,sesame,Digitalis purpurea,khac
+vnmed/3172622/original_51.jpeg,Sesamum indicum,sesame,Clerodendrum chinense,khac
+vnmed/3172622/original_52.jpeg,Sesamum indicum,sesame,Sesamum indicum,dung_latin
+vnmed/3172622/original_75.jpg,Sesamum indicum,sesame,Catalpa bignonioides,khac
+vnmed/3084883/original_105.jpeg,Sesuvium portulacastrum,Shoreline Seapurslane,Sesuvium portulacastrum,dung_latin
+vnmed/3084883/original_63.jpg,Sesuvium portulacastrum,Shoreline Seapurslane,Carlowrightia arizonica,khac
+vnmed/3084883/original_74.jpg,Sesuvium portulacastrum,Shoreline Seapurslane,Portulaca oleracea,khac
+vnmed/3084883/original_8.jpeg,Sesuvium portulacastrum,Shoreline Seapurslane,Portulaca oleracea,khac
+vnmed/3084883/original_89.jpeg,Sesuvium portulacastrum,Shoreline Seapurslane,Portulaca oleracea,khac
+vnmed/3125901/original_28.jpg,Sigesbeckia orientalis,Eastern St Paul's-wort,Bidens pilosa,khac
+vnmed/3125901/original_45.jpg,Sigesbeckia orientalis,Eastern St Paul's-wort,Bidens pilosa,khac
+vnmed/3125901/original_83.jpg,Sigesbeckia orientalis,Eastern St Paul's-wort,Bidens pilosa,khac
+vnmed/5295278/original_12.jpeg,Smilax arisanensis,,Laurus nobilis,khac
+vnmed/5295278/original_23.jpg,Smilax arisanensis,,Smilax,dung_chi
+vnmed/5295278/original_3.jpg,Smilax arisanensis,,Epipremnum aureum,khac
+vnmed/5295278/original_50.jpeg,Smilax arisanensis,,Smilax,dung_chi
+vnmed/2931076/original_13.jpg,Solanum procumbens,,Solanum nigrum,dung_chi
+vnmed/2931076/original_16.jpg,Solanum procumbens,,Solanum linnaeanum,dung_chi
+vnmed/2931076/original_23.jpeg,Solanum procumbens,,Solanum linnaeanum,dung_chi
+vnmed/2931076/original_34.jpeg,Solanum procumbens,,Solanum torvum,dung_chi
+vnmed/2931076/original_35.jpeg,Solanum procumbens,,Solanum linnaeanum,dung_chi
+vnmed/2931076/original_36.jpeg,Solanum procumbens,,Solanum americanum,dung_chi
+vnmed/2931076/original_51.jpg,Solanum procumbens,,Solanum rostratum,dung_chi
+vnmed/2931076/original_54.jpeg,Solanum procumbens,,Solanum dulcamara,dung_chi
+vnmed/2816456/original_112.jpeg,Spathoglottis plicata,Philippine ground orchid,Calanthe discolor,khac
+vnmed/2816456/original_12.jpg,Spathoglottis plicata,Philippine ground orchid,Spathoglottis plicata,dung_latin
+vnmed/2816456/original_18.jpeg,Spathoglottis plicata,Philippine ground orchid,Bulbophyllum sandersonii,khac
+vnmed/2816456/original_19.jpeg,Spathoglottis plicata,Philippine ground orchid,Spathoglottis plicata,dung_latin
+vnmed/2816456/original_28.jpeg,Spathoglottis plicata,Philippine ground orchid,Calanthe discolor,khac
+vnmed/2816456/original_32.jpeg,Spathoglottis plicata,Philippine ground orchid,Spathoglottis plicata,dung_latin
+vnmed/2816456/original_37.jpg,Spathoglottis plicata,Philippine ground orchid,Dendrobium,khac
+vnmed/2816456/original_38.jpg,Spathoglottis plicata,Philippine ground orchid,Spathoglottis plicata,dung_latin
+vnmed/2816456/original_46.jpeg,Spathoglottis plicata,Philippine ground orchid,Spathoglottis plicata,dung_latin
+vnmed/2816456/original_48.jpg,Spathoglottis plicata,Philippine ground orchid,Spathoglottis plicata,dung_latin
+vnmed/2816456/original_51.jpeg,Spathoglottis plicata,Philippine ground orchid,Spathoglottis plicata,dung_latin
+vnmed/2816456/original_64.jpg,Spathoglottis plicata,Philippine ground orchid,Bletia purpurea,khac
+vnmed/2816456/original_74.jpg,Spathoglottis plicata,Philippine ground orchid,Dendrobium kingianum,khac
+vnmed/2816456/original_78.jpg,Spathoglottis plicata,Philippine ground orchid,Spathoglottis plicata,dung_latin
+vnmed/2816456/original_8.jpeg,Spathoglottis plicata,Philippine ground orchid,Spathoglottis plicata,dung_latin
+vnmed/2816456/original_91.jpeg,Spathoglottis plicata,Philippine ground orchid,Spathoglottis plicata,dung_latin
+vnmed/2816456/original_98.jpg,Spathoglottis plicata,Philippine ground orchid,Pteris tremula,khac
+vnmed/8068041/original_102.jpg,Strobilanthes cusia,,Strobilanthes kunthiana,dung_chi
+vnmed/8068041/original_11.jpg,Strobilanthes cusia,,Ruellia simplex,khac
+vnmed/8068041/original_124.jpeg,Strobilanthes cusia,,Solanum americanum,khac
+vnmed/8068041/original_54.jpeg,Strobilanthes cusia,,Strobilanthes cusia,dung_latin
+vnmed/3144503/original_112.jpeg,Struchium sparganophorum,,Peperomia polybotrya,khac
+vnmed/3144503/original_121.jpeg,Struchium sparganophorum,,Hydrocotyle vulgaris,khac
+vnmed/3144503/original_126.jpeg,Struchium sparganophorum,,Centella asiatica,khac
+vnmed/3144503/original_18.jpg,Struchium sparganophorum,,Lysimachia clethroides,khac
+vnmed/3144503/original_35.jpg,Struchium sparganophorum,,Alternanthera philoxeroides,khac
+vnmed/3144503/original_36.jpg,Struchium sparganophorum,,Bidens pilosa,khac
+vnmed/3144503/original_47.jpg,Struchium sparganophorum,,Unknown,khac
+vnmed/3144503/original_58.jpg,Struchium sparganophorum,,Saururus chinensis,khac
+vnmed/3144503/original_74.jpg,Struchium sparganophorum,,Lantana camara,khac
+vnmed/7370452/original_13.jpeg,Syzygium grande,,Mangifera indica,khac
+vnmed/7370452/original_48.jpeg,Syzygium grande,,Syzygium jambos,dung_chi
+vnmed/7370452/original_51.jpeg,Syzygium grande,,Polygonum aviculare,khac
+vnmed/7370452/original_66.jpeg,Syzygium grande,,Syzygium cumini,dung_chi
+vnmed/2975768/original_106.jpg,Tamarindus indica,Tamarind,Samanea saman,khac
+vnmed/2975768/original_117.jpeg,Tamarindus indica,Tamarind,Tamarind,dung_ten_anh
+vnmed/2975768/original_119.jpg,Tamarindus indica,Tamarind,Albizia julibrissin,khac
+vnmed/2975768/original_16.jpeg,Tamarindus indica,Tamarind,Ficus religiosa,khac
+vnmed/2975768/original_22.jpeg,Tamarindus indica,Tamarind,Tamarindus indica,dung_latin
+vnmed/2975768/original_25.jpeg,Tamarindus indica,Tamarind,Acacia,khac
+vnmed/2975768/original_26.jpeg,Tamarindus indica,Tamarind,Tamarind,dung_ten_anh
+vnmed/2975768/original_29.jpg,Tamarindus indica,Tamarind,Robinia pseudoacacia,khac
+vnmed/2975768/original_32.jpeg,Tamarindus indica,Tamarind,Tamarind,dung_ten_anh
+vnmed/2975768/original_39.jpg,Tamarindus indica,Tamarind,Acacia mearnsii,khac
+vnmed/2975768/original_57.jpg,Tamarindus indica,Tamarind,Acacia dealbata,khac
+vnmed/2975768/original_76.jpg,Tamarindus indica,Tamarind,Tamarind,dung_ten_anh
+vnmed/2975768/original_80.jpeg,Tamarindus indica,Tamarind,Caesalpinia pulcherrima,khac
+vnmed/2975768/original_93.jpeg,Tamarindus indica,Tamarind,Tamarind,dung_ten_anh
+vnmed/2975768/original_97.jpeg,Tamarindus indica,Tamarind,Tamarindus indica,dung_latin
+vnmed/3118284/original_105.jpeg,Tanacetum cinerariifolium,Dalmatian insect-flower,Olea europaea,khac
+vnmed/3118284/original_26.jpg,Tanacetum cinerariifolium,Dalmatian insect-flower,Chrysanthemum coronarium,khac
+vnmed/3118284/original_36.jpg,Tanacetum cinerariifolium,Dalmatian insect-flower,Chamomile,khac
+vnmed/3118284/original_59.jpeg,Tanacetum cinerariifolium,Dalmatian insect-flower,Chrysanthemum coronarium,khac
+vnmed/5415460/original_23.jpg,Thunbergia laurifolia,Laurel-leaved thunbergia,Thunbergia natalensis,dung_chi
+vnmed/5415460/original_33.jpg,Thunbergia laurifolia,Laurel-leaved thunbergia,Thunbergia grandiflora,dung_chi
+vnmed/5415460/original_54.jpg,Thunbergia laurifolia,Laurel-leaved thunbergia,Thunbergia grandiflora,dung_chi
+vnmed/5415460/original_71.jpeg,Thunbergia laurifolia,Laurel-leaved thunbergia,Wisteria sinensis,khac
+vnmed/7795888/original_12.jpg,Triticum aestivum,Bread Wheat,Triticum aestivum,dung_latin
+vnmed/7795888/original_129.jpg,Triticum aestivum,Bread Wheat,Triticum aestivum,dung_latin
+vnmed/7795888/original_24.jpeg,Triticum aestivum,Bread Wheat,Triticum aestivum,dung_latin
+vnmed/7795888/original_30.jpg,Triticum aestivum,Bread Wheat,Pennisetum purpureum,khac
+vnmed/5535699/original_20.jpeg,Vallaris solanacea,,Cissus sicyoides,khac
+vnmed/5535699/original_3.jpeg,Vallaris solanacea,,Gardenia jasminoides,khac
+vnmed/5535699/original_33.jpg,Vallaris solanacea,,Jasminum sambac,khac
+vnmed/2982409/original_111.jpeg,Vigna vexillata,Zombi pea,Vicia sativa,khac
+vnmed/2982409/original_123.jpg,Vigna vexillata,Zombi pea,Catharanthus roseus,khac
+vnmed/2982409/original_27.jpg,Vigna vexillata,Zombi pea,Bermudagrass,khac
+vnmed/2982409/original_32.jpg,Vigna vexillata,Zombi pea,Asystasia gangetica,khac
+vnmed/2982409/original_50.jpg,Vigna vexillata,Zombi pea,Desmodium uncinatum,khac
+vnmed/5331181/original_124.jpeg,Viola odorata,Sweet violet,Hedera helix,khac
+vnmed/5331181/original_31.jpeg,Viola odorata,Sweet violet,Viola odorata,dung_latin
+vnmed/5331181/original_61.jpeg,Viola odorata,Sweet violet,Viola odorata,dung_latin
+vnmed/7908508/original_14.jpeg,Wrightia pubescens,,Ficus,khac
+vnmed/7908508/original_38.jpeg,Wrightia pubescens,,Lonicera japonica,khac
+vnmed/7908508/original_47.jpg,Wrightia pubescens,,Chionanthus retusus,khac

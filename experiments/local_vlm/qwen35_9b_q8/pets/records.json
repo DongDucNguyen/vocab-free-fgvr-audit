@@ -1,0 +1,1223 @@
+{
+  "000.Abyssinian/000.Abyssinian_105.jpg": {
+    "guessed_classnames": {
+      "1": "African wild cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"African wild cat\"}",
+    "image_sha256": "411f8d596de887df05a592dfde402dd90b7b700bd35f2279a95704bdb70fa416"
+  },
+  "000.Abyssinian/000.Abyssinian_164.jpg": {
+    "guessed_classnames": {
+      "1": "Abyssinian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Abyssinian\"}",
+    "image_sha256": "cb3cc7b9a2690bce685fd8e3b60da09c1d9d945e4f542a6a7767a2ff1f5000e4"
+  },
+  "000.Abyssinian/000.Abyssinian_170.jpg": {
+    "guessed_classnames": {
+      "1": "domestic cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"domestic cat\"}",
+    "image_sha256": "0ec75ed87cb9d5908e546b6ea6b90729bea4e5a7a1aaee2d0cd05e08bbddfe38"
+  },
+  "001.American_Bulldog/001.American_Bulldog_146.jpg": {
+    "guessed_classnames": {
+      "1": "Great Dane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Great Dane\"}",
+    "image_sha256": "3d9c0b6b742ccb676164f2e732958617474a75a34f48254cfeda39d03ebfad47"
+  },
+  "001.American_Bulldog/001.American_Bulldog_192.jpg": {
+    "guessed_classnames": {
+      "1": "American Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"American Pit Bull Terrier\"}",
+    "image_sha256": "cf3e7bb37bf34131830cf2fc1023df319e9db893da6afea0951b229955e9a6ab"
+  },
+  "001.American_Bulldog/001.American_Bulldog_194.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "eb0c78a283b2a975f2bfcba5b3778c6b4935adbfaec22f9e8c16cbb1c8ea4f48"
+  },
+  "002.American_Pit_Bull_Terrier/002.American_Pit_Bull_Terrier_121.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "ea3686f106e9024795312aa430293ee129c382620a93ac50ba11b2cc48dc1e96"
+  },
+  "002.American_Pit_Bull_Terrier/002.American_Pit_Bull_Terrier_140.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "b8aa53b2d0b3829aa121cfef155bad19b561f47eb4ec8d7af1cb1d10c6bf00ac"
+  },
+  "002.American_Pit_Bull_Terrier/002.American_Pit_Bull_Terrier_174.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "418fb3d310baa35e62a306d2b7cb485277c27f298c1384bf5a31fbf219240f5a"
+  },
+  "003.Basset_Hound/003.Basset_Hound_101.jpg": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}",
+    "image_sha256": "5605077cdf2d60f69da6a88111448517bc1a3b51e148c707973a700ad8e3f206"
+  },
+  "003.Basset_Hound/003.Basset_Hound_103.jpg": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Beagle\"}",
+    "image_sha256": "a131a527eab60cac271aaf1baeee15335f16f6f7fc708236477d75a46d34a45b"
+  },
+  "003.Basset_Hound/003.Basset_Hound_139.jpg": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}",
+    "image_sha256": "54cc7c39c2d0eb02b5b10b8be85bbd1b3acdb6e86aa1913d707f1c10e94584d1"
+  },
+  "004.Beagle/004.Beagle_131.jpg": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Beagle\"}",
+    "image_sha256": "fa476beb9297dad3fe118fa6c1051148f1f153ee98cb140dfad5fca1897c4dce"
+  },
+  "004.Beagle/004.Beagle_141.jpg": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Beagle\"}",
+    "image_sha256": "e9619ee40827f86f1e94a93f4c811d331af8a766ed6ffb5017ad7d6c1efd1c1a"
+  },
+  "004.Beagle/004.Beagle_167.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "da5e71d6872072761831c5da8a6a48114dc810a7159fac7e0597f2ed9da416ef"
+  },
+  "005.Bengal/005.Bengal_117.jpg": {
+    "guessed_classnames": {
+      "1": "Bengal cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Bengal cat\"}",
+    "image_sha256": "a3f55d828c652c648732b29d3c29789dc722568cd34097d8e92a5c1cd68f8a5c"
+  },
+  "005.Bengal/005.Bengal_123.jpg": {
+    "guessed_classnames": {
+      "1": "Bengal cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Bengal cat\"}",
+    "image_sha256": "8c454b9f8a1ceeb2f3a4e91b818e70b4e498912bf28372f09f5e41e467908159"
+  },
+  "005.Bengal/005.Bengal_127.jpg": {
+    "guessed_classnames": {
+      "1": "Bengal cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\":\"Bengal cat\"}",
+    "image_sha256": "50664e80f64d2061d48a1cf6ccf0d499c3e30b1d328ae2b4d3dd2ac78759d9d9"
+  },
+  "006.Birman/006.Birman_117.jpg": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}",
+    "image_sha256": "761c5e4c8d0acff676c6668d0a17b384af06eda18e8bb221609bf2633e0754d8"
+  },
+  "006.Birman/006.Birman_169.jpg": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}",
+    "image_sha256": "32a94df4d6f49b95d08d7af550ae5f49e66ef97aa3766272efaa2481a1883bed"
+  },
+  "006.Birman/006.Birman_180.jpg": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}",
+    "image_sha256": "0be6664f301df8a27713558d769bc1c4d580a2e422c9df4ecfdd58f460dda56b"
+  },
+  "007.Bombay/007.Bombay_110.jpg": {
+    "guessed_classnames": {
+      "1": "Domestic cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Domestic cat\"}",
+    "image_sha256": "9b30f65f8b0dce87190461349d2673d1333cc07a9fafe5eeba4a0933b8151a15"
+  },
+  "007.Bombay/007.Bombay_111.jpg": {
+    "guessed_classnames": {
+      "1": "Felis catus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Felis catus\"}",
+    "image_sha256": "9064b6c12d6c6e896d550fb341bdc704aff4236736cc106753e7480ac5441ae1"
+  },
+  "007.Bombay/007.Bombay_12.jpg": {
+    "guessed_classnames": {
+      "1": "Felis catus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Felis catus\"}",
+    "image_sha256": "510c9a264535be9968bfa79ef21c4732281d23a488cecba12df4fdd4417d020b"
+  },
+  "008.Boxer/008.Boxer_102.jpg": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Boxer\"}",
+    "image_sha256": "823e071f101791dc9f93bf5c4c6dd4a86569bbcc0671416c9e3c2db5ec9f608b"
+  },
+  "008.Boxer/008.Boxer_116.jpg": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Boxer\"}",
+    "image_sha256": "72b418494a073d9e9043f93e63cb3dfc5bdfcc8024f62bb2722c6aae12ea9ba1"
+  },
+  "008.Boxer/008.Boxer_174.jpg": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Boxer\"}",
+    "image_sha256": "77b675f9437fa8d27b842079894188735b876b17b5502b45792e9bcee9ed672c"
+  },
+  "009.British_Shorthair/009.British_Shorthair_105.jpg": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}",
+    "image_sha256": "aace1cd0d1ae62465676a1a4a614b5d2f02544e2a41745d1d669f68024c88def"
+  },
+  "009.British_Shorthair/009.British_Shorthair_139.jpg": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}",
+    "image_sha256": "d95f283fe1b8181dce60358637e6453333b3166cb136bb94fb1ab12aa2f5611e"
+  },
+  "009.British_Shorthair/009.British_Shorthair_184.jpg": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}",
+    "image_sha256": "057cb4b63d6a5ee825214c6e339f3135a66be1b17e191a1e2c23c0a6b8bd2505"
+  },
+  "010.Chihuahua/010.Chihuahua_103.jpg": {
+    "guessed_classnames": {
+      "1": "Chihuahua"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Chihuahua\"}",
+    "image_sha256": "cce57dd52fb32420d7e44c8aff73343663291dafabf8d987c1e0227a47070b70"
+  },
+  "010.Chihuahua/010.Chihuahua_112.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "9bf76389671c8e3d7a64861ecede02e5048c587f726eea34fd95af5103812b15"
+  },
+  "010.Chihuahua/010.Chihuahua_152.jpg": {
+    "guessed_classnames": {
+      "1": "Chihuahua"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Chihuahua\"}",
+    "image_sha256": "5cf9c0e4ca81cde06ba8954340849218d825be28305a303d8659c46a1cdc84b6"
+  },
+  "011.Egyptian_Mau/011.Egyptian_Mau_156.jpg": {
+    "guessed_classnames": {
+      "1": "Domestic cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\":\"Domestic cat\"}",
+    "image_sha256": "b9a3a2eb335dd3be06b692ba443c1052ed3a5ce7c6b442f2895e53c1e54fada2"
+  },
+  "011.Egyptian_Mau/011.Egyptian_Mau_180.jpg": {
+    "guessed_classnames": {
+      "1": "Felis catus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Felis catus\"}",
+    "image_sha256": "a2529e10bb1c7e0dae5e01ce4c9f398c001e1524c2610b72e9b641c916d22746"
+  },
+  "011.Egyptian_Mau/011.Egyptian_Mau_181.jpg": {
+    "guessed_classnames": {
+      "1": "Domestic cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\":\"Domestic cat\"}",
+    "image_sha256": "39412909e8db01ee3872ea914bbba15a6793dcf8e96f3b89303f972118ae02c0"
+  },
+  "012.English_Cocker_Spaniel/012.English_Cocker_Spaniel_105.jpg": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Cocker Spaniel\"}",
+    "image_sha256": "ca4ded79e941b7e0e7d2f1f54c567e949f5de72b72dfdf4f4141e9ffa39ac607"
+  },
+  "012.English_Cocker_Spaniel/012.English_Cocker_Spaniel_107.jpg": {
+    "guessed_classnames": {
+      "1": "canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"canis lupus familiaris\"}",
+    "image_sha256": "75fe003568c236128ec952001ad16a793152225d677b6403e99a51aa8fc29011"
+  },
+  "012.English_Cocker_Spaniel/012.English_Cocker_Spaniel_114.jpg": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Cocker Spaniel\"}",
+    "image_sha256": "6e7ed40630e654169455891c7370d2b63108eb5ff3e312d6285e42c8e4d8ddab"
+  },
+  "013.English_Setter/013.English_Setter_12.jpg": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"English Setter\"}",
+    "image_sha256": "22a9732babf6a50c717c3ce15d679ba5a3e7ba27092f1a230192b5d1d8a3e9e2"
+  },
+  "013.English_Setter/013.English_Setter_129.jpg": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"English Setter\"}",
+    "image_sha256": "16404adc93a74e176fe50d92d232796ca6d8e83948fecf2d3dc4c7c85259d8a2"
+  },
+  "013.English_Setter/013.English_Setter_146.jpg": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"English Setter\"}",
+    "image_sha256": "12d9d74c1848a5a5fc3c3fa8fba5562b62568bb861391221d3ecfbcd0dbbacfd"
+  },
+  "014.German_Shorthaired/014.German_Shorthaired_142.jpg": {
+    "guessed_classnames": {
+      "1": "German Shorthaired Pointer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"German Shorthaired Pointer\"}",
+    "image_sha256": "6dae35478fe8ce18962aab8a253f55fc3724753c40cd5d3dcda15e6708557ae9"
+  },
+  "014.German_Shorthaired/014.German_Shorthaired_168.jpg": {
+    "guessed_classnames": {
+      "1": "German shorthaired pointer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"German shorthaired pointer\"}",
+    "image_sha256": "1c6326a7aec97043311a72cb391feca624a4298950743b9b8ea2852d787771c1"
+  },
+  "014.German_Shorthaired/014.German_Shorthaired_184.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "69a999dbf0825c41e0eca53f6574de410baac8844f1878793d829df4aff03206"
+  },
+  "015.Great_Pyrenees/015.Great_Pyrenees_106.jpg": {
+    "guessed_classnames": {
+      "1": "Great Pyrenees"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Great Pyrenees\"}",
+    "image_sha256": "585754d884aaade7ee8acd5a85fef247bc4369286f2d4135e3f85de5078ef164"
+  },
+  "015.Great_Pyrenees/015.Great_Pyrenees_109.jpg": {
+    "guessed_classnames": {
+      "1": "Golden Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Golden Retriever\"}",
+    "image_sha256": "74b77053111d7b9d5be2c1afbf09ab80cbd567bba0d360e4a43f4b6fb478208e"
+  },
+  "015.Great_Pyrenees/015.Great_Pyrenees_177.jpg": {
+    "guessed_classnames": {
+      "1": "Great Pyrenees"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Great Pyrenees\"}",
+    "image_sha256": "c9467eb01f92ddbe04a2733116f206a6a273f691f4d61450489dbce774d4c79b"
+  },
+  "016.Havanese/016.Havanese_156.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "dce885360a343dce3638b842145e13482d9f726a8dadae3d4a723dfaf7057357"
+  },
+  "016.Havanese/016.Havanese_158.jpg": {
+    "guessed_classnames": {
+      "1": "Havanese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Havanese\"}",
+    "image_sha256": "02efee2537d74f72c50faeb2079d70e1099bc6894e49867f565e823bb6dbfc4e"
+  },
+  "016.Havanese/016.Havanese_187.jpg": {
+    "guessed_classnames": {
+      "1": "Bichon Frise"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Bichon Frise\"}",
+    "image_sha256": "89d7166901b955a6014b1b9b7a4b7a31ddf4d68d101c654700ffda2c499d3dd6"
+  },
+  "017.Japanese_Chin/017.Japanese_Chin_106.jpg": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Japanese Chin\"}",
+    "image_sha256": "7f822cde63d3b3a81d6c52ccc8c9737f9bd4c2a0d042072663720fc4f0f85abb"
+  },
+  "017.Japanese_Chin/017.Japanese_Chin_146.jpg": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Japanese Chin\"}",
+    "image_sha256": "56dda604d64b5fcec60a825ea68cc5fc4c5840401f4b4f2b247156392b85fca4"
+  },
+  "017.Japanese_Chin/017.Japanese_Chin_185.jpg": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Japanese Chin\"}",
+    "image_sha256": "e7ff4552377de3d68b03b83533e907a34fef1634e63aab75a9bd245424aa926a"
+  },
+  "018.Keeshond/018.Keeshond_104.jpg": {
+    "guessed_classnames": {
+      "1": "Keeshond"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Keeshond\"}",
+    "image_sha256": "b6458d4e8a98392d723f8cf71b54585e3faa79e5b1f1dc9616826ca24d521047"
+  },
+  "018.Keeshond/018.Keeshond_136.jpg": {
+    "guessed_classnames": {
+      "1": "Keeshond"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Keeshond\"}",
+    "image_sha256": "773d1f4761eafabea2bb89c46969e8e54bcf3a9b27e439db92618524e5d1d363"
+  },
+  "018.Keeshond/018.Keeshond_141.jpg": {
+    "guessed_classnames": {
+      "1": "Keeshond"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Keeshond\"}",
+    "image_sha256": "688ba4d077126fef88ecd41be9b76722946bb1a1759eccce09672096c6bbe720"
+  },
+  "019.Leonberger/019.Leonberger_133.jpg": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Leonberger\"}",
+    "image_sha256": "83041ebdcf574157df7ba2c7db9b395fdcc24b1f222799390c5e411cedcc5f0a"
+  },
+  "019.Leonberger/019.Leonberger_169.jpg": {
+    "guessed_classnames": {
+      "1": "Levantine Mastiff"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Levantine Mastiff\"}",
+    "image_sha256": "6ce8e5e0564b74fee11b10226beac16c68b8d782be2e22f9766b432cd1b27822"
+  },
+  "019.Leonberger/019.Leonberger_187.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "70f850568b8f5989c6b919fca97393897f7966a422e693cbb6e15bfdc89e39da"
+  },
+  "020.Maine_Coon/020.Maine_Coon_101.jpg": {
+    "guessed_classnames": {
+      "1": "Felis catus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Felis catus\"}",
+    "image_sha256": "b5fc7328087105022ffa8b3eb1033c1aca13313c51704a956eb211facb85d637"
+  },
+  "020.Maine_Coon/020.Maine_Coon_103.jpg": {
+    "guessed_classnames": {
+      "1": "Maine Coon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Maine Coon\"}",
+    "image_sha256": "5a0c1ee5cede643fff6138fbf6f6e4f296e758f70509f2e93ead5345db7c145e"
+  },
+  "020.Maine_Coon/020.Maine_Coon_19.jpg": {
+    "guessed_classnames": {
+      "1": "Maine Coon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Maine Coon\"}",
+    "image_sha256": "1ef66c8c854e7c7e7b0f95885f94bbac45aae4d667e8a870217dea34522948ea"
+  },
+  "021.Miniature_Pinscher/021.Miniature_Pinscher_121.jpg": {
+    "guessed_classnames": {
+      "1": "Miniature Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Miniature Pinscher\"}",
+    "image_sha256": "05757d6a8cafd29e923aa0630d778829790b353d9ac0f7deba5cd6c03c9be514"
+  },
+  "021.Miniature_Pinscher/021.Miniature_Pinscher_127.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "deb2f0375fa714a4ff1f1351c43e9ce387dbe9ce3fc0fb002a4f81163c988827"
+  },
+  "021.Miniature_Pinscher/021.Miniature_Pinscher_152.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "124c07c263414a002008717bde561459b11bb6f206d0a88a9c8982e3e8392ad5"
+  },
+  "022.Newfoundland/022.Newfoundland_129.jpg": {
+    "guessed_classnames": {
+      "1": "Newfoundland"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Newfoundland\"}",
+    "image_sha256": "3246d9df32b36db0b6c180afc416998d6c6b7a5efb07facdeb97cfa81914e8e4"
+  },
+  "022.Newfoundland/022.Newfoundland_131.jpg": {
+    "guessed_classnames": {
+      "1": "Newfoundland dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Newfoundland dog\"}",
+    "image_sha256": "ba40177fc702c685b0d2eebca2414a846a591da4991dd41e1b1a5c0b486265e0"
+  },
+  "022.Newfoundland/022.Newfoundland_174.jpg": {
+    "guessed_classnames": {
+      "1": "Labrador Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Labrador Retriever\"}",
+    "image_sha256": "468669310f3734581e0c744a856b49c6b98f4e7d178fcf83f75710d77a6138a7"
+  },
+  "023.Persian/023.Persian_141.jpg": {
+    "guessed_classnames": {
+      "1": "Persian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Persian cat\"}",
+    "image_sha256": "cc19a55e95fdeea98040d845320476563e6358e0846cac43f9ce448b90ab5626"
+  },
+  "023.Persian/023.Persian_189.jpg": {
+    "guessed_classnames": {
+      "1": "Persian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Persian cat\"}",
+    "image_sha256": "f35eb2014c5177f00da2aaf8e261feddc1abbb0efe0f878ebe6994d59ec69998"
+  },
+  "023.Persian/023.Persian_195.jpg": {
+    "guessed_classnames": {
+      "1": "Persian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Persian cat\"}",
+    "image_sha256": "e15e40387fe575077280f7b44870e4d9b34ec59b75b3d936a925cc8696d66ae7"
+  },
+  "024.Pomeranian/024.Pomeranian_103.jpg": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Pomeranian\"}",
+    "image_sha256": "b741d99234266a98251327ec7368d991c8513acf99b45efee172c67a8e27578c"
+  },
+  "024.Pomeranian/024.Pomeranian_109.jpg": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Pomeranian\"}",
+    "image_sha256": "14792290cb7da0832fa141c73ad786fcbf03b97be771a1b4f36462d284b17ec7"
+  },
+  "024.Pomeranian/024.Pomeranian_190.jpg": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Pomeranian\"}",
+    "image_sha256": "6779c9d1f7ca96448b3ac71c59fbda76ae135f7be8219ecf3b8a59a5aa5a0a26"
+  },
+  "025.Pug/025.Pug_104.jpg": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Pug\"}",
+    "image_sha256": "8fd3e81b195b99a50ee6187a96df4214c68563aefb74e7e56ea36e9716433e6e"
+  },
+  "025.Pug/025.Pug_15.jpg": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Pug\"}",
+    "image_sha256": "bc66020b6d469b3b59678d7d990e6a0c0fed36e56fdac41716883dc896926c11"
+  },
+  "025.Pug/025.Pug_175.jpg": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Pug\"}",
+    "image_sha256": "8643a9a842312a0e9ca723f3b8474d3cc1be777c83b1d9cb0133995db45374ad"
+  },
+  "026.Ragdoll/026.Ragdoll_174.jpg": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}",
+    "image_sha256": "b109f307a5f42434c8fcf588de6604a65f850f67b4f6e9e85b31075594c2631a"
+  },
+  "026.Ragdoll/026.Ragdoll_176.jpg": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}",
+    "image_sha256": "0ed79ac6e3803790f9b156739676879ef5a70ca5d640d694a112e723beedda5e"
+  },
+  "026.Ragdoll/026.Ragdoll_179.jpg": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}",
+    "image_sha256": "9a7d552aa9123ebb4e3b2ce40ff55bb9293845d32c281d9b30677b7df6195f33"
+  },
+  "027.Russian_Blue/027.Russian_Blue_118.jpg": {
+    "guessed_classnames": {
+      "1": "European Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"European Shorthair\"}",
+    "image_sha256": "bf84764cb18128ed42cae08760fb6376f5bfb37c07a3c4e4dc4bd63701feb496"
+  },
+  "027.Russian_Blue/027.Russian_Blue_151.jpg": {
+    "guessed_classnames": {
+      "1": "Russian Blue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Russian Blue\"}",
+    "image_sha256": "e2149c86104b4048516a4125e0242d6be402c3727f9d4685da0fd8f1389b16a1"
+  },
+  "027.Russian_Blue/027.Russian_Blue_161.jpg": {
+    "guessed_classnames": {
+      "1": "European Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"European Shorthair\"}",
+    "image_sha256": "5d96a663bd7e03c339f4a3a40cb0c83a8d20ceb213ae5563723a37d73166bb48"
+  },
+  "028.Saint_Bernard/028.Saint_Bernard_107.jpg": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Saint Bernard\"}",
+    "image_sha256": "4692f6af9932c73f4458d7b53504bc5ba096a47d8a5ab56d4dd5011073e71ba3"
+  },
+  "028.Saint_Bernard/028.Saint_Bernard_136.jpg": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Saint Bernard\"}",
+    "image_sha256": "62876cba56383c81c5f1b05d3a1053d02a4b1a38e2b418b12d78fdbe5eb8735e"
+  },
+  "028.Saint_Bernard/028.Saint_Bernard_15.jpg": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Saint Bernard\"}",
+    "image_sha256": "46940089f5eecc36baad72840c4e7e2a0231ac961bb882243d22bd586a440d84"
+  },
+  "029.Samoyed/029.Samoyed_104.jpg": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Samoyed\"}",
+    "image_sha256": "20f4f44dd0690488073dd3e15435b6678300cc1e028adffa60c3ff11f72e040c"
+  },
+  "029.Samoyed/029.Samoyed_11.jpg": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Samoyed\"}",
+    "image_sha256": "0091d8060bc5460c57de0308ed666a79487f94c83475ec61438b68c380e08913"
+  },
+  "029.Samoyed/029.Samoyed_143.jpg": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Samoyed\"}",
+    "image_sha256": "eddb6062f27bbdf4897950bae5881854c9060b1e08e9e4aaa3fa10859c1f8460"
+  },
+  "030.Scottish_Terrier/030.Scottish_Terrier_132.jpg": {
+    "guessed_classnames": {
+      "1": "Scottish Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Scottish Terrier\"}",
+    "image_sha256": "1a3018024aae1c0985227ce9cba25877b20d3d3aaabfb5c191fca2b6b7d3d4e2"
+  },
+  "030.Scottish_Terrier/030.Scottish_Terrier_155.jpg": {
+    "guessed_classnames": {
+      "1": "Scottish Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Scottish Terrier\"}",
+    "image_sha256": "78819448de5fffd784a5e3720ffdd3341f15dc6f77846fb0a0e64b77a2f61702"
+  },
+  "030.Scottish_Terrier/030.Scottish_Terrier_16.jpg": {
+    "guessed_classnames": {
+      "1": "Scottish Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Scottish Terrier\"}",
+    "image_sha256": "64057ba72bc245bebc5847ff17e94b4c1aec3ad63144964764358279724b11bc"
+  },
+  "031.Shiba_Inu/031.Shiba_Inu_128.jpg": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Shiba Inu\"}",
+    "image_sha256": "bd765404f10c95974da24fb1bf24a45e7747ec915069cacb1a7464313fd8149a"
+  },
+  "031.Shiba_Inu/031.Shiba_Inu_172.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "9571b343f83ef8808357b1a68281e916bff307ed66c51bdb3ab004c0af5b2d92"
+  },
+  "031.Shiba_Inu/031.Shiba_Inu_175.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "93463c8a32bb2ba7c31c74100f53822b42badb981055841e687721d39f608c5a"
+  },
+  "032.Siamese/032.Siamese_126.jpg": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}",
+    "image_sha256": "cc083a5873ada3b5c11d004eae355fc91990e2f9d001f3c3871b67f63ab42a72"
+  },
+  "032.Siamese/032.Siamese_128.jpg": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}",
+    "image_sha256": "6b8bc55e91781b0863829997ce94753f6a0d3292d5aaeeba4c4f48712b792554"
+  },
+  "032.Siamese/032.Siamese_176.jpg": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}",
+    "image_sha256": "0a6c1d30f1082acbbd72036af84e2e72bd93e468edda8b28ca588185258ad838"
+  },
+  "033.Sphynx/033.Sphynx_124.jpg": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Sphynx\"}",
+    "image_sha256": "e66fa9f7590fefa0b7d4fab6e96635bd3f4bfb177488792a91c3f7fcc3b14757"
+  },
+  "033.Sphynx/033.Sphynx_175.jpg": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Sphynx\"}",
+    "image_sha256": "e70864064f3d80aee137427c971de580b5677fd0a16545b60abf43873555b54a"
+  },
+  "033.Sphynx/033.Sphynx_179.jpg": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Sphynx\"}",
+    "image_sha256": "ce08039e9ea571a0c28430a0f4798ea5338c4a3e172b913e6fd2363fd9ef449b"
+  },
+  "034.Staffordshire_Bull_Terrier/034.Staffordshire_Bull_Terrier_114.jpg": {
+    "guessed_classnames": {
+      "1": "American Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"American Pit Bull Terrier\"}",
+    "image_sha256": "846c5d439923abe3a26706d05719dfcf1a9cce2f667e151927bb75dce11dceaa"
+  },
+  "034.Staffordshire_Bull_Terrier/034.Staffordshire_Bull_Terrier_13.jpg": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"American Staffordshire Terrier\"}",
+    "image_sha256": "126fb7ffc37a600e458266baf6d92d80a77c2599b142457a9893287f3b0770e1"
+  },
+  "034.Staffordshire_Bull_Terrier/034.Staffordshire_Bull_Terrier_198.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "eae4787adff9a1565d05d45b5cb7533bcac77f67b697cee3f3b8bb11960623f8"
+  },
+  "035.Wheaten_Terrier/035.Wheaten_Terrier_107.jpg": {
+    "guessed_classnames": {
+      "1": "Bearded Collie"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Bearded Collie\"}",
+    "image_sha256": "6e31e025710d2a80941e3c1e480d0250cf5882681cfb76742500c6963340d206"
+  },
+  "035.Wheaten_Terrier/035.Wheaten_Terrier_160.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "242567e53690147f02974b5505f1d3e9db7338fa1f4ec26715abf22fc37a5294"
+  },
+  "035.Wheaten_Terrier/035.Wheaten_Terrier_182.jpg": {
+    "guessed_classnames": {
+      "1": "Canis lupus familiaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Canis lupus familiaris\"}",
+    "image_sha256": "eda2266535a2c2aa5e923a0c305057581da535f0adcc28c41d2e0a8444992712"
+  },
+  "036.Yorkshire_Terrier/036.Yorkshire_Terrier_101.jpg": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Yorkshire Terrier\"}",
+    "image_sha256": "03afb267e310a7d17ccb42b4bd1e4e44de12bde697ce0338e9a2b1ab8beb0d06"
+  },
+  "036.Yorkshire_Terrier/036.Yorkshire_Terrier_13.jpg": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Yorkshire Terrier\"}",
+    "image_sha256": "b0093756af3661c6d3fb78ed41c419d39e51d5d2f1f94bbdad65786f0c47233d"
+  },
+  "036.Yorkshire_Terrier/036.Yorkshire_Terrier_186.jpg": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main": "Qwen/Qwen3.5-9B",
+    "model_service": "local_json_parser",
+    "model_main_response": "{\"class_name\": \"Yorkshire Terrier\"}",
+    "image_sha256": "bd8c7d5c5f96190ec5b98c49428834727d6d3628e1770980f841a5d854c57bac"
+  }
+}

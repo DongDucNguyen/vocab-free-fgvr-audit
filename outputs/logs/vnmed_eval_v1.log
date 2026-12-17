@@ -1,0 +1,52 @@
+C:\Users\Admin\Desktop\Nexus\.venv\Lib\site-packages\transformers\utils\hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+
+  warnings.warn(
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+balanced3 {'cACC': 27.75, 'sACC': 43.51, 'sACC_multi': 54.2, 'NMI': 50.72, 'ARI': 12.52}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+longtail {'cACC': 28.58, 'sACC': 44.26, 'sACC_multi': 54.2, 'NMI': 52.96, 'ARI': 10.15}
+

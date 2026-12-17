@@ -1,0 +1,276 @@
+{
+  "names": [
+    "ATR 42",
+    "ATR 72",
+    "Airbus A300",
+    "Airbus A300-600R",
+    "Airbus A310",
+    "Airbus A310-300",
+    "Airbus A319",
+    "Airbus A320",
+    "Airbus A320-200",
+    "Airbus A321",
+    "Airbus A321-200",
+    "Airbus A330",
+    "Airbus A330-200",
+    "Airbus A330-300",
+    "Airbus A340-200",
+    "Airbus A340-300",
+    "Airbus A340-500",
+    "Airbus A340-600",
+    "Airbus A380",
+    "Antonov An-12",
+    "Antonov An-24",
+    "Antonov An-26",
+    "BAE Hawk",
+    "BAE Systems Hawk",
+    "BAE Systems Hawk T1",
+    "BAe 146-200",
+    "BAe 146-300",
+    "BAe Hawk",
+    "BAe Systems Hawk",
+    "Beechcraft 1900",
+    "Beechcraft 1900D",
+    "Beechcraft King Air 350",
+    "Beechcraft Super King Air",
+    "Boeing 707",
+    "Boeing 707-320",
+    "Boeing 707-320C",
+    "Boeing 717",
+    "Boeing 727",
+    "Boeing 727-200",
+    "Boeing 727-200F",
+    "Boeing 737-200",
+    "Boeing 737-400",
+    "Boeing 737-500",
+    "Boeing 737-600",
+    "Boeing 737-700",
+    "Boeing 737-800",
+    "Boeing 747-100",
+    "Boeing 747-200",
+    "Boeing 747-200F",
+    "Boeing 747-400",
+    "Boeing 747-400F",
+    "Boeing 757-200",
+    "Boeing 767-200ER",
+    "Boeing 767-300",
+    "Boeing 767-300ER",
+    "Boeing 767-400ER",
+    "Boeing 777-200",
+    "Boeing 777-300",
+    "Boeing E-3 Sentry",
+    "Bombardier CRJ-200",
+    "Bombardier CRJ-900",
+    "Bombardier Challenger 604",
+    "Bombardier Global Express",
+    "Britten-Norman BN-2 Islander",
+    "Britten-Norman Islander",
+    "Cessna 172",
+    "Cessna 208 Caravan",
+    "Cessna Caravan",
+    "Cessna Citation CJ3",
+    "Cessna Citation Excel",
+    "Cessna Citation II",
+    "Cirrus SR20",
+    "Cirrus SR22",
+    "DHC-6 Twin Otter",
+    "Dassault Falcon 20",
+    "Dassault Falcon 2000",
+    "Dassault Falcon 900",
+    "De Havilland Canada DHC-6 Twin Otter",
+    "De Havilland Canada Dash 8-100",
+    "De Havilland Canada Dash 8-300",
+    "De Havilland Canada Dash 8-400",
+    "De Havilland Canada Dash 8-Q400",
+    "Dornier 328",
+    "Douglas DC-3",
+    "Douglas DC-6",
+    "Embraer EMB-120 Brasilia",
+    "Embraer ERJ-135",
+    "Embraer ERJ-145",
+    "Embraer ERJ-170",
+    "Embraer ERJ-190",
+    "Embraer ERJ-195",
+    "Embraer Legacy 600",
+    "Eurofighter Typhoon",
+    "F-16 Fighting Falcon",
+    "F-16AM Fighting Falcon",
+    "Fairchild Swearingen Metroliner",
+    "Fokker 100",
+    "Fokker 50",
+    "Fokker 70",
+    "Fokker C.V",
+    "Fokker F27 Friendship",
+    "Gulfstream G-IV",
+    "Gulfstream G200",
+    "Gulfstream G550",
+    "Gulfstream IV",
+    "Ilyushin Il-76",
+    "Lockheed C-130 Hercules",
+    "McDonnell Douglas DC-10",
+    "McDonnell Douglas DC-9-30",
+    "McDonnell Douglas F/A-18 Hornet",
+    "McDonnell Douglas MD-11F",
+    "McDonnell Douglas MD-80",
+    "McDonnell Douglas MD-82",
+    "McDonnell Douglas MD-83",
+    "McDonnell Douglas MD-87",
+    "PZL TS-11 Iskra",
+    "Panavia Tornado",
+    "Pilatus PC-12",
+    "Piper PA-28 Cherokee",
+    "Piper PA-28 Warrior III",
+    "Piper PA-31T Cheyenne",
+    "Robin DR400",
+    "Saab 340",
+    "Supermarine Spitfire",
+    "Tupolev Tu-134",
+    "Tupolev Tu-134UBS",
+    "Tupolev Tu-154",
+    "Yakovlev Yak-42",
+    "de Havilland DH.82 Tiger Moth"
+  ],
+  "prompt": "Below is a list of names of aircraft models, produced by an automatic system. Some entries may be different names for the same model: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same model. Do not group names of different models, even very similar or closely related ones.\n\nReturn only a JSON object {\"groups\": [[\"name\", \"name\"], ...]} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\nATR 42\nATR 72\nAirbus A300\nAirbus A300-600R\nAirbus A310\nAirbus A310-300\nAirbus A319\nAirbus A320\nAirbus A320-200\nAirbus A321\nAirbus A321-200\nAirbus A330\nAirbus A330-200\nAirbus A330-300\nAirbus A340-200\nAirbus A340-300\nAirbus A340-500\nAirbus A340-600\nAirbus A380\nAntonov An-12\nAntonov An-24\nAntonov An-26\nBAE Hawk\nBAE Systems Hawk\nBAE Systems Hawk T1\nBAe 146-200\nBAe 146-300\nBAe Hawk\nBAe Systems Hawk\nBeechcraft 1900\nBeechcraft 1900D\nBeechcraft King Air 350\nBeechcraft Super King Air\nBoeing 707\nBoeing 707-320\nBoeing 707-320C\nBoeing 717\nBoeing 727\nBoeing 727-200\nBoeing 727-200F\nBoeing 737-200\nBoeing 737-400\nBoeing 737-500\nBoeing 737-600\nBoeing 737-700\nBoeing 737-800\nBoeing 747-100\nBoeing 747-200\nBoeing 747-200F\nBoeing 747-400\nBoeing 747-400F\nBoeing 757-200\nBoeing 767-200ER\nBoeing 767-300\nBoeing 767-300ER\nBoeing 767-400ER\nBoeing 777-200\nBoeing 777-300\nBoeing E-3 Sentry\nBombardier CRJ-200\nBombardier CRJ-900\nBombardier Challenger 604\nBombardier Global Express\nBritten-Norman BN-2 Islander\nBritten-Norman Islander\nCessna 172\nCessna 208 Caravan\nCessna Caravan\nCessna Citation CJ3\nCessna Citation Excel\nCessna Citation II\nCirrus SR20\nCirrus SR22\nDHC-6 Twin Otter\nDassault Falcon 20\nDassault Falcon 2000\nDassault Falcon 900\nDe Havilland Canada DHC-6 Twin Otter\nDe Havilland Canada Dash 8-100\nDe Havilland Canada Dash 8-300\nDe Havilland Canada Dash 8-400\nDe Havilland Canada Dash 8-Q400\nDornier 328\nDouglas DC-3\nDouglas DC-6\nEmbraer EMB-120 Brasilia\nEmbraer ERJ-135\nEmbraer ERJ-145\nEmbraer ERJ-170\nEmbraer ERJ-190\nEmbraer ERJ-195\nEmbraer Legacy 600\nEurofighter Typhoon\nF-16 Fighting Falcon\nF-16AM Fighting Falcon\nFairchild Swearingen Metroliner\nFokker 100\nFokker 50\nFokker 70\nFokker C.V\nFokker F27 Friendship\nGulfstream G-IV\nGulfstream G200\nGulfstream G550\nGulfstream IV\nIlyushin Il-76\nLockheed C-130 Hercules\nMcDonnell Douglas DC-10\nMcDonnell Douglas DC-9-30\nMcDonnell Douglas F/A-18 Hornet\nMcDonnell Douglas MD-11F\nMcDonnell Douglas MD-80\nMcDonnell Douglas MD-82\nMcDonnell Douglas MD-83\nMcDonnell Douglas MD-87\nPZL TS-11 Iskra\nPanavia Tornado\nPilatus PC-12\nPiper PA-28 Cherokee\nPiper PA-28 Warrior III\nPiper PA-31T Cheyenne\nRobin DR400\nSaab 340\nSupermarine Spitfire\nTupolev Tu-134\nTupolev Tu-134UBS\nTupolev Tu-154\nYakovlev Yak-42\nde Havilland DH.82 Tiger Moth",
+  "response": {
+    "raw_text": "{\n    \"groups\": [\n        [\"Airbus A300\", \"Airbus A300-600R\"],\n        [\"Airbus A310\", \"Airbus A310-300\"],\n        [\"Airbus A320\", \"Airbus A320-200\"],\n        [\"Airbus A321\", \"Airbus A321-200\"],\n        [\"Airbus A330\", \"Airbus A330-200\", \"Airbus A330-300\"],\n        [\"BAE Hawk\", \"BAE Systems Hawk\", \"BAE Systems Hawk T1\"],\n        [\"BAe 146-200\", \"BAe 146-300\"],\n        [\"BAe Hawk\", \"BAe Systems Hawk\"],\n        [\"Beechcraft 1900\", \"Beechcraft 1900D\"],\n        [\"Boeing 707\", \"Boeing 707-320\", \"Boeing 707-320C\"],\n        [\"Boeing 727\", \"Boeing 727-200\", \"Boeing 727-200F\"],\n        [\"Boeing 737-200\", \"Boeing 737-400\", \"Boeing 737-500\", \"Boeing 737-600\", \"Boeing 737-700\", \"Boeing 737-800\"],\n        [\"Boeing 747-100\", \"Boeing 747-200\", \"Boeing 747-200F\", \"Boeing 747-400\", \"Boeing 747-400F\"],\n        [\"Boeing 767-200ER\", \"Boeing 767-300\", \"Boeing 767-300ER\", \"Boeing 767-400ER\"],\n        [\"Cessna 208 Caravan\", \"Cessna Caravan\"],\n        [\"DHC-6 Twin Otter\", \"De Havilland Canada DHC-6 Twin Otter\"],\n        [\"De Havilland Canada Dash 8-400\", \"De Havilland Canada Dash 8-Q400\"],\n        [\"F-16 Fighting Falcon\", \"F-16AM Fighting Falcon\"],\n        [\"Fokker F27 Friendship\", \"Fokker 50\"],\n        [\"Gulfstream G-IV\", \"Gulfstream IV\"],\n        [\"McDonnell Douglas DC-9-30\", \"McDonnell Douglas MD-80\", \"McDonnell Douglas MD-82\", \"McDonnell Douglas MD-83\", \"McDonnell Douglas MD-87\"],\n        [\"Piper PA-28 Cherokee\", \"Piper PA-28 Warrior III\"],\n        [\"Tupolev Tu-134\", \"Tupolev Tu-134UBS\"]\n    ]\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 1307,
+      "completion_tokens": 686,
+      "total_tokens": 1993,
+      "cost": 0.0017316,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0017316,
+        "upstream_inference_prompt_cost": 0.0010456,
+        "upstream_inference_completions_cost": 0.000686
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1797502906-L48gWXcHXT2qVIUBrYEe",
+    "seconds": 22.893636465072632,
+    "sent_at_unix": 1797502905.7105176
+  },
+  "groups": [
+    [
+      "Airbus A300",
+      "Airbus A300-600R"
+    ],
+    [
+      "Airbus A310",
+      "Airbus A310-300"
+    ],
+    [
+      "Airbus A320",
+      "Airbus A320-200"
+    ],
+    [
+      "Airbus A321",
+      "Airbus A321-200"
+    ],
+    [
+      "Airbus A330",
+      "Airbus A330-200",
+      "Airbus A330-300"
+    ],
+    [
+      "BAE Hawk",
+      "BAE Systems Hawk",
+      "BAE Systems Hawk T1"
+    ],
+    [
+      "BAe 146-200",
+      "BAe 146-300"
+    ],
+    [
+      "BAe Hawk",
+      "BAe Systems Hawk"
+    ],
+    [
+      "Beechcraft 1900",
+      "Beechcraft 1900D"
+    ],
+    [
+      "Boeing 707",
+      "Boeing 707-320",
+      "Boeing 707-320C"
+    ],
+    [
+      "Boeing 727",
+      "Boeing 727-200",
+      "Boeing 727-200F"
+    ],
+    [
+      "Boeing 737-200",
+      "Boeing 737-400",
+      "Boeing 737-500",
+      "Boeing 737-600",
+      "Boeing 737-700",
+      "Boeing 737-800"
+    ],
+    [
+      "Boeing 747-100",
+      "Boeing 747-200",
+      "Boeing 747-200F",
+      "Boeing 747-400",
+      "Boeing 747-400F"
+    ],
+    [
+      "Boeing 767-200ER",
+      "Boeing 767-300",
+      "Boeing 767-300ER",
+      "Boeing 767-400ER"
+    ],
+    [
+      "Cessna 208 Caravan",
+      "Cessna Caravan"
+    ],
+    [
+      "DHC-6 Twin Otter",
+      "De Havilland Canada DHC-6 Twin Otter"
+    ],
+    [
+      "De Havilland Canada Dash 8-400",
+      "De Havilland Canada Dash 8-Q400"
+    ],
+    [
+      "F-16 Fighting Falcon",
+      "F-16AM Fighting Falcon"
+    ],
+    [
+      "Fokker F27 Friendship",
+      "Fokker 50"
+    ],
+    [
+      "Gulfstream G-IV",
+      "Gulfstream IV"
+    ],
+    [
+      "McDonnell Douglas DC-9-30",
+      "McDonnell Douglas MD-80",
+      "McDonnell Douglas MD-82",
+      "McDonnell Douglas MD-83",
+      "McDonnell Douglas MD-87"
+    ],
+    [
+      "Piper PA-28 Cherokee",
+      "Piper PA-28 Warrior III"
+    ],
+    [
+      "Tupolev Tu-134",
+      "Tupolev Tu-134UBS"
+    ]
+  ],
+  "unknown_names_ignored": []
+}

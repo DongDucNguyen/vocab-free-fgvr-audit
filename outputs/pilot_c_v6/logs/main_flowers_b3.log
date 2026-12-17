@@ -1,0 +1,32 @@
+flowers_b3: 306 images, 103 saved, 203 to send
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  flowers_b3 25/203; last '{\n  "class_name": "Gladiolus"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  flowers_b3 50/203; last '{"class_name": "Petunia"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  flowers_b3 75/203; last '{\n    "class_name": "Dahlia"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  flowers_b3 100/203; last '{"class_name":"Iris germanica"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  flowers_b3 125/203; last '{"class_name": "Morning Glory"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  flowers_b3 150/203; last '{"class_name": "Adenium obesum"}'
+  flowers_b3 175/203; last '{"class_name": "Neoregelia"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  flowers_b3 200/203; last '{"class_name":"Trumpetbush"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  flowers_b3 203/203; last '{"class_name": "Blackberry lily"}'

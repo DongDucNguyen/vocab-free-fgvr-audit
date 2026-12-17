@@ -1,0 +1,2882 @@
+{
+  "000.Chihuaha/000.Chihuaha_n02085620_7613.jpg": {
+    "guessed_classnames": {
+      "1": "Chihuahua"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Chihuahua\"}"
+  },
+  "000.Chihuaha/000.Chihuaha_n02085620_8637.jpg": {
+    "guessed_classnames": {
+      "1": "Chihuahua"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chihuahua\"}"
+  },
+  "000.Chihuaha/000.Chihuaha_n02085620_9399.jpg": {
+    "guessed_classnames": {
+      "1": "Chihuahua"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Chihuahua\"}"
+  },
+  "001.Japanese_Spaniel/001.Japanese_Spaniel_n02085782_1284.jpg": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Japanese Chin\"\n}"
+  },
+  "001.Japanese_Spaniel/001.Japanese_Spaniel_n02085782_4590.jpg": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Japanese Chin\"}"
+  },
+  "001.Japanese_Spaniel/001.Japanese_Spaniel_n02085782_4616.jpg": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Japanese Chin\"}"
+  },
+  "002.Maltese_Dog/002.Maltese_Dog_n02085936_10073.jpg": {
+    "guessed_classnames": {
+      "1": "Maltese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Maltese\"}"
+  },
+  "002.Maltese_Dog/002.Maltese_Dog_n02085936_4188.jpg": {
+    "guessed_classnames": {
+      "1": "Maltese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Maltese\"}"
+  },
+  "002.Maltese_Dog/002.Maltese_Dog_n02085936_9590.jpg": {
+    "guessed_classnames": {
+      "1": "Maltese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Maltese\"}"
+  },
+  "003.Pekinese/003.Pekinese_n02086079_5125.jpg": {
+    "guessed_classnames": {
+      "1": "Chihuahua"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chihuahua\"}"
+  },
+  "003.Pekinese/003.Pekinese_n02086079_8127.jpg": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Japanese Chin\"}"
+  },
+  "003.Pekinese/003.Pekinese_n02086079_869.jpg": {
+    "guessed_classnames": {
+      "1": "Brussels Griffon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Brussels Griffon\"}"
+  },
+  "004.Shih_Tzu/004.Shih_Tzu_n02086240_34.jpg": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Shih Tzu\"}"
+  },
+  "004.Shih_Tzu/004.Shih_Tzu_n02086240_5627.jpg": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Shih Tzu\"}"
+  },
+  "004.Shih_Tzu/004.Shih_Tzu_n02086240_6924.jpg": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Shih Tzu\"}"
+  },
+  "005.Blenheim_Spaniel/005.Blenheim_Spaniel_n02086646_1182.jpg": {
+    "guessed_classnames": {
+      "1": "Cavalier King Charles Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cavalier King Charles Spaniel\"}"
+  },
+  "005.Blenheim_Spaniel/005.Blenheim_Spaniel_n02086646_1605.jpg": {
+    "guessed_classnames": {
+      "1": "English Toy Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Toy Spaniel\"}"
+  },
+  "005.Blenheim_Spaniel/005.Blenheim_Spaniel_n02086646_602.jpg": {
+    "guessed_classnames": {
+      "1": "Cavalier King Charles Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cavalier King Charles Spaniel\"}"
+  },
+  "006.Papillon/006.Papillon_n02086910_3616.jpg": {
+    "guessed_classnames": {
+      "1": "Papillon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Papillon\"}"
+  },
+  "006.Papillon/006.Papillon_n02086910_8194.jpg": {
+    "guessed_classnames": {
+      "1": "Papillon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Papillon\"}"
+  },
+  "006.Papillon/006.Papillon_n02086910_9355.jpg": {
+    "guessed_classnames": {
+      "1": "Papillon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Papillon\"}"
+  },
+  "007.Toy_Terrier/007.Toy_Terrier_n02087046_1520.jpg": {
+    "guessed_classnames": {
+      "1": "Toy Fox Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toy Fox Terrier\"}"
+  },
+  "007.Toy_Terrier/007.Toy_Terrier_n02087046_5407.jpg": {
+    "guessed_classnames": {
+      "1": "Rat Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rat Terrier\"}"
+  },
+  "007.Toy_Terrier/007.Toy_Terrier_n02087046_7469.jpg": {
+    "guessed_classnames": {
+      "1": "Rat Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Rat Terrier\"\n}"
+  },
+  "008.Rhodesian_Ridgeback/008.Rhodesian_Ridgeback_n02087394_11116.jpg": {
+    "guessed_classnames": {
+      "1": "Vizsla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Vizsla\"}"
+  },
+  "008.Rhodesian_Ridgeback/008.Rhodesian_Ridgeback_n02087394_7771.jpg": {
+    "guessed_classnames": {
+      "1": "Rhodesian Ridgeback"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Rhodesian Ridgeback\"\n}"
+  },
+  "008.Rhodesian_Ridgeback/008.Rhodesian_Ridgeback_n02087394_8339.jpg": {
+    "guessed_classnames": {
+      "1": "Rhodesian Ridgeback"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Rhodesian Ridgeback\"}"
+  },
+  "009.Afghan_Hound/009.Afghan_Hound_n02088094_3749.jpg": {
+    "guessed_classnames": {
+      "1": "Afghan Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Afghan Hound\"\n}"
+  },
+  "009.Afghan_Hound/009.Afghan_Hound_n02088094_4464.jpg": {
+    "guessed_classnames": {
+      "1": "Afghan Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Afghan Hound\"\n}"
+  },
+  "009.Afghan_Hound/009.Afghan_Hound_n02088094_5812.jpg": {
+    "guessed_classnames": {
+      "1": "Afghan Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Afghan Hound\"\n}"
+  },
+  "010.Basset_Hound/010.Basset_Hound_n02088238_11383.jpg": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Basset Hound\"}"
+  },
+  "010.Basset_Hound/010.Basset_Hound_n02088238_9025.jpg": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Basset Hound\"}"
+  },
+  "010.Basset_Hound/010.Basset_Hound_n02088238_9635.jpg": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Basset Hound\"}"
+  },
+  "011.Beagle/011.Beagle_n02088364_12973.jpg": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beagle\"}"
+  },
+  "011.Beagle/011.Beagle_n02088364_14690.jpg": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Beagle\"}"
+  },
+  "011.Beagle/011.Beagle_n02088364_6089.jpg": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Beagle\"}"
+  },
+  "012.Bloodhound/012.Bloodhound_n02088466_7409.jpg": {
+    "guessed_classnames": {
+      "1": "Bloodhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Bloodhound\"}"
+  },
+  "012.Bloodhound/012.Bloodhound_n02088466_7606.jpg": {
+    "guessed_classnames": {
+      "1": "Bloodhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bloodhound\"}"
+  },
+  "012.Bloodhound/012.Bloodhound_n02088466_8184.jpg": {
+    "guessed_classnames": {
+      "1": "Bloodhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Bloodhound\"}"
+  },
+  "013.Bluetick/013.Bluetick_n02088632_2162.jpg": {
+    "guessed_classnames": {
+      "1": "English Foxhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Foxhound\"}"
+  },
+  "013.Bluetick/013.Bluetick_n02088632_2751.jpg": {
+    "guessed_classnames": {
+      "1": "Blue Tick Coonhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Blue Tick Coonhound\"}"
+  },
+  "013.Bluetick/013.Bluetick_n02088632_512.jpg": {
+    "guessed_classnames": {
+      "1": "Bluetick Coonhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Bluetick Coonhound\"}"
+  },
+  "014.Black_and_tan_Coonhound/014.Black_and_tan_Coonhound_n02089078_1275.jpg": {
+    "guessed_classnames": {
+      "1": "Black and Tan Coonhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Black and Tan Coonhound\"}"
+  },
+  "014.Black_and_tan_Coonhound/014.Black_and_tan_Coonhound_n02089078_188.jpg": {
+    "guessed_classnames": {
+      "1": "Black and Tan Coonhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Black and Tan Coonhound\"}"
+  },
+  "014.Black_and_tan_Coonhound/014.Black_and_tan_Coonhound_n02089078_4065.jpg": {
+    "guessed_classnames": {
+      "1": "Black and Tan Coonhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Black and Tan Coonhound\"\n}"
+  },
+  "015.Walker_Hound/015.Walker_Hound_n02089867_1786.jpg": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beagle\"}"
+  },
+  "015.Walker_Hound/015.Walker_Hound_n02089867_2365.jpg": {
+    "guessed_classnames": {
+      "1": "Labrador Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Labrador Retriever\"}"
+  },
+  "015.Walker_Hound/015.Walker_Hound_n02089867_335.jpg": {
+    "guessed_classnames": {
+      "1": "English Foxhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"English Foxhound\"}"
+  },
+  "016.English_Foxhound/016.English_Foxhound_n02089973_3147.jpg": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Beagle\"}"
+  },
+  "016.English_Foxhound/016.English_Foxhound_n02089973_4084.jpg": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beagle\"}"
+  },
+  "016.English_Foxhound/016.English_Foxhound_n02089973_437.jpg": {
+    "guessed_classnames": {
+      "1": "English Foxhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"English Foxhound\"\n}"
+  },
+  "017.Redbone/017.Redbone_n02090379_2453.jpg": {
+    "guessed_classnames": {
+      "1": "Rhodesian Ridgeback"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Rhodesian Ridgeback\"}"
+  },
+  "017.Redbone/017.Redbone_n02090379_4673.jpg": {
+    "guessed_classnames": {
+      "1": "Rhodesian Ridgeback"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Rhodesian Ridgeback\"}"
+  },
+  "017.Redbone/017.Redbone_n02090379_601.jpg": {
+    "guessed_classnames": {
+      "1": "Rhodesian Ridgeback"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Rhodesian Ridgeback\"}"
+  },
+  "018.Borzoi/018.Borzoi_n02090622_6894.jpg": {
+    "guessed_classnames": {
+      "1": "Borzoi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Borzoi\"}"
+  },
+  "018.Borzoi/018.Borzoi_n02090622_8543.jpg": {
+    "guessed_classnames": {
+      "1": "Saluki"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Saluki\"}"
+  },
+  "018.Borzoi/018.Borzoi_n02090622_9374.jpg": {
+    "guessed_classnames": {
+      "1": "Borzoi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Borzoi\"}"
+  },
+  "019.Irish_Wolfhound/019.Irish_Wolfhound_n02090721_1026.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Wolfhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Irish Wolfhound\"}"
+  },
+  "019.Irish_Wolfhound/019.Irish_Wolfhound_n02090721_1918.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Wolfhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Irish Wolfhound\"}"
+  },
+  "019.Irish_Wolfhound/019.Irish_Wolfhound_n02090721_2131.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Wolfhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Irish Wolfhound\"}"
+  },
+  "020.Italian_Greyhound/020.Italian_Greyhound_n02091032_10644.jpg": {
+    "guessed_classnames": {
+      "1": "Italian Greyhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Italian Greyhound\"}"
+  },
+  "020.Italian_Greyhound/020.Italian_Greyhound_n02091032_11812.jpg": {
+    "guessed_classnames": {
+      "1": "Italian Greyhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Italian Greyhound\"}"
+  },
+  "020.Italian_Greyhound/020.Italian_Greyhound_n02091032_1457.jpg": {
+    "guessed_classnames": {
+      "1": "Italian Greyhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Italian Greyhound\"}"
+  },
+  "021.Whippet/021.Whippet_n02091134_1129.jpg": {
+    "guessed_classnames": {
+      "1": "Whippet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Whippet\"\n}"
+  },
+  "021.Whippet/021.Whippet_n02091134_12827.jpg": {
+    "guessed_classnames": {
+      "1": "Whippet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Whippet\"}"
+  },
+  "021.Whippet/021.Whippet_n02091134_18140.jpg": {
+    "guessed_classnames": {
+      "1": "Whippet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Whippet\"}"
+  },
+  "022.Ibizian_Hound/022.Ibizian_Hound_n02091244_3005.jpg": {
+    "guessed_classnames": {
+      "1": "Ibizan Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ibizan Hound\"}"
+  },
+  "022.Ibizian_Hound/022.Ibizian_Hound_n02091244_3075.jpg": {
+    "guessed_classnames": {
+      "1": "Ibizan Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Ibizan Hound\"}"
+  },
+  "022.Ibizian_Hound/022.Ibizian_Hound_n02091244_4669.jpg": {
+    "guessed_classnames": {
+      "1": "Ibizan Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Ibizan Hound\"}"
+  },
+  "023.Norwegian_Elkhound/023.Norwegian_Elkhound_n02091467_1406.jpg": {
+    "guessed_classnames": {
+      "1": "Norwegian Elkhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Norwegian Elkhound\"}"
+  },
+  "023.Norwegian_Elkhound/023.Norwegian_Elkhound_n02091467_235.jpg": {
+    "guessed_classnames": {
+      "1": "Australian Cattle Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Australian Cattle Dog\"}"
+  },
+  "023.Norwegian_Elkhound/023.Norwegian_Elkhound_n02091467_2936.jpg": {
+    "guessed_classnames": {
+      "1": "Norwegian Elkhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Norwegian Elkhound\"}"
+  },
+  "024.Otterhound/024.Otterhound_n02091635_1671.jpg": {
+    "guessed_classnames": {
+      "1": "Norwich Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Norwich Terrier\"\n}"
+  },
+  "024.Otterhound/024.Otterhound_n02091635_2725.jpg": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Soft Coated Wheaten Terrier\"\n}"
+  },
+  "024.Otterhound/024.Otterhound_n02091635_938.jpg": {
+    "guessed_classnames": {
+      "1": "Briard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Briard\"\n}"
+  },
+  "025.Saluki/025.Saluki_n02091831_10823.jpg": {
+    "guessed_classnames": {
+      "1": "Saluki"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Saluki\"}"
+  },
+  "025.Saluki/025.Saluki_n02091831_2232.jpg": {
+    "guessed_classnames": {
+      "1": "Saluki"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Saluki\"}"
+  },
+  "025.Saluki/025.Saluki_n02091831_2391.jpg": {
+    "guessed_classnames": {
+      "1": "Saluki"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Saluki\"}"
+  },
+  "026.Scottish_Deerhound/026.Scottish_Deerhound_n02092002_3494.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Wolfhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Irish Wolfhound\"}"
+  },
+  "026.Scottish_Deerhound/026.Scottish_Deerhound_n02092002_6001.jpg": {
+    "guessed_classnames": {
+      "1": "Scottish Deerhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Scottish Deerhound\"}"
+  },
+  "026.Scottish_Deerhound/026.Scottish_Deerhound_n02092002_7160.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Wolfhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Irish Wolfhound\"\n}"
+  },
+  "027.Weimaraner/027.Weimaraner_n02092339_1849.jpg": {
+    "guessed_classnames": {
+      "1": "Weimaraner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Weimaraner\"}"
+  },
+  "027.Weimaraner/027.Weimaraner_n02092339_1930.jpg": {
+    "guessed_classnames": {
+      "1": "Weimaraner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Weimaraner\"\n}"
+  },
+  "027.Weimaraner/027.Weimaraner_n02092339_7468.jpg": {
+    "guessed_classnames": {
+      "1": "Weimaraner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Weimaraner\"}"
+  },
+  "028.Staffordshire_Bullterrier/028.Staffordshire_Bullterrier_n02093256_4374.jpg": {
+    "guessed_classnames": {
+      "1": "Labrador Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Labrador Retriever\"}"
+  },
+  "028.Staffordshire_Bullterrier/028.Staffordshire_Bullterrier_n02093256_4452.jpg": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"American Staffordshire Terrier\"}"
+  },
+  "028.Staffordshire_Bullterrier/028.Staffordshire_Bullterrier_n02093256_5134.jpg": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"American Staffordshire Terrier\"}"
+  },
+  "029.American_Staffordshire_Terrier/029.American_Staffordshire_Terrier_n02093428_1351.jpg": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"American Staffordshire Terrier\"}"
+  },
+  "029.American_Staffordshire_Terrier/029.American_Staffordshire_Terrier_n02093428_4552.jpg": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"American Staffordshire Terrier\"}"
+  },
+  "029.American_Staffordshire_Terrier/029.American_Staffordshire_Terrier_n02093428_4654.jpg": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Boxer\"}"
+  },
+  "030.Bedlington_Terrier/030.Bedlington_Terrier_n02093647_1247.jpg": {
+    "guessed_classnames": {
+      "1": "Bedlington Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bedlington Terrier\"}"
+  },
+  "030.Bedlington_Terrier/030.Bedlington_Terrier_n02093647_2147.jpg": {
+    "guessed_classnames": {
+      "1": "Bedlington Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Bedlington Terrier\"}"
+  },
+  "030.Bedlington_Terrier/030.Bedlington_Terrier_n02093647_2673.jpg": {
+    "guessed_classnames": {
+      "1": "Bedlington Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Bedlington Terrier\"}"
+  },
+  "031.Border_Terrier/031.Border_Terrier_n02093754_2425.jpg": {
+    "guessed_classnames": {
+      "1": "Border Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Border Terrier\"}"
+  },
+  "031.Border_Terrier/031.Border_Terrier_n02093754_6248.jpg": {
+    "guessed_classnames": {
+      "1": "Border Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Border Terrier\"}"
+  },
+  "031.Border_Terrier/031.Border_Terrier_n02093754_7788.jpg": {
+    "guessed_classnames": {
+      "1": "Border Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Border Terrier\"}"
+  },
+  "032.Kerry_Blue_Terrier/032.Kerry_Blue_Terrier_n02093859_1062.jpg": {
+    "guessed_classnames": {
+      "1": "Portuguese Water Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Portuguese Water Dog\"\n}"
+  },
+  "032.Kerry_Blue_Terrier/032.Kerry_Blue_Terrier_n02093859_189.jpg": {
+    "guessed_classnames": {
+      "1": "Kerry Blue Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Kerry Blue Terrier\"}"
+  },
+  "032.Kerry_Blue_Terrier/032.Kerry_Blue_Terrier_n02093859_467.jpg": {
+    "guessed_classnames": {
+      "1": "Kerry Blue Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Kerry Blue Terrier\"}"
+  },
+  "033.Irish_Terrier/033.Irish_Terrier_n02093991_122.jpg": {
+    "guessed_classnames": {
+      "1": "Airedale Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Airedale Terrier\"}"
+  },
+  "033.Irish_Terrier/033.Irish_Terrier_n02093991_3807.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Irish Terrier\"}"
+  },
+  "033.Irish_Terrier/033.Irish_Terrier_n02093991_4441.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Irish Terrier\"}"
+  },
+  "034.Norfolk_Terrier/034.Norfolk_Terrier_n02094114_1540.jpg": {
+    "guessed_classnames": {
+      "1": "Norwich Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Norwich Terrier\"}"
+  },
+  "034.Norfolk_Terrier/034.Norfolk_Terrier_n02094114_2440.jpg": {
+    "guessed_classnames": {
+      "1": "Norwich Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Norwich Terrier\"}"
+  },
+  "034.Norfolk_Terrier/034.Norfolk_Terrier_n02094114_3248.jpg": {
+    "guessed_classnames": {
+      "1": "Norwich Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Norwich Terrier\"}"
+  },
+  "035.Norwich_Terrier/035.Norwich_Terrier_n02094258_2070.jpg": {
+    "guessed_classnames": {
+      "1": "Norwich Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Norwich Terrier\"}"
+  },
+  "035.Norwich_Terrier/035.Norwich_Terrier_n02094258_3315.jpg": {
+    "guessed_classnames": {
+      "1": "Norwich Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Norwich Terrier\"}"
+  },
+  "035.Norwich_Terrier/035.Norwich_Terrier_n02094258_3467.jpg": {
+    "guessed_classnames": {
+      "1": "Norwich Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Norwich Terrier\"}"
+  },
+  "036.Yorkshire_Terrier/036.Yorkshire_Terrier_n02094433_2053.jpg": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Yorkshire Terrier\"}"
+  },
+  "036.Yorkshire_Terrier/036.Yorkshire_Terrier_n02094433_5868.jpg": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Yorkshire Terrier\"}"
+  },
+  "036.Yorkshire_Terrier/036.Yorkshire_Terrier_n02094433_8419.jpg": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Yorkshire Terrier\"}"
+  },
+  "037.Wirehaired_Fox_Terrier/037.Wirehaired_Fox_Terrier_n02095314_2424.jpg": {
+    "guessed_classnames": {
+      "1": "Lakeland Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lakeland Terrier\"}"
+  },
+  "037.Wirehaired_Fox_Terrier/037.Wirehaired_Fox_Terrier_n02095314_3316.jpg": {
+    "guessed_classnames": {
+      "1": "Wire Fox Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Wire Fox Terrier\"\n}"
+  },
+  "037.Wirehaired_Fox_Terrier/037.Wirehaired_Fox_Terrier_n02095314_591.jpg": {
+    "guessed_classnames": {
+      "1": "Wire Fox Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Wire Fox Terrier\"\n}"
+  },
+  "038.Lakeland_Terrier/038.Lakeland_Terrier_n02095570_2936.jpg": {
+    "guessed_classnames": {
+      "1": "Airedale Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Airedale Terrier\"}"
+  },
+  "038.Lakeland_Terrier/038.Lakeland_Terrier_n02095570_315.jpg": {
+    "guessed_classnames": {
+      "1": "Airedale Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Airedale Terrier\"}"
+  },
+  "038.Lakeland_Terrier/038.Lakeland_Terrier_n02095570_3711.jpg": {
+    "guessed_classnames": {
+      "1": "Airedale Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Airedale Terrier\"}"
+  },
+  "039.Sealyham_Terrier/039.Sealyham_Terrier_n02095889_1476.jpg": {
+    "guessed_classnames": {
+      "1": "Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Schnauzer\"}"
+  },
+  "039.Sealyham_Terrier/039.Sealyham_Terrier_n02095889_1886.jpg": {
+    "guessed_classnames": {
+      "1": "Sealyham Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Sealyham Terrier\"}"
+  },
+  "039.Sealyham_Terrier/039.Sealyham_Terrier_n02095889_2847.jpg": {
+    "guessed_classnames": {
+      "1": "West Highland White Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"West Highland White Terrier\"}"
+  },
+  "040.Airedale/040.Airedale_n02096051_2890.jpg": {
+    "guessed_classnames": {
+      "1": "Welsh Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Welsh Terrier\"}"
+  },
+  "040.Airedale/040.Airedale_n02096051_3443.jpg": {
+    "guessed_classnames": {
+      "1": "Airedale Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Airedale Terrier\"}"
+  },
+  "040.Airedale/040.Airedale_n02096051_7118.jpg": {
+    "guessed_classnames": {
+      "1": "Airedale Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Airedale Terrier\"}"
+  },
+  "041.Cairn/041.Cairn_n02096177_1405.jpg": {
+    "guessed_classnames": {
+      "1": "Cairn Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Cairn Terrier\"}"
+  },
+  "041.Cairn/041.Cairn_n02096177_4734.jpg": {
+    "guessed_classnames": {
+      "1": "Norwich Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Norwich Terrier\"}"
+  },
+  "041.Cairn/041.Cairn_n02096177_6751.jpg": {
+    "guessed_classnames": {
+      "1": "Norwich Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Norwich Terrier\"}"
+  },
+  "042.Australian_Terrier/042.Australian_Terrier_n02096294_3965.jpg": {
+    "guessed_classnames": {
+      "1": "Australian Silky Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Australian Silky Terrier\"}"
+  },
+  "042.Australian_Terrier/042.Australian_Terrier_n02096294_7295.jpg": {
+    "guessed_classnames": {
+      "1": "Norwich Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Norwich Terrier\"}"
+  },
+  "042.Australian_Terrier/042.Australian_Terrier_n02096294_8702.jpg": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Yorkshire Terrier\"}"
+  },
+  "043.Dandi_Dinmont/043.Dandi_Dinmont_n02096437_1926.jpg": {
+    "guessed_classnames": {
+      "1": "Dandie Dinmont Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Dandie Dinmont Terrier\"}"
+  },
+  "043.Dandi_Dinmont/043.Dandi_Dinmont_n02096437_2711.jpg": {
+    "guessed_classnames": {
+      "1": "Labradoodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Labradoodle\"}"
+  },
+  "043.Dandi_Dinmont/043.Dandi_Dinmont_n02096437_858.jpg": {
+    "guessed_classnames": {
+      "1": "Dandie Dinmont Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Dandie Dinmont Terrier\"}"
+  },
+  "044.Boston_Bull/044.Boston_Bull_n02096585_2374.jpg": {
+    "guessed_classnames": {
+      "1": "French Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"French Bulldog\"\n}"
+  },
+  "044.Boston_Bull/044.Boston_Bull_n02096585_2513.jpg": {
+    "guessed_classnames": {
+      "1": "Boston Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Boston Terrier\"}"
+  },
+  "044.Boston_Bull/044.Boston_Bull_n02096585_9834.jpg": {
+    "guessed_classnames": {
+      "1": "Boston Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Boston Terrier\"}"
+  },
+  "045.Miniature_Schnauzer/045.Miniature_Schnauzer_n02097047_1352.jpg": {
+    "guessed_classnames": {
+      "1": "Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Schnauzer\"}"
+  },
+  "045.Miniature_Schnauzer/045.Miniature_Schnauzer_n02097047_157.jpg": {
+    "guessed_classnames": {
+      "1": "Miniature Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Miniature Schnauzer\"}"
+  },
+  "045.Miniature_Schnauzer/045.Miniature_Schnauzer_n02097047_2470.jpg": {
+    "guessed_classnames": {
+      "1": "Miniature Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Miniature Schnauzer\"}"
+  },
+  "046.Giant_Schnauzer/046.Giant_Schnauzer_n02097130_1197.jpg": {
+    "guessed_classnames": {
+      "1": "Giant Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Giant Schnauzer\"}"
+  },
+  "046.Giant_Schnauzer/046.Giant_Schnauzer_n02097130_3628.jpg": {
+    "guessed_classnames": {
+      "1": "Spanish Water Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Spanish Water Dog\"}"
+  },
+  "046.Giant_Schnauzer/046.Giant_Schnauzer_n02097130_582.jpg": {
+    "guessed_classnames": {
+      "1": "Giant Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Giant Schnauzer\"}"
+  },
+  "047.Standard_Schnauzer/047.Standard_Schnauzer_n02097209_1240.jpg": {
+    "guessed_classnames": {
+      "1": "Miniature Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Miniature Schnauzer\"}"
+  },
+  "047.Standard_Schnauzer/047.Standard_Schnauzer_n02097209_1517.jpg": {
+    "guessed_classnames": {
+      "1": "Standard Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Standard Schnauzer\"}"
+  },
+  "047.Standard_Schnauzer/047.Standard_Schnauzer_n02097209_597.jpg": {
+    "guessed_classnames": {
+      "1": "Standard Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Standard Schnauzer\"}"
+  },
+  "048.Scotch_Terrier/048.Scotch_Terrier_n02097298_13186.jpg": {
+    "guessed_classnames": {
+      "1": "Scottish Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Scottish Terrier\"}"
+  },
+  "048.Scotch_Terrier/048.Scotch_Terrier_n02097298_15174.jpg": {
+    "guessed_classnames": {
+      "1": "Scottish Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Scottish Terrier\"}"
+  },
+  "048.Scotch_Terrier/048.Scotch_Terrier_n02097298_6732.jpg": {
+    "guessed_classnames": {
+      "1": "Scottish Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Scottish Terrier\"}"
+  },
+  "049.Tibetan_Terrier/049.Tibetan_Terrier_n02097474_3976.jpg": {
+    "guessed_classnames": {
+      "1": "Havanese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Havanese\"}"
+  },
+  "049.Tibetan_Terrier/049.Tibetan_Terrier_n02097474_477.jpg": {
+    "guessed_classnames": {
+      "1": "Havanese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Havanese\"}"
+  },
+  "049.Tibetan_Terrier/049.Tibetan_Terrier_n02097474_7046.jpg": {
+    "guessed_classnames": {
+      "1": "Havanese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Havanese\"}"
+  },
+  "050.Silky_Terrier/050.Silky_Terrier_n02097658_2012.jpg": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Yorkshire Terrier\"}"
+  },
+  "050.Silky_Terrier/050.Silky_Terrier_n02097658_4201.jpg": {
+    "guessed_classnames": {
+      "1": "Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Schnauzer\"}"
+  },
+  "050.Silky_Terrier/050.Silky_Terrier_n02097658_8409.jpg": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Yorkshire Terrier\"}"
+  },
+  "051.Soft_coated_Wheaten_Terrier/051.Soft_coated_Wheaten_Terrier_n02098105_2456.jpg": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Soft Coated Wheaten Terrier\"}"
+  },
+  "051.Soft_coated_Wheaten_Terrier/051.Soft_coated_Wheaten_Terrier_n02098105_2872.jpg": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Soft Coated Wheaten Terrier\"}"
+  },
+  "051.Soft_coated_Wheaten_Terrier/051.Soft_coated_Wheaten_Terrier_n02098105_4164.jpg": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Soft Coated Wheaten Terrier\"}"
+  },
+  "052.West_Highland_White_Terrier/052.West_Highland_White_Terrier_n02098286_1632.jpg": {
+    "guessed_classnames": {
+      "1": "West Highland White Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"West Highland White Terrier\"}"
+  },
+  "052.West_Highland_White_Terrier/052.West_Highland_White_Terrier_n02098286_5057.jpg": {
+    "guessed_classnames": {
+      "1": "West Highland White Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"West Highland White Terrier\"}"
+  },
+  "052.West_Highland_White_Terrier/052.West_Highland_White_Terrier_n02098286_5979.jpg": {
+    "guessed_classnames": {
+      "1": "West Highland White Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"West Highland White Terrier\"}"
+  },
+  "053.Lhasa/053.Lhasa_n02098413_3995.jpg": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Shih Tzu\"}"
+  },
+  "053.Lhasa/053.Lhasa_n02098413_4238.jpg": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Shih Tzu\"}"
+  },
+  "053.Lhasa/053.Lhasa_n02098413_7598.jpg": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Shih Tzu\"}"
+  },
+  "054.Flat_coated_Retriever/054.Flat_coated_Retriever_n02099267_2160.jpg": {
+    "guessed_classnames": {
+      "1": "Flat-Coated Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Flat-Coated Retriever\"}"
+  },
+  "054.Flat_coated_Retriever/054.Flat_coated_Retriever_n02099267_5001.jpg": {
+    "guessed_classnames": {
+      "1": "Flat-Coated Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Flat-Coated Retriever\"}"
+  },
+  "054.Flat_coated_Retriever/054.Flat_coated_Retriever_n02099267_580.jpg": {
+    "guessed_classnames": {
+      "1": "Flat-Coated Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Flat-Coated Retriever\"}"
+  },
+  "055.Curly_coater_Retriever/055.Curly_coater_Retriever_n02099429_2559.jpg": {
+    "guessed_classnames": {
+      "1": "Curly-Coated Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Curly-Coated Retriever\"}"
+  },
+  "055.Curly_coater_Retriever/055.Curly_coater_Retriever_n02099429_2776.jpg": {
+    "guessed_classnames": {
+      "1": "Newfoundland"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Newfoundland\"}"
+  },
+  "055.Curly_coater_Retriever/055.Curly_coater_Retriever_n02099429_416.jpg": {
+    "guessed_classnames": {
+      "1": "Curly-Coated Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Curly-Coated Retriever\"\n}"
+  },
+  "056.Golden_Retriever/056.Golden_Retriever_n02099601_1010.jpg": {
+    "guessed_classnames": {
+      "1": "Golden Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Golden Retriever\"\n}"
+  },
+  "056.Golden_Retriever/056.Golden_Retriever_n02099601_2796.jpg": {
+    "guessed_classnames": {
+      "1": "Golden Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Golden Retriever\"}"
+  },
+  "056.Golden_Retriever/056.Golden_Retriever_n02099601_286.jpg": {
+    "guessed_classnames": {
+      "1": "Golden Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Golden Retriever\"}"
+  },
+  "057.Labrador_Retriever/057.Labrador_Retriever_n02099712_5008.jpg": {
+    "guessed_classnames": {
+      "1": "Labrador Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Labrador Retriever\"}"
+  },
+  "057.Labrador_Retriever/057.Labrador_Retriever_n02099712_6455.jpg": {
+    "guessed_classnames": {
+      "1": "Labrador Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Labrador Retriever\"}"
+  },
+  "057.Labrador_Retriever/057.Labrador_Retriever_n02099712_7749.jpg": {
+    "guessed_classnames": {
+      "1": "Labrador Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Labrador Retriever\"}"
+  },
+  "058.Chesapeake_Bay_Retriever/058.Chesapeake_Bay_Retriever_n02099849_1212.jpg": {
+    "guessed_classnames": {
+      "1": "Chesapeake Bay Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chesapeake Bay Retriever\"}"
+  },
+  "058.Chesapeake_Bay_Retriever/058.Chesapeake_Bay_Retriever_n02099849_2581.jpg": {
+    "guessed_classnames": {
+      "1": "Chesapeake Bay Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Chesapeake Bay Retriever\"}"
+  },
+  "058.Chesapeake_Bay_Retriever/058.Chesapeake_Bay_Retriever_n02099849_938.jpg": {
+    "guessed_classnames": {
+      "1": "Chesapeake Bay Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Chesapeake Bay Retriever\"}"
+  },
+  "059.German_Short_haired_Pointer/059.German_Short_haired_Pointer_n02100236_1164.jpg": {
+    "guessed_classnames": {
+      "1": "German Shorthaired Pointer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"German Shorthaired Pointer\"}"
+  },
+  "059.German_Short_haired_Pointer/059.German_Short_haired_Pointer_n02100236_1329.jpg": {
+    "guessed_classnames": {
+      "1": "English Pointer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Pointer\"}"
+  },
+  "059.German_Short_haired_Pointer/059.German_Short_haired_Pointer_n02100236_4083.jpg": {
+    "guessed_classnames": {
+      "1": "German Shorthaired Pointer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"German Shorthaired Pointer\"}"
+  },
+  "060.Vizsla/060.Vizsla_n02100583_3987.jpg": {
+    "guessed_classnames": {
+      "1": "Vizsla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Vizsla\"}"
+  },
+  "060.Vizsla/060.Vizsla_n02100583_7904.jpg": {
+    "guessed_classnames": {
+      "1": "Vizsla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Vizsla\"}"
+  },
+  "060.Vizsla/060.Vizsla_n02100583_917.jpg": {
+    "guessed_classnames": {
+      "1": "Vizsla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Vizsla\"}"
+  },
+  "061.English_Setter/061.English_Setter_n02100735_3899.jpg": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"English Setter\"}"
+  },
+  "061.English_Setter/061.English_Setter_n02100735_5876.jpg": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"English Setter\"}"
+  },
+  "061.English_Setter/061.English_Setter_n02100735_6733.jpg": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Setter\"}"
+  },
+  "062.Irish_Setter/062.Irish_Setter_n02100877_1020.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Irish Setter\"\n}"
+  },
+  "062.Irish_Setter/062.Irish_Setter_n02100877_2599.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Irish Setter\"}"
+  },
+  "062.Irish_Setter/062.Irish_Setter_n02100877_3804.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Irish Setter\"}"
+  },
+  "063.Gordon_Setter/063.Gordon_Setter_n02101006_2842.jpg": {
+    "guessed_classnames": {
+      "1": "Gordon Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gordon Setter\"}"
+  },
+  "063.Gordon_Setter/063.Gordon_Setter_n02101006_4223.jpg": {
+    "guessed_classnames": {
+      "1": "Gordon Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Gordon Setter\"}"
+  },
+  "063.Gordon_Setter/063.Gordon_Setter_n02101006_8067.jpg": {
+    "guessed_classnames": {
+      "1": "Gordon Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Gordon Setter\"}"
+  },
+  "064.Brittany/064.Brittany_n02101388_3927.jpg": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"English Setter\"}"
+  },
+  "064.Brittany/064.Brittany_n02101388_6494.jpg": {
+    "guessed_classnames": {
+      "1": "Brittany"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Brittany\"}"
+  },
+  "064.Brittany/064.Brittany_n02101388_9320.jpg": {
+    "guessed_classnames": {
+      "1": "Brittany Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Brittany Spaniel\"}"
+  },
+  "065.Clumber/065.Clumber_n02101556_2517.jpg": {
+    "guessed_classnames": {
+      "1": "Clumber Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Clumber Spaniel\"}"
+  },
+  "065.Clumber/065.Clumber_n02101556_3333.jpg": {
+    "guessed_classnames": {
+      "1": "Clumber Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Clumber Spaniel\"}"
+  },
+  "065.Clumber/065.Clumber_n02101556_4281.jpg": {
+    "guessed_classnames": {
+      "1": "Clumber Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Clumber Spaniel\"}"
+  },
+  "066.English_Springer_Spaniel/066.English_Springer_Spaniel_n02102040_1147.jpg": {
+    "guessed_classnames": {
+      "1": "English Springer Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"English Springer Spaniel\"}"
+  },
+  "066.English_Springer_Spaniel/066.English_Springer_Spaniel_n02102040_3950.jpg": {
+    "guessed_classnames": {
+      "1": "English Springer Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Springer Spaniel\"}"
+  },
+  "066.English_Springer_Spaniel/066.English_Springer_Spaniel_n02102040_7895.jpg": {
+    "guessed_classnames": {
+      "1": "English Springer Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"English Springer Spaniel\"}"
+  },
+  "067.Welsh_Springer_Spaniel/067.Welsh_Springer_Spaniel_n02102177_1241.jpg": {
+    "guessed_classnames": {
+      "1": "English Springer Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Springer Spaniel\"}"
+  },
+  "067.Welsh_Springer_Spaniel/067.Welsh_Springer_Spaniel_n02102177_2911.jpg": {
+    "guessed_classnames": {
+      "1": "Welsh Springer Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Welsh Springer Spaniel\"}"
+  },
+  "067.Welsh_Springer_Spaniel/067.Welsh_Springer_Spaniel_n02102177_501.jpg": {
+    "guessed_classnames": {
+      "1": "English Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Cocker Spaniel\"}"
+  },
+  "068.Cocker_Spaniel/068.Cocker_Spaniel_n02102318_11443.jpg": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Cocker Spaniel\"}"
+  },
+  "068.Cocker_Spaniel/068.Cocker_Spaniel_n02102318_3827.jpg": {
+    "guessed_classnames": {
+      "1": "American Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"American Cocker Spaniel\"}"
+  },
+  "068.Cocker_Spaniel/068.Cocker_Spaniel_n02102318_9307.jpg": {
+    "guessed_classnames": {
+      "1": "English Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Cocker Spaniel\"}"
+  },
+  "069.Sussex_Spaniel/069.Sussex_Spaniel_n02102480_6569.jpg": {
+    "guessed_classnames": {
+      "1": "Sussex Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sussex Spaniel\"}"
+  },
+  "069.Sussex_Spaniel/069.Sussex_Spaniel_n02102480_7580.jpg": {
+    "guessed_classnames": {
+      "1": "English Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"English Cocker Spaniel\"}"
+  },
+  "069.Sussex_Spaniel/069.Sussex_Spaniel_n02102480_8269.jpg": {
+    "guessed_classnames": {
+      "1": "English Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Cocker Spaniel\"}"
+  },
+  "070.Irish_Water_Spaniel/070.Irish_Water_Spaniel_n02102973_2226.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Water Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Irish Water Spaniel\"}"
+  },
+  "070.Irish_Water_Spaniel/070.Irish_Water_Spaniel_n02102973_2813.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Water Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Irish Water Spaniel\"}"
+  },
+  "070.Irish_Water_Spaniel/070.Irish_Water_Spaniel_n02102973_3840.jpg": {
+    "guessed_classnames": {
+      "1": "Irish Water Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Irish Water Spaniel\"\n}"
+  },
+  "071.Kuvasz/071.Kuvasz_n02104029_1268.jpg": {
+    "guessed_classnames": {
+      "1": "Great Pyrenees"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Great Pyrenees\"}"
+  },
+  "071.Kuvasz/071.Kuvasz_n02104029_4366.jpg": {
+    "guessed_classnames": {
+      "1": "Great Pyrenees"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Great Pyrenees\"}"
+  },
+  "071.Kuvasz/071.Kuvasz_n02104029_4492.jpg": {
+    "guessed_classnames": {
+      "1": "Great Pyrenees"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Great Pyrenees\"\n}"
+  },
+  "072.Schipperke/072.Schipperke_n02104365_1292.jpg": {
+    "guessed_classnames": {
+      "1": "Schipperke"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Schipperke\"}"
+  },
+  "072.Schipperke/072.Schipperke_n02104365_7381.jpg": {
+    "guessed_classnames": {
+      "1": "Schipperke"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Schipperke\"}"
+  },
+  "072.Schipperke/072.Schipperke_n02104365_8161.jpg": {
+    "guessed_classnames": {
+      "1": "Schipperke"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Schipperke\"}"
+  },
+  "073.Groenendael/073.Groenendael_n02105056_4361.jpg": {
+    "guessed_classnames": {
+      "1": "Groenendael"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Groenendael\"}"
+  },
+  "073.Groenendael/073.Groenendael_n02105056_4787.jpg": {
+    "guessed_classnames": {
+      "1": "Schipperke"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Schipperke\"\n}"
+  },
+  "073.Groenendael/073.Groenendael_n02105056_5855.jpg": {
+    "guessed_classnames": {
+      "1": "Belgian Shepherd Groenendael"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Belgian Shepherd Groenendael\"}"
+  },
+  "074.Malinois/074.Malinois_n02105162_2093.jpg": {
+    "guessed_classnames": {
+      "1": "Belgian Malinois"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Belgian Malinois\"}"
+  },
+  "074.Malinois/074.Malinois_n02105162_6449.jpg": {
+    "guessed_classnames": {
+      "1": "Belgian Malinois"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Belgian Malinois\"\n}"
+  },
+  "074.Malinois/074.Malinois_n02105162_7376.jpg": {
+    "guessed_classnames": {
+      "1": "Belgian Malinois"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Belgian Malinois\"}"
+  },
+  "075.Briard/075.Briard_n02105251_252.jpg": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Soft Coated Wheaten Terrier\"}"
+  },
+  "075.Briard/075.Briard_n02105251_7977.jpg": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Shih Tzu\"}"
+  },
+  "075.Briard/075.Briard_n02105251_8345.jpg": {
+    "guessed_classnames": {
+      "1": "Briard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Briard\"}"
+  },
+  "076.Kelpie/076.Kelpie_n02105412_1222.jpg": {
+    "guessed_classnames": {
+      "1": "Australian Kelpie"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Australian Kelpie\"}"
+  },
+  "076.Kelpie/076.Kelpie_n02105412_2249.jpg": {
+    "guessed_classnames": {
+      "1": "Cardigan Welsh Corgi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Cardigan Welsh Corgi\"\n}"
+  },
+  "076.Kelpie/076.Kelpie_n02105412_7700.jpg": {
+    "guessed_classnames": {
+      "1": "Australian Cattle Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Australian Cattle Dog\"}"
+  },
+  "077.Komondor/077.Komondor_n02105505_2043.jpg": {
+    "guessed_classnames": {
+      "1": "Komondor"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Komondor\"}"
+  },
+  "077.Komondor/077.Komondor_n02105505_3578.jpg": {
+    "guessed_classnames": {
+      "1": "Komondor"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Komondor\"\n}"
+  },
+  "077.Komondor/077.Komondor_n02105505_955.jpg": {
+    "guessed_classnames": {
+      "1": "Labradoodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Labradoodle\"}"
+  },
+  "078.Old_English_Sheepdog/078.Old_English_Sheepdog_n02105641_1362.jpg": {
+    "guessed_classnames": {
+      "1": "Old English Sheepdog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Old English Sheepdog\"}"
+  },
+  "078.Old_English_Sheepdog/078.Old_English_Sheepdog_n02105641_1921.jpg": {
+    "guessed_classnames": {
+      "1": "Old English Sheepdog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Old English Sheepdog\"}"
+  },
+  "078.Old_English_Sheepdog/078.Old_English_Sheepdog_n02105641_3540.jpg": {
+    "guessed_classnames": {
+      "1": "Great Pyrenees"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Great Pyrenees\"}"
+  },
+  "079.Shetland_Sheepdog/079.Shetland_Sheepdog_n02105855_13071.jpg": {
+    "guessed_classnames": {
+      "1": "Shetland Sheepdog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shetland Sheepdog\"}"
+  },
+  "079.Shetland_Sheepdog/079.Shetland_Sheepdog_n02105855_14868.jpg": {
+    "guessed_classnames": {
+      "1": "Shetland Sheepdog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Shetland Sheepdog\"}"
+  },
+  "079.Shetland_Sheepdog/079.Shetland_Sheepdog_n02105855_15724.jpg": {
+    "guessed_classnames": {
+      "1": "Shetland Sheepdog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Shetland Sheepdog\"}"
+  },
+  "080.Collie/080.Collie_n02106030_1199.jpg": {
+    "guessed_classnames": {
+      "1": "Shetland Sheepdog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Shetland Sheepdog\"}"
+  },
+  "080.Collie/080.Collie_n02106030_15829.jpg": {
+    "guessed_classnames": {
+      "1": "Border Collie"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Border Collie\"}"
+  },
+  "080.Collie/080.Collie_n02106030_17669.jpg": {
+    "guessed_classnames": {
+      "1": "Border Collie"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Border Collie\"}"
+  },
+  "081.Border_Collie/081.Border_Collie_n02106166_1055.jpg": {
+    "guessed_classnames": {
+      "1": "Border Collie"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Border Collie\"}"
+  },
+  "081.Border_Collie/081.Border_Collie_n02106166_3996.jpg": {
+    "guessed_classnames": {
+      "1": "Border Collie"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Border Collie\"}"
+  },
+  "081.Border_Collie/081.Border_Collie_n02106166_678.jpg": {
+    "guessed_classnames": {
+      "1": "Border Collie"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Border Collie\"}"
+  },
+  "082.Bouvier_des_Flandres/082.Bouvier_des_Flandres_n02106382_1963.jpg": {
+    "guessed_classnames": {
+      "1": "Russian Black Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Russian Black Terrier\"}"
+  },
+  "082.Bouvier_des_Flandres/082.Bouvier_des_Flandres_n02106382_442.jpg": {
+    "guessed_classnames": {
+      "1": "Giant Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Giant Schnauzer\"\n}"
+  },
+  "082.Bouvier_des_Flandres/082.Bouvier_des_Flandres_n02106382_7656.jpg": {
+    "guessed_classnames": {
+      "1": "Bouvier des Flandres"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bouvier des Flandres\"}"
+  },
+  "083.Rottweiler/083.Rottweiler_n02106550_1591.jpg": {
+    "guessed_classnames": {
+      "1": "Rottweiler"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Rottweiler\"}"
+  },
+  "083.Rottweiler/083.Rottweiler_n02106550_4217.jpg": {
+    "guessed_classnames": {
+      "1": "Rottweiler"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Rottweiler\"}"
+  },
+  "083.Rottweiler/083.Rottweiler_n02106550_7003.jpg": {
+    "guessed_classnames": {
+      "1": "Rottweiler"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Rottweiler\"}"
+  },
+  "084.German_Shepard/084.German_Shepard_n02106662_6889.jpg": {
+    "guessed_classnames": {
+      "1": "German Shepherd"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"German Shepherd\"}"
+  },
+  "084.German_Shepard/084.German_Shepard_n02106662_8002.jpg": {
+    "guessed_classnames": {
+      "1": "Norwegian Elkhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Norwegian Elkhound\"}"
+  },
+  "084.German_Shepard/084.German_Shepard_n02106662_8870.jpg": {
+    "guessed_classnames": {
+      "1": "German Shepherd"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"German Shepherd\"}"
+  },
+  "085.Doberman/085.Doberman_n02107142_1193.jpg": {
+    "guessed_classnames": {
+      "1": "Doberman Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Doberman Pinscher\"}"
+  },
+  "085.Doberman/085.Doberman_n02107142_15377.jpg": {
+    "guessed_classnames": {
+      "1": "Doberman Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Doberman Pinscher\"}"
+  },
+  "085.Doberman/085.Doberman_n02107142_2553.jpg": {
+    "guessed_classnames": {
+      "1": "Doberman Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Doberman Pinscher\"}"
+  },
+  "086.Miniature_Pinscher/086.Miniature_Pinscher_n02107312_1608.jpg": {
+    "guessed_classnames": {
+      "1": "Miniature Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Miniature Pinscher\"}"
+  },
+  "086.Miniature_Pinscher/086.Miniature_Pinscher_n02107312_1716.jpg": {
+    "guessed_classnames": {
+      "1": "Miniature Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Miniature Pinscher\"}"
+  },
+  "086.Miniature_Pinscher/086.Miniature_Pinscher_n02107312_5567.jpg": {
+    "guessed_classnames": {
+      "1": "Miniature Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Miniature Pinscher\"}"
+  },
+  "087.Greater_Swiss_Mountain_Dog/087.Greater_Swiss_Mountain_Dog_n02107574_1092.jpg": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beagle\"}"
+  },
+  "087.Greater_Swiss_Mountain_Dog/087.Greater_Swiss_Mountain_Dog_n02107574_2339.jpg": {
+    "guessed_classnames": {
+      "1": "Greater Swiss Mountain Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Greater Swiss Mountain Dog\"}"
+  },
+  "087.Greater_Swiss_Mountain_Dog/087.Greater_Swiss_Mountain_Dog_n02107574_3270.jpg": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Basset Hound\"}"
+  },
+  "088.Bernese_Mountain_Dog/088.Bernese_Mountain_Dog_n02107683_2567.jpg": {
+    "guessed_classnames": {
+      "1": "Bernese Mountain Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Bernese Mountain Dog\"}"
+  },
+  "088.Bernese_Mountain_Dog/088.Bernese_Mountain_Dog_n02107683_6301.jpg": {
+    "guessed_classnames": {
+      "1": "Bernese Mountain Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bernese Mountain Dog\"}"
+  },
+  "088.Bernese_Mountain_Dog/088.Bernese_Mountain_Dog_n02107683_698.jpg": {
+    "guessed_classnames": {
+      "1": "Bernese Mountain Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bernese Mountain Dog\"}"
+  },
+  "089.Appenzeller/089.Appenzeller_n02107908_4092.jpg": {
+    "guessed_classnames": {
+      "1": "Bernese Mountain Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Bernese Mountain Dog\"}"
+  },
+  "089.Appenzeller/089.Appenzeller_n02107908_4704.jpg": {
+    "guessed_classnames": {
+      "1": "Appenzeller Sennenhund"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Appenzeller Sennenhund\"}"
+  },
+  "089.Appenzeller/089.Appenzeller_n02107908_5162.jpg": {
+    "guessed_classnames": {
+      "1": "Bernese Mountain Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Bernese Mountain Dog\"}"
+  },
+  "090.EntleBucher/090.EntleBucher_n02108000_2878.jpg": {
+    "guessed_classnames": {
+      "1": "Appenzeller Sennenhund"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Appenzeller Sennenhund\"}"
+  },
+  "090.EntleBucher/090.EntleBucher_n02108000_2962.jpg": {
+    "guessed_classnames": {
+      "1": "Appenzeller Sennenhund"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Appenzeller Sennenhund\"}"
+  },
+  "090.EntleBucher/090.EntleBucher_n02108000_446.jpg": {
+    "guessed_classnames": {
+      "1": "Greater Swiss Mountain Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Greater Swiss Mountain Dog\"\n}"
+  },
+  "091.Boxer/091.Boxer_n02108089_11154.jpg": {
+    "guessed_classnames": {
+      "1": "Staffordshire Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Staffordshire Bull Terrier\"\n}"
+  },
+  "091.Boxer/091.Boxer_n02108089_14719.jpg": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Boxer\"}"
+  },
+  "091.Boxer/091.Boxer_n02108089_4730.jpg": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Boxer\"}"
+  },
+  "092.Bull_Mastiff/092.Bull_Mastiff_n02108422_2949.jpg": {
+    "guessed_classnames": {
+      "1": "Mastiff"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Mastiff\"}"
+  },
+  "092.Bull_Mastiff/092.Bull_Mastiff_n02108422_4735.jpg": {
+    "guessed_classnames": {
+      "1": "Bullmastiff"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Bullmastiff\"}"
+  },
+  "092.Bull_Mastiff/092.Bull_Mastiff_n02108422_5327.jpg": {
+    "guessed_classnames": {
+      "1": "Mixed Breed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mixed Breed\"}"
+  },
+  "093.Tibetan_Mastiff/093.Tibetan_Mastiff_n02108551_1968.jpg": {
+    "guessed_classnames": {
+      "1": "Border Collie"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Border Collie\"}"
+  },
+  "093.Tibetan_Mastiff/093.Tibetan_Mastiff_n02108551_6100.jpg": {
+    "guessed_classnames": {
+      "1": "Tibetan Mastiff"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tibetan Mastiff\"}"
+  },
+  "093.Tibetan_Mastiff/093.Tibetan_Mastiff_n02108551_899.jpg": {
+    "guessed_classnames": {
+      "1": "Caucasian Shepherd Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Caucasian Shepherd Dog\"}"
+  },
+  "094.French_Bulldog/094.French_Bulldog_n02108915_2570.jpg": {
+    "guessed_classnames": {
+      "1": "French Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"French Bulldog\"}"
+  },
+  "094.French_Bulldog/094.French_Bulldog_n02108915_5337.jpg": {
+    "guessed_classnames": {
+      "1": "French Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"French Bulldog\"}"
+  },
+  "094.French_Bulldog/094.French_Bulldog_n02108915_759.jpg": {
+    "guessed_classnames": {
+      "1": "French Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"French Bulldog\"}"
+  },
+  "095.Great_Dane/095.Great_Dane_n02109047_17629.jpg": {
+    "guessed_classnames": {
+      "1": "Cane Corso"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Cane Corso\"\n}"
+  },
+  "095.Great_Dane/095.Great_Dane_n02109047_28433.jpg": {
+    "guessed_classnames": {
+      "1": "Great Dane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Great Dane\"\n}"
+  },
+  "095.Great_Dane/095.Great_Dane_n02109047_32635.jpg": {
+    "guessed_classnames": {
+      "1": "Great Dane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Great Dane\"}"
+  },
+  "096.Saint_Bernard/096.Saint_Bernard_n02109525_18371.jpg": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Saint Bernard\"}"
+  },
+  "096.Saint_Bernard/096.Saint_Bernard_n02109525_2648.jpg": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Saint Bernard\"}"
+  },
+  "096.Saint_Bernard/096.Saint_Bernard_n02109525_9426.jpg": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Saint Bernard\"}"
+  },
+  "097.Eskimo_Dog/097.Eskimo_Dog_n02109961_1017.jpg": {
+    "guessed_classnames": {
+      "1": "Siberian Husky"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Siberian Husky\"}"
+  },
+  "097.Eskimo_Dog/097.Eskimo_Dog_n02109961_18163.jpg": {
+    "guessed_classnames": {
+      "1": "Siberian Husky"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Siberian Husky\"\n}"
+  },
+  "097.Eskimo_Dog/097.Eskimo_Dog_n02109961_930.jpg": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Samoyed\"}"
+  },
+  "098.Malamute/098.Malamute_n02110063_11052.jpg": {
+    "guessed_classnames": {
+      "1": "Alaskan Malamute"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Alaskan Malamute\"\n}"
+  },
+  "098.Malamute/098.Malamute_n02110063_12269.jpg": {
+    "guessed_classnames": {
+      "1": "Siberian Husky"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Siberian Husky\"}"
+  },
+  "098.Malamute/098.Malamute_n02110063_8977.jpg": {
+    "guessed_classnames": {
+      "1": "Alaskan Malamute"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Alaskan Malamute\"}"
+  },
+  "099.Siberian_Husky/099.Siberian_Husky_n02110185_11114.jpg": {
+    "guessed_classnames": {
+      "1": "Siberian Husky"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Siberian Husky\"}"
+  },
+  "099.Siberian_Husky/099.Siberian_Husky_n02110185_13942.jpg": {
+    "guessed_classnames": {
+      "1": "Siberian Husky"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Siberian Husky\"}"
+  },
+  "099.Siberian_Husky/099.Siberian_Husky_n02110185_7379.jpg": {
+    "guessed_classnames": {
+      "1": "Siberian Husky"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Siberian Husky\"}"
+  },
+  "100.Affenpinscher/100.Affenpinscher_n02110627_13553.jpg": {
+    "guessed_classnames": {
+      "1": "Affenpinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Affenpinscher\"}"
+  },
+  "100.Affenpinscher/100.Affenpinscher_n02110627_2748.jpg": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Shih Tzu\"}"
+  },
+  "100.Affenpinscher/100.Affenpinscher_n02110627_4433.jpg": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Shih Tzu\"\n}"
+  },
+  "101.Basenji/101.Basenji_n02110806_1382.jpg": {
+    "guessed_classnames": {
+      "1": "Basenji"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Basenji\"}"
+  },
+  "101.Basenji/101.Basenji_n02110806_4322.jpg": {
+    "guessed_classnames": {
+      "1": "Pharaoh Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Pharaoh Hound\"}"
+  },
+  "101.Basenji/101.Basenji_n02110806_479.jpg": {
+    "guessed_classnames": {
+      "1": "Basenji"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Basenji\"}"
+  },
+  "102.Pug/102.Pug_n02110958_12224.jpg": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Pug\"}"
+  },
+  "102.Pug/102.Pug_n02110958_13930.jpg": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pug\"}"
+  },
+  "102.Pug/102.Pug_n02110958_15351.jpg": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Pug\"}"
+  },
+  "103.Leonberg/103.Leonberg_n02111129_1184.jpg": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Leonberger\"}"
+  },
+  "103.Leonberg/103.Leonberg_n02111129_3966.jpg": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Leonberger\"}"
+  },
+  "103.Leonberg/103.Leonberg_n02111129_593.jpg": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Leonberger\"}"
+  },
+  "104.Newfoundland/104.Newfoundland_n02111277_2885.jpg": {
+    "guessed_classnames": {
+      "1": "Giant Schnauzer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Giant Schnauzer\"}"
+  },
+  "104.Newfoundland/104.Newfoundland_n02111277_392.jpg": {
+    "guessed_classnames": {
+      "1": "Newfoundland"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Newfoundland\"}"
+  },
+  "104.Newfoundland/104.Newfoundland_n02111277_6471.jpg": {
+    "guessed_classnames": {
+      "1": "Newfoundland"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Newfoundland\"}"
+  },
+  "105.Great_Pyrenees/105.Great_Pyrenees_n02111500_3052.jpg": {
+    "guessed_classnames": {
+      "1": "Great Pyrenees"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Great Pyrenees\"\n}"
+  },
+  "105.Great_Pyrenees/105.Great_Pyrenees_n02111500_3560.jpg": {
+    "guessed_classnames": {
+      "1": "Great Pyrenees"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Great Pyrenees\"}"
+  },
+  "105.Great_Pyrenees/105.Great_Pyrenees_n02111500_9018.jpg": {
+    "guessed_classnames": {
+      "1": "Great Pyrenees"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Great Pyrenees\"}"
+  },
+  "106.Samoyed/106.Samoyed_n02111889_10324.jpg": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "106.Samoyed/106.Samoyed_n02111889_789.jpg": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "106.Samoyed/106.Samoyed_n02111889_928.jpg": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Samoyed\"}"
+  },
+  "107.Pomeranian/107.Pomeranian_n02112018_10129.jpg": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Pomeranian\"}"
+  },
+  "107.Pomeranian/107.Pomeranian_n02112018_2811.jpg": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Pomeranian\"}"
+  },
+  "107.Pomeranian/107.Pomeranian_n02112018_863.jpg": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Pomeranian\"}"
+  },
+  "108.Chow/108.Chow_n02112137_2220.jpg": {
+    "guessed_classnames": {
+      "1": "Chow Chow"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Chow Chow\"}"
+  },
+  "108.Chow/108.Chow_n02112137_2319.jpg": {
+    "guessed_classnames": {
+      "1": "Chow Chow"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chow Chow\"}"
+  },
+  "108.Chow/108.Chow_n02112137_8637.jpg": {
+    "guessed_classnames": {
+      "1": "Norwegian Elkhound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Norwegian Elkhound\"}"
+  },
+  "109.Keeshond/109.Keeshond_n02112350_6659.jpg": {
+    "guessed_classnames": {
+      "1": "Keeshond"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Keeshond\"}"
+  },
+  "109.Keeshond/109.Keeshond_n02112350_8409.jpg": {
+    "guessed_classnames": {
+      "1": "Keeshond"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Keeshond\"}"
+  },
+  "109.Keeshond/109.Keeshond_n02112350_9232.jpg": {
+    "guessed_classnames": {
+      "1": "Keeshond"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Keeshond\"}"
+  },
+  "110.Brabancon_Griffon/110.Brabancon_Griffon_n02112706_1561.jpg": {
+    "guessed_classnames": {
+      "1": "Brussels Griffon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Brussels Griffon\"}"
+  },
+  "110.Brabancon_Griffon/110.Brabancon_Griffon_n02112706_1971.jpg": {
+    "guessed_classnames": {
+      "1": "Brussels Griffon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Brussels Griffon\"}"
+  },
+  "110.Brabancon_Griffon/110.Brabancon_Griffon_n02112706_517.jpg": {
+    "guessed_classnames": {
+      "1": "Brussels Griffon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Brussels Griffon\"}"
+  },
+  "111.Pembroke/111.Pembroke_n02113023_1144.jpg": {
+    "guessed_classnames": {
+      "1": "Pembroke Welsh Corgi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Pembroke Welsh Corgi\"}"
+  },
+  "111.Pembroke/111.Pembroke_n02113023_292.jpg": {
+    "guessed_classnames": {
+      "1": "Pembroke Welsh Corgi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Pembroke Welsh Corgi\"}"
+  },
+  "111.Pembroke/111.Pembroke_n02113023_4893.jpg": {
+    "guessed_classnames": {
+      "1": "Pembroke Welsh Corgi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Pembroke Welsh Corgi\"}"
+  },
+  "112.Cardigan/112.Cardigan_n02113186_1016.jpg": {
+    "guessed_classnames": {
+      "1": "Cardigan Welsh Corgi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cardigan Welsh Corgi\"}"
+  },
+  "112.Cardigan/112.Cardigan_n02113186_13335.jpg": {
+    "guessed_classnames": {
+      "1": "Cardigan Welsh Corgi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Cardigan Welsh Corgi\"}"
+  },
+  "112.Cardigan/112.Cardigan_n02113186_2433.jpg": {
+    "guessed_classnames": {
+      "1": "Cardigan Welsh Corgi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Cardigan Welsh Corgi\"}"
+  },
+  "113.Toy_Poodle/113.Toy_Poodle_n02113624_2308.jpg": {
+    "guessed_classnames": {
+      "1": "Poodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Poodle\"}"
+  },
+  "113.Toy_Poodle/113.Toy_Poodle_n02113624_479.jpg": {
+    "guessed_classnames": {
+      "1": "Poodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Poodle\"\n}"
+  },
+  "113.Toy_Poodle/113.Toy_Poodle_n02113624_6868.jpg": {
+    "guessed_classnames": {
+      "1": "Portuguese Water Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Portuguese Water Dog\"}"
+  },
+  "114.Miniature_Poodle/114.Miniature_Poodle_n02113712_2021.jpg": {
+    "guessed_classnames": {
+      "1": "Poodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Poodle\"}"
+  },
+  "114.Miniature_Poodle/114.Miniature_Poodle_n02113712_5210.jpg": {
+    "guessed_classnames": {
+      "1": "Poodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Poodle\"}"
+  },
+  "114.Miniature_Poodle/114.Miniature_Poodle_n02113712_9573.jpg": {
+    "guessed_classnames": {
+      "1": "Standard Poodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Standard Poodle\"}"
+  },
+  "115.Standard_Poodle/115.Standard_Poodle_n02113799_1536.jpg": {
+    "guessed_classnames": {
+      "1": "Standard Poodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Standard Poodle\"\n}"
+  },
+  "115.Standard_Poodle/115.Standard_Poodle_n02113799_5976.jpg": {
+    "guessed_classnames": {
+      "1": "Standard Poodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Standard Poodle\"}"
+  },
+  "115.Standard_Poodle/115.Standard_Poodle_n02113799_7726.jpg": {
+    "guessed_classnames": {
+      "1": "Standard Poodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Standard Poodle\"}"
+  },
+  "116.Mexican_Hairless/116.Mexican_Hairless_n02113978_2128.jpg": {
+    "guessed_classnames": {
+      "1": "Xoloitzcuintli"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Xoloitzcuintli\"}"
+  },
+  "116.Mexican_Hairless/116.Mexican_Hairless_n02113978_3670.jpg": {
+    "guessed_classnames": {
+      "1": "Xoloitzcuintli"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Xoloitzcuintli\"}"
+  },
+  "116.Mexican_Hairless/116.Mexican_Hairless_n02113978_375.jpg": {
+    "guessed_classnames": {
+      "1": "Chinese Crested"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Chinese Crested\"\n}"
+  },
+  "117.Dingo/117.Dingo_n02115641_11717.jpg": {
+    "guessed_classnames": {
+      "1": "Dingo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Dingo\"}"
+  },
+  "117.Dingo/117.Dingo_n02115641_4737.jpg": {
+    "guessed_classnames": {
+      "1": "Dingo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Dingo\"}"
+  },
+  "117.Dingo/117.Dingo_n02115641_6509.jpg": {
+    "guessed_classnames": {
+      "1": "Dingo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dingo\"}"
+  },
+  "118.Dhole/118.Dhole_n02115913_3875.jpg": {
+    "guessed_classnames": {
+      "1": "Norwegian Buhund"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Norwegian Buhund\"}"
+  },
+  "118.Dhole/118.Dhole_n02115913_4542.jpg": {
+    "guessed_classnames": {
+      "1": "Dhole"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dhole\"}"
+  },
+  "118.Dhole/118.Dhole_n02115913_564.jpg": {
+    "guessed_classnames": {
+      "1": "Dhole"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dhole\"}"
+  },
+  "119.African_Hunting_Dog/119.African_Hunting_Dog_n02116738_5697.jpg": {
+    "guessed_classnames": {
+      "1": "African Wild Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"African Wild Dog\"\n}"
+  },
+  "119.African_Hunting_Dog/119.African_Hunting_Dog_n02116738_6038.jpg": {
+    "guessed_classnames": {
+      "1": "African Wild Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"African Wild Dog\"}"
+  },
+  "119.African_Hunting_Dog/119.African_Hunting_Dog_n02116738_7601.jpg": {
+    "guessed_classnames": {
+      "1": "African Wild Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"African Wild Dog\"}"
+  }
+}

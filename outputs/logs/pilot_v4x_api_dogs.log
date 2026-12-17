@@ -1,0 +1,39 @@
+dogs_b3: 1 meta request (upstream rule)
+  {'category_singular': 'dog', 'category_plural': 'dogs', 'unit_singular': 'breed', 'unit_plural': 'breeds', 'expert_name': 'canine behaviorist'}
+dogs_lt: 1 meta request (upstream rule)
+  {'category_singular': 'dog', 'category_plural': 'dogs', 'unit_singular': 'breed', 'unit_plural': 'breeds', 'expert_name': 'canine specialist'}
+dogs_b3: 360 images, 0 saved, 360 to send
+  dogs_b3 25/360; last '\n{"class_name": "Vizsla"}'
+  dogs_b3 50/360; last '{"class_name":"Beagle"}'
+  dogs_b3 75/360; last '{\n    "class_name": "Briard"\n}'
+  dogs_b3 100/360; last '\n{"class_name":"Airedale Terrier"}'
+  dogs_b3 125/360; last '\n{"class_name": "Norwich Terrier"}'
+  dogs_b3 150/360; last '\n{"class_name": "Havanese"}'
+  dogs_b3 175/360; last '{"class_name": "Chesapeake Bay Retriever"}'
+  dogs_b3 200/360; last '\n{"class_name":"English Springer Spaniel"}'
+  dogs_b3 225/360; last '\n{"class_name":"Belgian Malinois"}'
+  dogs_b3 250/360; last '\n{"class_name": "Rottweiler"}'
+  dogs_b3 275/360; last '\n{"class_name":"Boxer"}'
+  dogs_b3 300/360; last '{"class_name":"Siberian Husky"}'
+  dogs_b3 325/360; last '\n{"class_name": "Chow Chow"}'
+  dogs_b3 350/360; last '{"class_name": "Xoloitzcuintli"}'
+  dogs_b3 360/360; last '{"class_name": "African Wild Dog"}'
+dogs_lt: 408 images, 0 saved, 408 to send
+  dogs_lt 25/408; last '{"class_name":"Pekingese"}'
+  dogs_lt 50/408; last '{\n    "class_name": "Papillon"\n}'
+  dogs_lt 75/408; last '{"class_name": "Beagle"}'
+  dogs_lt 100/408; last '{\n  "class_name": "Saluki"\n}'
+  dogs_lt 125/408; last '{"class_name":"Norwich Terrier"}'
+  dogs_lt 150/408; last '{"class_name":"Norwich Terrier"}'
+  dogs_lt 175/408; last '{"class_name":"Soft Coated Wheaten Terrier"}'
+  dogs_lt 200/408; last '{\n    "class_name": "Golden Retriever"\n}'
+  dogs_lt 225/408; last '{"class_name": "Irish Setter"}'
+  dogs_lt 250/408; last '{\n    "class_name": "Irish Water Spaniel"\n}'
+  dogs_lt 275/408; last '{\n  "class_name": "Komondor"\n}'
+  dogs_lt 300/408; last '{\n    "class_name": "German Shepherd"\n}'
+  dogs_lt 325/408; last '{\n    "class_name": "Tibetan Mastiff"\n}'
+  dogs_lt 350/408; last '{"class_name":"Basenji"}'
+  dogs_lt 375/408; last '{"class_name":"Keeshond"}'
+  dogs_lt 400/408; last '{\n  "class_name": "Australian Cattle Dog"\n}'
+  dogs_lt 408/408; last '{"class_name": "African Wild Dog"}'
+V4X_DOGS_EXIT 0

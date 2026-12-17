@@ -1,0 +1,13 @@
+{
+  "dataset": "pets",
+  "upstream_commit": "93ca20b70fdee7430d3ddada6544ce359b6ed8d3",
+  "published_json_sha256": "aa1e29d1278ddfb4f08dd1a1389be0fd3a6223f3d47a304e1629540d368ab398",
+  "discovery_images": 111,
+  "test_images": 3669,
+  "classes": 37,
+  "train_test_overlap": [],
+  "vocabulary_size": 56,
+  "failed_outputs": 0,
+  "api_calls_made": 0,
+  "source": "author_published_vlm_outputs_not_fresh_generation"
+}

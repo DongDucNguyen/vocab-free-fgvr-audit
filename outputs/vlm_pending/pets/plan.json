@@ -1,0 +1,11 @@
+{
+  "status": "awaiting_vlm_api_later",
+  "api_calls_made": 0,
+  "meta_calls": 1,
+  "main_calls": 111,
+  "service_api_calls": 0,
+  "manifest_sha256": "4e806d55dd67bfdf5236048288ca4f4cc22862fb8035d07d6e089ac644141238",
+  "protocol": "upstream_basic_expert_plus_structured_output_v1",
+  "difference": "Adds JSON output constraint to main VLM prompt; replaces separate service-model inference with strict local parsing.",
+  "instruction": "Run build-main after importing the VLM meta response. API execution is deliberately absent from this local package."
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": {
+    "pets": {
+      "discovery": 111,
+      "test": 3669,
+      "runs": 10,
+      "response_and_image_ids_match": true,
+      "saved_cACC_recomputed": true
+    },
+    "birds": {
+      "discovery": 600,
+      "test": 5794,
+      "runs": 10,
+      "response_and_image_ids_match": true,
+      "saved_cACC_recomputed": true
+    }
+  }
+}

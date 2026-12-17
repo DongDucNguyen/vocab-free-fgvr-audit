@@ -1,0 +1,10 @@
+{
+  "stamp": {
+    "implementation_sha256": "80fc586aa351a343c0d747e6fe817654264518136b2a1f5580fd45143aff2897",
+    "protocol_sha256": "c449ab9d131e1d7abb6b3e7876dfe9c6666614de3d38e47bc24861cd1f3a4961",
+    "reference_manifest_sha256": "4e806d55dd67bfdf5236048288ca4f4cc22862fb8035d07d6e089ac644141238",
+    "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4"
+  },
+  "validation_images": 740,
+  "api_calls": 0
+}

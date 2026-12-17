@@ -1,0 +1,27 @@
+{
+  "experiment": "birds_local_improvement_v1",
+  "purpose": "Evaluate the Pets-style local classifier improvements on Birds with a Birds-only validation split; also score the two Pets-frozen configurations as a transfer check",
+  "names_source": "author-published Qwen Birds outputs (259 candidate names), same as outputs/results/birds/published_holdout",
+  "manifest": "outputs/manifests/birds_published_holdout.json (600 published discovery images excluded from test; 5,194 test images)",
+  "comparable_to_table1": false,
+  "selection_split": "10 images/class from official CUB train, excluding the clean train-only discovery set (outputs/manifests/birds.json) and any image byte-identical to any discovery/test image",
+  "selection_seed": 20261121,
+  "images_per_class": 10,
+  "augmentation_seeds": [1,2,3,4,5,6,7,8,9,10],
+  "encoders": ["B16", "L14"],
+  "preprocessing": ["clip"],
+  "preprocessing_note": "Birds reference code already uses CLIP mean/std for voting and test; the Pets-only ImageNet 'legacy' variant does not exist for Birds",
+  "prompts": ["raw", "ensemble"],
+  "retention": ["voted", "all"],
+  "normalize_mixed": [false, true],
+  "alpha": [0.3,0.5,0.7,0.9,1.0],
+  "templates": ["a photo of a {}.", "a close-up photo of a {}.", "a photo of the {}."],
+  "pets_transfer_configs": {
+    "pets_B16": {"encoder": "B16", "preprocessing": "clip", "prompt": "raw", "retention": "all", "normalize_mixed": false, "alpha": 0.9},
+    "pets_overall": {"encoder": "L14", "preprocessing": "clip", "prompt": "raw", "retention": "voted", "normalize_mixed": true, "alpha": 1.0}
+  },
+  "selection_rule": "maximum validation mean cACC, subject to validation mean sACC >= reference minus 0.1 points; ties by mean sACC then config ID",
+  "test_policy": "freeze Birds-selected B16/overall and the two Pets transfer configs before test scoring; no test-based reselection",
+  "labels_usage": "validation labels select hyperparameters only; no labels/GT names in classifier construction",
+  "api_calls": 0
+}

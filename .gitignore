@@ -1,0 +1,16 @@
+.venv/
+assets/
+cache/
+upstream/
+datasets/*/images/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pt
+*.npz
+*.zip
+.env
+outputs/**/features/
+outputs/**/classifiers/
+paper/.figlib/
+paper/.tools/

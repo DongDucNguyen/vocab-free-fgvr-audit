@@ -1,0 +1,28 @@
+{
+  "backend": "ollama",
+  "baseline_device_MiB": 880,
+  "peak_device_MiB": 7597,
+  "samples": [
+    880,
+    880,
+    880,
+    885,
+    5940,
+    5940,
+    5937,
+    7035,
+    7521,
+    7593,
+    7595,
+    7595,
+    7595,
+    7595,
+    7595,
+    7595,
+    7595,
+    7595,
+    7597,
+    5799
+  ],
+  "note": "Whole GPU sampled each second; includes desktop and other processes."
+}

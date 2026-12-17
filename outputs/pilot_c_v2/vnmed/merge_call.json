@@ -1,0 +1,1282 @@
+{
+  "names": [
+    "Abelmoschus moschatus",
+    "Acacia",
+    "Acacia auriculiformis",
+    "Acacia confusa",
+    "Acacia dealbata",
+    "Acacia mearnsii",
+    "Acacia pycnantha",
+    "Acalypha hispida",
+    "Acalypha indica",
+    "Acer negundo",
+    "Acrostichum aureum",
+    "Actaea pachypoda",
+    "Actaea racemosa",
+    "Actaea spicata",
+    "Actinidia deliciosa",
+    "Adansonia digitata",
+    "Adiantum capillus-veneris",
+    "Adiantum hispidulum",
+    "Adiantum raddianum",
+    "Agave americana",
+    "Ageratina adenophora",
+    "Ageratina altissima",
+    "Ageratum conyzoides",
+    "Ailanthus altissima",
+    "Albizia julibrissin",
+    "Alpinia purpurata",
+    "Alternanthera bettzickiana",
+    "Alternanthera philoxeroides",
+    "Amaranthus",
+    "Amaranthus spinosus",
+    "Amaranthus tricolor",
+    "Amaranthus viridis",
+    "Amorphophallus",
+    "Amorphophallus titanum",
+    "Anemone quinquefolia",
+    "Angelica lucida",
+    "Angraecum eburneum",
+    "Annona muricata",
+    "Ardisia crenata",
+    "Ardisia elliptica",
+    "Aristolochia serpentaria",
+    "Artemisia absinthium",
+    "Artemisia dracunculus",
+    "Artemisia vulgaris",
+    "Arum italicum",
+    "Arundinella sp.",
+    "Asarum europaeum",
+    "Asparagus cochinchinensis",
+    "Asplenium scolopendrium",
+    "Aster alpinus",
+    "Astilbe chinensis",
+    "Asystasia gangetica",
+    "Avicennia germinans",
+    "Bacopa monnieri",
+    "Bamboo",
+    "Bambusa vulgaris",
+    "Beach strawberry",
+    "Begonia",
+    "Bermuda grass",
+    "Bermudagrass",
+    "Bidens alba",
+    "Bidens bipinnata",
+    "Bidens pilosa",
+    "Bidens tripartita",
+    "Black Walnut",
+    "Bletia purpurea",
+    "Bombax ceiba",
+    "Bromelia",
+    "Bromus catharticus",
+    "Bulbophyllum sandersonii",
+    "Buxus sempervirens",
+    "Caesalpinia pulcherrima",
+    "Calanthe discolor",
+    "Calanthe sylvatica",
+    "Callicarpa japonica",
+    "Callistemon viminalis",
+    "Caltha palustris",
+    "Canarium ovatum",
+    "Cannabis sativa",
+    "Carex",
+    "Carica papaya",
+    "Carissa bispinosa",
+    "Carissa carandas",
+    "Carissa ovata",
+    "Carlowrightia arizonica",
+    "Cassia fistula",
+    "Cassia javanica",
+    "Catalpa bignonioides",
+    "Catharanthus roseus",
+    "Ceiba speciosa",
+    "Celtis sinensis",
+    "Cenchrus spinifex",
+    "Centella asiatica",
+    "Ceratonia siliqua",
+    "Cercis canadensis",
+    "Cereus peruvianus",
+    "Ceropegia sandersonii",
+    "Chamaecrista fasciculata",
+    "Chamomile",
+    "Chionanthus retusus",
+    "Chrysanthemum coronarium",
+    "Chrysanthemum indicum",
+    "Cinnamomum camphora",
+    "Cissus sicyoides",
+    "Cissus trifoliata",
+    "Citrus aurantiifolia",
+    "Citrus maxima",
+    "Citrus reticulata",
+    "Cleavers",
+    "Clematis terniflora",
+    "Clematis vitalba",
+    "Cleome rutidosperma",
+    "Clerodendrum chinense",
+    "Clerodendrum thomsoniae",
+    "Clerodendrum trichotomum",
+    "Clinopodium nepeta",
+    "Clitoria ternatea",
+    "Commelina communis",
+    "Commelina erecta",
+    "Cordia alliodora",
+    "Cordia dichotoma",
+    "Coreopsis auriculata",
+    "Cotula hispida",
+    "Cowpea",
+    "Crescentia cujete",
+    "Crotalaria juncea",
+    "Cuscuta campestris",
+    "Cyathea cooperi",
+    "Cyclamen hederifolium",
+    "Cyclosorus interruptus",
+    "Cyperus alternifolius",
+    "Dendrobium",
+    "Dendrobium kingianum",
+    "Desmanthus illinoensis",
+    "Desmodium incanum",
+    "Desmodium uncinatum",
+    "Dianthus deltoides",
+    "Dianthus superbus",
+    "Digitalis purpurea",
+    "Dioscorea bulbifera",
+    "Dipterocarpus alatus",
+    "Disporum sessile",
+    "Duranta repens",
+    "Earthstar",
+    "Echinacea purpurea",
+    "Echium plantagineum",
+    "Elaphoglossum",
+    "Elaphoglossum crinitum",
+    "Elaphoglossum pinnatum",
+    "Eleocharis dulcis",
+    "Elodea canadensis",
+    "Elsholtzia ciliata",
+    "English Ivy",
+    "Enkianthus perulatus",
+    "Enkianthus quinqueflorus",
+    "Epidendrum secundum",
+    "Epipremnum aureum",
+    "Eucalyptus",
+    "Eupatorium cannabinum",
+    "Eupatorium capillifolium",
+    "Eupatorium fistulosum",
+    "Eupatorium fortunei",
+    "Eupatorium perfoliatum",
+    "Euphorbia graminea",
+    "Fatsia japonica",
+    "Ficus",
+    "Ficus benghalensis",
+    "Ficus benjamini",
+    "Ficus elastica",
+    "Ficus microcarpa",
+    "Ficus religiosa",
+    "Ficus sycomorus",
+    "Fuchsia magellanica",
+    "Fucus",
+    "Garcinia mangostana",
+    "Gardenia jasminoides",
+    "Globularia bisnagarica",
+    "Glycine max",
+    "Gooseneck loosestrife",
+    "Grapevine",
+    "Grass",
+    "Hawthorn",
+    "Heartleaf Philodendron",
+    "Hedera helix",
+    "Hibiscus rosa-sinensis",
+    "Hibiscus syriacus",
+    "Hibiscus tiliaceus",
+    "Hollyhock",
+    "Holy Basil",
+    "Hordeum vulgare",
+    "Hydrocotyle vulgaris",
+    "Ice Plant",
+    "Ilex cornuta",
+    "Ilex crenata",
+    "Impatiens glandulifera",
+    "Impatiens noli-tangere",
+    "Impatiens parviflora",
+    "Impatiens walleriana",
+    "Imperata cylindrica",
+    "Indigofera suffruticosa",
+    "Indigofera tinctoria",
+    "Ipomoea batatas",
+    "Ipomoea carnea",
+    "Ipomoea obscura",
+    "Jasminum officinale",
+    "Jasminum sambac",
+    "Jatropha curcas",
+    "Juncus effusus",
+    "Kangaroo Vine",
+    "Kigelia africana",
+    "Koelreuteria paniculata",
+    "Korthalsia arborescens",
+    "Krameria lanceolata",
+    "Kudzu",
+    "Kummerowia striata",
+    "Lablab purpureus",
+    "Lagerstroemia indica",
+    "Lamium album",
+    "Lamium maculatum",
+    "Lamium purpureum",
+    "Lantana camara",
+    "Lathyrus odoratus",
+    "Laurus nobilis",
+    "Leucanthemum maximum",
+    "Lichen",
+    "Licuala",
+    "Licuala植物",
+    "Ligustrum sinense",
+    "Liparis nervosa",
+    "Liparis reflexa",
+    "Liquidambar styraciflua",
+    "Liriodendron tulipifera",
+    "Liriope muscari",
+    "Litchi chinensis",
+    "Lolium perenne",
+    "Lonicera japonica",
+    "Lotus corniculatus",
+    "Lunaria rediviva",
+    "Lycopus virginicus",
+    "Lysimachia clethroides",
+    "Macaranga tanarius",
+    "Magnolia grandiflora",
+    "Mahonia japonica",
+    "Mangifera indica",
+    "Mangosteen",
+    "Melia azedarach",
+    "Mentha spicata",
+    "Mimosa pudica",
+    "Miscanthus sinensis",
+    "Mitella diphylla",
+    "Mitragyna speciosa",
+    "Monstera deliciosa",
+    "Moringa oleifera",
+    "Nephrolepis cordifolia",
+    "Ocimum basilicum",
+    "Ocimum tenuiflorum",
+    "Ocotillo",
+    "Olea europaea",
+    "Orchidaceae",
+    "Oryza sativa",
+    "Parkia speciosa",
+    "Parthenocissus tricuspidata",
+    "Paulownia tomentosa",
+    "Pediomelum argophyllum",
+    "Pennisetum purpureum",
+    "Peperomia polybotrya",
+    "Perilla frutescens",
+    "Persicaria capitata",
+    "Persicaria virginiana",
+    "Phacelia distans",
+    "Phalaris arundinacea",
+    "Phaseolus vulgaris",
+    "Philodendron",
+    "Phragmites australis",
+    "Phyllocladus aspleniifolius",
+    "Phyllostachys aureosulcata",
+    "Phyllostachys edulis",
+    "Pilea pumila",
+    "Pinaropappus roseus",
+    "Piper betle",
+    "Piper nigrum",
+    "Pipturus argenteus",
+    "Pittosporum tobira",
+    "Plantago asiatica",
+    "Plantago major",
+    "Platanus occidentalis",
+    "Poa annua",
+    "Polygonum aviculare",
+    "Polygonum cuspidatum",
+    "Polypodium glycyrrhiza",
+    "Polystichum setiferum",
+    "Portulaca oleracea",
+    "Potentilla crantzii",
+    "Prunus serotina",
+    "Psychotria capensis",
+    "Pteris cretica",
+    "Pteris ensiformis",
+    "Pteris tremula",
+    "Pueraria montana",
+    "Pueraria montana var. lobata",
+    "Purple Lovegrass",
+    "Quercus",
+    "Quercus ilex",
+    "Quercus robur",
+    "Rafflesia",
+    "Rafflesia arnoldii",
+    "Reseda lutea",
+    "Reseda luteola",
+    "Rhipsalis baccifera",
+    "Rhododendron indicum",
+    "Rhus typhina",
+    "Robinia pseudoacacia",
+    "Rorippa aquatilis",
+    "Rorippa palustris",
+    "Rosa rugosa",
+    "Ruellia simplex",
+    "Saccharum officinarum",
+    "Safflower",
+    "Salix nigra",
+    "Salvia lyrata",
+    "Samanea saman",
+    "Sambucus nigra",
+    "Sarcandra glabra",
+    "Sarcochilus ceciliae",
+    "Sarcophyte sanguinea",
+    "Sassafras albidum",
+    "Saururus chinensis",
+    "Schefflera actinophylla",
+    "Scleria ciliata",
+    "Sclerocarya birrea",
+    "Scleroderma citrinum",
+    "Sclerodermus citrinus",
+    "Sea Holly",
+    "Sea Purslane",
+    "Sedum acre",
+    "Selaginella",
+    "Selaginella kraussiana",
+    "Selaginella uncinata",
+    "Selaginella willdenowii",
+    "Senna occidentalis",
+    "Senna siamea",
+    "Sesamum indicum",
+    "Sesuvium portulacastrum",
+    "Sideritis lanata",
+    "Sisyrinchium micranthum",
+    "Smilax",
+    "Smilax glauca",
+    "Solanum americanum",
+    "Solanum capsicoides",
+    "Solanum dulcamara",
+    "Solanum linnaeanum",
+    "Solanum nigrum",
+    "Solanum rostratum",
+    "Solanum torvum",
+    "Solidago altissima",
+    "Sonchus oleraceus",
+    "Spartina alterniflora",
+    "Spathoglottis plicata",
+    "Sphagneticola trilobata",
+    "Stachys arvensis",
+    "Staghorn Fern",
+    "Stanleya pinnata",
+    "Stellaria media",
+    "Strobilanthes cusia",
+    "Strobilanthes kunthiana",
+    "Sumac",
+    "Sweet pea",
+    "Syzygium cumini",
+    "Syzygium jambos",
+    "Syzygium malaccense",
+    "Syzygium samarangense",
+    "Tamarind",
+    "Tamarindus indica",
+    "Terminalia catappa",
+    "Thunbergia alata",
+    "Thunbergia grandiflora",
+    "Thunbergia natalensis",
+    "Tolumnia variegata",
+    "Toona ciliata",
+    "Toona sinensis",
+    "Toxicodendron radicans",
+    "Trachelospermum jasminoides",
+    "Tradescantia fluminensis",
+    "Tradescantia pallida",
+    "Tradescantia spathacea",
+    "Tradescantia virginiana",
+    "Tradescantia zebrina",
+    "Tree of Heaven",
+    "Trichopilia fragrans",
+    "Trifolium repens",
+    "Trillium luteum",
+    "Tripterospermum alatum",
+    "Triticum aestivum",
+    "Tropaeolum majus",
+    "Tulip Tree",
+    "Umbrella Tree",
+    "Unknown",
+    "Veronica persica",
+    "Viburnum dilatatum",
+    "Viburnum tinus",
+    "Vicia sativa",
+    "Vigna unguiculata",
+    "Viola odorata",
+    "Virginia creeper",
+    "Vitex negundo",
+    "Vitex rotundifolia",
+    "Vitis vinifera",
+    "White Snakeroot",
+    "White snakeroot",
+    "Wisteria sinensis",
+    "Ziziphus jujuba"
+  ],
+  "prompt": "Below is a list of names of plant species, produced by an automatic system. Some entries may be different names for the same species: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same species. Do not group names of different species, even very similar or closely related ones.\n\nReturn only a JSON object {\"groups\": [[\"name\", \"name\"], ...]} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\nAbelmoschus moschatus\nAcacia\nAcacia auriculiformis\nAcacia confusa\nAcacia dealbata\nAcacia mearnsii\nAcacia pycnantha\nAcalypha hispida\nAcalypha indica\nAcer negundo\nAcrostichum aureum\nActaea pachypoda\nActaea racemosa\nActaea spicata\nActinidia deliciosa\nAdansonia digitata\nAdiantum capillus-veneris\nAdiantum hispidulum\nAdiantum raddianum\nAgave americana\nAgeratina adenophora\nAgeratina altissima\nAgeratum conyzoides\nAilanthus altissima\nAlbizia julibrissin\nAlpinia purpurata\nAlternanthera bettzickiana\nAlternanthera philoxeroides\nAmaranthus\nAmaranthus spinosus\nAmaranthus tricolor\nAmaranthus viridis\nAmorphophallus\nAmorphophallus titanum\nAnemone quinquefolia\nAngelica lucida\nAngraecum eburneum\nAnnona muricata\nArdisia crenata\nArdisia elliptica\nAristolochia serpentaria\nArtemisia absinthium\nArtemisia dracunculus\nArtemisia vulgaris\nArum italicum\nArundinella sp.\nAsarum europaeum\nAsparagus cochinchinensis\nAsplenium scolopendrium\nAster alpinus\nAstilbe chinensis\nAsystasia gangetica\nAvicennia germinans\nBacopa monnieri\nBamboo\nBambusa vulgaris\nBeach strawberry\nBegonia\nBermuda grass\nBermudagrass\nBidens alba\nBidens bipinnata\nBidens pilosa\nBidens tripartita\nBlack Walnut\nBletia purpurea\nBombax ceiba\nBromelia\nBromus catharticus\nBulbophyllum sandersonii\nBuxus sempervirens\nCaesalpinia pulcherrima\nCalanthe discolor\nCalanthe sylvatica\nCallicarpa japonica\nCallistemon viminalis\nCaltha palustris\nCanarium ovatum\nCannabis sativa\nCarex\nCarica papaya\nCarissa bispinosa\nCarissa carandas\nCarissa ovata\nCarlowrightia arizonica\nCassia fistula\nCassia javanica\nCatalpa bignonioides\nCatharanthus roseus\nCeiba speciosa\nCeltis sinensis\nCenchrus spinifex\nCentella asiatica\nCeratonia siliqua\nCercis canadensis\nCereus peruvianus\nCeropegia sandersonii\nChamaecrista fasciculata\nChamomile\nChionanthus retusus\nChrysanthemum coronarium\nChrysanthemum indicum\nCinnamomum camphora\nCissus sicyoides\nCissus trifoliata\nCitrus aurantiifolia\nCitrus maxima\nCitrus reticulata\nCleavers\nClematis terniflora\nClematis vitalba\nCleome rutidosperma\nClerodendrum chinense\nClerodendrum thomsoniae\nClerodendrum trichotomum\nClinopodium nepeta\nClitoria ternatea\nCommelina communis\nCommelina erecta\nCordia alliodora\nCordia dichotoma\nCoreopsis auriculata\nCotula hispida\nCowpea\nCrescentia cujete\nCrotalaria juncea\nCuscuta campestris\nCyathea cooperi\nCyclamen hederifolium\nCyclosorus interruptus\nCyperus alternifolius\nDendrobium\nDendrobium kingianum\nDesmanthus illinoensis\nDesmodium incanum\nDesmodium uncinatum\nDianthus deltoides\nDianthus superbus\nDigitalis purpurea\nDioscorea bulbifera\nDipterocarpus alatus\nDisporum sessile\nDuranta repens\nEarthstar\nEchinacea purpurea\nEchium plantagineum\nElaphoglossum\nElaphoglossum crinitum\nElaphoglossum pinnatum\nEleocharis dulcis\nElodea canadensis\nElsholtzia ciliata\nEnglish Ivy\nEnkianthus perulatus\nEnkianthus quinqueflorus\nEpidendrum secundum\nEpipremnum aureum\nEucalyptus\nEupatorium cannabinum\nEupatorium capillifolium\nEupatorium fistulosum\nEupatorium fortunei\nEupatorium perfoliatum\nEuphorbia graminea\nFatsia japonica\nFicus\nFicus benghalensis\nFicus benjamini\nFicus elastica\nFicus microcarpa\nFicus religiosa\nFicus sycomorus\nFuchsia magellanica\nFucus\nGarcinia mangostana\nGardenia jasminoides\nGlobularia bisnagarica\nGlycine max\nGooseneck loosestrife\nGrapevine\nGrass\nHawthorn\nHeartleaf Philodendron\nHedera helix\nHibiscus rosa-sinensis\nHibiscus syriacus\nHibiscus tiliaceus\nHollyhock\nHoly Basil\nHordeum vulgare\nHydrocotyle vulgaris\nIce Plant\nIlex cornuta\nIlex crenata\nImpatiens glandulifera\nImpatiens noli-tangere\nImpatiens parviflora\nImpatiens walleriana\nImperata cylindrica\nIndigofera suffruticosa\nIndigofera tinctoria\nIpomoea batatas\nIpomoea carnea\nIpomoea obscura\nJasminum officinale\nJasminum sambac\nJatropha curcas\nJuncus effusus\nKangaroo Vine\nKigelia africana\nKoelreuteria paniculata\nKorthalsia arborescens\nKrameria lanceolata\nKudzu\nKummerowia striata\nLablab purpureus\nLagerstroemia indica\nLamium album\nLamium maculatum\nLamium purpureum\nLantana camara\nLathyrus odoratus\nLaurus nobilis\nLeucanthemum maximum\nLichen\nLicuala\nLicuala植物\nLigustrum sinense\nLiparis nervosa\nLiparis reflexa\nLiquidambar styraciflua\nLiriodendron tulipifera\nLiriope muscari\nLitchi chinensis\nLolium perenne\nLonicera japonica\nLotus corniculatus\nLunaria rediviva\nLycopus virginicus\nLysimachia clethroides\nMacaranga tanarius\nMagnolia grandiflora\nMahonia japonica\nMangifera indica\nMangosteen\nMelia azedarach\nMentha spicata\nMimosa pudica\nMiscanthus sinensis\nMitella diphylla\nMitragyna speciosa\nMonstera deliciosa\nMoringa oleifera\nNephrolepis cordifolia\nOcimum basilicum\nOcimum tenuiflorum\nOcotillo\nOlea europaea\nOrchidaceae\nOryza sativa\nParkia speciosa\nParthenocissus tricuspidata\nPaulownia tomentosa\nPediomelum argophyllum\nPennisetum purpureum\nPeperomia polybotrya\nPerilla frutescens\nPersicaria capitata\nPersicaria virginiana\nPhacelia distans\nPhalaris arundinacea\nPhaseolus vulgaris\nPhilodendron\nPhragmites australis\nPhyllocladus aspleniifolius\nPhyllostachys aureosulcata\nPhyllostachys edulis\nPilea pumila\nPinaropappus roseus\nPiper betle\nPiper nigrum\nPipturus argenteus\nPittosporum tobira\nPlantago asiatica\nPlantago major\nPlatanus occidentalis\nPoa annua\nPolygonum aviculare\nPolygonum cuspidatum\nPolypodium glycyrrhiza\nPolystichum setiferum\nPortulaca oleracea\nPotentilla crantzii\nPrunus serotina\nPsychotria capensis\nPteris cretica\nPteris ensiformis\nPteris tremula\nPueraria montana\nPueraria montana var. lobata\nPurple Lovegrass\nQuercus\nQuercus ilex\nQuercus robur\nRafflesia\nRafflesia arnoldii\nReseda lutea\nReseda luteola\nRhipsalis baccifera\nRhododendron indicum\nRhus typhina\nRobinia pseudoacacia\nRorippa aquatilis\nRorippa palustris\nRosa rugosa\nRuellia simplex\nSaccharum officinarum\nSafflower\nSalix nigra\nSalvia lyrata\nSamanea saman\nSambucus nigra\nSarcandra glabra\nSarcochilus ceciliae\nSarcophyte sanguinea\nSassafras albidum\nSaururus chinensis\nSchefflera actinophylla\nScleria ciliata\nSclerocarya birrea\nScleroderma citrinum\nSclerodermus citrinus\nSea Holly\nSea Purslane\nSedum acre\nSelaginella\nSelaginella kraussiana\nSelaginella uncinata\nSelaginella willdenowii\nSenna occidentalis\nSenna siamea\nSesamum indicum\nSesuvium portulacastrum\nSideritis lanata\nSisyrinchium micranthum\nSmilax\nSmilax glauca\nSolanum americanum\nSolanum capsicoides\nSolanum dulcamara\nSolanum linnaeanum\nSolanum nigrum\nSolanum rostratum\nSolanum torvum\nSolidago altissima\nSonchus oleraceus\nSpartina alterniflora\nSpathoglottis plicata\nSphagneticola trilobata\nStachys arvensis\nStaghorn Fern\nStanleya pinnata\nStellaria media\nStrobilanthes cusia\nStrobilanthes kunthiana\nSumac\nSweet pea\nSyzygium cumini\nSyzygium jambos\nSyzygium malaccense\nSyzygium samarangense\nTamarind\nTamarindus indica\nTerminalia catappa\nThunbergia alata\nThunbergia grandiflora\nThunbergia natalensis\nTolumnia variegata\nToona ciliata\nToona sinensis\nToxicodendron radicans\nTrachelospermum jasminoides\nTradescantia fluminensis\nTradescantia pallida\nTradescantia spathacea\nTradescantia virginiana\nTradescantia zebrina\nTree of Heaven\nTrichopilia fragrans\nTrifolium repens\nTrillium luteum\nTripterospermum alatum\nTriticum aestivum\nTropaeolum majus\nTulip Tree\nUmbrella Tree\nUnknown\nVeronica persica\nViburnum dilatatum\nViburnum tinus\nVicia sativa\nVigna unguiculata\nViola odorata\nVirginia creeper\nVitex negundo\nVitex rotundifolia\nVitis vinifera\nWhite Snakeroot\nWhite snakeroot\nWisteria sinensis\nZiziphus jujuba",
+  "response": {
+    "raw_text": "```json\n{\n  \"groups\": [\n    [\"Acalypha hispida\", \"Acalypha indica\"],\n    [\"Adiantum capillus-veneris\", \"Adiantum hispidulum\", \"Adiantum raddianum\"],\n    [\"Ageratina adenophora\", \"Ageratina altissima\"],\n    [\"Ageratum conyzoides\", \"Ageratina adenophora\", \"Ageratina altissima\"],\n    [\"Amaranthus spinosus\", \"Amaranthus tricolor\", \"Amaranthus viridis\"],\n    [\"Artemisia absinthium\", \"Artemisia dracunculus\", \"Artemisia vulgaris\"],\n    [\"Asparagus cochinchinensis\", \"Asparagus cochinchinensis\"],\n    [\"Aster alpinus\", \"Aster alpinus\"],\n    [\"Bidens alba\", \"Bidens bipinnata\", \"Bidens pilosa\", \"Bidens tripartita\"],\n    [\"Bermuda grass\", \"Bermudagrass\"],\n    [\"Black Walnut\", \"Black Walnut\"],\n    [\"Bletia purpurea\", \"Bletia purpurea\"],\n    [\"Bromelia\", \"Bromelia\"],\n    [\"Bulbophyllum sandersonii\", \"Bulbophyllum sandersonii\"],\n    [\"Calanthe discolor\", \"Calanthe sylvatica\"],\n    [\"Catalpa bignonioides\", \"Catalpa bignonioides\"],\n    [\"Chamaecrista fasciculata\", \"Chamaecrista fasciculata\"],\n    [\"Chrysanthemum coronarium\", \"Chrysanthemum indicum\"],\n    [\"Cleavers\", \"Cleavers\"],\n    [\"Clerodendrum chinense\", \"Clerodendrum thomsoniae\", \"Clerodendrum trichotomum\"],\n    [\"Commelina communis\", \"Commelina erecta\"],\n    [\"Cowpea\", \"Cowpea\"],\n    [\"Crescentia cujete\", \"Crescentia cujete\"],\n    [\"Crotalaria juncea\", \"Crotalaria juncea\"],\n    [\"Cyperus alternifolius\", \"Cyperus alternifolius\"],\n    [\"Dendrobium\", \"Dendrobium kingianum\"],\n    [\"Desmanthus illinoensis\", \"Desmodium incanum\", \"Desmodium uncinatum\"],\n    [\"Dianthus deltoides\", \"Dianthus superbus\"],\n    [\"Digitalis purpurea\", \"Digitalis purpurea\"],\n    [\"Dioscorea bulbifera\", \"Dioscorea bulbifera\"],\n    [\"Duranta repens\", \"Duranta repens\"],\n    [\"Echinacea purpurea\", \"Echinacea purpurea\"],\n    [\"Echium plantagineum\", \"Echium plantagineum\"],\n    [\"Elaphoglossum\", \"Elaphoglossum crinitum\", \"Elaphoglossum pinnatum\"],\n    [\"English Ivy\", \"Hedera helix\"],\n    [\"Epipremnum aureum\", \"Heartleaf Philodendron\"],\n    [\"Eupatorium cannabinum\", \"Eupatorium capillifolium\", \"Eupatorium fistulosum\", \"Eupatorium fortunei\", \"Eupatorium perfoliatum\"],\n    [\"Ficus\", \"Ficus benghalensis\", \"Ficus benjamini\", \"Ficus elastica\", \"Ficus microcarpa\", \"Ficus religiosa\", \"Ficus sycomorus\"],\n    [\"Fucus\", \"Fucus\"],\n    [\"Gardenia jasminoides\", \"Gardenia jasminoides\"],\n    [\"Gooseneck loosestrife\", \"Gooseneck loosestrife\"],\n    [\"Grapevine\", \"Grapevine\"],\n    [\"Grass\", \"Grass\"],\n    [\"Hawthorn\", \"Hawthorn\"],\n    [\"Hibiscus rosa-sinensis\", \"Hibiscus syriacus\", \"Hibiscus tiliaceus\"],\n    [\"Holy Basil\", \"Ocimum tenuiflorum\"],\n    [\"Hordeum vulgare\", \"Hordeum vulgare\"],\n    [\"Hydrocotyle vulgaris\", \"Hydrocotyle vulgaris\"],\n    [\"Ice Plant\", \"Ice Plant\"],\n    [\"Ilex cornuta\", \"Ilex crenata\"],\n    [\"Impatiens glandulifera\", \"Impatiens noli-tangere\", \"Impatiens parviflora\", \"Impatiens walleriana\"],\n    [\"Indigofera suffruticosa\", \"Indigofera tinctoria\"],\n    [\"Ipomoea batatas\", \"Ipomoea carnea\", \"Ipomoea obscura\"],\n    [\"Jasminum officinale\", \"Jasminum sambac\"],\n    [\"Jatropha curcas\", \"Jatropha curcas\"],\n    [\"Kangaroo Vine\", \"Kangaroo Vine\"],\n    [\"Kigelia africana\", \"Kigelia africana\"],\n    [\"Koelreuteria paniculata\", \"Koelreuteria paniculata\"],\n    [\"Korthalsia arborescens\", \"Korthalsia arborescens\"],\n    [\"Krameria lanceolata\", \"Krameria lanceolata\"],\n    [\"Kudzu\", \"Pueraria montana\", \"Pueraria montana var. lobata\"],\n    [\"Lablab purpureus\", \"Lablab purpureus\"],\n    [\"Lagerstroemia indica\", \"Lagerstroemia indica\"],\n    [\"Lamium album\", \"Lamium maculatum\", \"Lamium purpureum\"],\n    [\"Lantana camara\", \"Lantana camara\"],\n    [\"Lathyrus odoratus\", \"Lathyrus odoratus\"],\n    [\"Laurus nobilis\", \"Laurus nobilis\"],\n    [\"Leucanthemum maximum\", \"Leucanthemum maximum\"],\n    [\"Licuala\", \"Licuala植物\"],\n    [\"Ligustrum sinense\", \"Ligustrum sinense\"],\n    [\"Liquidambar styraciflua\", \"Liquidambar styraciflua\"],\n    [\"Liriodendron tulipifera\", \"Liriodendron tulipifera\"],\n    [\"Liriope muscari\", \"Liriope muscari\"],\n    [\"Litchi chinensis\", \"Litchi chinensis\"],\n    [\"Lolium perenne\", \"Lolium perenne\"],\n    [\"Lonicera japonica\", \"Lonicera japonica\"],\n    [\"Lotus corniculatus\", \"Lotus corniculatus\"],\n    [\"Lunaria rediviva\", \"Lunaria rediviva\"],\n    [\"Lycopus virginicus\", \"Lycopus virginicus\"],\n    [\"Lysimachia clethroides\", \"Lysimachia clethroides\"],\n    [\"Macaranga tanarius\", \"Macaranga tanarius\"],\n    [\"Magnolia grandifora\", \"Magnolia grandifora\"],\n    [\"Mahonia japonica\", \"Mahonia japonica\"],\n    [\"Mangifera indica\", \"Mangifera indica\"],\n    [\"Mangosteen\", \"Garcinia mangostana\"],\n    [\"Melia azedarach\", \"Melia azedarach\"],\n    [\"Miscanthus sinensis\", \"Miscanthus sinensis\"],\n    [\"Mitella diphylla\", \"Mitella diphylla\"],\n    [\"Mitragyna speciosa\", \"Mitragyna speciosa\"],\n    [\"Monstera deliciosa\", \"Monstera deliciosa\"],\n    [\"Moringa oleifera\", \"Moringa oleifera\"],\n    [\"Nephrolepis cordifolia\", \"Nephrolepis cordifolia\"],\n    [\"Ocimum basilicum\", \"Ocimum tenuiflorum\"],\n    [\"Ocotillo\", \"Ocotillo\"],\n    [\"Olea europaea\", \"Olea europaea\"],\n    [\"Orchidaceae\", \"Orchidaceae\"],\n    [\"Oryza sativa\", \"Oryza sativa\"],\n    [\"Parkia speciosa\", \"Parkia speciosa\"],\n    [\"Parthenocissus tricuspidata\", \"Virginia creeper\"],\n    [\"Paulownia tomentosa\", \"Paulownia tomentosa\"],\n    [\"Pediomelum argophyllum\", \"Pediomelum argophyllum\"],\n    [\"Pennisetum purpureum\", \"Pennisetum purpureum\"],\n    [\"Peperomia polybotrya\", \"Peperomia polybotrya\"],\n    [\"Perilla frutescens\", \"Perilla frutescens\"],\n    [\"Persicaria capitata\", \"Persicaria virginiana\"],\n    [\"Phacelia distans\", \"Phacelia distans\"],\n    [\"Phalaris arundinacea\", \"Phalaris arundinacea\"],\n    [\"Phaseolus vulgaris\", \"Phaseolus vulgaris\"],\n    [\"Philodendron\", \"Heartleaf Philodendron\"],\n    [\"Phragmites australis\", \"Phragmites australis\"],\n    [\"Phyllocladus aspleniifolius\", \"Phyllocladus aspleniifolius\"],\n    [\"Phyllostachys aureosulcata\", \"Phyllostachys edulis\"],\n    [\"Pilea pumila\", \"Pilea pumila\"],\n    [\"Piper betle\", \"Piper betle\"],\n    [\"Piper nigrum\", \"Piper nigrum\"],\n    [\"Pipturus argenteus\", \"Pipturus argenteus\"],\n    [\"Pittosporum tobira\", \"Pittosporum tobira\"],\n    [\"Plantago asiatica\", \"Plantago major\"],\n    [\"Platanus occidentalis\", \"Platanus occidentalis\"],\n    [\"Poa annua\", \"Poa annua\"],\n    [\"Polygonum aviculare\", \"Polygonum cuspidatum\"],\n    [\"Polypodium glycyrrhiza\", \"Polypodium glycyrrhiza\"],\n    [\"Polystichum setiferum\", \"Polystichum setiferum\"],\n    [\"Portulaca oleracea\", \"Portulaca oleracea\"],\n    [\"Potentilla crantzii\", \"Potentilla crantzii\"],\n    [\"Prunus serotina\", \"Prunus serotina\"],\n    [\"Psychotria capensis\", \"Psychotria capensis\"],\n    [\"Pteris cretica\", \"Pteris ensiformis\", \"Pteris tremula\"],\n    [\"Rafflesia\", \"Rafflesia arnoldii\"],\n    [\"Rhipsalis baccifera\", \"Rhipsalis baccifera\"],\n    [\"Rhododendron indicum\", \"Rhododendron indicum\"],\n    [\"Rhus typhina\", \"Rhus typhina\"],\n    [\"Robinia pseudoacacia\", \"Robinia pseudoacacia\"],\n    [\"Rorippa aquatilis\", \"Rorippa palustris\"],\n    [\"Rosa rugosa\", \"Rosa rugosa\"],\n    [\"Ruellia simplex\", \"Ruellia simplex\"],\n    [\"Saccharum officinarum\", \"Saccharum officinarum\"],\n    [\"Safflower\", \"Safflower\"],\n    [\"Salix nigra\", \"Salix nigra\"],\n    [\"Salvia lyrata\", \"Salvia lyrata\"],\n    [\"Samanea saman\", \"Samanea saman\"],\n    [\"Sambucus nigra\", \"Sambucus nigra\"],\n    [\"Sarcandra glabra\", \"Sarcandra glabra\"],\n    [\"Sarcochilus ceciliae\", \"Sarcochilus ceciliae\"],\n    [\"Sassafras albidum\", \"Sassafras albidum\"],\n    [\"Saururus chinensis\", \"Saururus chinensis\"],\n    [\"Schefflera actinophylla\", \"Schefflera actinophylla\"],\n    [\"Scleria ciliata\", \"Scleria ciliata\"],\n    [\"Sclerocarya birrea\", \"Sclerocarya birrea\"],\n    [\"Scleroderma citrinum\", \"Sclerodermus citrinum\"],\n    [\"Sea Holly\", \"Sea Holly\"],\n    [\"Sea Purslane\", \"Sea Purslane\"],\n    [\"Sedum acre\", \"Sedum acre\"],\n    [\"Selaginella\", \"Selaginella kraussiana\", \"Selaginella uncinata\", \"Selaginella willdenowii\"],\n    [\"Senna occidentalis\", \"Senna siamea\"],\n    [\"Sesamum indicum\", \"Sesamum indicum\"],\n    [\"Sesuvium portulacastrum\", \"Sesuvium portulacastrum\"],\n    [\"Sideritis lanata\", \"Sideritis lanata\"],\n    [\"Sisyrinchium micranthum\", \"Sisyrinchium micranthum\"],\n    [\"Smilax\", \"Smilax glauca\"],\n    [\"Solanum americanum\", \"Solanum capsicoides\", \"Solanum dulcamara\", \"Solanum linnaeanum\", \"Solanum nigrum\", \"Solanum rostratum\", \"Solanum torvum\"],\n    [\"Solidago altissima\", \"Solidago altissima\"],\n    [\"Sonchus oleraceus\", \"Sonchus oleraceus\"],\n    [\"Spartina alterniflora\", \"Spartina alterniflora\"],\n    [\"Spathoglottis plicata\", \"Spathoglottis plicata\"],\n    [\"Sphagneticola trilobata\", \"Sphagneticola trilobata\"],\n    [\"Stachys arvensis\", \"Stachys arvensis\"],\n    [\"Stanleya pinnata\", \"Stanleya pinnata\"],\n    [\"Stellaria media\", \"Stellaria media\"],\n    [\"Strobilanthes cusia\", \"Strobilanthes kunthiana\"],\n    [\"Sumac\", \"Sumac\"],\n    [\"Sweet pea\", \"Sweet pea\"],\n    [\"Syzygium cumini\", \"Syzygium jambos\", \"Syzygium malaccense\", \"Syzygium samarangense\"],\n    [\"Tamarind\", \"Tamarindus indica\"],\n    [\"Terminalia catappa\", \"Terminalia catappa\"],\n    [\"Thunbergia alata\", \"Thunbergia grandiflora\", \"Thunbergia natalensis\"],\n    [\"Toona ciliata\", \"Toona sinensis\"],\n    [\"Toxicodendron radicans\", \"Toxicodendron radicans\"],\n    [\"Trachelospermum jasminoides\", \"Trachelospermum jasminoides\"],\n    [\"Tradescantia fluminensis\", \"Tradescantia pallida\", \"Tradescantia spathacea\", \"Tradescantia virginiana\", \"Tradescantia zebrina\"],\n    [\"Trifolium repens\", \"Trifolium repens\"],\n    [\"Trillium luteum\", \"Trillium luteum\"],\n    [\"Tripterospermum alatum\", \"Tripterospermum alatum\"],\n    [\"Triticum aestivum\", \"Triticum aestivum\"],\n    [\"Tropaeolum majus\", \"Tropaeolum majus\"],\n    [\"Tulip Tree\", \"Liriodendron tulipifera\"],\n    [\"Umbrella Tree\", \"Schefflera actinophylla\"],\n    [\"Veronica persica\", \"Veronica persica\"],\n    [\"Viburnum dilatatum\", \"Viburnum tinus\"],\n    [\"Vicia sativa\", \"Vicia sativa\"],\n    [\"Vigna unguiculata\", \"Vigna unguiculata\"],\n    [\"Viola odorata\", \"Viola odorata\"],\n    [\"Virginia creeper\", \"Parthenocissus tricuspidata\"],\n    [\"Vitex negundo\", \"Vitex rotundifolia\"],\n    [\"Vitis vinifera\", \"Vitis vinifera\"],\n    [\"White Snakeroot\", \"White snakeroot\"],\n    [\"Wisteria sinensis\", \"Wisteria sinensis\"],\n    [\"Ziziphus jujuba\", \"Ziziphus jujuba\"]\n  ]\n}\n```",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 2900,
+      "completion_tokens": 3585,
+      "total_tokens": 6485,
+      "cost": 0.0058538,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 128,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0058538,
+        "upstream_inference_prompt_cost": 0.0022688,
+        "upstream_inference_completions_cost": 0.003585
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796807235-cx2PsdueSQ0xLg0uUrQD",
+    "seconds": 188.84557676315308,
+    "sent_at_unix": 1796807235.4071765
+  },
+  "groups": [
+    [
+      "Acalypha hispida",
+      "Acalypha indica"
+    ],
+    [
+      "Adiantum capillus-veneris",
+      "Adiantum hispidulum",
+      "Adiantum raddianum"
+    ],
+    [
+      "Ageratina adenophora",
+      "Ageratina altissima"
+    ],
+    [
+      "Ageratum conyzoides",
+      "Ageratina adenophora",
+      "Ageratina altissima"
+    ],
+    [
+      "Amaranthus spinosus",
+      "Amaranthus tricolor",
+      "Amaranthus viridis"
+    ],
+    [
+      "Artemisia absinthium",
+      "Artemisia dracunculus",
+      "Artemisia vulgaris"
+    ],
+    [
+      "Asparagus cochinchinensis",
+      "Asparagus cochinchinensis"
+    ],
+    [
+      "Aster alpinus",
+      "Aster alpinus"
+    ],
+    [
+      "Bidens alba",
+      "Bidens bipinnata",
+      "Bidens pilosa",
+      "Bidens tripartita"
+    ],
+    [
+      "Bermuda grass",
+      "Bermudagrass"
+    ],
+    [
+      "Black Walnut",
+      "Black Walnut"
+    ],
+    [
+      "Bletia purpurea",
+      "Bletia purpurea"
+    ],
+    [
+      "Bromelia",
+      "Bromelia"
+    ],
+    [
+      "Bulbophyllum sandersonii",
+      "Bulbophyllum sandersonii"
+    ],
+    [
+      "Calanthe discolor",
+      "Calanthe sylvatica"
+    ],
+    [
+      "Catalpa bignonioides",
+      "Catalpa bignonioides"
+    ],
+    [
+      "Chamaecrista fasciculata",
+      "Chamaecrista fasciculata"
+    ],
+    [
+      "Chrysanthemum coronarium",
+      "Chrysanthemum indicum"
+    ],
+    [
+      "Cleavers",
+      "Cleavers"
+    ],
+    [
+      "Clerodendrum chinense",
+      "Clerodendrum thomsoniae",
+      "Clerodendrum trichotomum"
+    ],
+    [
+      "Commelina communis",
+      "Commelina erecta"
+    ],
+    [
+      "Cowpea",
+      "Cowpea"
+    ],
+    [
+      "Crescentia cujete",
+      "Crescentia cujete"
+    ],
+    [
+      "Crotalaria juncea",
+      "Crotalaria juncea"
+    ],
+    [
+      "Cyperus alternifolius",
+      "Cyperus alternifolius"
+    ],
+    [
+      "Dendrobium",
+      "Dendrobium kingianum"
+    ],
+    [
+      "Desmanthus illinoensis",
+      "Desmodium incanum",
+      "Desmodium uncinatum"
+    ],
+    [
+      "Dianthus deltoides",
+      "Dianthus superbus"
+    ],
+    [
+      "Digitalis purpurea",
+      "Digitalis purpurea"
+    ],
+    [
+      "Dioscorea bulbifera",
+      "Dioscorea bulbifera"
+    ],
+    [
+      "Duranta repens",
+      "Duranta repens"
+    ],
+    [
+      "Echinacea purpurea",
+      "Echinacea purpurea"
+    ],
+    [
+      "Echium plantagineum",
+      "Echium plantagineum"
+    ],
+    [
+      "Elaphoglossum",
+      "Elaphoglossum crinitum",
+      "Elaphoglossum pinnatum"
+    ],
+    [
+      "English Ivy",
+      "Hedera helix"
+    ],
+    [
+      "Epipremnum aureum",
+      "Heartleaf Philodendron"
+    ],
+    [
+      "Eupatorium cannabinum",
+      "Eupatorium capillifolium",
+      "Eupatorium fistulosum",
+      "Eupatorium fortunei",
+      "Eupatorium perfoliatum"
+    ],
+    [
+      "Ficus",
+      "Ficus benghalensis",
+      "Ficus benjamini",
+      "Ficus elastica",
+      "Ficus microcarpa",
+      "Ficus religiosa",
+      "Ficus sycomorus"
+    ],
+    [
+      "Fucus",
+      "Fucus"
+    ],
+    [
+      "Gardenia jasminoides",
+      "Gardenia jasminoides"
+    ],
+    [
+      "Gooseneck loosestrife",
+      "Gooseneck loosestrife"
+    ],
+    [
+      "Grapevine",
+      "Grapevine"
+    ],
+    [
+      "Grass",
+      "Grass"
+    ],
+    [
+      "Hawthorn",
+      "Hawthorn"
+    ],
+    [
+      "Hibiscus rosa-sinensis",
+      "Hibiscus syriacus",
+      "Hibiscus tiliaceus"
+    ],
+    [
+      "Holy Basil",
+      "Ocimum tenuiflorum"
+    ],
+    [
+      "Hordeum vulgare",
+      "Hordeum vulgare"
+    ],
+    [
+      "Hydrocotyle vulgaris",
+      "Hydrocotyle vulgaris"
+    ],
+    [
+      "Ice Plant",
+      "Ice Plant"
+    ],
+    [
+      "Ilex cornuta",
+      "Ilex crenata"
+    ],
+    [
+      "Impatiens glandulifera",
+      "Impatiens noli-tangere",
+      "Impatiens parviflora",
+      "Impatiens walleriana"
+    ],
+    [
+      "Indigofera suffruticosa",
+      "Indigofera tinctoria"
+    ],
+    [
+      "Ipomoea batatas",
+      "Ipomoea carnea",
+      "Ipomoea obscura"
+    ],
+    [
+      "Jasminum officinale",
+      "Jasminum sambac"
+    ],
+    [
+      "Jatropha curcas",
+      "Jatropha curcas"
+    ],
+    [
+      "Kangaroo Vine",
+      "Kangaroo Vine"
+    ],
+    [
+      "Kigelia africana",
+      "Kigelia africana"
+    ],
+    [
+      "Koelreuteria paniculata",
+      "Koelreuteria paniculata"
+    ],
+    [
+      "Korthalsia arborescens",
+      "Korthalsia arborescens"
+    ],
+    [
+      "Krameria lanceolata",
+      "Krameria lanceolata"
+    ],
+    [
+      "Kudzu",
+      "Pueraria montana",
+      "Pueraria montana var. lobata"
+    ],
+    [
+      "Lablab purpureus",
+      "Lablab purpureus"
+    ],
+    [
+      "Lagerstroemia indica",
+      "Lagerstroemia indica"
+    ],
+    [
+      "Lamium album",
+      "Lamium maculatum",
+      "Lamium purpureum"
+    ],
+    [
+      "Lantana camara",
+      "Lantana camara"
+    ],
+    [
+      "Lathyrus odoratus",
+      "Lathyrus odoratus"
+    ],
+    [
+      "Laurus nobilis",
+      "Laurus nobilis"
+    ],
+    [
+      "Leucanthemum maximum",
+      "Leucanthemum maximum"
+    ],
+    [
+      "Licuala",
+      "Licuala植物"
+    ],
+    [
+      "Ligustrum sinense",
+      "Ligustrum sinense"
+    ],
+    [
+      "Liquidambar styraciflua",
+      "Liquidambar styraciflua"
+    ],
+    [
+      "Liriodendron tulipifera",
+      "Liriodendron tulipifera"
+    ],
+    [
+      "Liriope muscari",
+      "Liriope muscari"
+    ],
+    [
+      "Litchi chinensis",
+      "Litchi chinensis"
+    ],
+    [
+      "Lolium perenne",
+      "Lolium perenne"
+    ],
+    [
+      "Lonicera japonica",
+      "Lonicera japonica"
+    ],
+    [
+      "Lotus corniculatus",
+      "Lotus corniculatus"
+    ],
+    [
+      "Lunaria rediviva",
+      "Lunaria rediviva"
+    ],
+    [
+      "Lycopus virginicus",
+      "Lycopus virginicus"
+    ],
+    [
+      "Lysimachia clethroides",
+      "Lysimachia clethroides"
+    ],
+    [
+      "Macaranga tanarius",
+      "Macaranga tanarius"
+    ],
+    [
+      "Magnolia grandifora",
+      "Magnolia grandifora"
+    ],
+    [
+      "Mahonia japonica",
+      "Mahonia japonica"
+    ],
+    [
+      "Mangifera indica",
+      "Mangifera indica"
+    ],
+    [
+      "Mangosteen",
+      "Garcinia mangostana"
+    ],
+    [
+      "Melia azedarach",
+      "Melia azedarach"
+    ],
+    [
+      "Miscanthus sinensis",
+      "Miscanthus sinensis"
+    ],
+    [
+      "Mitella diphylla",
+      "Mitella diphylla"
+    ],
+    [
+      "Mitragyna speciosa",
+      "Mitragyna speciosa"
+    ],
+    [
+      "Monstera deliciosa",
+      "Monstera deliciosa"
+    ],
+    [
+      "Moringa oleifera",
+      "Moringa oleifera"
+    ],
+    [
+      "Nephrolepis cordifolia",
+      "Nephrolepis cordifolia"
+    ],
+    [
+      "Ocimum basilicum",
+      "Ocimum tenuiflorum"
+    ],
+    [
+      "Ocotillo",
+      "Ocotillo"
+    ],
+    [
+      "Olea europaea",
+      "Olea europaea"
+    ],
+    [
+      "Orchidaceae",
+      "Orchidaceae"
+    ],
+    [
+      "Oryza sativa",
+      "Oryza sativa"
+    ],
+    [
+      "Parkia speciosa",
+      "Parkia speciosa"
+    ],
+    [
+      "Parthenocissus tricuspidata",
+      "Virginia creeper"
+    ],
+    [
+      "Paulownia tomentosa",
+      "Paulownia tomentosa"
+    ],
+    [
+      "Pediomelum argophyllum",
+      "Pediomelum argophyllum"
+    ],
+    [
+      "Pennisetum purpureum",
+      "Pennisetum purpureum"
+    ],
+    [
+      "Peperomia polybotrya",
+      "Peperomia polybotrya"
+    ],
+    [
+      "Perilla frutescens",
+      "Perilla frutescens"
+    ],
+    [
+      "Persicaria capitata",
+      "Persicaria virginiana"
+    ],
+    [
+      "Phacelia distans",
+      "Phacelia distans"
+    ],
+    [
+      "Phalaris arundinacea",
+      "Phalaris arundinacea"
+    ],
+    [
+      "Phaseolus vulgaris",
+      "Phaseolus vulgaris"
+    ],
+    [
+      "Philodendron",
+      "Heartleaf Philodendron"
+    ],
+    [
+      "Phragmites australis",
+      "Phragmites australis"
+    ],
+    [
+      "Phyllocladus aspleniifolius",
+      "Phyllocladus aspleniifolius"
+    ],
+    [
+      "Phyllostachys aureosulcata",
+      "Phyllostachys edulis"
+    ],
+    [
+      "Pilea pumila",
+      "Pilea pumila"
+    ],
+    [
+      "Piper betle",
+      "Piper betle"
+    ],
+    [
+      "Piper nigrum",
+      "Piper nigrum"
+    ],
+    [
+      "Pipturus argenteus",
+      "Pipturus argenteus"
+    ],
+    [
+      "Pittosporum tobira",
+      "Pittosporum tobira"
+    ],
+    [
+      "Plantago asiatica",
+      "Plantago major"
+    ],
+    [
+      "Platanus occidentalis",
+      "Platanus occidentalis"
+    ],
+    [
+      "Poa annua",
+      "Poa annua"
+    ],
+    [
+      "Polygonum aviculare",
+      "Polygonum cuspidatum"
+    ],
+    [
+      "Polypodium glycyrrhiza",
+      "Polypodium glycyrrhiza"
+    ],
+    [
+      "Polystichum setiferum",
+      "Polystichum setiferum"
+    ],
+    [
+      "Portulaca oleracea",
+      "Portulaca oleracea"
+    ],
+    [
+      "Potentilla crantzii",
+      "Potentilla crantzii"
+    ],
+    [
+      "Prunus serotina",
+      "Prunus serotina"
+    ],
+    [
+      "Psychotria capensis",
+      "Psychotria capensis"
+    ],
+    [
+      "Pteris cretica",
+      "Pteris ensiformis",
+      "Pteris tremula"
+    ],
+    [
+      "Rafflesia",
+      "Rafflesia arnoldii"
+    ],
+    [
+      "Rhipsalis baccifera",
+      "Rhipsalis baccifera"
+    ],
+    [
+      "Rhododendron indicum",
+      "Rhododendron indicum"
+    ],
+    [
+      "Rhus typhina",
+      "Rhus typhina"
+    ],
+    [
+      "Robinia pseudoacacia",
+      "Robinia pseudoacacia"
+    ],
+    [
+      "Rorippa aquatilis",
+      "Rorippa palustris"
+    ],
+    [
+      "Rosa rugosa",
+      "Rosa rugosa"
+    ],
+    [
+      "Ruellia simplex",
+      "Ruellia simplex"
+    ],
+    [
+      "Saccharum officinarum",
+      "Saccharum officinarum"
+    ],
+    [
+      "Safflower",
+      "Safflower"
+    ],
+    [
+      "Salix nigra",
+      "Salix nigra"
+    ],
+    [
+      "Salvia lyrata",
+      "Salvia lyrata"
+    ],
+    [
+      "Samanea saman",
+      "Samanea saman"
+    ],
+    [
+      "Sambucus nigra",
+      "Sambucus nigra"
+    ],
+    [
+      "Sarcandra glabra",
+      "Sarcandra glabra"
+    ],
+    [
+      "Sarcochilus ceciliae",
+      "Sarcochilus ceciliae"
+    ],
+    [
+      "Sassafras albidum",
+      "Sassafras albidum"
+    ],
+    [
+      "Saururus chinensis",
+      "Saururus chinensis"
+    ],
+    [
+      "Schefflera actinophylla",
+      "Schefflera actinophylla"
+    ],
+    [
+      "Scleria ciliata",
+      "Scleria ciliata"
+    ],
+    [
+      "Sclerocarya birrea",
+      "Sclerocarya birrea"
+    ],
+    [
+      "Scleroderma citrinum",
+      "Sclerodermus citrinum"
+    ],
+    [
+      "Sea Holly",
+      "Sea Holly"
+    ],
+    [
+      "Sea Purslane",
+      "Sea Purslane"
+    ],
+    [
+      "Sedum acre",
+      "Sedum acre"
+    ],
+    [
+      "Selaginella",
+      "Selaginella kraussiana",
+      "Selaginella uncinata",
+      "Selaginella willdenowii"
+    ],
+    [
+      "Senna occidentalis",
+      "Senna siamea"
+    ],
+    [
+      "Sesamum indicum",
+      "Sesamum indicum"
+    ],
+    [
+      "Sesuvium portulacastrum",
+      "Sesuvium portulacastrum"
+    ],
+    [
+      "Sideritis lanata",
+      "Sideritis lanata"
+    ],
+    [
+      "Sisyrinchium micranthum",
+      "Sisyrinchium micranthum"
+    ],
+    [
+      "Smilax",
+      "Smilax glauca"
+    ],
+    [
+      "Solanum americanum",
+      "Solanum capsicoides",
+      "Solanum dulcamara",
+      "Solanum linnaeanum",
+      "Solanum nigrum",
+      "Solanum rostratum",
+      "Solanum torvum"
+    ],
+    [
+      "Solidago altissima",
+      "Solidago altissima"
+    ],
+    [
+      "Sonchus oleraceus",
+      "Sonchus oleraceus"
+    ],
+    [
+      "Spartina alterniflora",
+      "Spartina alterniflora"
+    ],
+    [
+      "Spathoglottis plicata",
+      "Spathoglottis plicata"
+    ],
+    [
+      "Sphagneticola trilobata",
+      "Sphagneticola trilobata"
+    ],
+    [
+      "Stachys arvensis",
+      "Stachys arvensis"
+    ],
+    [
+      "Stanleya pinnata",
+      "Stanleya pinnata"
+    ],
+    [
+      "Stellaria media",
+      "Stellaria media"
+    ],
+    [
+      "Strobilanthes cusia",
+      "Strobilanthes kunthiana"
+    ],
+    [
+      "Sumac",
+      "Sumac"
+    ],
+    [
+      "Sweet pea",
+      "Sweet pea"
+    ],
+    [
+      "Syzygium cumini",
+      "Syzygium jambos",
+      "Syzygium malaccense",
+      "Syzygium samarangense"
+    ],
+    [
+      "Tamarind",
+      "Tamarindus indica"
+    ],
+    [
+      "Terminalia catappa",
+      "Terminalia catappa"
+    ],
+    [
+      "Thunbergia alata",
+      "Thunbergia grandiflora",
+      "Thunbergia natalensis"
+    ],
+    [
+      "Toona ciliata",
+      "Toona sinensis"
+    ],
+    [
+      "Toxicodendron radicans",
+      "Toxicodendron radicans"
+    ],
+    [
+      "Trachelospermum jasminoides",
+      "Trachelospermum jasminoides"
+    ],
+    [
+      "Tradescantia fluminensis",
+      "Tradescantia pallida",
+      "Tradescantia spathacea",
+      "Tradescantia virginiana",
+      "Tradescantia zebrina"
+    ],
+    [
+      "Trifolium repens",
+      "Trifolium repens"
+    ],
+    [
+      "Trillium luteum",
+      "Trillium luteum"
+    ],
+    [
+      "Tripterospermum alatum",
+      "Tripterospermum alatum"
+    ],
+    [
+      "Triticum aestivum",
+      "Triticum aestivum"
+    ],
+    [
+      "Tropaeolum majus",
+      "Tropaeolum majus"
+    ],
+    [
+      "Tulip Tree",
+      "Liriodendron tulipifera"
+    ],
+    [
+      "Umbrella Tree",
+      "Schefflera actinophylla"
+    ],
+    [
+      "Veronica persica",
+      "Veronica persica"
+    ],
+    [
+      "Viburnum dilatatum",
+      "Viburnum tinus"
+    ],
+    [
+      "Vicia sativa",
+      "Vicia sativa"
+    ],
+    [
+      "Vigna unguiculata",
+      "Vigna unguiculata"
+    ],
+    [
+      "Viola odorata",
+      "Viola odorata"
+    ],
+    [
+      "Virginia creeper",
+      "Parthenocissus tricuspidata"
+    ],
+    [
+      "Vitex negundo",
+      "Vitex rotundifolia"
+    ],
+    [
+      "Vitis vinifera",
+      "Vitis vinifera"
+    ],
+    [
+      "White Snakeroot",
+      "White snakeroot"
+    ],
+    [
+      "Wisteria sinensis",
+      "Wisteria sinensis"
+    ],
+    [
+      "Ziziphus jujuba",
+      "Ziziphus jujuba"
+    ]
+  ],
+  "unknown_names_ignored": [
+    "Magnolia grandifora",
+    "Sclerodermus citrinum"
+  ]
+}

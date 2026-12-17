@@ -1,0 +1,17 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti",
+  "cuda": "12.8",
+  "packages": {
+    "torch": "2.7.1+cu128",
+    "torchvision": "0.22.1+cu128",
+    "clip": "1.0",
+    "sentence-transformers": "3.4.1",
+    "transformers": "4.48.3",
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "Pillow": "11.0.0"
+  },
+  "sbert_revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130"
+}

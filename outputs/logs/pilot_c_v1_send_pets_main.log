@@ -1,0 +1,39 @@
+pets: 537 images, 0 saved, 537 to send now
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  25/537 sent; last: '{\n  "class_name": "Abyssinian cat"\n}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  50/537 sent; last: '{"class_name":"American Bulldog"}'
+  75/537 sent; last: '{\n    "class_name": "American Staffordshire Terrier"\n}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  100/537 sent; last: '{\n    "class_name": "American Pit Bull Terrier"\n}'
+  125/537 sent; last: '{"class_name":"Basset Hound"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  150/537 sent; last: '{"class_name": "Siamese cat"}'
+  175/537 sent; last: '{"class_name":"Boxer"}'
+  200/537 sent; last: '{"class_name":"British Shorthair"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  225/537 sent; last: '{\n    "class_name": "Egyptian Mau"\n}'
+  250/537 sent; last: '{\n    "class_name": "Egyptian Mau"\n}'
+  275/537 sent; last: '\n{"class_name":"English Springer Spaniel"}'
+  300/537 sent; last: '{"class_name": "Portuguese Water Dog"}'
+  325/537 sent; last: '{\n    "class_name": "Leonberger"\n}'
+  350/537 sent; last: '{\n    "class_name": "Domestic Cat"\n}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  375/537 sent; last: '{"class_name":"Pomeranian"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  400/537 sent; last: '{"class_name":"Ragdoll"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  425/537 sent; last: '{"class_name":"Saint Bernard"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/11 after 10s: HTTP Error 429: Too Many Requests
+  450/537 sent; last: '{"class_name": "American Eskimo Dog"}'
+  475/537 sent; last: '{"class_name": "Siamese cat"}'
+  500/537 sent; last: '\n{"class_name":"Sphynx"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  525/537 sent; last: '{\n    "class_name": "Soft-coated Wheaten Terrier"\n}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  537/537 sent; last: '{"class_name":"Yorkshire Terrier"}'
+
+[exited with code 0]

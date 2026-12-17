@@ -1,0 +1,12 @@
+﻿[
+    {
+        "Path":  "C:\\Users\\Admin\\Desktop\\Nexus\\experiments\\local_vlm\\shared\\ollama\\ollama.exe",
+        "Status":  0,
+        "Signer":  "CN=Ollama Inc., O=Ollama Inc., L=Toronto, S=Ontario, C=CA, SERIALNUMBER=2713355, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Ontario, OID.1.3.6.1.4.1.311.60.2.1.3=CA"
+    },
+    {
+        "Path":  "C:\\Users\\Admin\\Desktop\\Nexus\\experiments\\local_vlm\\shared\\ollama\\lib\\ollama\\libllama-server-impl.dll",
+        "Status":  0,
+        "Signer":  "CN=Ollama Inc., O=Ollama Inc., L=Toronto, S=Ontario, C=CA, SERIALNUMBER=2713355, OID.2.5.4.15=Private Organization, OID.1.3.6.1.4.1.311.60.2.1.2=Ontario, OID.1.3.6.1.4.1.311.60.2.1.3=CA"
+    }
+]

@@ -1,0 +1,66 @@
+birds: 797 images, 0 saved, 797 to send now
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  25/797 sent; last: '{"class_name": "Crested Auklet"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  50/797 sent; last: '{"class_name": "Indigo Bunting"}'
+  75/797 sent; last: '\n{"class_name": "Northern Cardinal"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  100/797 sent; last: '{"class_name": "Neotropic Cormorant"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  125/797 sent; last: '{"class_name":"Brown-headed Cowbird"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  150/797 sent; last: '{\n  "class_name": "Great Crested Flycatcher"\n}'
+  175/797 sent; last: '{"class_name": "Great Frigatebird"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/11 after 10s: HTTP Error 429: Too Many Requests
+  200/797 sent; last: '{\n  "class_name": "Pied-billed Grebe"\n}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  225/797 sent; last: '{"class_name": "Common Murre"}'
+  250/797 sent; last: '{"class_name": "Ring-billed Gull"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  275/797 sent; last: '{"class_name": "Rufous Hummingbird"}'
+  300/797 sent; last: '{\n  "class_name": "Tropical Kingbird"\n}'
+  325/797 sent; last: '{\n    "class_name": "Black-legged kittiwake"\n}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  350/797 sent; last: '{"class_name": "Northern Mockingbird"}'
+  375/797 sent; last: '{\n    "class_name": "Wood Thrush"\n}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  400/797 sent; last: '{"class_name": "Atlantic Puffin"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  425/797 sent; last: '{\n  "class_name": "Vesper Sparrow"\n}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  450/797 sent; last: '{"class_name": "House Sparrow"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  475/797 sent; last: '{"class_name":"Savannah Sparrow"}'
+  500/797 sent; last: '{"class_name": "Song Sparrow"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  525/797 sent; last: '{"class_name": "White-throated Sparrow"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  550/797 sent; last: '{"class_name": "Barn Swallow"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  575/797 sent; last: '{"class_name": "Common Tern"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  600/797 sent; last: '{"class_name": "Ruby-crowned Kinglet"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  625/797 sent; last: '{"class_name": "Chestnut-sided Warbler"}'
+  650/797 sent; last: '{"class_name": "Hooded Warbler"}'
+  675/797 sent; last: '{\n  "class_name": "Yellow Warbler"\n}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  700/797 sent; last: '{"class_name": "Yellow Warbler"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  725/797 sent; last: '{"class_name": "Northern Waterthrush"}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  750/797 sent; last: '{\n    "class_name": "Pileated Woodpecker"\n}'
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  775/797 sent; last: '{"class_name": "Cactus Wren"}'
+  797/797 sent; last: '{"class_name": "Common Yellowthroat"}'
+
+[exited with code 0]

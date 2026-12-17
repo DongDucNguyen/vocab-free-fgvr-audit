@@ -1,0 +1,24 @@
+{
+  "models": [
+    {
+      "name": "nexus-qwen35-9b-q8:latest",
+      "model": "nexus-qwen35-9b-q8:latest",
+      "size": 9075855194,
+      "digest": "26b9b56f8affdf3834ce9f1a0d4bb85f12fc5d0546262a0605b2e08a752d01d2",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen35",
+        "families": [
+          "qwen35"
+        ],
+        "parameter_size": "9.0B",
+        "quantization_level": "Q8_0"
+      },
+      "expires_at": "2026-11-13T06:22:07.1007443+07:00",
+      "size_vram": 9075855194,
+      "context_length": 8192,
+      "runner": "llamacpp"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "labeler": "Claude (AI) synonym lists v1; rule-based matching; needs expert/Wikidata check",
+  "api_calls": 0,
+  "datasets": {
+    "flowers": {
+      "images": 306,
+      "classes": 102,
+      "published_json_sha256": "7aef72cbd38b1a9ac44e9c2a9fdb77d4396c29513b00e60dddacc79fbf3f1a5a",
+      "exact_percent": 19.281045751633986,
+      "exact_or_synonym_percent": 47.712418300653596,
+      "mean_sbert_gt": 0.577206862745098,
+      "mean_sbert_multi": 0.8162127450980393,
+      "synonym_counts": {
+        "scientific": 118,
+        "common": 186,
+        "broader": 98,
+        "ambiguous": 32
+      },
+      "low_confidence_entries": [
+        "Prince Of Wales Feathers",
+        "Cape Flower",
+        "Bolero Deep Blue",
+        "Mallow",
+        "Bromelia"
+      ],
+      "categories": {
+        "dung": {
+          "images": 59,
+          "percent": 19.281045751633986,
+          "mean_sbert_gt": 0.9908694915254238,
+          "mean_sbert_multi": 0.9908694915254238
+        },
+        "dong_nghia": {
+          "images": 87,
+          "percent": 28.431372549019606,
+          "mean_sbert_gt": 0.5067218390804598,
+          "mean_sbert_multi": 0.9805459770114943
+        },
+        "hep_hon": {
+          "images": 72,
+          "percent": 23.529411764705884,
+          "mean_sbert_gt": 0.550861111111111,
+          "mean_sbert_multi": 0.7701333333333333
+        },
+        "rong_hon": {
+          "images": 17,
+          "percent": 5.555555555555555,
+          "mean_sbert_gt": 0.5088999999999999,
+          "mean_sbert_multi": 0.6788705882352941
+        },
+        "cung_chi": {
+          "images": 20,
+          "percent": 6.5359477124183005,
+          "mean_sbert_gt": 0.34535,
+          "mean_sbert_multi": 0.748575
+        },
+        "chua_ro": {
+          "images": 22,
+          "percent": 7.189542483660131,
+          "mean_sbert_gt": 0.3388727272727273,
+          "mean_sbert_multi": 0.47403181818181805
+        },
+        "sai": {
+          "images": 29,
+          "percent": 9.477124183006536,
+          "mean_sbert_gt": 0.3932310344827586,
+          "mean_sbert_multi": 0.46902413793103453
+        }
+      }
+    },
+    "cars": {
+      "images": 588,
+      "classes": 196,
+      "published_json_sha256": "55d7b21a245d733f962e9f59584d2f984ac370cb7e7581f51de26ab41d247dcb",
+      "exact_percent": 6.292517006802721,
+      "exact_or_synonym_percent": 57.993197278911566,
+      "mean_sbert_gt": 0.8795947278911566,
+      "mean_sbert_multi": 0.8893265306122449,
+      "synonym_counts": {
+        "names": 264,
+        "twins": 24,
+        "broader": 65,
+        "alt_names": 37
+      },
+      "low_confidence_entries": [
+        "Dodge Caliber Wagon 2012",
+        "Dodge Caliber Wagon 2007"
+      ],
+      "categories": {
+        "dung": {
+          "images": 37,
+          "percent": 6.292517006802721,
+          "mean_sbert_gt": 0.9963027027027027,
+          "mean_sbert_multi": 0.9963027027027027
+        },
+        "dong_nghia": {
+          "images": 304,
+          "percent": 51.70068027210884,
+          "mean_sbert_gt": 0.9207348684210528,
+          "mean_sbert_multi": 0.9343634868421054
+        },
+        "cung_dong": {
+          "images": 63,
+          "percent": 10.714285714285714,
+          "mean_sbert_gt": 0.8340269841269842,
+          "mean_sbert_multi": 0.8473714285714287
+        },
+        "sai_doi": {
+          "images": 61,
+          "percent": 10.374149659863946,
+          "mean_sbert_gt": 0.876260655737705,
+          "mean_sbert_multi": 0.8766344262295082
+        },
+        "sai_kieu": {
+          "images": 43,
+          "percent": 7.312925170068027,
+          "mean_sbert_gt": 0.8530162790697677,
+          "mean_sbert_multi": 0.8595534883720931
+        },
+        "sai": {
+          "images": 80,
+          "percent": 13.605442176870747,
+          "mean_sbert_gt": 0.7219975,
+          "mean_sbert_multi": 0.72743
+        }
+      }
+    }
+  }
+}

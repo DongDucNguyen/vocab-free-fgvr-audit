@@ -1,0 +1,545 @@
+{
+  "bootstrap_cACC_gain": {
+    "replicates": 500,
+    "seed": 20261113,
+    "percentile_95_interval": [
+      2.4322703733987443,
+      3.953597710547831
+    ],
+    "unit": "paired test image, averaged over 10 fixed augmentation seeds; Hungarian recomputed",
+    "limitation": "Conditional on this split, vocabulary and selected configurations; not a correction for validation selection or dataset shift."
+  },
+  "per_class": [
+    {
+      "class": "Ragdoll",
+      "test_images": 100,
+      "baseline_cluster_recall": 51.300000000000004,
+      "improved_cluster_recall": 37.3,
+      "baseline_sACC": 69.56541836261749,
+      "improved_sACC": 70.48901557922363,
+      "predicted_names_seed1": {
+        "Ragdoll Cat": 45,
+        "Ragdoll Kitten": 38,
+        "Siamese Cat": 8,
+        "Persian Cat": 5,
+        "British Shorthair Cat": 3
+      },
+      "change": -14.000000000000007
+    },
+    {
+      "class": "American Bulldog",
+      "test_images": 100,
+      "baseline_cluster_recall": 46.0,
+      "improved_cluster_recall": 43.2,
+      "baseline_sACC": 82.15207517147064,
+      "improved_sACC": 82.16782569885254,
+      "predicted_names_seed1": {
+        "American Staffordshire Terrier": 44,
+        "English Bulldog": 43,
+        "Boxer Dog": 11,
+        "Staffordshire Bull Terrier": 1,
+        "English Setter": 1
+      },
+      "change": -2.799999999999997
+    },
+    {
+      "class": "Birman",
+      "test_images": 100,
+      "baseline_cluster_recall": 44.4,
+      "improved_cluster_recall": 53.400000000000006,
+      "baseline_sACC": 24.335471093654633,
+      "improved_sACC": 24.684198796749115,
+      "predicted_names_seed1": {
+        "Ragdoll Cat": 52,
+        "Siamese Cat": 30,
+        "Ragdoll Kitten": 15,
+        "Persian Cat": 3
+      },
+      "change": 9.000000000000007
+    },
+    {
+      "class": "Newfoundland",
+      "test_images": 100,
+      "baseline_cluster_recall": 59.099999999999994,
+      "improved_cluster_recall": 64.60000000000001,
+      "baseline_sACC": 48.517790734767914,
+      "improved_sACC": 50.79564958810806,
+      "predicted_names_seed1": {
+        "Newfoundland Dog": 64,
+        "Flat Coated Retriever": 32,
+        "Leonberger": 4
+      },
+      "change": 5.500000000000014
+    },
+    {
+      "class": "Chihuahua",
+      "test_images": 100,
+      "baseline_cluster_recall": 72.7,
+      "improved_cluster_recall": 79.7,
+      "baseline_sACC": 85.93593716621399,
+      "improved_sACC": 89.49434995651245,
+      "predicted_names_seed1": {
+        "Chihuahua": 79,
+        "Miniature Pinscher": 15,
+        "Pomeranian Dog": 3,
+        "Jack Russell Terrier": 2,
+        "Japanese Chin": 1
+      },
+      "change": 7.0
+    },
+    {
+      "class": "Bengal",
+      "test_images": 100,
+      "baseline_cluster_recall": 80.9,
+      "improved_cluster_recall": 79.9,
+      "baseline_sACC": 60.56152701377868,
+      "improved_sACC": 60.375962853431695,
+      "predicted_names_seed1": {
+        "Bengal Cat": 80,
+        "Egyptian Mau": 10,
+        "Abyssinian Cat": 10
+      },
+      "change": -1.0
+    },
+    {
+      "class": "Egyptian Mau",
+      "test_images": 97,
+      "baseline_cluster_recall": 76.90721649484537,
+      "improved_cluster_recall": 82.68041237113401,
+      "baseline_sACC": 82.38414764404297,
+      "improved_sACC": 86.6805899143219,
+      "predicted_names_seed1": {
+        "Egyptian Mau": 80,
+        "Bengal Cat": 8,
+        "British Shorthair Cat": 4,
+        "Abyssinian Cat": 4,
+        "Russian Blue": 1
+      },
+      "change": 5.773195876288639
+    },
+    {
+      "class": "Beagle",
+      "test_images": 100,
+      "baseline_cluster_recall": 88.0,
+      "improved_cluster_recall": 82.89999999999999,
+      "baseline_sACC": 95.25972187519073,
+      "improved_sACC": 93.50312352180481,
+      "predicted_names_seed1": {
+        "Beagle": 83,
+        "Basset Hound": 12,
+        "Jack Russell Terrier": 4,
+        "German Shorthaired Pointer": 1
+      },
+      "change": -5.1000000000000085
+    },
+    {
+      "class": "Staffordshire Bull Terrier",
+      "test_images": 89,
+      "baseline_cluster_recall": 79.88764044943821,
+      "improved_cluster_recall": 83.14606741573034,
+      "baseline_sACC": 97.27077662944794,
+      "improved_sACC": 98.08261215686798,
+      "predicted_names_seed1": {
+        "Staffordshire Bull Terrier": 74,
+        "American Staffordshire Terrier": 13,
+        "English Bulldog": 1,
+        "Jack Russell Terrier": 1
+      },
+      "change": 3.2584269662921344
+    },
+    {
+      "class": "Maine Coon",
+      "test_images": 100,
+      "baseline_cluster_recall": 70.7,
+      "improved_cluster_recall": 85.5,
+      "baseline_sACC": 83.40745508670807,
+      "improved_sACC": 91.9168746471405,
+      "predicted_names_seed1": {
+        "Maine Coon": 87,
+        "Persian Cat": 4,
+        "British Shorthair Cat": 3,
+        "Abyssinian Cat": 3,
+        "Egyptian Mau": 2
+      },
+      "change": 14.799999999999997
+    },
+    {
+      "class": "English Cocker Spaniel",
+      "test_images": 100,
+      "baseline_cluster_recall": 85.1,
+      "improved_cluster_recall": 87.5,
+      "baseline_sACC": 96.49888753890991,
+      "improved_sACC": 95.05694806575775,
+      "predicted_names_seed1": {
+        "English Cocker Spaniel": 88,
+        "Cocker Spaniel": 5,
+        "Havanese": 3,
+        "English Setter": 3,
+        "Flat Coated Retriever": 1
+      },
+      "change": 2.4000000000000057
+    },
+    {
+      "class": "British Shorthair",
+      "test_images": 100,
+      "baseline_cluster_recall": 53.5,
+      "improved_cluster_recall": 89.0,
+      "baseline_sACC": 88.7848436832428,
+      "improved_sACC": 78.50505113601685,
+      "predicted_names_seed1": {
+        "British Shorthair Cat": 89,
+        "Russian Blue": 9,
+        "Bombay Cat": 1,
+        "Persian Cat": 1
+      },
+      "change": 35.5
+    },
+    {
+      "class": "Persian",
+      "test_images": 100,
+      "baseline_cluster_recall": 84.89999999999999,
+      "improved_cluster_recall": 89.0,
+      "baseline_sACC": 57.09971785545349,
+      "improved_sACC": 58.31348896026611,
+      "predicted_names_seed1": {
+        "Persian Cat": 89,
+        "British Shorthair Cat": 8,
+        "Bombay Cat": 1,
+        "Ragdoll Cat": 1,
+        "Ragdoll Kitten": 1
+      },
+      "change": 4.1000000000000085
+    },
+    {
+      "class": "American Pit Bull Terrier",
+      "test_images": 100,
+      "baseline_cluster_recall": 89.2,
+      "improved_cluster_recall": 89.3,
+      "baseline_sACC": 79.86504912376404,
+      "improved_sACC": 79.86755192279816,
+      "predicted_names_seed1": {
+        "American Staffordshire Terrier": 89,
+        "Staffordshire Bull Terrier": 7,
+        "German Shorthaired Pointer": 2,
+        "Flat Coated Retriever": 1,
+        "Boxer Dog": 1
+      },
+      "change": 0.09999999999999432
+    },
+    {
+      "class": "Abyssinian",
+      "test_images": 98,
+      "baseline_cluster_recall": 85.10204081632654,
+      "improved_cluster_recall": 89.79591836734694,
+      "baseline_sACC": 71.79291665554047,
+      "improved_sACC": 73.507120013237,
+      "predicted_names_seed1": {
+        "Abyssinian Cat": 88,
+        "Egyptian Mau": 4,
+        "Siamese Cat": 3,
+        "British Shorthair Cat": 3
+      },
+      "change": 4.693877551020407
+    },
+    {
+      "class": "English Setter",
+      "test_images": 100,
+      "baseline_cluster_recall": 75.7,
+      "improved_cluster_recall": 90.4,
+      "baseline_sACC": 85.00682473182678,
+      "improved_sACC": 94.2545485496521,
+      "predicted_names_seed1": {
+        "English Setter": 90,
+        "English Cocker Spaniel": 9,
+        "St. Bernard": 1
+      },
+      "change": 14.700000000000003
+    },
+    {
+      "class": "Boxer",
+      "test_images": 99,
+      "baseline_cluster_recall": 92.62626262626263,
+      "improved_cluster_recall": 90.9090909090909,
+      "baseline_sACC": 77.60935425758362,
+      "improved_sACC": 76.95736289024353,
+      "predicted_names_seed1": {
+        "Boxer Dog": 90,
+        "American Staffordshire Terrier": 4,
+        "English Bulldog": 4,
+        "Staffordshire Bull Terrier": 1
+      },
+      "change": -1.7171717171717233
+    },
+    {
+      "class": "Russian Blue",
+      "test_images": 100,
+      "baseline_cluster_recall": 87.1,
+      "improved_cluster_recall": 93.5,
+      "baseline_sACC": 90.78371226787567,
+      "improved_sACC": 95.1597809791565,
+      "predicted_names_seed1": {
+        "Russian Blue": 93,
+        "British Shorthair Cat": 5,
+        "Siamese Cat": 2
+      },
+      "change": 6.400000000000006
+    },
+    {
+      "class": "Leonberger",
+      "test_images": 100,
+      "baseline_cluster_recall": 92.80000000000001,
+      "improved_cluster_recall": 95.0,
+      "baseline_sACC": 94.80415463447571,
+      "improved_sACC": 96.51817083358765,
+      "predicted_names_seed1": {
+        "Leonberger": 95,
+        "Keeshond": 5
+      },
+      "change": 2.1999999999999886
+    },
+    {
+      "class": "Saint Bernard",
+      "test_images": 100,
+      "baseline_cluster_recall": 84.8,
+      "improved_cluster_recall": 95.0,
+      "baseline_sACC": 94.59514260292053,
+      "improved_sACC": 98.10572683811188,
+      "predicted_names_seed1": {
+        "Saint Bernard": 95,
+        "Great Pyrenees": 1,
+        "Pomeranian Dog": 1,
+        "English Bulldog": 1,
+        "English Cocker Spaniel": 1
+      },
+      "change": 10.200000000000003
+    },
+    {
+      "class": "Miniature Pinscher",
+      "test_images": 100,
+      "baseline_cluster_recall": 91.4,
+      "improved_cluster_recall": 95.7,
+      "baseline_sACC": 95.33233404159546,
+      "improved_sACC": 97.61644005775452,
+      "predicted_names_seed1": {
+        "Miniature Pinscher": 96,
+        "Staffordshire Bull Terrier": 1,
+        "Chihuahua": 1,
+        "American Staffordshire Terrier": 1,
+        "Jack Russell Terrier": 1
+      },
+      "change": 4.299999999999997
+    },
+    {
+      "class": "Wheaten Terrier",
+      "test_images": 100,
+      "baseline_cluster_recall": 94.3,
+      "improved_cluster_recall": 96.0,
+      "baseline_sACC": 77.8872412443161,
+      "improved_sACC": 78.45154404640198,
+      "predicted_names_seed1": {
+        "Soft Coated Wheaten Terrier": 96,
+        "Havanese": 2,
+        "Great Pyrenees": 1,
+        "Komondor": 1
+      },
+      "change": 1.7000000000000028
+    },
+    {
+      "class": "Yorkshire Terrier",
+      "test_images": 100,
+      "baseline_cluster_recall": 98.0,
+      "improved_cluster_recall": 96.5,
+      "baseline_sACC": 98.7224817276001,
+      "improved_sACC": 97.97526895999908,
+      "predicted_names_seed1": {
+        "Yorkshire Terrier": 96,
+        "Havanese": 3,
+        "Soft Coated Wheaten Terrier": 1
+      },
+      "change": -1.5
+    },
+    {
+      "class": "Keeshond",
+      "test_images": 99,
+      "baseline_cluster_recall": 96.96969696969697,
+      "improved_cluster_recall": 96.96969696969697,
+      "baseline_sACC": 97.37017750740051,
+      "improved_sACC": 97.37018346786499,
+      "predicted_names_seed1": {
+        "Keeshond": 96,
+        "Pomeranian Dog": 3
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Havanese",
+      "test_images": 100,
+      "baseline_cluster_recall": 96.89999999999999,
+      "improved_cluster_recall": 97.0,
+      "baseline_sACC": 97.9731947183609,
+      "improved_sACC": 97.85154461860657,
+      "predicted_names_seed1": {
+        "Havanese": 97,
+        "Scottish Terrier": 1,
+        "Yorkshire Terrier": 1,
+        "Soft Coated Wheaten Terrier": 1
+      },
+      "change": 0.10000000000000853
+    },
+    {
+      "class": "Siamese",
+      "test_images": 100,
+      "baseline_cluster_recall": 97.0,
+      "improved_cluster_recall": 97.0,
+      "baseline_sACC": 87.75651454925537,
+      "improved_sACC": 87.75651454925537,
+      "predicted_names_seed1": {
+        "Siamese Cat": 97,
+        "Ragdoll Kitten": 2,
+        "Ragdoll Cat": 1
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Great Pyrenees",
+      "test_images": 100,
+      "baseline_cluster_recall": 96.3,
+      "improved_cluster_recall": 97.6,
+      "baseline_sACC": 97.90098488330841,
+      "improved_sACC": 98.470778465271,
+      "predicted_names_seed1": {
+        "Great Pyrenees": 98,
+        "Leonberger": 1,
+        "Soft Coated Wheaten Terrier": 1
+      },
+      "change": 1.2999999999999972
+    },
+    {
+      "class": "Bombay",
+      "test_images": 88,
+      "baseline_cluster_recall": 97.72727272727273,
+      "improved_cluster_recall": 97.72727272727273,
+      "baseline_sACC": 63.384366035461426,
+      "improved_sACC": 63.384366035461426,
+      "predicted_names_seed1": {
+        "Bombay Cat": 86,
+        "Russian Blue": 2
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Basset Hound",
+      "test_images": 100,
+      "baseline_cluster_recall": 95.7,
+      "improved_cluster_recall": 98.0,
+      "baseline_sACC": 98.46650183200836,
+      "improved_sACC": 99.30760860443115,
+      "predicted_names_seed1": {
+        "Basset Hound": 98,
+        "Beagle": 2
+      },
+      "change": 2.299999999999997
+    },
+    {
+      "class": "Pug",
+      "test_images": 100,
+      "baseline_cluster_recall": 98.9,
+      "improved_cluster_recall": 98.0,
+      "baseline_sACC": 99.5390909910202,
+      "improved_sACC": 99.1619884967804,
+      "predicted_names_seed1": {
+        "Pug": 98,
+        "Boxer Dog": 2
+      },
+      "change": -0.9000000000000057
+    },
+    {
+      "class": "Samoyed",
+      "test_images": 100,
+      "baseline_cluster_recall": 97.2,
+      "improved_cluster_recall": 98.0,
+      "baseline_sACC": 60.044466257095344,
+      "improved_sACC": 60.3309690952301,
+      "predicted_names_seed1": {
+        "Samoyed Dog": 98,
+        "Great Pyrenees": 2
+      },
+      "change": 0.7999999999999972
+    },
+    {
+      "class": "German Shorthaired",
+      "test_images": 100,
+      "baseline_cluster_recall": 92.0,
+      "improved_cluster_recall": 99.0,
+      "baseline_sACC": 77.70357131958008,
+      "improved_sACC": 80.07749319076538,
+      "predicted_names_seed1": {
+        "German Shorthaired Pointer": 99,
+        "American Staffordshire Terrier": 1
+      },
+      "change": 7.0
+    },
+    {
+      "class": "Japanese Chin",
+      "test_images": 100,
+      "baseline_cluster_recall": 99.0,
+      "improved_cluster_recall": 99.0,
+      "baseline_sACC": 99.27449226379395,
+      "improved_sACC": 99.27449226379395,
+      "predicted_names_seed1": {
+        "Japanese Chin": 99,
+        "Pomeranian Dog": 1
+      },
+      "change": 0.0
+    },
+    {
+      "class": "Shiba Inu",
+      "test_images": 100,
+      "baseline_cluster_recall": 98.0,
+      "improved_cluster_recall": 99.0,
+      "baseline_sACC": 99.10633563995361,
+      "improved_sACC": 99.5531678199768,
+      "predicted_names_seed1": {
+        "Shiba Inu": 99,
+        "Samoyed Dog": 1
+      },
+      "change": 1.0
+    },
+    {
+      "class": "Sphynx",
+      "test_images": 100,
+      "baseline_cluster_recall": 98.9,
+      "improved_cluster_recall": 99.8,
+      "baseline_sACC": 83.07887554168701,
+      "improved_sACC": 83.58080267906189,
+      "predicted_names_seed1": {
+        "Sphynx Cat": 100
+      },
+      "change": 0.8999999999999915
+    },
+    {
+      "class": "Pomeranian",
+      "test_images": 100,
+      "baseline_cluster_recall": 99.0,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 93.67024302482605,
+      "improved_sACC": 94.00330185890198,
+      "predicted_names_seed1": {
+        "Pomeranian Dog": 100
+      },
+      "change": 1.0
+    },
+    {
+      "class": "Scottish Terrier",
+      "test_images": 99,
+      "baseline_cluster_recall": 99.0909090909091,
+      "improved_cluster_recall": 100.0,
+      "baseline_sACC": 99.81868267059326,
+      "improved_sACC": 100.0,
+      "predicted_names_seed1": {
+        "Scottish Terrier": 99
+      },
+      "change": 0.9090909090909065
+    }
+  ]
+}

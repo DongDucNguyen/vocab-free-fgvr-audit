@@ -1,0 +1,90 @@
+{
+  "birds": {
+    "runs": [
+      {
+        "rep": "r1",
+        "meta": "bird / species",
+        "names": 244,
+        "cACC": 58.08249913703831,
+        "cACC_seed_sd": 0.12473702447379717,
+        "sACC": 76.09432518482208,
+        "cost_usd": 0.1379334
+      },
+      {
+        "rep": "r2",
+        "meta": "bird / species",
+        "names": 242,
+        "cACC": 57.7821884708319,
+        "cACC_seed_sd": 0.1751526431683492,
+        "sACC": 75.70895493030548,
+        "cost_usd": 0.149636
+      },
+      {
+        "rep": "r3",
+        "meta": "bird / species",
+        "names": 243,
+        "cACC": 58.177424922333444,
+        "cACC_seed_sd": 0.22159434171732093,
+        "sACC": 75.8364588022232,
+        "cost_usd": 0.14965
+      }
+    ],
+    "aggregate": {
+      "n": 3,
+      "cACC_mean": 58.01403751006789,
+      "cACC_sd_between_runs": 0.206320645899682,
+      "cACC_min": 57.7821884708319,
+      "cACC_max": 58.177424922333444,
+      "sACC_mean": 75.87991297245026,
+      "sACC_sd_between_runs": 0.19632564007062017,
+      "runs_within_1_5_of_table1": 3,
+      "distinct_meta": [
+        "bird / species"
+      ]
+    }
+  },
+  "pets": {
+    "runs": [
+      {
+        "rep": "r1",
+        "meta": "animal / species",
+        "names": 50,
+        "cACC": 79.34041973289725,
+        "cACC_seed_sd": 0.26920200581501086,
+        "sACC": 81.57800853252411,
+        "cost_usd": 0.0282198
+      },
+      {
+        "rep": "r2",
+        "meta": "animal / species",
+        "names": 48,
+        "cACC": 81.63804851458164,
+        "cACC_seed_sd": 0.2521184307027329,
+        "sACC": 81.39089167118073,
+        "cost_usd": 0.0302756
+      },
+      {
+        "rep": "r3",
+        "meta": "animal / species",
+        "names": 47,
+        "cACC": 80.22349414009267,
+        "cACC_seed_sd": 0.16613615990787617,
+        "sACC": 81.85730338096619,
+        "cost_usd": 0.0299122
+      }
+    ],
+    "aggregate": {
+      "n": 3,
+      "cACC_mean": 80.40065412919051,
+      "cACC_sd_between_runs": 1.1590141288651281,
+      "cACC_min": 79.34041973289725,
+      "cACC_max": 81.63804851458164,
+      "sACC_mean": 81.60873452822368,
+      "sACC_sd_between_runs": 0.23471905731117493,
+      "runs_within_1_5_of_table1": 0,
+      "distinct_meta": [
+        "animal / species"
+      ]
+    }
+  }
+}

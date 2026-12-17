@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "L14_clip_ensemble_voted_dot_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 72.75,
+    "cACC_std": 0.0,
+    "sACC_mean": 79.25288677215576,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_clip_ensemble_voted_cos_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 72.75,
+    "cACC_std": 0.0,
+    "sACC_mean": 79.25288677215576,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_clip_ensemble_voted_cos_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 72.59166666666667,
+    "cACC_std": 0.12076147288491666,
+    "sACC_mean": 79.02103662490845,
+    "sACC_std": 0.05721417600632858
+  },
+  {
+    "id": "L14_clip_ensemble_all_cos_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 72.59166666666667,
+    "cACC_std": 0.12076147288491666,
+    "sACC_mean": 79.02103662490845,
+    "sACC_std": 0.05721417600632858
+  },
+  {
+    "id": "L14_clip_ensemble_voted_dot_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 72.375,
+    "cACC_std": 0.11947673982003411,
+    "sACC_mean": 78.91870319843292,
+    "sACC_std": 0.034120164410694806
+  },
+  {
+    "id": "L14_clip_ensemble_all_dot_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 72.375,
+    "cACC_std": 0.11947673982003411,
+    "sACC_mean": 78.91870319843292,
+    "sACC_std": 0.034120164410694806
+  },
+  {
+    "id": "L14_clip_ensemble_all_dot_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 72.0,
+    "cACC_std": 0.0,
+    "sACC_mean": 79.1289210319519,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_clip_ensemble_all_cos_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 72.0,
+    "cACC_std": 0.0,
+    "sACC_mean": 79.1289210319519,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_legacy_ensemble_voted_cos_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 71.79166666666666,
+    "cACC_std": 0.119476739820033,
+    "sACC_mean": 78.60584259033203,
+    "sACC_std": 0.05609155393585103
+  },
+  {
+    "id": "L14_legacy_ensemble_all_cos_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 71.79166666666666,
+    "cACC_std": 0.119476739820033,
+    "sACC_mean": 78.60584259033203,
+    "sACC_std": 0.05609155393585103
+  },
+  {
+    "id": "L14_legacy_ensemble_voted_dot_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 71.725,
+    "cACC_std": 0.15738017193572548,
+    "sACC_mean": 78.50841999053955,
+    "sACC_std": 0.07591622110549022
+  },
+  {
+    "id": "L14_legacy_ensemble_all_dot_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 71.64166666666667,
+    "cACC_std": 0.15738017193572698,
+    "sACC_mean": 78.44908714294434,
+    "sACC_std": 0.07591745764982666
+  },
+  {
+    "id": "L14_legacy_ensemble_voted_dot_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 71.58333333333334,
+    "cACC_std": 1.4979556132593925e-14,
+    "sACC_mean": 78.63766551017761,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_legacy_ensemble_voted_cos_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 71.58333333333334,
+    "cACC_std": 1.4979556132593925e-14,
+    "sACC_mean": 78.63766551017761,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_legacy_ensemble_all_dot_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 71.08333333333334,
+    "cACC_std": 1.4979556132593925e-14,
+    "sACC_mean": 78.46792936325073,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_legacy_ensemble_all_cos_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 71.08333333333334,
+    "cACC_std": 1.4979556132593925e-14,
+    "sACC_mean": 78.46792936325073,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_clip_ensemble_voted_cos_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 70.66666666666666,
+    "cACC_std": 0.25760051376377074,
+    "sACC_mean": 77.78113722801208,
+    "sACC_std": 0.13583199727769601
+  },
+  {
+    "id": "L14_clip_ensemble_all_cos_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 70.66666666666666,
+    "cACC_std": 0.25760051376377074,
+    "sACC_mean": 77.78113722801208,
+    "sACC_std": 0.13583199727769601
+  },
+  {
+    "id": "L14_legacy_ensemble_voted_cos_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 69.38333333333333,
+    "cACC_std": 0.20861092617242938,
+    "sACC_mean": 77.68614649772644,
+    "sACC_std": 0.10787948507306437
+  },
+  {
+    "id": "L14_legacy_ensemble_all_cos_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 69.38333333333333,
+    "cACC_std": 0.20861092617242938,
+    "sACC_mean": 77.68614649772644,
+    "sACC_std": 0.10787948507306437
+  },
+  {
+    "id": "L14_clip_ensemble_voted_dot_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 69.35000000000001,
+    "cACC_std": 0.2799911815189811,
+    "sACC_mean": 77.2282326221466,
+    "sACC_std": 0.1327577699203164
+  },
+  {
+    "id": "L14_clip_ensemble_all_dot_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 69.35000000000001,
+    "cACC_std": 0.2799911815189811,
+    "sACC_mean": 77.2282326221466,
+    "sACC_std": 0.1327577699203164
+  },
+  {
+    "id": "L14_legacy_ensemble_voted_dot_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 69.04166666666667,
+    "cACC_std": 0.23975939585600461,
+    "sACC_mean": 77.38774597644806,
+    "sACC_std": 0.12146498544918932
+  },
+  {
+    "id": "L14_legacy_ensemble_all_dot_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 69.04166666666667,
+    "cACC_std": 0.23975939585600461,
+    "sACC_mean": 77.38774597644806,
+    "sACC_std": 0.12146498544918932
+  },
+  {
+    "id": "L14_clip_raw_voted_cos_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 67.98333333333332,
+    "cACC_std": 0.17480147469502452,
+    "sACC_mean": 76.5410315990448,
+    "sACC_std": 0.07472805929445965
+  },
+  {
+    "id": "L14_clip_raw_all_cos_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 67.98333333333332,
+    "cACC_std": 0.17480147469502452,
+    "sACC_mean": 76.5410315990448,
+    "sACC_std": 0.07472805929445965
+  },
+  {
+    "id": "L14_legacy_raw_voted_cos_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 67.73333333333333,
+    "cACC_std": 0.1610152971798851,
+    "sACC_mean": 76.17491841316223,
+    "sACC_std": 0.07076458153197554
+  },
+  {
+    "id": "L14_legacy_raw_all_cos_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 67.73333333333333,
+    "cACC_std": 0.1610152971798851,
+    "sACC_mean": 76.17491841316223,
+    "sACC_std": 0.07076458153197554
+  },
+  {
+    "id": "L14_clip_raw_voted_dot_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 67.59166666666667,
+    "cACC_std": 0.12699032722957962,
+    "sACC_mean": 76.33557558059692,
+    "sACC_std": 0.07609221632446134
+  },
+  {
+    "id": "L14_clip_raw_all_dot_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 67.50833333333334,
+    "cACC_std": 0.12699032722958004,
+    "sACC_mean": 76.27624332904816,
+    "sACC_std": 0.07609080692156696
+  },
+  {
+    "id": "L14_clip_raw_voted_dot_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 67.25,
+    "cACC_std": 0.0,
+    "sACC_mean": 76.0743260383606,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_clip_raw_voted_cos_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 67.25,
+    "cACC_std": 0.0,
+    "sACC_mean": 76.0743260383606,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_legacy_raw_voted_dot_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 67.225,
+    "cACC_std": 0.17145888180012114,
+    "sACC_mean": 75.94238877296448,
+    "sACC_std": 0.06916463379400593
+  },
+  {
+    "id": "L14_legacy_raw_voted_cos_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 67.15,
+    "cACC_std": 0.22152668930418964,
+    "sACC_mean": 75.98577976226807,
+    "sACC_std": 0.07490200684560464
+  },
+  {
+    "id": "L14_legacy_raw_all_cos_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 67.15,
+    "cACC_std": 0.22152668930418964,
+    "sACC_mean": 75.98577976226807,
+    "sACC_std": 0.07490200684560464
+  },
+  {
+    "id": "L14_legacy_raw_all_dot_a0.9",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 67.14166666666667,
+    "cACC_std": 0.17145888180012397,
+    "sACC_mean": 75.8830577135086,
+    "sACC_std": 0.06916639357516745
+  },
+  {
+    "id": "L14_legacy_raw_voted_dot_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 66.91666666666666,
+    "cACC_std": 1.4979556132593925e-14,
+    "sACC_mean": 75.67424774169922,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_legacy_raw_voted_cos_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 66.91666666666666,
+    "cACC_std": 1.4979556132593925e-14,
+    "sACC_mean": 75.67424774169922,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_clip_raw_voted_cos_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 66.91666666666666,
+    "cACC_std": 0.14163943093313136,
+    "sACC_mean": 75.77305614948273,
+    "sACC_std": 0.09023283845190552
+  },
+  {
+    "id": "L14_clip_raw_all_dot_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 66.91666666666666,
+    "cACC_std": 1.4979556132593925e-14,
+    "sACC_mean": 76.15272998809814,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_clip_raw_all_cos_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 66.91666666666666,
+    "cACC_std": 0.14163943093313136,
+    "sACC_mean": 75.77305614948273,
+    "sACC_std": 0.09023283845190552
+  },
+  {
+    "id": "L14_clip_raw_all_cos_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 66.91666666666666,
+    "cACC_std": 1.4979556132593925e-14,
+    "sACC_mean": 76.1160671710968,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_legacy_raw_all_dot_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 66.66666666666666,
+    "cACC_std": 0.0,
+    "sACC_mean": 75.87680220603943,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_legacy_raw_all_cos_a1.0",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 66.66666666666666,
+    "cACC_std": 0.0,
+    "sACC_mean": 75.87680220603943,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_clip_ensemble_voted_cos_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 66.425,
+    "cACC_std": 0.2706017528435001,
+    "sACC_mean": 75.43589770793915,
+    "sACC_std": 0.10278838437395452
+  },
+  {
+    "id": "L14_clip_ensemble_all_cos_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 66.425,
+    "cACC_std": 0.2706017528435001,
+    "sACC_mean": 75.43589770793915,
+    "sACC_std": 0.10278838437395452
+  },
+  {
+    "id": "B16_clip_ensemble_voted_dot_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 66.12500000000001,
+    "cACC_std": 0.148292753500434,
+    "sACC_mean": 75.52529156208038,
+    "sACC_std": 0.09305715527528757
+  },
+  {
+    "id": "B16_clip_ensemble_all_dot_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 66.12500000000001,
+    "cACC_std": 0.148292753500434,
+    "sACC_mean": 75.52529156208038,
+    "sACC_std": 0.09305715527528757
+  },
+  {
+    "id": "B16_clip_ensemble_voted_cos_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 66.025,
+    "cACC_std": 0.18860272440853326,
+    "sACC_mean": 75.55545568466187,
+    "sACC_std": 0.1029042956913318
+  },
+  {
+    "id": "B16_clip_ensemble_all_cos_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 66.025,
+    "cACC_std": 0.18860272440853326,
+    "sACC_mean": 75.55545568466187,
+    "sACC_std": 0.1029042956913318
+  },
+  {
+    "id": "L14_legacy_ensemble_voted_cos_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 65.33333333333334,
+    "cACC_std": 0.37060177955906365,
+    "sACC_mean": 75.03831684589386,
+    "sACC_std": 0.1620022308912737
+  },
+  {
+    "id": "L14_legacy_ensemble_all_cos_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 65.33333333333334,
+    "cACC_std": 0.37060177955906365,
+    "sACC_mean": 75.03831684589386,
+    "sACC_std": 0.1620022308912737
+  },
+  {
+    "id": "L14_legacy_raw_voted_dot_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 64.85833333333333,
+    "cACC_std": 0.2486072315029373,
+    "sACC_mean": 74.5475047826767,
+    "sACC_std": 0.10082912530842865
+  },
+  {
+    "id": "L14_legacy_raw_all_dot_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 64.85833333333333,
+    "cACC_std": 0.2486072315029373,
+    "sACC_mean": 74.5475047826767,
+    "sACC_std": 0.10082912530842865
+  },
+  {
+    "id": "L14_clip_raw_voted_dot_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 64.83333333333334,
+    "cACC_std": 0.3068155838107557,
+    "sACC_mean": 74.666548371315,
+    "sACC_std": 0.18236327079358192
+  },
+  {
+    "id": "L14_clip_raw_all_dot_a0.7",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 64.83333333333334,
+    "cACC_std": 0.3068155838107557,
+    "sACC_mean": 74.666548371315,
+    "sACC_std": 0.18236327079358192
+  },
+  {
+    "id": "B16_clip_ensemble_voted_dot_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 64.66666666666666,
+    "cACC_std": 0.0,
+    "sACC_mean": 75.03685355186462,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_clip_ensemble_voted_cos_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 64.66666666666666,
+    "cACC_std": 0.0,
+    "sACC_mean": 75.03685355186462,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_legacy_ensemble_voted_dot_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 64.44166666666668,
+    "cACC_std": 0.1305851030393721,
+    "sACC_mean": 74.43146347999573,
+    "sACC_std": 0.059809755973024514
+  },
+  {
+    "id": "B16_legacy_ensemble_all_dot_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 64.44166666666668,
+    "cACC_std": 0.1305851030393721,
+    "sACC_mean": 74.43146347999573,
+    "sACC_std": 0.059809755973024514
+  },
+  {
+    "id": "B16_legacy_ensemble_voted_cos_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 64.31666666666668,
+    "cACC_std": 0.238306784328084,
+    "sACC_mean": 74.47508037090302,
+    "sACC_std": 0.07422748862413606
+  },
+  {
+    "id": "B16_legacy_ensemble_all_cos_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 64.31666666666668,
+    "cACC_std": 0.238306784328084,
+    "sACC_mean": 74.47508037090302,
+    "sACC_std": 0.07422748862413606
+  },
+  {
+    "id": "B16_clip_ensemble_all_dot_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 64.16666666666666,
+    "cACC_std": 1.4979556132593925e-14,
+    "sACC_mean": 74.6111273765564,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_clip_ensemble_all_cos_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 64.16666666666666,
+    "cACC_std": 1.4979556132593925e-14,
+    "sACC_mean": 74.6111273765564,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_legacy_ensemble_voted_dot_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 64.08333333333334,
+    "cACC_std": 0.0,
+    "sACC_mean": 74.65130686759949,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_legacy_ensemble_voted_cos_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 64.08333333333334,
+    "cACC_std": 0.0,
+    "sACC_mean": 74.65130686759949,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_clip_ensemble_voted_cos_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 63.391666666666666,
+    "cACC_std": 0.34705551553634645,
+    "sACC_mean": 74.02916371822357,
+    "sACC_std": 0.213726178300252
+  },
+  {
+    "id": "B16_clip_ensemble_all_cos_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 63.391666666666666,
+    "cACC_std": 0.34705551553634645,
+    "sACC_mean": 74.02916371822357,
+    "sACC_std": 0.213726178300252
+  },
+  {
+    "id": "B16_legacy_ensemble_all_dot_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 63.333333333333336,
+    "cACC_std": 7.489778066296963e-15,
+    "sACC_mean": 74.12505149841309,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_legacy_ensemble_all_cos_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 63.333333333333336,
+    "cACC_std": 7.489778066296963e-15,
+    "sACC_mean": 74.12505149841309,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_clip_raw_voted_cos_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 63.208333333333336,
+    "cACC_std": 0.3669401337117465,
+    "sACC_mean": 73.83934259414673,
+    "sACC_std": 0.19173523043249024
+  },
+  {
+    "id": "L14_clip_raw_all_cos_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 63.208333333333336,
+    "cACC_std": 0.3669401337117465,
+    "sACC_mean": 73.83934259414673,
+    "sACC_std": 0.19173523043249024
+  },
+  {
+    "id": "L14_legacy_raw_voted_cos_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 62.76666666666667,
+    "cACC_std": 0.3464992473225049,
+    "sACC_mean": 73.86201083660126,
+    "sACC_std": 0.15637479123280168
+  },
+  {
+    "id": "L14_legacy_raw_all_cos_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 62.76666666666667,
+    "cACC_std": 0.3464992473225049,
+    "sACC_mean": 73.86201083660126,
+    "sACC_std": 0.15637479123280168
+  },
+  {
+    "id": "B16_clip_raw_voted_cos_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 62.141666666666666,
+    "cACC_std": 0.1472484253410974,
+    "sACC_mean": 73.0829244852066,
+    "sACC_std": 0.0548933668532508
+  },
+  {
+    "id": "B16_clip_raw_all_cos_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 62.141666666666666,
+    "cACC_std": 0.1472484253410974,
+    "sACC_mean": 73.0829244852066,
+    "sACC_std": 0.0548933668532508
+  },
+  {
+    "id": "B16_clip_raw_voted_dot_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 62.025,
+    "cACC_std": 0.1523985191593923,
+    "sACC_mean": 73.15891087055206,
+    "sACC_std": 0.059188873598149894
+  },
+  {
+    "id": "B16_clip_raw_all_dot_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 61.96666666666666,
+    "cACC_std": 0.1427248064296166,
+    "sACC_mean": 73.11737775802612,
+    "sACC_std": 0.060408470643538235
+  },
+  {
+    "id": "B16_legacy_ensemble_voted_cos_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 61.94166666666666,
+    "cACC_std": 0.33112695711523643,
+    "sACC_mean": 73.41834843158722,
+    "sACC_std": 0.23798296701587157
+  },
+  {
+    "id": "B16_legacy_ensemble_all_cos_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 61.94166666666666,
+    "cACC_std": 0.33112695711523643,
+    "sACC_mean": 73.41834843158722,
+    "sACC_std": 0.23798296701587157
+  },
+  {
+    "id": "B16_legacy_raw_voted_dot_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 61.67500000000001,
+    "cACC_std": 0.13861083277638714,
+    "sACC_mean": 72.65375792980194,
+    "sACC_std": 0.07303141850811933
+  },
+  {
+    "id": "B16_legacy_raw_all_dot_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "cACC_mean": 61.66666666666667,
+    "cACC_std": 0.1469861839480352,
+    "sACC_mean": 72.64747023582458,
+    "sACC_std": 0.07625159920646019
+  },
+  {
+    "id": "B16_clip_raw_voted_dot_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 61.583333333333336,
+    "cACC_std": 0.0,
+    "sACC_mean": 72.56715893745422,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_legacy_ensemble_voted_dot_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 61.56666666666666,
+    "cACC_std": 0.33975299669823666,
+    "sACC_mean": 73.29162120819092,
+    "sACC_std": 0.16315049464998385
+  },
+  {
+    "id": "L14_legacy_ensemble_all_dot_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 61.56666666666666,
+    "cACC_std": 0.33975299669823666,
+    "sACC_mean": 73.29162120819092,
+    "sACC_std": 0.16315049464998385
+  },
+  {
+    "id": "B16_clip_raw_voted_cos_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 61.5,
+    "cACC_std": 0.0,
+    "sACC_mean": 72.54138588905334,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_clip_raw_all_dot_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 61.5,
+    "cACC_std": 0.0,
+    "sACC_mean": 72.7425754070282,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_legacy_raw_voted_cos_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 61.491666666666674,
+    "cACC_std": 0.2167734779458526,
+    "sACC_mean": 72.60348677635193,
+    "sACC_std": 0.1069384904556715
+  },
+  {
+    "id": "B16_legacy_raw_all_cos_a0.9",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.9
+    },
+    "cACC_mean": 61.491666666666674,
+    "cACC_std": 0.2167734779458526,
+    "sACC_mean": 72.60348677635193,
+    "sACC_std": 0.1069384904556715
+  },
+  {
+    "id": "B16_clip_raw_all_cos_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 61.416666666666664,
+    "cACC_std": 0.0,
+    "sACC_mean": 72.66477942466736,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_clip_ensemble_voted_dot_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 61.15833333333334,
+    "cACC_std": 0.3897807234146899,
+    "sACC_mean": 72.5883036851883,
+    "sACC_std": 0.13285604674529944
+  },
+  {
+    "id": "B16_clip_ensemble_all_dot_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 61.15833333333334,
+    "cACC_std": 0.3897807234146899,
+    "sACC_mean": 72.5883036851883,
+    "sACC_std": 0.13285604674529944
+  },
+  {
+    "id": "L14_clip_ensemble_voted_dot_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 60.76666666666667,
+    "cACC_std": 0.4840033669916548,
+    "sACC_mean": 73.00792217254639,
+    "sACC_std": 0.26629056454118305
+  },
+  {
+    "id": "L14_clip_ensemble_all_dot_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 60.76666666666667,
+    "cACC_std": 0.4840033669916548,
+    "sACC_mean": 73.00792217254639,
+    "sACC_std": 0.26629056454118305
+  },
+  {
+    "id": "B16_legacy_ensemble_voted_dot_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 60.666666666666664,
+    "cACC_std": 0.44444444444444403,
+    "sACC_mean": 72.35564470291138,
+    "sACC_std": 0.17666303982042642
+  },
+  {
+    "id": "B16_legacy_ensemble_all_dot_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 60.666666666666664,
+    "cACC_std": 0.44444444444444403,
+    "sACC_mean": 72.35564470291138,
+    "sACC_std": 0.17666303982042642
+  },
+  {
+    "id": "B16_legacy_raw_all_dot_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 60.25,
+    "cACC_std": 0.0,
+    "sACC_mean": 71.82414531707764,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_legacy_raw_all_cos_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 60.25,
+    "cACC_std": 0.0,
+    "sACC_mean": 71.81771993637085,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_clip_raw_voted_cos_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 59.85000000000001,
+    "cACC_std": 0.1916465367851147,
+    "sACC_mean": 71.80581152439117,
+    "sACC_std": 0.11771550549890422
+  },
+  {
+    "id": "B16_clip_raw_all_cos_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 59.85000000000001,
+    "cACC_std": 0.1916465367851147,
+    "sACC_mean": 71.80581152439117,
+    "sACC_std": 0.11771550549890422
+  },
+  {
+    "id": "B16_legacy_raw_voted_dot_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 1.0
+    },
+    "cACC_mean": 59.833333333333336,
+    "cACC_std": 0.0,
+    "sACC_mean": 71.75127267837524,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "B16_legacy_raw_voted_cos_a1.0",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    },
+    "cACC_mean": 59.833333333333336,
+    "cACC_std": 0.0,
+    "sACC_mean": 71.7448353767395,
+    "sACC_std": 0.0
+  },
+  {
+    "id": "L14_legacy_ensemble_voted_cos_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 59.69166666666668,
+    "cACC_std": 0.22239576556942295,
+    "sACC_mean": 72.33673393726349,
+    "sACC_std": 0.16592165854610097
+  },
+  {
+    "id": "L14_legacy_ensemble_all_cos_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 59.69166666666668,
+    "cACC_std": 0.22239576556942295,
+    "sACC_mean": 72.33673393726349,
+    "sACC_std": 0.16592165854610097
+  },
+  {
+    "id": "L14_clip_ensemble_voted_cos_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 59.29166666666667,
+    "cACC_std": 0.2196026152894721,
+    "sACC_mean": 72.2245579957962,
+    "sACC_std": 0.12781260373055062
+  },
+  {
+    "id": "L14_clip_ensemble_all_cos_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 59.29166666666667,
+    "cACC_std": 0.2196026152894721,
+    "sACC_mean": 72.2245579957962,
+    "sACC_std": 0.12781260373055062
+  },
+  {
+    "id": "B16_legacy_raw_voted_cos_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 59.25,
+    "cACC_std": 0.28598972613852924,
+    "sACC_mean": 71.48668766021729,
+    "sACC_std": 0.17935555187082183
+  },
+  {
+    "id": "B16_legacy_raw_all_cos_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.7
+    },
+    "cACC_mean": 59.25,
+    "cACC_std": 0.28598972613852924,
+    "sACC_mean": 71.48668766021729,
+    "sACC_std": 0.17935555187082183
+  },
+  {
+    "id": "L14_legacy_raw_voted_dot_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 58.1,
+    "cACC_std": 0.32820123306093146,
+    "sACC_mean": 71.1562192440033,
+    "sACC_std": 0.21941359333680108
+  },
+  {
+    "id": "L14_legacy_raw_all_dot_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 58.1,
+    "cACC_std": 0.32820123306093146,
+    "sACC_mean": 71.1562192440033,
+    "sACC_std": 0.21941359333680108
+  },
+  {
+    "id": "L14_clip_raw_voted_dot_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 58.01666666666667,
+    "cACC_std": 0.4002314145406184,
+    "sACC_mean": 70.71902990341187,
+    "sACC_std": 0.19091631240212395
+  },
+  {
+    "id": "L14_clip_raw_all_dot_a0.5",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 58.01666666666667,
+    "cACC_std": 0.4002314145406184,
+    "sACC_mean": 70.71902990341187,
+    "sACC_std": 0.19091631240212395
+  },
+  {
+    "id": "L14_clip_raw_voted_cos_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 57.65833333333334,
+    "cACC_std": 0.2898754521821016,
+    "sACC_mean": 71.02914690971375,
+    "sACC_std": 0.17237782757758846
+  },
+  {
+    "id": "L14_clip_raw_all_cos_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 57.65833333333334,
+    "cACC_std": 0.2898754521821016,
+    "sACC_mean": 71.02914690971375,
+    "sACC_std": 0.17237782757758846
+  },
+  {
+    "id": "L14_legacy_raw_voted_cos_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 57.475,
+    "cACC_std": 0.2751262336536542,
+    "sACC_mean": 71.35258078575134,
+    "sACC_std": 0.16087031422667
+  },
+  {
+    "id": "L14_legacy_raw_all_cos_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 57.475,
+    "cACC_std": 0.2751262336536542,
+    "sACC_mean": 71.35258078575134,
+    "sACC_std": 0.16087031422667
+  },
+  {
+    "id": "B16_clip_raw_voted_dot_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 57.03333333333334,
+    "cACC_std": 0.2892092241071182,
+    "sACC_mean": 70.34705340862274,
+    "sACC_std": 0.19179777616447422
+  },
+  {
+    "id": "B16_clip_raw_all_dot_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 57.03333333333334,
+    "cACC_std": 0.2892092241071182,
+    "sACC_mean": 70.34705340862274,
+    "sACC_std": 0.19179777616447422
+  },
+  {
+    "id": "B16_legacy_raw_voted_dot_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 56.95,
+    "cACC_std": 0.41611074024608763,
+    "sACC_mean": 70.23622572422028,
+    "sACC_std": 0.20593801639752432
+  },
+  {
+    "id": "B16_legacy_raw_all_dot_a0.7",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.7
+    },
+    "cACC_mean": 56.95,
+    "cACC_std": 0.41611074024608763,
+    "sACC_mean": 70.23622572422028,
+    "sACC_std": 0.20593801639752432
+  },
+  {
+    "id": "B16_clip_ensemble_voted_cos_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 56.35,
+    "cACC_std": 0.4727121641373915,
+    "sACC_mean": 70.29105722904205,
+    "sACC_std": 0.23907198940377786
+  },
+  {
+    "id": "B16_clip_ensemble_all_cos_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 56.35,
+    "cACC_std": 0.4727121641373915,
+    "sACC_mean": 70.29105722904205,
+    "sACC_std": 0.23907198940377786
+  },
+  {
+    "id": "B16_legacy_ensemble_voted_cos_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 56.041666666666664,
+    "cACC_std": 0.39916966286666444,
+    "sACC_mean": 70.18263697624207,
+    "sACC_std": 0.18764374461687158
+  },
+  {
+    "id": "B16_legacy_ensemble_all_cos_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 56.041666666666664,
+    "cACC_std": 0.39916966286666444,
+    "sACC_mean": 70.18263697624207,
+    "sACC_std": 0.18764374461687158
+  },
+  {
+    "id": "B16_clip_raw_voted_cos_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 53.43333333333334,
+    "cACC_std": 0.3037827358776077,
+    "sACC_mean": 68.52559506893158,
+    "sACC_std": 0.15043614421186532
+  },
+  {
+    "id": "B16_clip_raw_all_cos_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 53.43333333333334,
+    "cACC_std": 0.3037827358776077,
+    "sACC_mean": 68.52559506893158,
+    "sACC_std": 0.15043614421186532
+  },
+  {
+    "id": "B16_legacy_raw_voted_cos_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 52.98333333333333,
+    "cACC_std": 0.28544961285922565,
+    "sACC_mean": 68.51785600185394,
+    "sACC_std": 0.11506493693945088
+  },
+  {
+    "id": "B16_legacy_raw_all_cos_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.5
+    },
+    "cACC_mean": 52.98333333333333,
+    "cACC_std": 0.28544961285922565,
+    "sACC_mean": 68.51785600185394,
+    "sACC_std": 0.11506493693945088
+  },
+  {
+    "id": "L14_legacy_ensemble_voted_dot_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 50.6,
+    "cACC_std": 0.288140055108665,
+    "sACC_mean": 66.92154169082642,
+    "sACC_std": 0.1386779420238049
+  },
+  {
+    "id": "L14_legacy_ensemble_all_dot_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 50.6,
+    "cACC_std": 0.288140055108665,
+    "sACC_mean": 66.92154169082642,
+    "sACC_std": 0.1386779420238049
+  },
+  {
+    "id": "B16_clip_ensemble_voted_dot_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 49.81666666666667,
+    "cACC_std": 0.4919098582484125,
+    "sACC_mean": 66.59238874912262,
+    "sACC_std": 0.3084603290106747
+  },
+  {
+    "id": "B16_clip_ensemble_all_dot_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 49.81666666666667,
+    "cACC_std": 0.4919098582484125,
+    "sACC_mean": 66.59238874912262,
+    "sACC_std": 0.3084603290106747
+  },
+  {
+    "id": "B16_clip_ensemble_voted_cos_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 49.19166666666667,
+    "cACC_std": 0.3119284897473277,
+    "sACC_mean": 66.3831901550293,
+    "sACC_std": 0.12743512537819435
+  },
+  {
+    "id": "B16_clip_ensemble_all_cos_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 49.19166666666667,
+    "cACC_std": 0.3119284897473277,
+    "sACC_mean": 66.3831901550293,
+    "sACC_std": 0.12743512537819435
+  },
+  {
+    "id": "B16_legacy_ensemble_voted_dot_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 49.18333333333334,
+    "cACC_std": 0.43885372573625514,
+    "sACC_mean": 66.21896147727966,
+    "sACC_std": 0.1561372945760886
+  },
+  {
+    "id": "B16_legacy_ensemble_all_dot_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 49.18333333333334,
+    "cACC_std": 0.43885372573625514,
+    "sACC_mean": 66.21896147727966,
+    "sACC_std": 0.1561372945760886
+  },
+  {
+    "id": "L14_clip_ensemble_voted_dot_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 48.35000000000001,
+    "cACC_std": 0.7368183185615708,
+    "sACC_mean": 66.17707788944244,
+    "sACC_std": 0.44408497518084117
+  },
+  {
+    "id": "L14_clip_ensemble_all_dot_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 48.35000000000001,
+    "cACC_std": 0.7368183185615708,
+    "sACC_mean": 66.17707788944244,
+    "sACC_std": 0.44408497518084117
+  },
+  {
+    "id": "B16_legacy_ensemble_voted_cos_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 47.75833333333333,
+    "cACC_std": 0.31780982744363556,
+    "sACC_mean": 65.67428290843964,
+    "sACC_std": 0.22247800309001833
+  },
+  {
+    "id": "B16_legacy_ensemble_all_cos_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 47.75833333333333,
+    "cACC_std": 0.31780982744363556,
+    "sACC_mean": 65.67428290843964,
+    "sACC_std": 0.22247800309001833
+  },
+  {
+    "id": "L14_clip_raw_voted_dot_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 47.625,
+    "cACC_std": 0.48312575363683585,
+    "sACC_mean": 64.91948425769806,
+    "sACC_std": 0.20946620875360683
+  },
+  {
+    "id": "L14_clip_raw_all_dot_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 47.625,
+    "cACC_std": 0.48312575363683585,
+    "sACC_mean": 64.91948425769806,
+    "sACC_std": 0.20946620875360683
+  },
+  {
+    "id": "L14_legacy_raw_voted_dot_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 47.516666666666666,
+    "cACC_std": 0.5267533918281593,
+    "sACC_mean": 65.22591769695282,
+    "sACC_std": 0.21231913241842545
+  },
+  {
+    "id": "L14_legacy_raw_all_dot_a0.3",
+    "config": {
+      "encoder": "L14",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 47.516666666666666,
+    "cACC_std": 0.5267533918281593,
+    "sACC_mean": 65.22591769695282,
+    "sACC_std": 0.21231913241842545
+  },
+  {
+    "id": "B16_legacy_raw_voted_dot_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 47.333333333333336,
+    "cACC_std": 0.28054180384339106,
+    "sACC_mean": 65.09510576725006,
+    "sACC_std": 0.19769360905806316
+  },
+  {
+    "id": "B16_legacy_raw_all_dot_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 47.333333333333336,
+    "cACC_std": 0.28054180384339106,
+    "sACC_mean": 65.09510576725006,
+    "sACC_std": 0.19769360905806316
+  },
+  {
+    "id": "B16_clip_raw_voted_dot_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 47.2,
+    "cACC_std": 0.3647255013815533,
+    "sACC_mean": 64.89482820034027,
+    "sACC_std": 0.24750785425609362
+  },
+  {
+    "id": "B16_clip_raw_all_dot_a0.5",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.5
+    },
+    "cACC_mean": 47.2,
+    "cACC_std": 0.3647255013815533,
+    "sACC_mean": 64.89482820034027,
+    "sACC_std": 0.24750785425609362
+  },
+  {
+    "id": "B16_legacy_raw_voted_cos_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 46.56666666666666,
+    "cACC_std": 0.3680948616328333,
+    "sACC_mean": 65.10919153690338,
+    "sACC_std": 0.2408595891684228
+  },
+  {
+    "id": "B16_legacy_raw_all_cos_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 46.56666666666666,
+    "cACC_std": 0.3680948616328333,
+    "sACC_mean": 65.10919153690338,
+    "sACC_std": 0.2408595891684228
+  },
+  {
+    "id": "B16_clip_raw_voted_cos_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 46.21666666666666,
+    "cACC_std": 0.272731949080747,
+    "sACC_mean": 65.0964766740799,
+    "sACC_std": 0.19144378148196903
+  },
+  {
+    "id": "B16_clip_raw_all_cos_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": true,
+      "alpha": 0.3
+    },
+    "cACC_mean": 46.21666666666666,
+    "cACC_std": 0.272731949080747,
+    "sACC_mean": 65.0964766740799,
+    "sACC_std": 0.19144378148196903
+  },
+  {
+    "id": "B16_clip_ensemble_voted_dot_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 37.35,
+    "cACC_std": 0.47434164902525666,
+    "sACC_mean": 59.01135265827179,
+    "sACC_std": 0.31908997304703046
+  },
+  {
+    "id": "B16_clip_ensemble_all_dot_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 37.35,
+    "cACC_std": 0.47434164902525666,
+    "sACC_mean": 59.01135265827179,
+    "sACC_std": 0.31908997304703046
+  },
+  {
+    "id": "B16_clip_raw_voted_dot_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 36.9,
+    "cACC_std": 0.4492792582034585,
+    "sACC_mean": 58.45651865005493,
+    "sACC_std": 0.35242207507889356
+  },
+  {
+    "id": "B16_clip_raw_all_dot_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 36.9,
+    "cACC_std": 0.4492792582034585,
+    "sACC_mean": 58.45651865005493,
+    "sACC_std": 0.35242207507889356
+  },
+  {
+    "id": "B16_legacy_ensemble_voted_dot_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 36.58333333333333,
+    "cACC_std": 0.49999999999999833,
+    "sACC_mean": 58.604187965393066,
+    "sACC_std": 0.2593910287032959
+  },
+  {
+    "id": "B16_legacy_ensemble_all_dot_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "ensemble",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 36.58333333333333,
+    "cACC_std": 0.49999999999999833,
+    "sACC_mean": 58.604187965393066,
+    "sACC_std": 0.2593910287032959
+  },
+  {
+    "id": "B16_legacy_raw_voted_dot_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 35.7,
+    "cACC_std": 0.31229931827900453,
+    "sACC_mean": 58.6513751745224,
+    "sACC_std": 0.2804769160525707
+  },
+  {
+    "id": "B16_legacy_raw_all_dot_a0.3",
+    "config": {
+      "encoder": "B16",
+      "preprocessing": "legacy",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.3
+    },
+    "cACC_mean": 35.7,
+    "cACC_std": 0.31229931827900453,
+    "sACC_mean": 58.6513751745224,
+    "sACC_std": 0.2804769160525707
+  }
+]

@@ -1,0 +1,286 @@
+% Progress Report, Round 2 (Semi-final). A4, Times 12 pt, 1.5 line spacing, IEEE-style numbered citations.
+\documentclass[12pt,a4paper]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{mathptmx}          % Times
+\usepackage[T1]{fontenc}
+\usepackage{setspace}\onehalfspacing
+\usepackage{float}
+\usepackage{graphicx,booktabs,amsmath,array,tabularx,xcolor,enumitem}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\usepackage[capitalize]{cleveref}
+\newcommand{\eg}{e.g.}
+\setlist{itemsep=1pt,topsep=3pt}
+\newcommand{\cacc}{cACC}
+\newcommand{\sacc}{sACC}
+\newcommand{\src}[1]{\par\vspace{2pt}{\footnotesize\emph{Source:} #1}}
+\newcommand{\done}{\textcolor{green!45!black}{\textbf{Achieved}}}
+\newcommand{\todo}{\textcolor{orange!85!black}{\textbf{Expected}}}
+
+\title{\includegraphics[height=1.1cm]{logos/ptit_logo_full.pdf}\\[14pt]\textbf{What Does Vocabulary-Free Fine-Grained Recognition Measure?}\\[2pt]
+\large An Audit of Reproducibility, Name Metrics and Realistic Discovery\\[6pt]
+\normalsize Progress Report, Round 2 (Semi-final)\\[2pt]
+\normalsize NEXUS 2026 -- Student Research \& Innovation Forum, Research Track (Table A)}
+\author{Duc Nguyen Dong \qquad Nhu Quynh Le \qquad Van Chien Dang\\[2pt]
+\normalsize Supervisor: Dr. Thi Thuy Quynh Dao\\[2pt]
+\normalsize Posts and Telecommunications Institute of Technology (PTIT), Hanoi, Vietnam}
+\date{17 December 2026}
+
+\begin{document}
+\maketitle
+\thispagestyle{empty}
+
+%=====================================================================
+\section{Abstract, research questions and objectives}
+
+\paragraph{Abstract.}
+Vocabulary-free fine-grained recognition discovers category names from unlabeled images and then classifies new images with them. The current state of the art, FiNDR~\cite{findr} (CVPR 2026), combines a reasoning-augmented large multimodal model (LMM) with CLIP and reports that it surpasses zero-shot CLIP given the \emph{true} class names. We audit this claim on all five standard benchmarks. In Round~2 we completed the experimental program: (i) we reproduced FiNDR with freshly generated LMM answers and three complete re-runs; clustering accuracy (\cacc) reproduces within 1.5 points on Birds, Dogs, Cars and Flowers but not on Pets, where the automatic metadata step fails in every re-run; we also found that the published Birds discovery images belong to the CUB test split and that a label-indexing bug invalidates the published Cars semantic accuracy (\sacc); (ii) with reviewed synonym lists, the \sacc{} gap between CLIP and FiNDR on Flowers shrinks from 21.2 to 2.4 points, while on Cars a real gap of 6--7 points remains; (iii) under realistic discovery (long-tailed collections, 20\% of classes unseen) FiNDR loses up to 13 points; (iv) in a pre-registered series of six label-free fixes, the final one (v6: FiNDR's names, a name merge and text-regularized transductive inference, TransCLIP~\cite{transclip}) passed confirmation on two datasets never used before (a second set of Vietnamese medicinal plants and DTD textures: mean +4.58 \cacc, every cell and seed positive) and gained on 48 of 49 cells scored, including three new LMM runs and FiNDR's own balanced setting; the one failure came from the LLM name-merge step, and without that step v6 gained on all 49 cells. An ICCV-format paper draft is complete.
+
+\paragraph{Research questions.}
+\begin{enumerate}[label=\textbf{RQ\arabic*.}, leftmargin=3.2em]
+\item \textbf{Reproducibility.} Do FiNDR's published results hold when the LMM step is actually re-run, rather than replaying the released outputs?
+\item \textbf{Metric validity.} Does single-name \sacc{} measure naming quality, or does it penalize correct synonyms?
+\item \textbf{Robustness.} Do the results survive realistic discovery sets (long-tailed, incomplete) and an unfamiliar domain (Vietnamese medicinal plants)?
+\item \textbf{Repair.} Can a pre-registered, label-free modification recover the loss under realistic discovery?
+\end{enumerate}
+
+\begin{table}[!htb]
+\centering\small
+\caption{Measurable objectives, success criteria fixed before the experiments, and status at Round 2.}
+\label{tab:objectives}
+\begin{tabularx}{\linewidth}{@{}l X X l@{}}
+\toprule
+RQ & Measurable objective & Criterion & Status \\
+\midrule
+RQ1 & \cacc{} of FiNDR with fresh LMM names, 5 datasets & within $\pm$1.5 of the paper's Table~1 & \done{} (4/5 pass) \\
+RQ1 & Run-to-run variance of the LMM step & SD over 3 complete re-runs & \done{} (Birds, Pets) \\
+RQ2 & CLIP--FiNDR gap under multi-name and hierarchical metrics & 95\% paired bootstrap CI & \done{} (Flowers, Cars) \\
+RQ3 & \cacc{} loss in long-tail and long-tail-m20 settings & loss vs.\ balanced, 6 datasets & \done{} \\
+RQ4 & Gain of a fix on never-seen confirmation cells & v1--v4: mean $\ge +3$; v5: every cell $\ge 0$; v6: both & \done{} (v6 passes) \\
+\bottomrule
+\end{tabularx}
+\src{project protocol files \texttt{configs/*.json} (pre-registered with SHA-256 of the code).}
+\end{table}
+
+%=====================================================================
+\section{Literature review and research gap}
+
+\paragraph{Fine-grained recognition with vision--language models.}
+Fine-grained visual recognition separates visually similar subordinate categories such as bird species~\cite{cub}, car models~\cite{cars}, dog breeds~\cite{dogs}, flowers~\cite{flowers} and pet breeds~\cite{pets}. Contrastive vision--language models such as CLIP~\cite{clip} classify images zero-shot by comparing image embeddings with text embeddings of class names. This requires an expert vocabulary.
+
+\paragraph{Vocabulary-free recognition.}
+CaSED~\cite{cased} removed the vocabulary by retrieving candidate names from a large text corpus. FineR~\cite{finer} let a large language model reason over visual attributes extracted from a few unlabeled images. E-FineR~\cite{efiner} added class-specific contextual descriptions and vision--language prompt coupling. FiNDR~\cite{findr} queries a reasoning-augmented LMM (Qwen2.5-VL-72B~\cite{qwen25vl}) on every discovery image, filters the candidate names with CLIP ViT-L/14 votes and classifies with a prototype that mixes text and image embeddings from CLIP ViT-B/16.
+
+\paragraph{Evaluation of open naming.}
+These methods are evaluated with clustering accuracy (\cacc, Hungarian-matched accuracy of the induced partition) and semantic accuracy (\sacc, the Sentence-BERT~\cite{sbert} cosine between the predicted and the true name). Semantic similarity is known to reward fluent but wrong names, and hierarchical metrics~\cite{hierarchical} credit partially correct predictions, but, to our knowledge, neither issue has been studied systematically for vocabulary-free recognition.
+
+\paragraph{Research gap.}
+\begin{enumerate}[label=(\alph*)]
+\item No independent reproduction of FiNDR with \emph{fresh} LMM generations exists; LMM pipelines depend on providers, quantization and sampling.
+\item The validity of single-name \sacc{} has not been tested against synonyms (\eg\ \emph{Helianthus annuus} vs.\ \emph{sunflower}).
+\item All benchmarks use exactly three discovery images per class, which leaks the number of classes and assumes a balanced, complete collection.
+\item No study tests these methods on an unfamiliar domain, such as Vietnamese medicinal plants~\cite{vietmedi}, where they would be most useful.
+\end{enumerate}
+
+%=====================================================================
+\section{Methods and plan}
+
+\subsection{Data}
+\Cref{tab:data} lists the data. The five benchmarks use their official test splits. Discovery images (unlabeled) come from the training splits; for Birds we built a clean train-only discovery set because the released one overlaps the test split (\cref{sec:results}). For the unfamiliar domain we sampled 100 species from Viet Medi Species 2026~\cite{vietmedi} and, as a matched control, 100 species from Pl@ntNet-300K~\cite{plantnet}. All files were checked with MD5/SHA-256 checksums.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Datasets and sample sizes (number of images).}
+\label{tab:data}
+\begin{tabular}{@{}lrrrrl@{}}
+\toprule
+Dataset & Classes & Discovery (balanced) & Discovery (long-tail) & Test & Source \\
+\midrule
+Birds (CUB-200) & 200 & 600 & 797 & 5,794 & \cite{cub} \\
+Oxford Pets & 37 & 111 & 537 & 3,669 & \cite{pets} \\
+Stanford Dogs & 120 & 360 & 408 & 8,580 & \cite{dogs} \\
+Stanford Cars & 196 & 588 & 560 & 8,041 & \cite{cars} \\
+Flowers-102 & 102 & 306 & 372 & 6,149 & \cite{flowers} \\
+Viet Medi Species (subset) & 100 & 300 & 554 & 4,577 & \cite{vietmedi} \\
+Pl@ntNet-300K (subset) & 100 & 300 & 554 & 3,857 & \cite{plantnet} \\
+FGVC-Aircraft (v5 only) & 100 & -- & 368 & 3,333 & \cite{aircraft} \\
+Food-101 (v5 only) & 101 & -- & 370 & 5,050$^\ast$ & \cite{food101} \\
+Viet Medi, set 2 (v6 only) & 100 & -- & 554 & 4,840 & \cite{vietmedi} \\
+DTD textures (v6 only) & 47 & -- & 246 & 1,880 & \cite{dtd} \\
+\bottomrule
+\end{tabular}
+\src{dataset manifests \texttt{outputs/manifests/*.json} of this project. $^\ast$50 images per class drawn (fixed seed) from the official test split.}
+\end{table}
+
+\subsection{Pipeline and reproduction}
+We follow the released FiNDR code (commit \texttt{93ca20b}). One LMM call on three discovery images produces \emph{metadata} (category, unit, expert; \eg\ ``bird / species / ornithologist''), which is inserted into the per-image naming prompt. Qwen2.5-VL-72B-Instruct names every discovery image through the OpenRouter API. CLIP ViT-L/14 assigns each discovery image to its closest candidate name; names that receive a vote form the vocabulary. Each class prototype mixes the ViT-B/16 text embedding with the mean of 11 augmented views of its voting images ($\alpha=0.7$). Running the released classifier on the same inputs gives identical classifiers and identical predictions on all 3,669 Pets test images, which validates our implementation.
+
+\subsection{Metrics and analysis}
+\begin{itemize}
+\item \textbf{\cacc} and \textbf{\sacc} exactly as in the released code, averaged over 10 augmentation seeds.
+\item \textbf{Multi-name \sacc}: maximum cosine over all accepted names of the true class, using reviewed synonym lists for Flowers-102 (481 names) and Cars (196 classes) built from Wikidata and Wikipedia.
+\item \textbf{Hierarchical score}: credit at group/genus/species (Flowers) or make/model/generation (Cars) level.
+\item \textbf{Statistics}: 95\% paired bootstrap confidence intervals over test images; standard deviation over three complete LMM re-runs.
+\end{itemize}
+
+\subsection{Experimental design}
+The work is organised in three pilots. \textbf{Pilot A} reproduces FiNDR (released outputs, then fresh LMM outputs and repeated runs). \textbf{Pilot B} re-scores four methods (CLIP with true names, FineR, E-FineR, FiNDR) with the new name metrics. \textbf{Pilot C} builds realistic discovery sets: classes are ordered at random and the class at rank $r$ receives $\mathrm{round}(H/\sqrt{r})$ images (at least 2); in \emph{long-tail-m20} the last 20\% of classes receive none. To avoid over-fitting the evaluation, every protocol was \emph{pre-registered}: the configuration file, including the SHA-256 of the code, was frozen before any confirmation image was opened. Development cells and confirmation cells are kept strictly apart, and a fix counts as successful only if its mean \cacc{} gain on never-seen cells is at least $+3$.
+
+%=====================================================================
+\section{Progress of data collection and experiments}
+
+\begin{table}[!htb]
+\centering\small
+\caption{Experiments carried out, in chronological order (2026).}
+\label{tab:progress}
+\begin{tabularx}{\linewidth}{@{}l X l@{}}
+\toprule
+Date & Work & Status \\
+\midrule
+10/11 & Code and paper analysis; environment; 5 datasets and CLIP weights with checksums; Pilot A replay of released names; Birds test-overlap found & \done \\
+13/11 & Classifier improvement search (160 configurations, selected on validation); local 9B LMM test & \done \\
+29/11 & Pilot B: synonym lists for Flowers and Cars, reviewed; re-scoring of 4 methods & \done \\
+06/12 & Pilot A with fresh LMM names (824 API calls); Pilot C v1 on Pets and Birds; Vietnamese medicinal plants and Pl@ntNet control & \done \\
+09/12 & Pilot C fixes v2--v4; v4 passes its first confirmation (Flowers, Pl@ntNet) & \done \\
+16/12 & Dogs reproduced; Cars and Dogs added (1,336 API calls); v4 fails its second confirmation; 3 complete LMM re-runs (1,426 calls); supervised headroom on all 5 datasets; AI-assisted name checks & \done \\
+16/12 & Figures and paper draft (ICCV 2027 format) & \done \\
+17/12 & v4 re-checked; v5 frozen and confirmed (Aircraft, Food-101); 49 cells re-scored with 8 methods and 2 backbones; v6 frozen and confirmed (Viet Medi 2, DTD); 3 new LMM runs, fresh Cars/Flowers names (4,756 calls) & \done \\
+\bottomrule
+\end{tabularx}
+\src{project logs \texttt{week2/}--\texttt{week6/README.md}.}
+\end{table}
+
+In total more than 8,200 LMM API calls were made, at a total cost of about US\$5; CLIP feature extraction and evaluation ran locally on one RTX~5070~Ti GPU. All code, protocols, results and logs are public at \url{https://github.com/DongDucNguyen/vocab-free-fgvr-audit}.
+
+%=====================================================================
+\section{Results, contributions and preliminary conclusions}
+\label{sec:results}
+In this section, every number is an \emph{obtained} result. Expected results are listed at the end of the section.
+
+\subsection{RQ1: reproducibility}
+\begin{table}[!htb]
+\centering\small
+\caption{FiNDR \cacc{} reproduced. ``Fresh'': the whole naming step is re-run; $\pm$ is the SD over complete re-runs (number of runs in parentheses). CLIP-GT: zero-shot CLIP B/16 with true names (ours / paper).}
+\label{tab:repro}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & Paper & Released & Fresh LMM & CLIP-GT \\
+ & Table~1 & names & names & ours / paper \\
+\midrule
+Birds   & 58.8 & 57.70$^\dagger$ & \textbf{58.01}$\pm$0.21 (3) & -- \\
+Pets    & 86.5 & 85.03 & 80.40$\pm$1.16 (3); 86.93$^\ddagger$ (1) & 81.66 / 81.7 \\
+Dogs    & 58.1 & 56.18 & \textbf{58.07} (1) & 56.88 / 56.9 \\
+Cars    & 56.1 & \textbf{56.66} & -- & 63.23 / 63.1 \\
+Flowers & 79.8 & \textbf{80.51} & -- & -- \\
+\bottomrule
+\end{tabular}
+\src{our experiments. $^\dagger$Released Birds discovery images are CUB test images; removed from the test set, diagnostic only. $^\ddagger$With the hand-written metadata shipped in the upstream code.}
+\end{table}
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.5\linewidth]{../paper/figures/fig_repeats.pdf}
+\caption{Three complete re-runs of the naming step (blue) against the paper's Table~1 $\pm$1.5 (gray band). Birds is stable; on Pets every re-run is 4.9--7.2 points low. The orange diamond uses hand-written metadata.}
+\label{fig:repeats}
+\src{our experiments (\texttt{outputs/results/vlm\_repeats\_report.json}).}
+\end{figure}
+
+With released outputs, \cacc{} reproduces within 1.5 points on Pets, Cars and Flowers, and CLIP with true names matches the paper to 0.1 points (\cref{tab:repro}). Fresh generation reproduces Birds in all three re-runs and Dogs. On Pets, the automatic metadata step answered ``animal / species'' in all three re-runs, producing generic names such as \emph{Felis catus}; run-to-run variance (SD 1.16) is much smaller than this systematic loss (\cref{fig:repeats}). We also found two problems in released artifacts: all 600 Birds discovery images belong to the CUB test split, and the Cars loader shifts labels twice, so the published Cars \sacc{} compares predictions with the wrong class names (corrected, CLIP leads FiNDR by 6.7 \sacc{} points instead of 1.9).
+
+\subsection{RQ2: metric validity}
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.5\linewidth]{../paper/figures/fig_metric_gap.pdf}
+\caption{CLIP with true names minus FiNDR under four name metrics, with 95\% paired bootstrap confidence intervals.}
+\label{fig:gap}
+\src{our experiments (Pilot B, \texttt{outputs/pilot\_b/}).}
+\end{figure}
+
+On Flowers, accepting synonyms shrinks the CLIP--FiNDR gap from 21.2 to 2.4 points [1.6, 3.2], and the hierarchical score finds no difference ($-0.2$ [$-1.5$, 1.0]) (\cref{fig:gap}). On Cars the gap is real: 5.7 multi-name \sacc{} and 6.6 hierarchical points, concentrated at the model-year level. We also found 9 Flowers-102 classes (9.6\% of test images) whose images show a different plant than the class name (\eg\ \emph{orange dahlia} images show \emph{Tithonia rotundifolia}).
+
+\subsection{RQ3: realistic discovery and an unfamiliar domain}
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.45\linewidth]{../paper/figures/fig_settings.pdf}
+\caption{FiNDR \cacc{} under balanced, long-tail and long-tail with 20\% of classes missing.}
+\label{fig:settings}
+\src{our experiments (Pilot C, \texttt{outputs/pilot\_c*/}, \texttt{outputs/pilot\_v4x/}).}
+\end{figure}
+
+Missing classes cost 6--13 \cacc{} points on every dataset; a long tail alone costs up to 3.4 points (Pets) because head classes produce many stray names (\cref{fig:settings}). On 100 Vietnamese medicinal plant species, CLIP with the correct Latin names reaches only 21.8\% top-1 accuracy (26.5 \cacc), FiNDR 27.8 (balanced) and 28.6 (long-tail), and the LMM names only 16\% of images correctly. The Pl@ntNet control gives 39.3 for CLIP-GT, 42.8/46.1 for FiNDR and 31\% correct names, so the gap reflects unfamiliarity of the domain rather than plants being hard in general.
+
+\subsection{RQ4: pre-registered fixes}
+\begin{table}[!htb]
+\centering\small
+\caption{Pre-registered fixes. Gain: mean \cacc{} gain over FiNDR with the same LMM names on never-seen confirmation cells; in brackets the worst cell. Criterion for v1--v4: mean $\ge +3$; v5: every cell $\ge 0$; v6: both.}
+\label{tab:fixes}
+\begin{tabular}{@{}llrl@{}}
+\toprule
+Fix & Confirmation cells & Gain [worst] & Verdict \\
+\midrule
+v1--v3: metadata via CLIP; name merging; normalized prototypes & Pets, Birds; 6 long-tail cells & $\le +1.84$ & fail \\
+v4: v3 + refinement, anchor 0.5 & Flowers, Pl@ntNet (4 cells) & +4.18 [+2.68] & pass \\
+v4, frozen & Cars, Dogs (4 cells) & $-0.01$ [$-1.97$] & fail \\
+v5: v4 with anchor 0.7 & Aircraft, Food-101 (4 cells) & +3.25 [+0.64] & pass \\
+\textbf{v6: v3 + TransCLIP} & \textbf{Viet Medi 2, DTD (4 cells)} & \textbf{+4.58 [+3.65]} & \textbf{pass} \\
+\bottomrule
+\end{tabular}
+\src{our experiments (\texttt{configs/pilot\_c*.json}, \texttt{configs/pilot\_v4x.json}, \texttt{outputs/pilot\_c\_v5/}, \texttt{outputs/study/}).}
+\end{table}
+
+v4 moves each normalized prototype toward the mean of the test images assigned to it, anchored to its text--image prototype (anchor 0.5); it failed on Cars and Dogs. v5 (anchor 0.7) passed on Aircraft and Food-101. To test whether this is a real contribution, we scored \emph{every} cell of the project (49: all earlier cells, three new LMM runs for Aircraft, Food-101 and Dogs, first fresh Cars and Flowers names in FiNDR's balanced setting, and the published names) with eight methods, 10 seeds, and CLIP B/16 and L/14 prototypes. TransCLIP~\cite{transclip} (zero-shot, published defaults, our re-implementation, initialized with the v3 prototypes) beat v5 on 32 of the 33 cells available first (48 of 49 overall). We froze \textbf{v6} = FiNDR names + v2 merge + v3 prototypes + TransCLIP, with no tuned constant, requiring every one of four never-seen cells $\ge 0$ and a mean $\ge +3$, on a second, disjoint draw of 100 Vietnamese medicinal species and on DTD textures~\cite{dtd}. v6 passed: +4.56/+3.94 and +3.65/+6.17 (mean +4.58; every seed positive, lowest +3.24).
+
+\begin{table}[!htb]
+\centering\small
+\caption{All 49 cells (B/16, 10 seeds) and the L/14 ablation (3 seeds): mean \cacc{} gain over FiNDR v1 [worst cell] (cells $<0$).}
+\label{tab:all}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Method & All 49 cells & Balanced, 3/class (13) & L/14 (49) \\
+\midrule
+v4 (anchor 0.5) & +1.33 [$-$73.9] (7) & $-$3.18 [$-$73.9] (1) & +1.54 [$-$78.4] (7) \\
+v5 (anchor 0.7) & +1.32 [$-$73.9] (2) & $-$3.03 [$-$73.9] (2) & +0.94 [$-$78.4] (5) \\
+v6 (pre-registered) & +2.71 [$-$73.9] (1) & $-$1.87 [$-$73.9] (1) & +2.42 [$-$78.4] (3) \\
+v6 without merge & \textbf{+3.78 [+1.20] (0)} & \textbf{+3.56 [+1.93] (0)} & \textbf{+3.74 [+0.28] (0)} \\
+v6 + merge guard$^\dagger$ & +4.29 [+0.49] (0) & +4.08 [+0.49] (0) & +4.09 [$-$2.50] (2) \\
+k-means (no names) & $-$13.5 [$-$73.9] (41) & $-$25.6 [$-$73.9] (13) & $-$12.1 [$-$78.4] (37) \\
+\bottomrule
+\end{tabular}
+\src{\texttt{outputs/study/tables.md}. $^\dagger$Post hoc: ignore LLM merge groups of more than 8 names; not yet confirmed.}
+\end{table}
+
+The transductive step itself never hurt: without the merge, v6 gained on all 49 cells with both backbones (\cref{tab:all}). The one B/16 failure ($-73.9$, one Pets run) came from the LLM merge inherited from v2, which in 1 of 31 calls grouped 46 breed names into ``cat'' and ``dog''; no other merge group exceeds 7 names, so a size guard removes it (post hoc). With L/14 the merge also costs points on two Cars cells (it joins model years): the merge is the weak step. The v6 gain is stable across three LMM runs (Aircraft +0.8 to +2.0, Food-101 +5.8 to +8.6, Dogs +1.5 to +2.4) and holds in FiNDR's own balanced setting (Cars +4.7, Flowers +8.5 with the published names). NMI improves on every cell without the merge (+3.1); \sacc{} hardly changes (+0.9).
+
+\paragraph{Why constrained transduction is safe.} One refinement step sets $c_j \leftarrow \mathrm{normalize}\big(a\,c_j^0 + (1-a)\,m_j\big)$, where $c_j^0$ is the unit text--image prototype of class $j$, $m_j$ the unit mean of the test images assigned to it, and $a$ the anchor. Maximizing the angle over all possible $m_j$ gives
+\begin{equation}
+\angle(c_j, c_j^0) \;\le\; \arcsin\frac{1-a}{a}\quad (a > \tfrac12),
+\label{eq:bound}
+\end{equation}
+whatever the images are: $25.4^\circ$ for $a=0.7$ but $90^\circ$ for $a=0.5$ (v4), where any image cluster can capture a prototype. Unconstrained clustering shows the danger: k-means on the test images is worse than FiNDR on 41 of 49 cells (down to $-35$ on Dogs, whose images cluster by pose and background), and v4's gain follows how well image clusters match the classes (Pearson $r=0.76$ over 49 cells). TransCLIP applies the same principle softly: a KL term keeps each assignment close to the text prediction, so images change a prediction mainly where the text classifier is uncertain. Limitations: v6 is \emph{transductive} (the test set is processed as one batch) and its gain on Aircraft is small.
+
+\subsection{Contributions}
+\begin{enumerate}
+\item To our knowledge, the first independent reproducibility audit of FiNDR on all five benchmarks with fresh LMM generations and repeated runs, separating run-to-run variance from a systematic metadata failure, and two data issues in released artifacts.
+\item Reviewed synonym lists and multi-name and hierarchical metrics for Flowers-102 and Cars, showing that the reported \sacc{} gap is mostly a metric artifact on Flowers but genuine on Cars.
+\item A realistic-discovery benchmark (long-tailed and incomplete discovery sets) and an unfamiliar Vietnamese medicinal plant domain.
+\item Six pre-registered label-free fixes on 49 cells and two backbones: four negative results, why unconstrained transduction fails (\cref{eq:bound}), and v6, confirmed on two new datasets.
+\end{enumerate}
+
+\subsection{Preliminary conclusions}
+FiNDR's clustering results reproduce when everything goes as in the paper, but they rest on a fragile metadata prompt, a name metric that confuses synonyms with errors, and an unrealistic discovery set. The largest risks are the metadata step and the composition of the discovery set, not LMM sampling noise. About 4 of the up to 13 points lost under realistic discovery can be recovered without labels by text-regularized transductive inference on the unlabeled test images; transduction must stay tied to the text predictions, and LLM name merging needs a guard. The gain depends on the domain (small on aircraft, large on food). We recommend that future evaluations report LMM re-runs, multi-name and hierarchical name scores, and long-tailed, incomplete discovery settings.
+
+\paragraph{Obtained vs.\ expected; limitations.} All RQ1--RQ4 experiments, the confirmation of v6, LMM re-runs, the TransCLIP, k-means and L/14 comparisons, the paper draft and the public code are obtained. Still expected: a second LMM family (only one provider, FP8 weights, was available), confirmation of the post-hoc merge guard, and an expert check of the synonym lists (drafted by an LLM, checked by one team member).
+
+%=====================================================================
+\section{Plan until the Final}
+18--19 Dec: rehearse the talk. Until the Final: confirm the merge guard on a fresh dataset; full paper, 200--300-word abstract, A1 poster and 8--10-minute talk. After the competition: a second LMM family, an expert check of the synonym lists, and submission to ICCV 2027 or TMLR.
+
+%=====================================================================
+\begin{spacing}{1.0}
+\footnotesize
+\let\oldthebibliography\thebibliography\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}}
+\bibliographystyle{ieeetr}
+\bibliography{../paper/main}
+\end{spacing}
+
+\end{document}

@@ -1,0 +1,890 @@
+[
+  {
+    "custom_id": "7382e9e5c3454948cbc78915",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "7382e9e5c3454948cbc78915",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "e10f4cf5d673e0a600fc55aa",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "e10f4cf5d673e0a600fc55aa",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "560ef883c520ef43ac70af3b",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "560ef883c520ef43ac70af3b",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "2812b41ebada5211f8bd3eb3",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "2812b41ebada5211f8bd3eb3",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "3fe1c89ba8af34dce5d8ee48",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "3fe1c89ba8af34dce5d8ee48",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "a05348b4341275317124bdd1",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "a05348b4341275317124bdd1",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "19faf0f1a879409904ac20df",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "19faf0f1a879409904ac20df",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "828333525af70eab4985eccc",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "828333525af70eab4985eccc",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "392daf3626c222836acbbf55",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "392daf3626c222836acbbf55",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "8b482737ea59f91452323078",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "8b482737ea59f91452323078",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "eaae405285bd5007ffed789f",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "eaae405285bd5007ffed789f",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "129dda20325724d7c2723f4c",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "129dda20325724d7c2723f4c",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "775e42e36d1032c960d41033",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "775e42e36d1032c960d41033",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "cf98e535b6a7be182e944987",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "cf98e535b6a7be182e944987",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "d79c7adc27d210f8c52aa07d",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "d79c7adc27d210f8c52aa07d",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "24eca21a936aece789483e56",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "24eca21a936aece789483e56",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "463bd70f6b00f080f3780418",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "463bd70f6b00f080f3780418",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "a42e3c4ae4ba73086a313742",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "a42e3c4ae4ba73086a313742",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "c2bd0c2e374c96f76574a493",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "c2bd0c2e374c96f76574a493",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "474a8947c8880cd5ceb26b26",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "474a8947c8880cd5ceb26b26",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "35673c8aa7b1a70d431ec5b9",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "35673c8aa7b1a70d431ec5b9",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "f6f9a91a2139009b9c8acff5",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "f6f9a91a2139009b9c8acff5",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "d20c6980e8ac3d78a836f94c",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "d20c6980e8ac3d78a836f94c",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "b27df4106c4085a7f1172143",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "b27df4106c4085a7f1172143",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "4e0e229cac42a3c0df5121fb",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "4e0e229cac42a3c0df5121fb",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "4469530022aba11752575866",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "4469530022aba11752575866",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "43ac1db4ac6cb0d811ad42d5",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "43ac1db4ac6cb0d811ad42d5",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "b14317ab4efc4b173404cc25",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "b14317ab4efc4b173404cc25",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "9ea1fb775eeb8754b05375cb",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "9ea1fb775eeb8754b05375cb",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "c9e629e70c3f8bfee3b410a9",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "c9e629e70c3f8bfee3b410a9",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "fb2598abcd5c8c508218b3d4",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "fb2598abcd5c8c508218b3d4",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "554e996aa341160d21560fb4",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "554e996aa341160d21560fb4",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "a17ba70b8992e20d5e0ac94b",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "a17ba70b8992e20d5e0ac94b",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "544a5c6b187c0b467fa161c3",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "544a5c6b187c0b467fa161c3",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "64c4c164477df682201347f2",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "64c4c164477df682201347f2",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "5930b03ef09ffee3edbd48e1",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "5930b03ef09ffee3edbd48e1",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "a95fbf4731c8cf279e50eeeb",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "a95fbf4731c8cf279e50eeeb",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "163215589466f7997d6f10e1",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "163215589466f7997d6f10e1",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "c13d5bc4fc15c56b1225c759",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "c13d5bc4fc15c56b1225c759",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "0bcc3ced0e45f9467376e9b3",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "0bcc3ced0e45f9467376e9b3",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "01439d4b680c7b0f8b07e6d7",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "01439d4b680c7b0f8b07e6d7",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "d9424663bd6866298e5f46a9",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "d9424663bd6866298e5f46a9",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "5bd90bbb05870cd6686c776b",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "5bd90bbb05870cd6686c776b",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "ff825da9fdedf6114f1de621",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "ff825da9fdedf6114f1de621",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "06e9cec39630f4bccf3d09aa",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "06e9cec39630f4bccf3d09aa",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "11a98c97d7e64891a27e322c",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "11a98c97d7e64891a27e322c",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "364761b4b982abea128e2ab3",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "364761b4b982abea128e2ab3",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "b33fe8b01167b7e8c50a816f",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "b33fe8b01167b7e8c50a816f",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "6e7d913cc2d538506ba59182",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "6e7d913cc2d538506ba59182",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "deae0a7b76db9a0043c3955f",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "deae0a7b76db9a0043c3955f",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "78fd4d0e5f6d131fdf0f6100",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "78fd4d0e5f6d131fdf0f6100",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "8dad8e377dcd743e871a2d51",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "8dad8e377dcd743e871a2d51",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "c31130251dc9d8d5fffcf221",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "c31130251dc9d8d5fffcf221",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "ffef71e467b0a176b0490d1a",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "ffef71e467b0a176b0490d1a",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "b5c48cea74a450164456e13d",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "b5c48cea74a450164456e13d",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "b6260e3fc9a7c641ab53ca5f",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "b6260e3fc9a7c641ab53ca5f",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "e7a2b039f905119f716d3971",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "e7a2b039f905119f716d3971",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "b266b57fbd53c5b65d4078b3",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "b266b57fbd53c5b65d4078b3",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "776670279b5e7a9f46c10838",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "776670279b5e7a9f46c10838",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "ec6bd0a5beeebc12df99afa6",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "ec6bd0a5beeebc12df99afa6",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "fa9e923c6224f20e4e196591",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "fa9e923c6224f20e4e196591",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "028acf1b71f8e159f75d31e6",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "028acf1b71f8e159f75d31e6",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "ec9ffbc7891bc222a62a95e0",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "ec9ffbc7891bc222a62a95e0",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "590a8acd6ccecc7bfff8e267",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "590a8acd6ccecc7bfff8e267",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "b22b5a1cd004284a628613eb",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "b22b5a1cd004284a628613eb",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "e9df436cce977ed2582f83d5",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "e9df436cce977ed2582f83d5",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "366839179c30390e72f6360e",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "366839179c30390e72f6360e",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "6af8ea34f417436a695a463f",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "6af8ea34f417436a695a463f",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "d96c92dd950a9e7e263e916c",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "d96c92dd950a9e7e263e916c",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "3bb4642dbc294639c2a43f22",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "3bb4642dbc294639c2a43f22",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "397a6bb4d38c0da4a163108c",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "397a6bb4d38c0da4a163108c",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "c6f8bee7e7588be857ca3531",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "c6f8bee7e7588be857ca3531",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "6525c95a1dfd7ac627ea0468",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "6525c95a1dfd7ac627ea0468",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "d1dbb0f0da3f939a509cee99",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "d1dbb0f0da3f939a509cee99",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "901d9d3c3f39b1c8dc5bdd3a",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "901d9d3c3f39b1c8dc5bdd3a",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "212f39039a68e7f324e6e514",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "212f39039a68e7f324e6e514",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "5849dd8dba39c469282cf927",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "5849dd8dba39c469282cf927",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "cb2d927effa0c8bb20f5e6e0",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "cb2d927effa0c8bb20f5e6e0",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "02bf4c028f0ac763c233c3c4",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "02bf4c028f0ac763c233c3c4",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "f8b6e1126ca624f70dcdb85e",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "f8b6e1126ca624f70dcdb85e",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "59db35e4dd18369ff4702296",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "59db35e4dd18369ff4702296",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "abee8cb1efa52db455fc65f2",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "abee8cb1efa52db455fc65f2",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "e2a61358460b362e0935a53d",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "e2a61358460b362e0935a53d",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "50f4ba81a0d2c580bd0f9709",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "50f4ba81a0d2c580bd0f9709",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "ed95beef9dc59f51c863699e",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "ed95beef9dc59f51c863699e",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "f40ae0a69d02cb3826c4297b",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "f40ae0a69d02cb3826c4297b",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "ea84e7a91f9ea795e9e32510",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "ea84e7a91f9ea795e9e32510",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "930fcb479a07f678377b1a9b",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "930fcb479a07f678377b1a9b",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "7321993a9bdf40b8bcafe49e",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "7321993a9bdf40b8bcafe49e",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "65fc679f166cd186e8ba70d3",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "65fc679f166cd186e8ba70d3",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "5a769a4578995188716fc46f",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "5a769a4578995188716fc46f",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "b8cdffeac79bd86c75609373",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "b8cdffeac79bd86c75609373",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "c5fa6766b990798d6a9985e0",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "c5fa6766b990798d6a9985e0",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "65dce30462ac8a3d280e97a5",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "65dce30462ac8a3d280e97a5",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "7964a33271a12d9ca879a758",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "7964a33271a12d9ca879a758",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "c22cae07dda02d6d2c535805",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "c22cae07dda02d6d2c535805",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "d114f874fe81d2463a309615",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "d114f874fe81d2463a309615",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "c77765d44602bac6b9d01991",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "c77765d44602bac6b9d01991",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "628ea2e3853f046ea2871652",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "628ea2e3853f046ea2871652",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "ad42d9debb6a7ac8df2c2844",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "ad42d9debb6a7ac8df2c2844",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "d470f4210347a90c2b7b2e4d",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "d470f4210347a90c2b7b2e4d",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "cb146578ede62a6255831c7c",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "cb146578ede62a6255831c7c",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "723c88481f95936d7b954795",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "723c88481f95936d7b954795",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "4355ef30a31a38ff28552b22",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "4355ef30a31a38ff28552b22",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "fc5ff24dea60dfb659aee9f7",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "fc5ff24dea60dfb659aee9f7",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "81b59372ac9902f687b0164a",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "81b59372ac9902f687b0164a",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "2ef362eb25f958cf7f0adc5d",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "2ef362eb25f958cf7f0adc5d",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "ee6a498adf1113ab687516c1",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "ee6a498adf1113ab687516c1",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "48bab08c74410627f566795e",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "48bab08c74410627f566795e",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "fe1ba011f21a8ba633f22832",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "fe1ba011f21a8ba633f22832",
+    "status": "pending_not_sent"
+  },
+  {
+    "custom_id": "a11cb1b349b43e778736e3e0",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+    "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+    "image_id": "a11cb1b349b43e778736e3e0",
+    "status": "pending_not_sent"
+  }
+]

@@ -1,0 +1,3746 @@
+{
+  "pilot_c_pets/Abyssinian_10": {
+    "guessed_classnames": {
+      "1": "Domestic Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Domestic Shorthair\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_106": {
+    "guessed_classnames": {
+      "1": "Abyssinian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Abyssinian\"}"
+  },
+  "pilot_c_pets/Abyssinian_109": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_119": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_121": {
+    "guessed_classnames": {
+      "1": "Somali cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Somali cat\"}"
+  },
+  "pilot_c_pets/Abyssinian_126": {
+    "guessed_classnames": {
+      "1": "Burmese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Burmese cat\"}"
+  },
+  "pilot_c_pets/Abyssinian_129": {
+    "guessed_classnames": {
+      "1": "Burmese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Burmese cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_13": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_14": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_140": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Abyssinian cat\"}"
+  },
+  "pilot_c_pets/Abyssinian_148": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Abyssinian cat\"}"
+  },
+  "pilot_c_pets/Abyssinian_150": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Abyssinian cat\"}"
+  },
+  "pilot_c_pets/Abyssinian_151": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_155": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Abyssinian cat\"}"
+  },
+  "pilot_c_pets/Abyssinian_157": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Abyssinian cat\"}"
+  },
+  "pilot_c_pets/Abyssinian_159": {
+    "guessed_classnames": {
+      "1": "Somali cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Somali cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_168": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_17": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_173": {
+    "guessed_classnames": {
+      "1": "Somali cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Somali cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_174": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_176": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Abyssinian cat\"}"
+  },
+  "pilot_c_pets/Abyssinian_178": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_179": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_181": {
+    "guessed_classnames": {
+      "1": "Abyssinian cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abyssinian cat\"\n}"
+  },
+  "pilot_c_pets/Abyssinian_190": {
+    "guessed_classnames": {
+      "1": "Abyssinian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Abyssinian\"}"
+  },
+  "pilot_c_pets/american_bulldog_10": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"American Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_100": {
+    "guessed_classnames": {
+      "1": "Bullmastiff"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bullmastiff\"}"
+  },
+  "pilot_c_pets/american_bulldog_101": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_bulldog_102": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_bulldog_103": {
+    "guessed_classnames": {
+      "1": "American Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"American Pit Bull Terrier\"}"
+  },
+  "pilot_c_pets/american_bulldog_106": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"American Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_109": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Bulldog\"\n}"
+  },
+  "pilot_c_pets/american_bulldog_110": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"American Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_118": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Boxer\"\n}"
+  },
+  "pilot_c_pets/american_bulldog_12": {
+    "guessed_classnames": {
+      "1": "Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_129": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Boxer\"\n}"
+  },
+  "pilot_c_pets/american_bulldog_137": {
+    "guessed_classnames": {
+      "1": "Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_14": {
+    "guessed_classnames": {
+      "1": "Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_146": {
+    "guessed_classnames": {
+      "1": "Bullmastiff"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Bullmastiff\"}"
+  },
+  "pilot_c_pets/american_bulldog_148": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"American Staffordshire Terrier\"}"
+  },
+  "pilot_c_pets/american_bulldog_158": {
+    "guessed_classnames": {
+      "1": "Great Dane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Great Dane\"}"
+  },
+  "pilot_c_pets/american_bulldog_16": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"American Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_164": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"American Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_167": {
+    "guessed_classnames": {
+      "1": "Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_172": {
+    "guessed_classnames": {
+      "1": "Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_178": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"American Staffordshire Terrier\"}"
+  },
+  "pilot_c_pets/american_bulldog_18": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"American Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_187": {
+    "guessed_classnames": {
+      "1": "Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_190": {
+    "guessed_classnames": {
+      "1": "Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bulldog\"}"
+  },
+  "pilot_c_pets/american_bulldog_191": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/american_bulldog_192": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"American Staffordshire Terrier\"}"
+  },
+  "pilot_c_pets/american_bulldog_194": {
+    "guessed_classnames": {
+      "1": "Labrador Retriever puppy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Labrador Retriever puppy\"}"
+  },
+  "pilot_c_pets/american_bulldog_196": {
+    "guessed_classnames": {
+      "1": "Labrador Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Labrador Retriever\"}"
+  },
+  "pilot_c_pets/american_bulldog_201": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"American Bulldog\"}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_102": {
+    "guessed_classnames": {
+      "1": "Great Dane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Great Dane\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_103": {
+    "guessed_classnames": {
+      "1": "Labrador Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Labrador Retriever\"}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_104": {
+    "guessed_classnames": {
+      "1": "Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dog\"}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_105": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_106": {
+    "guessed_classnames": {
+      "1": "Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_112": {
+    "guessed_classnames": {
+      "1": "American Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_113": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_114": {
+    "guessed_classnames": {
+      "1": "Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_115": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_117": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_118": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_12": {
+    "guessed_classnames": {
+      "1": "Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_121": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_125": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_126": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"American Staffordshire Terrier\"}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_132": {
+    "guessed_classnames": {
+      "1": "American Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_133": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_134": {
+    "guessed_classnames": {
+      "1": "American Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_136": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_137": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"American Bulldog\"}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_139": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_140": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_141": {
+    "guessed_classnames": {
+      "1": "Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_143": {
+    "guessed_classnames": {
+      "1": "American Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"American Pit Bull Terrier\"}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_144": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_151": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_152": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_153": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_154": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Bulldog\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_155": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_158": {
+    "guessed_classnames": {
+      "1": "Mixed-breed dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Mixed-breed dog\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_16": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"American Staffordshire Terrier\"}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_160": {
+    "guessed_classnames": {
+      "1": "Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_164": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_167": {
+    "guessed_classnames": {
+      "1": "Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Dog\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_168": {
+    "guessed_classnames": {
+      "1": "American Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_17": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"American Staffordshire Terrier\"}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_170": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Bulldog\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_171": {
+    "guessed_classnames": {
+      "1": "Rhodesian Ridgeback"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rhodesian Ridgeback\"}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_173": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Bulldog\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_176": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_177": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_180": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_181": {
+    "guessed_classnames": {
+      "1": "Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_182": {
+    "guessed_classnames": {
+      "1": "American Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"American Bulldog\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_183": {
+    "guessed_classnames": {
+      "1": "American Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_184": {
+    "guessed_classnames": {
+      "1": "American Staffordshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"American Staffordshire Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_187": {
+    "guessed_classnames": {
+      "1": "Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_189": {
+    "guessed_classnames": {
+      "1": "American Pit Bull Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Pit Bull Terrier\"\n}"
+  },
+  "pilot_c_pets/american_pit_bull_terrier_190": {
+    "guessed_classnames": {
+      "1": "English Springer Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"English Springer Spaniel\"\n}"
+  },
+  "pilot_c_pets/basset_hound_109": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_120": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_125": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_129": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Basset Hound\"\n}"
+  },
+  "pilot_c_pets/basset_hound_132": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_133": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_14": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_140": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_143": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_144": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_15": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_151": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_162": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_164": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_170": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_171": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_177": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_179": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_18": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Beagle\"}"
+  },
+  "pilot_c_pets/basset_hound_186": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_189": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/basset_hound_190": {
+    "guessed_classnames": {
+      "1": "Basset Hound"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Basset Hound\"}"
+  },
+  "pilot_c_pets/beagle_103": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Beagle\"}"
+  },
+  "pilot_c_pets/beagle_117": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Beagle\"}"
+  },
+  "pilot_c_pets/beagle_119": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Beagle\"}"
+  },
+  "pilot_c_pets/beagle_12": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Beagle\"}"
+  },
+  "pilot_c_pets/beagle_131": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Beagle\"}"
+  },
+  "pilot_c_pets/beagle_136": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Beagle\"}"
+  },
+  "pilot_c_pets/beagle_148": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Beagle\"}"
+  },
+  "pilot_c_pets/beagle_176": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Beagle\"\n}"
+  },
+  "pilot_c_pets/beagle_183": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Beagle\"}"
+  },
+  "pilot_c_pets/beagle_191": {
+    "guessed_classnames": {
+      "1": "Beagle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Beagle\"}"
+  },
+  "pilot_c_pets/Bengal_10": {
+    "guessed_classnames": {
+      "1": "Bengal cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bengal cat\"}"
+  },
+  "pilot_c_pets/Bengal_137": {
+    "guessed_classnames": {
+      "1": "Abyssinian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abyssinian\"\n}"
+  },
+  "pilot_c_pets/Bengal_153": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Siamese cat\"\n}"
+  },
+  "pilot_c_pets/Bengal_154": {
+    "guessed_classnames": {
+      "1": "Bengal cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Bengal cat\"\n}"
+  },
+  "pilot_c_pets/Bengal_16": {
+    "guessed_classnames": {
+      "1": "Bengal cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bengal cat\"}"
+  },
+  "pilot_c_pets/Bengal_160": {
+    "guessed_classnames": {
+      "1": "Domestic Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Domestic Shorthair\"\n}"
+  },
+  "pilot_c_pets/Bengal_164": {
+    "guessed_classnames": {
+      "1": "Oriental Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Oriental Shorthair\"\n}"
+  },
+  "pilot_c_pets/Bengal_178": {
+    "guessed_classnames": {
+      "1": "Bengal cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Bengal cat\"\n}"
+  },
+  "pilot_c_pets/Bengal_180": {
+    "guessed_classnames": {
+      "1": "Domestic Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Domestic Shorthair\"\n}"
+  },
+  "pilot_c_pets/Bengal_190": {
+    "guessed_classnames": {
+      "1": "Bengal cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bengal cat\"}"
+  },
+  "pilot_c_pets/Birman_10": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Birman_103": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Birman_106": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Birman_110": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Birman_131": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Birman_134": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Siamese cat\"\n}"
+  },
+  "pilot_c_pets/Birman_135": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Ragdoll\"\n}"
+  },
+  "pilot_c_pets/Birman_147": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Birman_149": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Siamese cat\"\n}"
+  },
+  "pilot_c_pets/Birman_154": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ragdoll\"\n}"
+  },
+  "pilot_c_pets/Birman_158": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ragdoll\"\n}"
+  },
+  "pilot_c_pets/Birman_159": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Birman_160": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Birman_163": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Birman_178": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Birman_186": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Birman_190": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Bombay_100": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"British Shorthair\"\n}"
+  },
+  "pilot_c_pets/Bombay_109": {
+    "guessed_classnames": {
+      "1": "Domestic Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Domestic Shorthair\"}"
+  },
+  "pilot_c_pets/Bombay_112": {
+    "guessed_classnames": {
+      "1": "Bombay"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bombay\"}"
+  },
+  "pilot_c_pets/Bombay_117": {
+    "guessed_classnames": {
+      "1": "Domestic Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Domestic Shorthair\"\n}"
+  },
+  "pilot_c_pets/Bombay_154": {
+    "guessed_classnames": {
+      "1": "Domestic Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Domestic Shorthair\"}"
+  },
+  "pilot_c_pets/Bombay_161": {
+    "guessed_classnames": {
+      "1": "Domestic Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Domestic Shorthair\"}"
+  },
+  "pilot_c_pets/Bombay_163": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/Bombay_164": {
+    "guessed_classnames": {
+      "1": "Domestic Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Domestic Shorthair\"\n}"
+  },
+  "pilot_c_pets/Bombay_179": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"British Shorthair\"\n}"
+  },
+  "pilot_c_pets/boxer_102": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_115": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_117": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_123": {
+    "guessed_classnames": {
+      "1": "Rhodesian Ridgeback"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Rhodesian Ridgeback\"}"
+  },
+  "pilot_c_pets/boxer_126": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_128": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_135": {
+    "guessed_classnames": {
+      "1": "Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bulldog\"}"
+  },
+  "pilot_c_pets/boxer_136": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_151": {
+    "guessed_classnames": {
+      "1": "Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bulldog\"}"
+  },
+  "pilot_c_pets/boxer_156": {
+    "guessed_classnames": {
+      "1": "Bullmastiff"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Bullmastiff\"\n}"
+  },
+  "pilot_c_pets/boxer_157": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Boxer\"\n}"
+  },
+  "pilot_c_pets/boxer_159": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_167": {
+    "guessed_classnames": {
+      "1": "Bulldog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bulldog\"}"
+  },
+  "pilot_c_pets/boxer_168": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_169": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_173": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_182": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Boxer\"\n}"
+  },
+  "pilot_c_pets/boxer_186": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boxer\"}"
+  },
+  "pilot_c_pets/boxer_187": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/British_Shorthair_101": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_115": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"British Shorthair\"\n}"
+  },
+  "pilot_c_pets/British_Shorthair_122": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"British Shorthair\"\n}"
+  },
+  "pilot_c_pets/British_Shorthair_127": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_133": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_155": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_160": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_166": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"British Shorthair\"\n}"
+  },
+  "pilot_c_pets/British_Shorthair_169": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_170": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_176": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_182": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_183": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_186": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_196": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"British Shorthair\"\n}"
+  },
+  "pilot_c_pets/British_Shorthair_198": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_201": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_203": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/British_Shorthair_205": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"British Shorthair\"\n}"
+  },
+  "pilot_c_pets/British_Shorthair_209": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_10": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_101": {
+    "guessed_classnames": {
+      "1": "Domestic Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Domestic Shorthair\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_104": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_105": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_110": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_111": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_114": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_116": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_120": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_126": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_133": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_134": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_136": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_140": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_142": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_146": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_147": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_148": {
+    "guessed_classnames": {
+      "1": "American Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"American Shorthair\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_153": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_155": {
+    "guessed_classnames": {
+      "1": "Bengal cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bengal cat\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_16": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_164": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_170": {
+    "guessed_classnames": {
+      "1": "Savannah cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Savannah cat\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_171": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_173": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_179": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_18": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_180": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_182": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_185": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_186": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_189": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/Egyptian_Mau_192": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_195": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Egyptian Mau\"\n}"
+  },
+  "pilot_c_pets/Egyptian_Mau_197": {
+    "guessed_classnames": {
+      "1": "Egyptian Mau"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Egyptian Mau\"}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_110": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Cocker Spaniel\"}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_121": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cocker Spaniel\"}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_126": {
+    "guessed_classnames": {
+      "1": "English Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"English Cocker Spaniel\"}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_127": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cocker Spaniel\"}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_132": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Cocker Spaniel\"\n}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_14": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cocker Spaniel\"}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_151": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Cocker Spaniel\"}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_152": {
+    "guessed_classnames": {
+      "1": "English Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"English Cocker Spaniel\"\n}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_182": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cocker Spaniel\"}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_186": {
+    "guessed_classnames": {
+      "1": "English Springer Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"English Springer Spaniel\"\n}"
+  },
+  "pilot_c_pets/english_cocker_spaniel_190": {
+    "guessed_classnames": {
+      "1": "Cocker Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cocker Spaniel\"\n}"
+  },
+  "pilot_c_pets/english_setter_103": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"English Setter\"\n}"
+  },
+  "pilot_c_pets/english_setter_11": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"English Setter\"}"
+  },
+  "pilot_c_pets/english_setter_118": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Setter\"}"
+  },
+  "pilot_c_pets/english_setter_119": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"English Setter\"}"
+  },
+  "pilot_c_pets/english_setter_128": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"English Setter\"}"
+  },
+  "pilot_c_pets/english_setter_130": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"English Setter\"\n}"
+  },
+  "pilot_c_pets/english_setter_135": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"English Setter\"}"
+  },
+  "pilot_c_pets/english_setter_174": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"English Setter\"}"
+  },
+  "pilot_c_pets/english_setter_181": {
+    "guessed_classnames": {
+      "1": "English Setter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"English Setter\"\n}"
+  },
+  "pilot_c_pets/english_setter_186": {
+    "guessed_classnames": {
+      "1": "English Springer Spaniel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"English Springer Spaniel\"}"
+  },
+  "pilot_c_pets/havanese_109": {
+    "guessed_classnames": {
+      "1": "Havanese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Havanese\"}"
+  },
+  "pilot_c_pets/havanese_131": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Shih Tzu\"}"
+  },
+  "pilot_c_pets/havanese_134": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shih Tzu\"}"
+  },
+  "pilot_c_pets/havanese_139": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Shih Tzu\"}"
+  },
+  "pilot_c_pets/havanese_16": {
+    "guessed_classnames": {
+      "1": "Havanese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Havanese\"}"
+  },
+  "pilot_c_pets/havanese_170": {
+    "guessed_classnames": {
+      "1": "Portuguese Water Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Portuguese Water Dog\"}"
+  },
+  "pilot_c_pets/havanese_181": {
+    "guessed_classnames": {
+      "1": "Havanese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Havanese\"}"
+  },
+  "pilot_c_pets/havanese_182": {
+    "guessed_classnames": {
+      "1": "Portuguese Water Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Portuguese Water Dog\"}"
+  },
+  "pilot_c_pets/havanese_189": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shih Tzu\"}"
+  },
+  "pilot_c_pets/japanese_chin_101": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Japanese Chin\"\n}"
+  },
+  "pilot_c_pets/japanese_chin_105": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Japanese Chin\"\n}"
+  },
+  "pilot_c_pets/japanese_chin_11": {
+    "guessed_classnames": {
+      "1": "Pekingese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pekingese\"}"
+  },
+  "pilot_c_pets/japanese_chin_129": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Japanese Chin\"}"
+  },
+  "pilot_c_pets/japanese_chin_137": {
+    "guessed_classnames": {
+      "1": "Pekingese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Pekingese\"}"
+  },
+  "pilot_c_pets/japanese_chin_146": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Japanese Chin\"}"
+  },
+  "pilot_c_pets/japanese_chin_151": {
+    "guessed_classnames": {
+      "1": "Pekingese"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pekingese\"\n}"
+  },
+  "pilot_c_pets/japanese_chin_161": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Japanese Chin\"}"
+  },
+  "pilot_c_pets/japanese_chin_162": {
+    "guessed_classnames": {
+      "1": "Papillon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Papillon\"}"
+  },
+  "pilot_c_pets/japanese_chin_170": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Japanese Chin\"}"
+  },
+  "pilot_c_pets/japanese_chin_175": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Japanese Chin\"}"
+  },
+  "pilot_c_pets/japanese_chin_178": {
+    "guessed_classnames": {
+      "1": "Japanese Chin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Japanese Chin\"}"
+  },
+  "pilot_c_pets/leonberger_103": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Leonberger\"}"
+  },
+  "pilot_c_pets/leonberger_110": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Leonberger\"}"
+  },
+  "pilot_c_pets/leonberger_13": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Leonberger\"\n}"
+  },
+  "pilot_c_pets/leonberger_141": {
+    "guessed_classnames": {
+      "1": "Chow Chow"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chow Chow\"}"
+  },
+  "pilot_c_pets/leonberger_147": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Leonberger\"}"
+  },
+  "pilot_c_pets/leonberger_152": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Leonberger\"\n}"
+  },
+  "pilot_c_pets/leonberger_154": {
+    "guessed_classnames": {
+      "1": "Keeshond"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Keeshond\"}"
+  },
+  "pilot_c_pets/leonberger_157": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Leonberger\"}"
+  },
+  "pilot_c_pets/leonberger_158": {
+    "guessed_classnames": {
+      "1": "Chow Chow"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chow Chow\"}"
+  },
+  "pilot_c_pets/leonberger_160": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Leonberger\"}"
+  },
+  "pilot_c_pets/leonberger_166": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Leonberger\"}"
+  },
+  "pilot_c_pets/leonberger_17": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Leonberger\"}"
+  },
+  "pilot_c_pets/leonberger_181": {
+    "guessed_classnames": {
+      "1": "Leonberger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Leonberger\"}"
+  },
+  "pilot_c_pets/miniature_pinscher_108": {
+    "guessed_classnames": {
+      "1": "Miniature Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Miniature Pinscher\"}"
+  },
+  "pilot_c_pets/miniature_pinscher_11": {
+    "guessed_classnames": {
+      "1": "Miniature Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Miniature Pinscher\"}"
+  },
+  "pilot_c_pets/miniature_pinscher_126": {
+    "guessed_classnames": {
+      "1": "Dachshund"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Dachshund\"\n}"
+  },
+  "pilot_c_pets/miniature_pinscher_133": {
+    "guessed_classnames": {
+      "1": "Miniature Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Miniature Pinscher\"}"
+  },
+  "pilot_c_pets/miniature_pinscher_136": {
+    "guessed_classnames": {
+      "1": "Miniature Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Miniature Pinscher\"\n}"
+  },
+  "pilot_c_pets/miniature_pinscher_140": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Siamese cat\"}"
+  },
+  "pilot_c_pets/miniature_pinscher_151": {
+    "guessed_classnames": {
+      "1": "Miniature Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Miniature Pinscher\"\n}"
+  },
+  "pilot_c_pets/miniature_pinscher_153": {
+    "guessed_classnames": {
+      "1": "Manchester Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Manchester Terrier\"\n}"
+  },
+  "pilot_c_pets/miniature_pinscher_157": {
+    "guessed_classnames": {
+      "1": "Miniature Pinscher"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Miniature Pinscher\"}"
+  },
+  "pilot_c_pets/miniature_pinscher_185": {
+    "guessed_classnames": {
+      "1": "Chihuahua"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Chihuahua\"\n}"
+  },
+  "pilot_c_pets/newfoundland_111": {
+    "guessed_classnames": {
+      "1": "Newfoundland Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Newfoundland Dog\"}"
+  },
+  "pilot_c_pets/newfoundland_114": {
+    "guessed_classnames": {
+      "1": "Newfoundland Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Newfoundland Dog\"}"
+  },
+  "pilot_c_pets/newfoundland_12": {
+    "guessed_classnames": {
+      "1": "Newfoundland Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Newfoundland Dog\"}"
+  },
+  "pilot_c_pets/newfoundland_135": {
+    "guessed_classnames": {
+      "1": "Newfoundland Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Newfoundland Dog\"\n}"
+  },
+  "pilot_c_pets/newfoundland_143": {
+    "guessed_classnames": {
+      "1": "Newfoundland dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Newfoundland dog\"}"
+  },
+  "pilot_c_pets/newfoundland_163": {
+    "guessed_classnames": {
+      "1": "Newfoundland Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Newfoundland Dog\"}"
+  },
+  "pilot_c_pets/newfoundland_168": {
+    "guessed_classnames": {
+      "1": "Flat-Coated Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Flat-Coated Retriever\"}"
+  },
+  "pilot_c_pets/newfoundland_174": {
+    "guessed_classnames": {
+      "1": "Flat-Coated Retriever"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Flat-Coated Retriever\"}"
+  },
+  "pilot_c_pets/newfoundland_179": {
+    "guessed_classnames": {
+      "1": "Newfoundland dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Newfoundland dog\"}"
+  },
+  "pilot_c_pets/newfoundland_183": {
+    "guessed_classnames": {
+      "1": "Newfoundland Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Newfoundland Dog\"}"
+  },
+  "pilot_c_pets/newfoundland_190": {
+    "guessed_classnames": {
+      "1": "Newfoundland Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Newfoundland Dog\"\n}"
+  },
+  "pilot_c_pets/pomeranian_102": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pomeranian\"}"
+  },
+  "pilot_c_pets/pomeranian_107": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pomeranian\"}"
+  },
+  "pilot_c_pets/pomeranian_114": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pomeranian\"\n}"
+  },
+  "pilot_c_pets/pomeranian_121": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pomeranian\"\n}"
+  },
+  "pilot_c_pets/pomeranian_127": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pomeranian\"\n}"
+  },
+  "pilot_c_pets/pomeranian_128": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pomeranian\"\n}"
+  },
+  "pilot_c_pets/pomeranian_152": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pomeranian\"\n}"
+  },
+  "pilot_c_pets/pomeranian_158": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pomeranian\"\n}"
+  },
+  "pilot_c_pets/pomeranian_161": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pomeranian\"}"
+  },
+  "pilot_c_pets/pomeranian_164": {
+    "guessed_classnames": {
+      "1": "American Eskimo Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Eskimo Dog\"\n}"
+  },
+  "pilot_c_pets/pomeranian_168": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pomeranian\"\n}"
+  },
+  "pilot_c_pets/pomeranian_189": {
+    "guessed_classnames": {
+      "1": "Pomeranian"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pomeranian\"}"
+  },
+  "pilot_c_pets/pug_108": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Pug\"}"
+  },
+  "pilot_c_pets/pug_109": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/pug_121": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/pug_125": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/pug_129": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/pug_131": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/pug_133": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/pug_137": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/pug_150": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/pug_151": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/pug_156": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/pug_186": {
+    "guessed_classnames": {
+      "1": "Pug"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pug\"\n}"
+  },
+  "pilot_c_pets/Ragdoll_115": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Ragdoll_130": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Ragdoll_135": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Ragdoll\"\n}"
+  },
+  "pilot_c_pets/Ragdoll_138": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Ragdoll_147": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Ragdoll_148": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Ragdoll_155": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Ragdoll\"\n}"
+  },
+  "pilot_c_pets/Ragdoll_156": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Ragdoll\"\n}"
+  },
+  "pilot_c_pets/Ragdoll_163": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Ragdoll_166": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Ragdoll_18": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Ragdoll_182": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Ragdoll_195": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ragdoll\"}"
+  },
+  "pilot_c_pets/Ragdoll_196": {
+    "guessed_classnames": {
+      "1": "Ragdoll"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Ragdoll\"}"
+  },
+  "pilot_c_pets/Russian_Blue_102": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/Russian_Blue_107": {
+    "guessed_classnames": {
+      "1": "Domestic Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Domestic Shorthair\"\n}"
+  },
+  "pilot_c_pets/Russian_Blue_109": {
+    "guessed_classnames": {
+      "1": "Russian Blue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Russian Blue\"}"
+  },
+  "pilot_c_pets/Russian_Blue_124": {
+    "guessed_classnames": {
+      "1": "Russian Blue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Russian Blue\"}"
+  },
+  "pilot_c_pets/Russian_Blue_13": {
+    "guessed_classnames": {
+      "1": "Russian Blue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Russian Blue\"}"
+  },
+  "pilot_c_pets/Russian_Blue_136": {
+    "guessed_classnames": {
+      "1": "Russian Blue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Russian Blue\"\n}"
+  },
+  "pilot_c_pets/Russian_Blue_140": {
+    "guessed_classnames": {
+      "1": "Russian Blue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Russian Blue\"\n}"
+  },
+  "pilot_c_pets/Russian_Blue_151": {
+    "guessed_classnames": {
+      "1": "Russian Blue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Russian Blue\"}"
+  },
+  "pilot_c_pets/Russian_Blue_165": {
+    "guessed_classnames": {
+      "1": "Russian Blue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Russian Blue\"}"
+  },
+  "pilot_c_pets/Russian_Blue_183": {
+    "guessed_classnames": {
+      "1": "British Shorthair"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"British Shorthair\"}"
+  },
+  "pilot_c_pets/Russian_Blue_198": {
+    "guessed_classnames": {
+      "1": "Russian Blue"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Russian Blue\"}"
+  },
+  "pilot_c_pets/saint_bernard_100": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Saint Bernard\"}"
+  },
+  "pilot_c_pets/saint_bernard_103": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Saint Bernard\"}"
+  },
+  "pilot_c_pets/saint_bernard_117": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Saint Bernard\"\n}"
+  },
+  "pilot_c_pets/saint_bernard_125": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Saint Bernard\"\n}"
+  },
+  "pilot_c_pets/saint_bernard_147": {
+    "guessed_classnames": {
+      "1": "Boxer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Boxer\"}"
+  },
+  "pilot_c_pets/saint_bernard_153": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Saint Bernard\"}"
+  },
+  "pilot_c_pets/saint_bernard_157": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Saint Bernard\"}"
+  },
+  "pilot_c_pets/saint_bernard_16": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Saint Bernard\"}"
+  },
+  "pilot_c_pets/saint_bernard_167": {
+    "guessed_classnames": {
+      "1": "Bernese Mountain Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bernese Mountain Dog\"}"
+  },
+  "pilot_c_pets/saint_bernard_17": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Saint Bernard\"}"
+  },
+  "pilot_c_pets/saint_bernard_172": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Saint Bernard\"\n}"
+  },
+  "pilot_c_pets/saint_bernard_177": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Saint Bernard\"}"
+  },
+  "pilot_c_pets/saint_bernard_18": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Saint Bernard\"}"
+  },
+  "pilot_c_pets/saint_bernard_190": {
+    "guessed_classnames": {
+      "1": "Saint Bernard"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Saint Bernard\"\n}"
+  },
+  "pilot_c_pets/samoyed_100": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_101": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_102": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_121": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_138": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_148": {
+    "guessed_classnames": {
+      "1": "Samoyed puppy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed puppy\"}"
+  },
+  "pilot_c_pets/samoyed_149": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_153": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_157": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_160": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_162": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_167": {
+    "guessed_classnames": {
+      "1": "Samoyed"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Samoyed\"}"
+  },
+  "pilot_c_pets/samoyed_180": {
+    "guessed_classnames": {
+      "1": "American Eskimo Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"American Eskimo Dog\"}"
+  },
+  "pilot_c_pets/shiba_inu_105": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shiba Inu\"}"
+  },
+  "pilot_c_pets/shiba_inu_109": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Shiba Inu\"\n}"
+  },
+  "pilot_c_pets/shiba_inu_115": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shiba Inu\"}"
+  },
+  "pilot_c_pets/shiba_inu_12": {
+    "guessed_classnames": {
+      "1": "Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Dog\"}"
+  },
+  "pilot_c_pets/shiba_inu_126": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shiba Inu\"}"
+  },
+  "pilot_c_pets/shiba_inu_128": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Shiba Inu\"\n}"
+  },
+  "pilot_c_pets/shiba_inu_130": {
+    "guessed_classnames": {
+      "1": "Chihuahua"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chihuahua\"}"
+  },
+  "pilot_c_pets/shiba_inu_134": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Shiba Inu\"\n}"
+  },
+  "pilot_c_pets/shiba_inu_139": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Shiba Inu\"}"
+  },
+  "pilot_c_pets/shiba_inu_141": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Shiba Inu\"}"
+  },
+  "pilot_c_pets/shiba_inu_161": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Shiba Inu\"}"
+  },
+  "pilot_c_pets/shiba_inu_178": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shiba Inu\"}"
+  },
+  "pilot_c_pets/shiba_inu_181": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shiba Inu\"}"
+  },
+  "pilot_c_pets/shiba_inu_183": {
+    "guessed_classnames": {
+      "1": "Shiba Inu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Shiba Inu\"}"
+  },
+  "pilot_c_pets/shiba_inu_195": {
+    "guessed_classnames": {
+      "1": "American Eskimo Dog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"American Eskimo Dog\"\n}"
+  },
+  "pilot_c_pets/Siamese_100": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_104": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_109": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_112": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_113": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_114": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Siamese cat\"\n}"
+  },
+  "pilot_c_pets/Siamese_153": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Siamese cat\"\n}"
+  },
+  "pilot_c_pets/Siamese_160": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_162": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_167": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_169": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_176": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_18": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_186": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_196": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Siamese_205": {
+    "guessed_classnames": {
+      "1": "Siamese cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siamese cat\"}"
+  },
+  "pilot_c_pets/Sphynx_11": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sphynx\"}"
+  },
+  "pilot_c_pets/Sphynx_129": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sphynx\"}"
+  },
+  "pilot_c_pets/Sphynx_134": {
+    "guessed_classnames": {
+      "1": "Sphynx cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sphynx cat\"}"
+  },
+  "pilot_c_pets/Sphynx_14": {
+    "guessed_classnames": {
+      "1": "Sphynx cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sphynx cat\"\n}"
+  },
+  "pilot_c_pets/Sphynx_143": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sphynx\"}"
+  },
+  "pilot_c_pets/Sphynx_150": {
+    "guessed_classnames": {
+      "1": "Sphynx cat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Sphynx cat\"\n}"
+  },
+  "pilot_c_pets/Sphynx_159": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sphynx\"}"
+  },
+  "pilot_c_pets/Sphynx_169": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sphynx\"}"
+  },
+  "pilot_c_pets/Sphynx_170": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sphynx\"}"
+  },
+  "pilot_c_pets/Sphynx_172": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sphynx\"}"
+  },
+  "pilot_c_pets/Sphynx_199": {
+    "guessed_classnames": {
+      "1": "Sphynx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Sphynx\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_101": {
+    "guessed_classnames": {
+      "1": "Old English Sheepdog"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Old English Sheepdog\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_102": {
+    "guessed_classnames": {
+      "1": "Labradoodle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Labradoodle\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_115": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Soft Coated Wheaten Terrier\"\n}"
+  },
+  "pilot_c_pets/wheaten_terrier_12": {
+    "guessed_classnames": {
+      "1": "Soft-Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Soft-Coated Wheaten Terrier\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_125": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Soft Coated Wheaten Terrier\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_13": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Soft Coated Wheaten Terrier\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_130": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Soft Coated Wheaten Terrier\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_133": {
+    "guessed_classnames": {
+      "1": "Soft-Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Soft-Coated Wheaten Terrier\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_136": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Soft Coated Wheaten Terrier\"\n}"
+  },
+  "pilot_c_pets/wheaten_terrier_141": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Soft Coated Wheaten Terrier\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_142": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Soft Coated Wheaten Terrier\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_144": {
+    "guessed_classnames": {
+      "1": "Cairn Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cairn Terrier\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_148": {
+    "guessed_classnames": {
+      "1": "Shih Tzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Shih Tzu\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_157": {
+    "guessed_classnames": {
+      "1": "Soft-coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Soft-coated Wheaten Terrier\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_165": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Soft Coated Wheaten Terrier\"}"
+  },
+  "pilot_c_pets/wheaten_terrier_172": {
+    "guessed_classnames": {
+      "1": "Soft-coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Soft-coated Wheaten Terrier\"\n}"
+  },
+  "pilot_c_pets/wheaten_terrier_173": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Soft Coated Wheaten Terrier\"\n}"
+  },
+  "pilot_c_pets/wheaten_terrier_183": {
+    "guessed_classnames": {
+      "1": "Soft Coated Wheaten Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Soft Coated Wheaten Terrier\"}"
+  },
+  "pilot_c_pets/yorkshire_terrier_114": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Yorkshire Terrier\"\n}"
+  },
+  "pilot_c_pets/yorkshire_terrier_115": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Yorkshire Terrier\"\n}"
+  },
+  "pilot_c_pets/yorkshire_terrier_138": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Yorkshire Terrier\"\n}"
+  },
+  "pilot_c_pets/yorkshire_terrier_150": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Yorkshire Terrier\"\n}"
+  },
+  "pilot_c_pets/yorkshire_terrier_155": {
+    "guessed_classnames": {
+      "1": "Bedlington Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bedlington Terrier\"}"
+  },
+  "pilot_c_pets/yorkshire_terrier_167": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Yorkshire Terrier\"\n}"
+  },
+  "pilot_c_pets/yorkshire_terrier_168": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Yorkshire Terrier\"\n}"
+  },
+  "pilot_c_pets/yorkshire_terrier_17": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Yorkshire Terrier\"}"
+  },
+  "pilot_c_pets/yorkshire_terrier_180": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Yorkshire Terrier\"}"
+  },
+  "pilot_c_pets/yorkshire_terrier_182": {
+    "guessed_classnames": {
+      "1": "Yorkshire Terrier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Yorkshire Terrier\"}"
+  }
+}

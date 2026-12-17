@@ -1,0 +1,2402 @@
+{
+  "vnmed/3056259/original_105.jpeg": {
+    "guessed_classnames": {
+      "1": "Amaranthus spinosus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Amaranthus spinosus\"}"
+  },
+  "vnmed/3056259/original_118.jpg": {
+    "guessed_classnames": {
+      "1": "Ocimum basilicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ocimum basilicum\"}"
+  },
+  "vnmed/3056259/original_60.jpeg": {
+    "guessed_classnames": {
+      "1": "Amaranthus viridis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Amaranthus viridis\"}"
+  },
+  "vnmed/3085175/original_61.jpg": {
+    "guessed_classnames": {
+      "1": "Amaranthus viridis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Amaranthus viridis\"\n}"
+  },
+  "vnmed/3085175/original_63.jpg": {
+    "guessed_classnames": {
+      "1": "Persicaria virginiana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Persicaria virginiana\"\n}"
+  },
+  "vnmed/3085175/original_70.jpg": {
+    "guessed_classnames": {
+      "1": "Polygonum cuspidatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Polygonum cuspidatum\"\n}"
+  },
+  "vnmed/8414553/original_33.jpeg": {
+    "guessed_classnames": {
+      "1": "Stanleya pinnata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Stanleya pinnata\"}"
+  },
+  "vnmed/8414553/original_60.jpg": {
+    "guessed_classnames": {
+      "1": "Epidendrum secundum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Epidendrum secundum\"}"
+  },
+  "vnmed/8414553/original_86.jpg": {
+    "guessed_classnames": {
+      "1": "Epidendrum secundum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Epidendrum secundum\"}"
+  },
+  "vnmed/2651706/original_116.jpeg": {
+    "guessed_classnames": {
+      "1": "Phyllocladus aspleniifolius"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Phyllocladus aspleniifolius\"}"
+  },
+  "vnmed/2651706/original_120.jpeg": {
+    "guessed_classnames": {
+      "1": "Acrostichum aureum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Acrostichum aureum\"\n}"
+  },
+  "vnmed/2651706/original_124.jpg": {
+    "guessed_classnames": {
+      "1": "Licuala植物"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Licuala植物\"\n}"
+  },
+  "vnmed/8254182/original_48.jpg": {
+    "guessed_classnames": {
+      "1": "Actaea spicata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Actaea spicata\"\n}"
+  },
+  "vnmed/8254182/original_55.jpg": {
+    "guessed_classnames": {
+      "1": "Actaea spicata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Actaea spicata\"\n}"
+  },
+  "vnmed/8254182/original_80.jpeg": {
+    "guessed_classnames": {
+      "1": "Aster alpinus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aster alpinus\"\n}"
+  },
+  "vnmed/3189694/original_10.jpeg": {
+    "guessed_classnames": {
+      "1": "Vitis vinifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Vitis vinifera\"}"
+  },
+  "vnmed/3189694/original_119.jpg": {
+    "guessed_classnames": {
+      "1": "Actinidia deliciosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Actinidia deliciosa\"\n}"
+  },
+  "vnmed/3189694/original_61.jpeg": {
+    "guessed_classnames": {
+      "1": "Actinidia deliciosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Actinidia deliciosa\"}"
+  },
+  "vnmed/5358297/original_27.jpeg": {
+    "guessed_classnames": {
+      "1": "Celtis sinensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Celtis sinensis\"\n}"
+  },
+  "vnmed/5358297/original_4.jpg": {
+    "guessed_classnames": {
+      "1": "Black Walnut"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Black Walnut\"\n}"
+  },
+  "vnmed/5358297/original_75.jpg": {
+    "guessed_classnames": {
+      "1": "Crescentia cujete"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Crescentia cujete\"\n}"
+  },
+  "vnmed/2767031/original_30.jpeg": {
+    "guessed_classnames": {
+      "1": "Agave americana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Agave americana\"}"
+  },
+  "vnmed/2767031/original_54.jpeg": {
+    "guessed_classnames": {
+      "1": "Agave americana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Agave americana\"\n}"
+  },
+  "vnmed/2767031/original_77.jpeg": {
+    "guessed_classnames": {
+      "1": "Agave americana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Agave americana\"}"
+  },
+  "vnmed/3190653/original_15.jpeg": {
+    "guessed_classnames": {
+      "1": "Ailanthus altissima"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ailanthus altissima\"\n}"
+  },
+  "vnmed/3190653/original_81.jpeg": {
+    "guessed_classnames": {
+      "1": "Tree of Heaven"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tree of Heaven\"}"
+  },
+  "vnmed/3190653/original_86.jpeg": {
+    "guessed_classnames": {
+      "1": "Ailanthus altissima"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ailanthus altissima\"\n}"
+  },
+  "vnmed/5406789/original_0.jpeg": {
+    "guessed_classnames": {
+      "1": "Lunaria rediviva"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lunaria rediviva\"\n}"
+  },
+  "vnmed/5406789/original_20.jpg": {
+    "guessed_classnames": {
+      "1": "Hollyhock"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hollyhock\"\n}"
+  },
+  "vnmed/5406789/original_54.jpeg": {
+    "guessed_classnames": {
+      "1": "Lamium purpureum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamium purpureum\"}"
+  },
+  "vnmed/2871533/original_101.jpg": {
+    "guessed_classnames": {
+      "1": "Psychotria capensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Psychotria capensis\"\n}"
+  },
+  "vnmed/2871533/original_120.jpg": {
+    "guessed_classnames": {
+      "1": "Amorphophallus titanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Amorphophallus titanum\"\n}"
+  },
+  "vnmed/2871533/original_86.jpg": {
+    "guessed_classnames": {
+      "1": "Arum italicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Arum italicum\"\n}"
+  },
+  "vnmed/3829613/original_2.jpeg": {
+    "guessed_classnames": {
+      "1": "Heartleaf Philodendron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Heartleaf Philodendron\"\n}"
+  },
+  "vnmed/3829613/original_29.jpg": {
+    "guessed_classnames": {
+      "1": "Vitis vinifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Vitis vinifera\"}"
+  },
+  "vnmed/3829613/original_50.jpeg": {
+    "guessed_classnames": {
+      "1": "Ficus religiosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ficus religiosa\"\n}"
+  },
+  "vnmed/5274878/original_115.jpg": {
+    "guessed_classnames": {
+      "1": "Cyathea cooperi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cyathea cooperi\"\n}"
+  },
+  "vnmed/5274878/original_43.jpg": {
+    "guessed_classnames": {
+      "1": "Cyathea cooperi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cyathea cooperi\"\n}"
+  },
+  "vnmed/5274878/original_66.jpg": {
+    "guessed_classnames": {
+      "1": "Pteris cretica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Pteris cretica\"\n}"
+  },
+  "vnmed/5558282/original_11.jpg": {
+    "guessed_classnames": {
+      "1": "Umbrella Tree"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Umbrella Tree\"\n}"
+  },
+  "vnmed/5558282/original_14.jpg": {
+    "guessed_classnames": {
+      "1": "Ilex cornuta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ilex cornuta\"}"
+  },
+  "vnmed/5558282/original_22.jpg": {
+    "guessed_classnames": {
+      "1": "Fuchsia magellanica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fuchsia magellanica\"}"
+  },
+  "vnmed/7147896/original_15.jpeg": {
+    "guessed_classnames": {
+      "1": "Sarcophyte sanguinea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sarcophyte sanguinea\"}"
+  },
+  "vnmed/7147896/original_28.jpg": {
+    "guessed_classnames": {
+      "1": "Rafflesia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rafflesia\"}"
+  },
+  "vnmed/7147896/original_59.jpg": {
+    "guessed_classnames": {
+      "1": "Earthstar"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Earthstar\"\n}"
+  },
+  "vnmed/5392065/original_102.jpg": {
+    "guessed_classnames": {
+      "1": "Lonicera japonica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lonicera japonica\"}"
+  },
+  "vnmed/5392065/original_107.jpeg": {
+    "guessed_classnames": {
+      "1": "Bidens pilosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bidens pilosa\"}"
+  },
+  "vnmed/5392065/original_77.jpg": {
+    "guessed_classnames": {
+      "1": "Bidens pilosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bidens pilosa\"}"
+  },
+  "vnmed/3173333/original_124.jpeg": {
+    "guessed_classnames": {
+      "1": "Gooseneck loosestrife"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Gooseneck loosestrife\"\n}"
+  },
+  "vnmed/3173333/original_29.jpg": {
+    "guessed_classnames": {
+      "1": "Elsholtzia ciliata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Elsholtzia ciliata\"\n}"
+  },
+  "vnmed/3173333/original_43.jpg": {
+    "guessed_classnames": {
+      "1": "Bacopa monnieri"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bacopa monnieri\"\n}"
+  },
+  "vnmed/7285992/original_18.jpg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Carissa carandas\"}"
+  },
+  "vnmed/7285992/original_30.jpg": {
+    "guessed_classnames": {
+      "1": "Buxus sempervirens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Buxus sempervirens\"\n}"
+  },
+  "vnmed/7285992/original_48.jpeg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Carissa carandas\"\n}"
+  },
+  "vnmed/2795128/original_116.jpeg": {
+    "guessed_classnames": {
+      "1": "Peperomia polybotrya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Peperomia polybotrya\"}"
+  },
+  "vnmed/2795128/original_127.jpg": {
+    "guessed_classnames": {
+      "1": "Liparis nervosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Liparis nervosa\"\n}"
+  },
+  "vnmed/2795128/original_5.jpg": {
+    "guessed_classnames": {
+      "1": "Begonia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Begonia\"}"
+  },
+  "vnmed/6412107/original_13.jpg": {
+    "guessed_classnames": {
+      "1": "Duranta repens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Duranta repens\"\n}"
+  },
+  "vnmed/6412107/original_37.jpg": {
+    "guessed_classnames": {
+      "1": "Vitex rotundifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Vitex rotundifolia\"}"
+  },
+  "vnmed/6412107/original_58.jpeg": {
+    "guessed_classnames": {
+      "1": "Paulownia tomentosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Paulownia tomentosa\"\n}"
+  },
+  "vnmed/5635838/original_20.jpeg": {
+    "guessed_classnames": {
+      "1": "Toona ciliata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toona ciliata\"}"
+  },
+  "vnmed/5635838/original_53.jpg": {
+    "guessed_classnames": {
+      "1": "Ailanthus altissima"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ailanthus altissima\"\n}"
+  },
+  "vnmed/5635838/original_62.jpg": {
+    "guessed_classnames": {
+      "1": "Ailanthus altissima"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ailanthus altissima\"\n}"
+  },
+  "vnmed/4106183/original_10.jpeg": {
+    "guessed_classnames": {
+      "1": "Bromelia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bromelia\"}"
+  },
+  "vnmed/4106183/original_16.jpg": {
+    "guessed_classnames": {
+      "1": "Imperata cylindrica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Imperata cylindrica\"}"
+  },
+  "vnmed/4106183/original_29.jpeg": {
+    "guessed_classnames": {
+      "1": "Bermuda grass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bermuda grass\"}"
+  },
+  "vnmed/2874484/original_115.jpeg": {
+    "guessed_classnames": {
+      "1": "Carica papaya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Carica papaya\"\n}"
+  },
+  "vnmed/2874484/original_46.jpg": {
+    "guessed_classnames": {
+      "1": "Carica papaya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Carica papaya\"\n}"
+  },
+  "vnmed/2874484/original_59.jpeg": {
+    "guessed_classnames": {
+      "1": "Carica papaya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Carica papaya\"\n}"
+  },
+  "vnmed/2910886/original_33.jpg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Carissa carandas\"}"
+  },
+  "vnmed/2910886/original_67.jpg": {
+    "guessed_classnames": {
+      "1": "Hawthorn"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hawthorn\"}"
+  },
+  "vnmed/2910886/original_78.jpeg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Carissa carandas\"}"
+  },
+  "vnmed/10995009/original_112.jpeg": {
+    "guessed_classnames": {
+      "1": "Cissus trifoliata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cissus trifoliata\"}"
+  },
+  "vnmed/10995009/original_129.jpeg": {
+    "guessed_classnames": {
+      "1": "Parthenocissus tricuspidata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Parthenocissus tricuspidata\"\n}"
+  },
+  "vnmed/10995009/original_41.jpg": {
+    "guessed_classnames": {
+      "1": "Virginia creeper"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Virginia creeper\"}"
+  },
+  "vnmed/4160107/original_21.jpg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Carissa carandas\"\n}"
+  },
+  "vnmed/4160107/original_56.jpeg": {
+    "guessed_classnames": {
+      "1": "Celtis sinensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Celtis sinensis\"}"
+  },
+  "vnmed/4160107/original_66.jpeg": {
+    "guessed_classnames": {
+      "1": "Cinnamomum camphora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cinnamomum camphora\"\n}"
+  },
+  "vnmed/2949769/original_121.jpeg": {
+    "guessed_classnames": {
+      "1": "Desmanthus illinoensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Desmanthus illinoensis\"\n}"
+  },
+  "vnmed/2949769/original_37.jpeg": {
+    "guessed_classnames": {
+      "1": "Chamaecrista fasciculata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chamaecrista fasciculata\"\n}"
+  },
+  "vnmed/2949769/original_63.jpeg": {
+    "guessed_classnames": {
+      "1": "Mimosa pudica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Mimosa pudica\"\n}"
+  },
+  "vnmed/7277589/original_14.jpg": {
+    "guessed_classnames": {
+      "1": "Clematis terniflora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Clematis terniflora\"\n}"
+  },
+  "vnmed/7277589/original_24.jpeg": {
+    "guessed_classnames": {
+      "1": "Trillium luteum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trillium luteum\"}"
+  },
+  "vnmed/7277589/original_76.jpg": {
+    "guessed_classnames": {
+      "1": "Clematis vitalba"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Clematis vitalba\"}"
+  },
+  "vnmed/7307233/original_123.jpg": {
+    "guessed_classnames": {
+      "1": "Stachys arvensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Stachys arvensis\"}"
+  },
+  "vnmed/7307233/original_18.jpg": {
+    "guessed_classnames": {
+      "1": "Lamium purpureum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lamium purpureum\"\n}"
+  },
+  "vnmed/7307233/original_63.jpg": {
+    "guessed_classnames": {
+      "1": "Mentha spicata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Mentha spicata\"\n}"
+  },
+  "vnmed/3829341/original_12.jpg": {
+    "guessed_classnames": {
+      "1": "Cinnamomum camphora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cinnamomum camphora\"\n}"
+  },
+  "vnmed/3829341/original_17.jpg": {
+    "guessed_classnames": {
+      "1": "Cinnamomum camphora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cinnamomum camphora\"\n}"
+  },
+  "vnmed/3829341/original_65.jpeg": {
+    "guessed_classnames": {
+      "1": "Cinnamomum camphora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cinnamomum camphora\"\n}"
+  },
+  "vnmed/3884974/original_119.jpg": {
+    "guessed_classnames": {
+      "1": "Acalypha hispida"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acalypha hispida\"}"
+  },
+  "vnmed/3884974/original_121.jpeg": {
+    "guessed_classnames": {
+      "1": "Eupatorium cannabinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Eupatorium cannabinum\"\n}"
+  },
+  "vnmed/3884974/original_18.jpeg": {
+    "guessed_classnames": {
+      "1": "Acalypha indica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Acalypha indica\"\n}"
+  },
+  "vnmed/5415080/original_129.jpeg": {
+    "guessed_classnames": {
+      "1": "Ficus sycomorus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ficus sycomorus\"}"
+  },
+  "vnmed/5415080/original_36.jpeg": {
+    "guessed_classnames": {
+      "1": "Kigelia africana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Kigelia africana\"\n}"
+  },
+  "vnmed/5415080/original_4.jpg": {
+    "guessed_classnames": {
+      "1": "Adansonia digitata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Adansonia digitata\"\n}"
+  },
+  "vnmed/2942208/original_2.jpeg": {
+    "guessed_classnames": {
+      "1": "Crotalaria juncea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Crotalaria juncea\"}"
+  },
+  "vnmed/2942208/original_3.jpeg": {
+    "guessed_classnames": {
+      "1": "Crotalaria juncea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Crotalaria juncea\"}"
+  },
+  "vnmed/2942208/original_55.jpg": {
+    "guessed_classnames": {
+      "1": "Crotalaria juncea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Crotalaria juncea\"}"
+  },
+  "vnmed/5303388/original_125.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia pallida"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tradescantia pallida\"}"
+  },
+  "vnmed/5303388/original_71.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia pallida"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tradescantia pallida\"}"
+  },
+  "vnmed/5303388/original_95.jpeg": {
+    "guessed_classnames": {
+      "1": "Commelina communis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Commelina communis\"\n}"
+  },
+  "vnmed/8544796/original_38.jpg": {
+    "guessed_classnames": {
+      "1": "Tradescantia pallida"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tradescantia pallida\"\n}"
+  },
+  "vnmed/8544796/original_70.jpg": {
+    "guessed_classnames": {
+      "1": "Commelina communis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Commelina communis\"}"
+  },
+  "vnmed/8544796/original_86.jpeg": {
+    "guessed_classnames": {
+      "1": "Tradescantia zebrina"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tradescantia zebrina\"}"
+  },
+  "vnmed/2874725/original_126.jpeg": {
+    "guessed_classnames": {
+      "1": "Reseda lutea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Reseda lutea\"\n}"
+  },
+  "vnmed/2874725/original_127.jpeg": {
+    "guessed_classnames": {
+      "1": "Reseda luteola"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Reseda luteola\"\n}"
+  },
+  "vnmed/2874725/original_40.jpeg": {
+    "guessed_classnames": {
+      "1": "Sumac"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sumac\"\n}"
+  },
+  "vnmed/2946831/original_21.jpeg": {
+    "guessed_classnames": {
+      "1": "Senna occidentalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Senna occidentalis\"\n}"
+  },
+  "vnmed/2946831/original_52.jpeg": {
+    "guessed_classnames": {
+      "1": "Krameria lanceolata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Krameria lanceolata\"\n}"
+  },
+  "vnmed/2946831/original_6.jpeg": {
+    "guessed_classnames": {
+      "1": "Mitragyna speciosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Mitragyna speciosa\"\n}"
+  },
+  "vnmed/5350305/original_16.jpeg": {
+    "guessed_classnames": {
+      "1": "Albizia julibrissin"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Albizia julibrissin\"\n}"
+  },
+  "vnmed/5350305/original_21.jpeg": {
+    "guessed_classnames": {
+      "1": "Acacia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Acacia\"\n}"
+  },
+  "vnmed/5350305/original_47.jpeg": {
+    "guessed_classnames": {
+      "1": "Cassia javanica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cassia javanica\"\n}"
+  },
+  "vnmed/6363496/original_124.jpg": {
+    "guessed_classnames": {
+      "1": "Dianthus superbus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Dianthus superbus\"\n}"
+  },
+  "vnmed/6363496/original_27.jpg": {
+    "guessed_classnames": {
+      "1": "Dianthus superbus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dianthus superbus\"\n}"
+  },
+  "vnmed/6363496/original_85.jpg": {
+    "guessed_classnames": {
+      "1": "Dianthus superbus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dianthus superbus\"}"
+  },
+  "vnmed/3190008/original_129.jpg": {
+    "guessed_classnames": {
+      "1": "Syzygium cumini"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Syzygium cumini\"\n}"
+  },
+  "vnmed/3190008/original_51.jpeg": {
+    "guessed_classnames": {
+      "1": "Toona ciliata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toona ciliata\"\n}"
+  },
+  "vnmed/3190008/original_95.jpg": {
+    "guessed_classnames": {
+      "1": "Mangifera indica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Mangifera indica\"\n}"
+  },
+  "vnmed/2755784/original_16.jpeg": {
+    "guessed_classnames": {
+      "1": "Piper betle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Piper betle\"\n}"
+  },
+  "vnmed/2755784/original_26.jpeg": {
+    "guessed_classnames": {
+      "1": "Piper betle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Piper betle\"\n}"
+  },
+  "vnmed/2755784/original_80.jpg": {
+    "guessed_classnames": {
+      "1": "Cissus sicyoides"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cissus sicyoides\"\n}"
+  },
+  "vnmed/3032960/original_27.jpg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Carissa carandas\"\n}"
+  },
+  "vnmed/3032960/original_53.jpg": {
+    "guessed_classnames": {
+      "1": "Ficus microcarpa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ficus microcarpa\"\n}"
+  },
+  "vnmed/3032960/original_95.jpg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Carissa carandas\"\n}"
+  },
+  "vnmed/2868272/original_55.jpg": {
+    "guessed_classnames": {
+      "1": "Monstera deliciosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Monstera deliciosa\"\n}"
+  },
+  "vnmed/2868272/original_6.jpeg": {
+    "guessed_classnames": {
+      "1": "Monstera deliciosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Monstera deliciosa\"\n}"
+  },
+  "vnmed/2868272/original_75.jpeg": {
+    "guessed_classnames": {
+      "1": "Monstera deliciosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Monstera deliciosa\"\n}"
+  },
+  "vnmed/2705394/original_18.jpg": {
+    "guessed_classnames": {
+      "1": "Arundinella sp."
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Arundinella sp.\"\n}"
+  },
+  "vnmed/2705394/original_50.jpeg": {
+    "guessed_classnames": {
+      "1": "Pennisetum purpureum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pennisetum purpureum\"}"
+  },
+  "vnmed/2705394/original_6.jpeg": {
+    "guessed_classnames": {
+      "1": "Pennisetum purpureum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pennisetum purpureum\"\n}"
+  },
+  "vnmed/2705400/original_115.jpg": {
+    "guessed_classnames": {
+      "1": "Bromus catharticus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bromus catharticus\"\n}"
+  },
+  "vnmed/2705400/original_14.jpeg": {
+    "guessed_classnames": {
+      "1": "Trifolium repens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Trifolium repens\"\n}"
+  },
+  "vnmed/2705400/original_87.jpg": {
+    "guessed_classnames": {
+      "1": "Purple Lovegrass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Purple Lovegrass\"}"
+  },
+  "vnmed/5403117/original_15.jpg": {
+    "guessed_classnames": {
+      "1": "Eupatorium cannabinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Eupatorium cannabinum\"\n}"
+  },
+  "vnmed/5403117/original_28.jpg": {
+    "guessed_classnames": {
+      "1": "Echinacea purpurea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Echinacea purpurea\"\n}"
+  },
+  "vnmed/5403117/original_80.jpeg": {
+    "guessed_classnames": {
+      "1": "Eupatorium cannabinum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Eupatorium cannabinum\"\n}"
+  },
+  "vnmed/5361907/original_109.jpeg": {
+    "guessed_classnames": {
+      "1": "Ficus microcarpa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ficus microcarpa\"}"
+  },
+  "vnmed/5361907/original_27.jpg": {
+    "guessed_classnames": {
+      "1": "Magnolia grandiflora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Magnolia grandiflora\"\n}"
+  },
+  "vnmed/5361907/original_66.jpg": {
+    "guessed_classnames": {
+      "1": "Ficus elastica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ficus elastica\"\n}"
+  },
+  "vnmed/3189571/original_105.jpg": {
+    "guessed_classnames": {
+      "1": "Syzygium samarangense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Syzygium samarangense\"\n}"
+  },
+  "vnmed/3189571/original_39.jpg": {
+    "guessed_classnames": {
+      "1": "Garcinia mangostana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Garcinia mangostana\"\n}"
+  },
+  "vnmed/3189571/original_87.jpg": {
+    "guessed_classnames": {
+      "1": "Mangosteen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Mangosteen\"\n}"
+  },
+  "vnmed/8404220/original_121.jpg": {
+    "guessed_classnames": {
+      "1": "Caltha palustris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Caltha palustris\"\n}"
+  },
+  "vnmed/8404220/original_80.jpg": {
+    "guessed_classnames": {
+      "1": "Potentilla crantzii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Potentilla crantzii\"}"
+  },
+  "vnmed/8404220/original_93.jpg": {
+    "guessed_classnames": {
+      "1": "Sedum acre"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sedum acre\"\n}"
+  },
+  "vnmed/3139958/original_16.jpeg": {
+    "guessed_classnames": {
+      "1": "Plantago asiatica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Plantago asiatica\"\n}"
+  },
+  "vnmed/3139958/original_34.jpeg": {
+    "guessed_classnames": {
+      "1": "Amaranthus tricolor"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Amaranthus tricolor\"\n}"
+  },
+  "vnmed/3139958/original_65.jpeg": {
+    "guessed_classnames": {
+      "1": "Alternanthera bettzickiana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Alternanthera bettzickiana\"}"
+  },
+  "vnmed/7326414/original_63.jpg": {
+    "guessed_classnames": {
+      "1": "Quercus robur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Quercus robur\"}"
+  },
+  "vnmed/7326414/original_68.jpg": {
+    "guessed_classnames": {
+      "1": "Ceiba speciosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ceiba speciosa\"\n}"
+  },
+  "vnmed/7326414/original_89.jpeg": {
+    "guessed_classnames": {
+      "1": "Ceiba speciosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ceiba speciosa\"\n}"
+  },
+  "vnmed/2650123/original_53.jpg": {
+    "guessed_classnames": {
+      "1": "Schefflera actinophylla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Schefflera actinophylla\"}"
+  },
+  "vnmed/2650123/original_60.jpeg": {
+    "guessed_classnames": {
+      "1": "Schefflera actinophylla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Schefflera actinophylla\"}"
+  },
+  "vnmed/2650123/original_87.jpeg": {
+    "guessed_classnames": {
+      "1": "Cyclosorus interruptus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cyclosorus interruptus\"}"
+  },
+  "vnmed/5549147/original_113.jpeg": {
+    "guessed_classnames": {
+      "1": "Ipomoea obscura"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ipomoea obscura\"\n}"
+  },
+  "vnmed/5549147/original_116.jpeg": {
+    "guessed_classnames": {
+      "1": "Abelmoschus moschatus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Abelmoschus moschatus\"\n}"
+  },
+  "vnmed/5549147/original_25.jpeg": {
+    "guessed_classnames": {
+      "1": "Hibiscus tiliaceus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hibiscus tiliaceus\"\n}"
+  },
+  "vnmed/3852273/original_38.jpeg": {
+    "guessed_classnames": {
+      "1": "Melia azedarach"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Melia azedarach\"}"
+  },
+  "vnmed/3852273/original_40.jpeg": {
+    "guessed_classnames": {
+      "1": "Ailanthus altissima"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ailanthus altissima\"}"
+  },
+  "vnmed/3852273/original_51.jpeg": {
+    "guessed_classnames": {
+      "1": "Toona ciliata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toona ciliata\"\n}"
+  },
+  "vnmed/3152583/original_110.jpeg": {
+    "guessed_classnames": {
+      "1": "Hibiscus syriacus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hibiscus syriacus\"\n}"
+  },
+  "vnmed/3152583/original_117.jpeg": {
+    "guessed_classnames": {
+      "1": "Hibiscus syriacus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hibiscus syriacus\"\n}"
+  },
+  "vnmed/3152583/original_93.jpg": {
+    "guessed_classnames": {
+      "1": "Hibiscus syriacus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hibiscus syriacus\"\n}"
+  },
+  "vnmed/2705781/original_108.jpg": {
+    "guessed_classnames": {
+      "1": "Phragmites australis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Phragmites australis\"\n}"
+  },
+  "vnmed/2705781/original_119.jpg": {
+    "guessed_classnames": {
+      "1": "Phalaris arundinacea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Phalaris arundinacea\"\n}"
+  },
+  "vnmed/2705781/original_65.jpeg": {
+    "guessed_classnames": {
+      "1": "Cyperus alternifolius"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Cyperus alternifolius\"\n}"
+  },
+  "vnmed/2972043/original_118.jpg": {
+    "guessed_classnames": {
+      "1": "Indigofera tinctoria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Indigofera tinctoria\"}"
+  },
+  "vnmed/2972043/original_124.jpeg": {
+    "guessed_classnames": {
+      "1": "Acacia pycnantha"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Acacia pycnantha\"\n}"
+  },
+  "vnmed/2972043/original_77.jpeg": {
+    "guessed_classnames": {
+      "1": "Indigofera suffruticosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Indigofera suffruticosa\"\n}"
+  },
+  "vnmed/2928699/original_24.jpeg": {
+    "guessed_classnames": {
+      "1": "Ipomoea carnea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ipomoea carnea\"}"
+  },
+  "vnmed/2928699/original_33.jpeg": {
+    "guessed_classnames": {
+      "1": "Ipomoea obscura"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ipomoea obscura\"\n}"
+  },
+  "vnmed/2928699/original_57.jpeg": {
+    "guessed_classnames": {
+      "1": "Piper betle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Piper betle\"}"
+  },
+  "vnmed/2928565/original_12.jpeg": {
+    "guessed_classnames": {
+      "1": "Ipomoea obscura"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ipomoea obscura\"}"
+  },
+  "vnmed/2928565/original_47.jpeg": {
+    "guessed_classnames": {
+      "1": "Ipomoea obscura"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ipomoea obscura\"\n}"
+  },
+  "vnmed/2928565/original_98.jpg": {
+    "guessed_classnames": {
+      "1": "Ipomoea obscura"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ipomoea obscura\"\n}"
+  },
+  "vnmed/7587215/original_117.jpeg": {
+    "guessed_classnames": {
+      "1": "Jasminum sambac"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Jasminum sambac\"\n}"
+  },
+  "vnmed/7587215/original_72.jpg": {
+    "guessed_classnames": {
+      "1": "Jasminum officinale"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Jasminum officinale\"\n}"
+  },
+  "vnmed/7587215/original_90.jpg": {
+    "guessed_classnames": {
+      "1": "Gardenia jasminoides"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Gardenia jasminoides\"\n}"
+  },
+  "vnmed/3072953/original_26.jpg": {
+    "guessed_classnames": {
+      "1": "Jatropha curcas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Jatropha curcas\"\n}"
+  },
+  "vnmed/3072953/original_60.jpeg": {
+    "guessed_classnames": {
+      "1": "Carica papaya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Carica papaya\"\n}"
+  },
+  "vnmed/3072953/original_88.jpeg": {
+    "guessed_classnames": {
+      "1": "Fatsia japonica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Fatsia japonica\"\n}"
+  },
+  "vnmed/5536040/original_17.jpeg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Carissa carandas\"}"
+  },
+  "vnmed/5536040/original_49.jpeg": {
+    "guessed_classnames": {
+      "1": "Laurus nobilis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Laurus nobilis\"}"
+  },
+  "vnmed/5536040/original_51.jpg": {
+    "guessed_classnames": {
+      "1": "Carissa carandas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Carissa carandas\"\n}"
+  },
+  "vnmed/2952236/original_19.jpeg": {
+    "guessed_classnames": {
+      "1": "Cowpea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cowpea\"\n}"
+  },
+  "vnmed/2952236/original_7.jpeg": {
+    "guessed_classnames": {
+      "1": "Glycine max"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Glycine max\"\n}"
+  },
+  "vnmed/2952236/original_85.jpeg": {
+    "guessed_classnames": {
+      "1": "Catalpa bignonioides"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Catalpa bignonioides\"}"
+  },
+  "vnmed/3152873/original_20.jpeg": {
+    "guessed_classnames": {
+      "1": "Tulip Tree"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tulip Tree\"\n}"
+  },
+  "vnmed/3152873/original_8.jpg": {
+    "guessed_classnames": {
+      "1": "Tulip Tree"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tulip Tree\"\n}"
+  },
+  "vnmed/3152873/original_98.jpg": {
+    "guessed_classnames": {
+      "1": "Liriodendron tulipifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Liriodendron tulipifera\"\n}"
+  },
+  "vnmed/5409093/original_33.jpg": {
+    "guessed_classnames": {
+      "1": "Bidens bipinnata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bidens bipinnata\"\n}"
+  },
+  "vnmed/5409093/original_47.jpg": {
+    "guessed_classnames": {
+      "1": "Lysimachia clethroides"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lysimachia clethroides\"}"
+  },
+  "vnmed/5409093/original_86.jpg": {
+    "guessed_classnames": {
+      "1": "Stellaria media"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Stellaria media\"\n}"
+  },
+  "vnmed/7461054/original_25.jpeg": {
+    "guessed_classnames": {
+      "1": "Polygonum cuspidatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Polygonum cuspidatum\"\n}"
+  },
+  "vnmed/7461054/original_30.jpg": {
+    "guessed_classnames": {
+      "1": "Mitragyna speciosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Mitragyna speciosa\"\n}"
+  },
+  "vnmed/7461054/original_34.jpg": {
+    "guessed_classnames": {
+      "1": "Ficus religiosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ficus religiosa\"}"
+  },
+  "vnmed/5415356/original_53.jpg": {
+    "guessed_classnames": {
+      "1": "Phacelia distans"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Phacelia distans\"\n}"
+  },
+  "vnmed/5415356/original_59.jpg": {
+    "guessed_classnames": {
+      "1": "Stellaria media"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Stellaria media\"\n}"
+  },
+  "vnmed/5415356/original_79.jpg": {
+    "guessed_classnames": {
+      "1": "Salvia lyrata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Salvia lyrata\"\n}"
+  },
+  "vnmed/2650930/original_2.jpg": {
+    "guessed_classnames": {
+      "1": "Quercus robur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Quercus robur\"}"
+  },
+  "vnmed/2650930/original_21.jpg": {
+    "guessed_classnames": {
+      "1": "Nephrolepis cordifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Nephrolepis cordifolia\"\n}"
+  },
+  "vnmed/2650930/original_81.jpg": {
+    "guessed_classnames": {
+      "1": "Nephrolepis cordifolia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Nephrolepis cordifolia\"\n}"
+  },
+  "vnmed/2836663/original_112.jpeg": {
+    "guessed_classnames": {
+      "1": "Asarum europaeum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Asarum europaeum\"\n}"
+  },
+  "vnmed/2836663/original_48.jpg": {
+    "guessed_classnames": {
+      "1": "Philodendron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Philodendron\"\n}"
+  },
+  "vnmed/2836663/original_73.jpg": {
+    "guessed_classnames": {
+      "1": "Orchidaceae"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Orchidaceae\"\n}"
+  },
+  "vnmed/2927096/original_119.jpg": {
+    "guessed_classnames": {
+      "1": "Ocimum tenuiflorum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ocimum tenuiflorum\"}"
+  },
+  "vnmed/2927096/original_126.jpg": {
+    "guessed_classnames": {
+      "1": "Ocimum basilicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Ocimum basilicum\"\n}"
+  },
+  "vnmed/2927096/original_99.jpeg": {
+    "guessed_classnames": {
+      "1": "Ocimum basilicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Ocimum basilicum\"\n}"
+  },
+  "vnmed/2774158/original_106.jpeg": {
+    "guessed_classnames": {
+      "1": "Liriope muscari"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Liriope muscari\"\n}"
+  },
+  "vnmed/2774158/original_75.jpeg": {
+    "guessed_classnames": {
+      "1": "Liriope muscari"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Liriope muscari\"}"
+  },
+  "vnmed/2774158/original_78.jpg": {
+    "guessed_classnames": {
+      "1": "Liriope muscari"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Liriope muscari\"}"
+  },
+  "vnmed/2703459/original_17.jpeg": {
+    "guessed_classnames": {
+      "1": "Oryza sativa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Oryza sativa\"}"
+  },
+  "vnmed/2703459/original_2.jpeg": {
+    "guessed_classnames": {
+      "1": "Oryza sativa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Oryza sativa\"\n}"
+  },
+  "vnmed/2703459/original_55.jpeg": {
+    "guessed_classnames": {
+      "1": "Oryza sativa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Oryza sativa\"\n}"
+  },
+  "vnmed/5290168/original_102.jpg": {
+    "guessed_classnames": {
+      "1": "Bambusa vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bambusa vulgaris\"}"
+  },
+  "vnmed/5290168/original_58.jpeg": {
+    "guessed_classnames": {
+      "1": "Bamboo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Bamboo\"\n}"
+  },
+  "vnmed/5290168/original_6.jpeg": {
+    "guessed_classnames": {
+      "1": "Bambusa vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bambusa vulgaris\"\n}"
+  },
+  "vnmed/7310193/original_101.jpg": {
+    "guessed_classnames": {
+      "1": "Dendrobium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dendrobium\"\n}"
+  },
+  "vnmed/7310193/original_4.jpg": {
+    "guessed_classnames": {
+      "1": "Adiantum raddianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Adiantum raddianum\"}"
+  },
+  "vnmed/7310193/original_79.jpeg": {
+    "guessed_classnames": {
+      "1": "Adiantum hispidulum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Adiantum hispidulum\"}"
+  },
+  "vnmed/11253557/original_42.jpeg": {
+    "guessed_classnames": {
+      "1": "Pteris tremula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pteris tremula\"}"
+  },
+  "vnmed/11253557/original_49.jpg": {
+    "guessed_classnames": {
+      "1": "Pteris tremula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pteris tremula\"\n}"
+  },
+  "vnmed/11253557/original_89.jpg": {
+    "guessed_classnames": {
+      "1": "Pteris cretica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pteris cretica\"\n}"
+  },
+  "vnmed/2977636/original_104.jpeg": {
+    "guessed_classnames": {
+      "1": "Kudzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Kudzu\"\n}"
+  },
+  "vnmed/2977636/original_24.jpg": {
+    "guessed_classnames": {
+      "1": "Hedera helix"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hedera helix\"\n}"
+  },
+  "vnmed/2977636/original_89.jpg": {
+    "guessed_classnames": {
+      "1": "Kudzu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Kudzu\"\n}"
+  },
+  "vnmed/7290072/original_105.jpeg": {
+    "guessed_classnames": {
+      "1": "Elaphoglossum crinitum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Elaphoglossum crinitum\"\n}"
+  },
+  "vnmed/7290072/original_60.jpg": {
+    "guessed_classnames": {
+      "1": "Asplenium scolopendrium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Asplenium scolopendrium\"\n}"
+  },
+  "vnmed/7290072/original_81.jpeg": {
+    "guessed_classnames": {
+      "1": "Elaphoglossum pinnatum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Elaphoglossum pinnatum\"}"
+  },
+  "vnmed/7329102/original_58.jpg": {
+    "guessed_classnames": {
+      "1": "Rafflesia arnoldii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rafflesia arnoldii\"}"
+  },
+  "vnmed/7329102/original_86.jpeg": {
+    "guessed_classnames": {
+      "1": "Clerodendrum thomsoniae"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Clerodendrum thomsoniae\"}"
+  },
+  "vnmed/7329102/original_98.jpeg": {
+    "guessed_classnames": {
+      "1": "Syzygium malaccense"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Syzygium malaccense\"\n}"
+  },
+  "vnmed/3114400/original_18.jpeg": {
+    "guessed_classnames": {
+      "1": "Eupatorium capillifolium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Eupatorium capillifolium\"}"
+  },
+  "vnmed/3114400/original_30.jpg": {
+    "guessed_classnames": {
+      "1": "Lycopus virginicus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lycopus virginicus\"\n}"
+  },
+  "vnmed/3114400/original_38.jpg": {
+    "guessed_classnames": {
+      "1": "Cleavers"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cleavers\"\n}"
+  },
+  "vnmed/7339073/original_109.jpeg": {
+    "guessed_classnames": {
+      "1": "Ardisia crenata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ardisia crenata\"}"
+  },
+  "vnmed/7339073/original_116.jpeg": {
+    "guessed_classnames": {
+      "1": "Pittosporum tobira"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pittosporum tobira\"\n}"
+  },
+  "vnmed/7339073/original_67.jpeg": {
+    "guessed_classnames": {
+      "1": "Ardisia crenata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ardisia crenata\"\n}"
+  },
+  "vnmed/2712534/original_44.jpeg": {
+    "guessed_classnames": {
+      "1": "Poa annua"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Poa annua\"}"
+  },
+  "vnmed/2712534/original_6.jpg": {
+    "guessed_classnames": {
+      "1": "Juncus effusus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Juncus effusus\"}"
+  },
+  "vnmed/2712534/original_89.jpg": {
+    "guessed_classnames": {
+      "1": "Liriope muscari"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Liriope muscari\"\n}"
+  },
+  "vnmed/4940390/original_104.jpg": {
+    "guessed_classnames": {
+      "1": "Unknown"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Unknown\"\n}"
+  },
+  "vnmed/4940390/original_11.jpeg": {
+    "guessed_classnames": {
+      "1": "Selaginella uncinata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Selaginella uncinata\"}"
+  },
+  "vnmed/4940390/original_70.jpg": {
+    "guessed_classnames": {
+      "1": "Selaginella"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Selaginella\"}"
+  },
+  "vnmed/8688934/original_123.jpg": {
+    "guessed_classnames": {
+      "1": "Selaginella kraussiana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Selaginella kraussiana\"}"
+  },
+  "vnmed/8688934/original_46.jpg": {
+    "guessed_classnames": {
+      "1": "Selaginella willdenowii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Selaginella willdenowii\"\n}"
+  },
+  "vnmed/8688934/original_8.jpg": {
+    "guessed_classnames": {
+      "1": "Selaginella kraussiana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Selaginella kraussiana\"\n}"
+  },
+  "vnmed/3172622/original_21.jpg": {
+    "guessed_classnames": {
+      "1": "Echium plantagineum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Echium plantagineum\"\n}"
+  },
+  "vnmed/3172622/original_60.jpeg": {
+    "guessed_classnames": {
+      "1": "Sesamum indicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sesamum indicum\"}"
+  },
+  "vnmed/3172622/original_67.jpg": {
+    "guessed_classnames": {
+      "1": "Sesamum indicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sesamum indicum\"\n}"
+  },
+  "vnmed/3084883/original_53.jpeg": {
+    "guessed_classnames": {
+      "1": "Ice Plant"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ice Plant\"}"
+  },
+  "vnmed/3084883/original_83.jpeg": {
+    "guessed_classnames": {
+      "1": "Sea Purslane"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sea Purslane\"\n}"
+  },
+  "vnmed/3084883/original_89.jpeg": {
+    "guessed_classnames": {
+      "1": "Portulaca oleracea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Portulaca oleracea\"\n}"
+  },
+  "vnmed/3125901/original_101.jpeg": {
+    "guessed_classnames": {
+      "1": "Rorippa palustris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Rorippa palustris\"}"
+  },
+  "vnmed/3125901/original_69.jpg": {
+    "guessed_classnames": {
+      "1": "Ageratina altissima"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ageratina altissima\"}"
+  },
+  "vnmed/3125901/original_91.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysanthemum indicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chrysanthemum indicum\"\n}"
+  },
+  "vnmed/5295278/original_22.jpg": {
+    "guessed_classnames": {
+      "1": "Smilax"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Smilax\"}"
+  },
+  "vnmed/5295278/original_23.jpg": {
+    "guessed_classnames": {
+      "1": "Smilax"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Smilax\"}"
+  },
+  "vnmed/5295278/original_41.jpg": {
+    "guessed_classnames": {
+      "1": "Smilax"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Smilax\"}"
+  },
+  "vnmed/2931076/original_0.jpg": {
+    "guessed_classnames": {
+      "1": "Solanum dulcamara"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Solanum dulcamara\"\n}"
+  },
+  "vnmed/2931076/original_1.jpg": {
+    "guessed_classnames": {
+      "1": "Solanum americanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Solanum americanum\"}"
+  },
+  "vnmed/2931076/original_41.jpg": {
+    "guessed_classnames": {
+      "1": "Solanum capsicoides"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Solanum capsicoides\"\n}"
+  },
+  "vnmed/2816456/original_115.jpg": {
+    "guessed_classnames": {
+      "1": "Calanthe discolor"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Calanthe discolor\"\n}"
+  },
+  "vnmed/2816456/original_3.jpg": {
+    "guessed_classnames": {
+      "1": "Calanthe sylvatica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Calanthe sylvatica\"}"
+  },
+  "vnmed/2816456/original_5.jpeg": {
+    "guessed_classnames": {
+      "1": "Spathoglottis plicata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Spathoglottis plicata\"\n}"
+  },
+  "vnmed/8068041/original_35.jpg": {
+    "guessed_classnames": {
+      "1": "Polystichum setiferum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Polystichum setiferum\"\n}"
+  },
+  "vnmed/8068041/original_54.jpeg": {
+    "guessed_classnames": {
+      "1": "Strobilanthes cusia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Strobilanthes cusia\"\n}"
+  },
+  "vnmed/8068041/original_55.jpeg": {
+    "guessed_classnames": {
+      "1": "Duranta repens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Duranta repens\"\n}"
+  },
+  "vnmed/3144503/original_114.jpg": {
+    "guessed_classnames": {
+      "1": "Hydrocotyle vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hydrocotyle vulgaris\"\n}"
+  },
+  "vnmed/3144503/original_128.jpeg": {
+    "guessed_classnames": {
+      "1": "Amaranthus spinosus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Amaranthus spinosus\"}"
+  },
+  "vnmed/3144503/original_96.jpg": {
+    "guessed_classnames": {
+      "1": "Ocimum basilicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ocimum basilicum\"\n}"
+  },
+  "vnmed/7370452/original_53.jpeg": {
+    "guessed_classnames": {
+      "1": "Ficus elastica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ficus elastica\"\n}"
+  },
+  "vnmed/7370452/original_54.jpeg": {
+    "guessed_classnames": {
+      "1": "Gardenia jasminoides"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Gardenia jasminoides\"\n}"
+  },
+  "vnmed/7370452/original_6.jpg": {
+    "guessed_classnames": {
+      "1": "Ficus elastica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ficus elastica\"\n}"
+  },
+  "vnmed/2975768/original_22.jpeg": {
+    "guessed_classnames": {
+      "1": "Tamarindus indica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tamarindus indica\"}"
+  },
+  "vnmed/2975768/original_69.jpeg": {
+    "guessed_classnames": {
+      "1": "Tamarind"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tamarind\"\n}"
+  },
+  "vnmed/2975768/original_71.jpeg": {
+    "guessed_classnames": {
+      "1": "Tamarind"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tamarind\"\n}"
+  },
+  "vnmed/3118284/original_26.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysanthemum coronarium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysanthemum coronarium\"}"
+  },
+  "vnmed/3118284/original_39.jpg": {
+    "guessed_classnames": {
+      "1": "Pinaropappus roseus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pinaropappus roseus\"}"
+  },
+  "vnmed/3118284/original_89.jpeg": {
+    "guessed_classnames": {
+      "1": "Artemisia absinthium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Artemisia absinthium\"}"
+  },
+  "vnmed/5415460/original_0.jpg": {
+    "guessed_classnames": {
+      "1": "Clematis terniflora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Clematis terniflora\"\n}"
+  },
+  "vnmed/5415460/original_102.jpeg": {
+    "guessed_classnames": {
+      "1": "Thunbergia grandiflora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Thunbergia grandiflora\"}"
+  },
+  "vnmed/5415460/original_66.jpg": {
+    "guessed_classnames": {
+      "1": "Thunbergia grandiflora"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Thunbergia grandiflora\"\n}"
+  },
+  "vnmed/7795888/original_1.jpeg": {
+    "guessed_classnames": {
+      "1": "Hordeum vulgare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hordeum vulgare\"\n}"
+  },
+  "vnmed/7795888/original_38.jpg": {
+    "guessed_classnames": {
+      "1": "Hordeum vulgare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hordeum vulgare\"\n}"
+  },
+  "vnmed/7795888/original_75.jpeg": {
+    "guessed_classnames": {
+      "1": "Hordeum vulgare"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hordeum vulgare\"\n}"
+  },
+  "vnmed/5535699/original_33.jpg": {
+    "guessed_classnames": {
+      "1": "Jasminum sambac"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Jasminum sambac\"}"
+  },
+  "vnmed/5535699/original_44.jpeg": {
+    "guessed_classnames": {
+      "1": "Clerodendrum thomsoniae"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Clerodendrum thomsoniae\"\n}"
+  },
+  "vnmed/5535699/original_7.jpeg": {
+    "guessed_classnames": {
+      "1": "Cuscuta campestris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cuscuta campestris\"}"
+  },
+  "vnmed/2982409/original_76.jpg": {
+    "guessed_classnames": {
+      "1": "Sweet pea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Sweet pea\"}"
+  },
+  "vnmed/2982409/original_83.jpg": {
+    "guessed_classnames": {
+      "1": "Clitoria ternatea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Clitoria ternatea\"\n}"
+  },
+  "vnmed/2982409/original_89.jpg": {
+    "guessed_classnames": {
+      "1": "Vigna unguiculata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Vigna unguiculata\"\n}"
+  },
+  "vnmed/5331181/original_106.jpeg": {
+    "guessed_classnames": {
+      "1": "Viola odorata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Viola odorata\"}"
+  },
+  "vnmed/5331181/original_3.jpg": {
+    "guessed_classnames": {
+      "1": "Viola odorata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Viola odorata\"\n}"
+  },
+  "vnmed/5331181/original_93.jpeg": {
+    "guessed_classnames": {
+      "1": "Viola odorata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Viola odorata\"}"
+  },
+  "vnmed/7908508/original_0.jpeg": {
+    "guessed_classnames": {
+      "1": "Dipterocarpus alatus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dipterocarpus alatus\"\n}"
+  },
+  "vnmed/7908508/original_21.jpg": {
+    "guessed_classnames": {
+      "1": "Prunus serotina"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Prunus serotina\"\n}"
+  },
+  "vnmed/7908508/original_33.jpg": {
+    "guessed_classnames": {
+      "1": "Ficus microcarpa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ficus microcarpa\"\n}"
+  }
+}

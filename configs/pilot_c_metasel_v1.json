@@ -1,0 +1,156 @@
+{
+  "version": "pilot_c_metasel_v1",
+  "fixed_at_unix": 1796550654.151188,
+  "script_sha256": "ee288457c91a06e2f9da1f72190afc60f2673d0004883b374da039e9b7df5f97",
+  "description": "Pilot C method v1: label-free choice of FiNDR's metadata (category / unit / expert).\n\nProblem seen in Pilot A and Pilot C v1: the single upstream metadata call is unstable\n(Pets: \"animal / species\" in 6/10 calls), and the choice moves Pets cACC by 7.6 points.\n\nMethod (fixed in configs/pilot_c_metasel_v1.json before any new request is sent):\n  1. Candidates: the distinct parsed (category_singular, unit_singular, expert_name) answers\n     among the 10 metadata calls already made in Pilot C v1 (outputs/pilot_c_real/<d>/meta_calls.json:\n     the upstream-rule call plus 9 calls on 3 random classes). No labels are used.\n  2. Probe: 40 discovery images of the `longtail` set, drawn with seed 20261207, the same for\n     every candidate. Each candidate's main prompt (as pilot_a.vlm_boundary.build_main) is sent\n     for every probe image.\n  3. Score of a candidate = mean over probe images of the CLIP ViT-L/14 cosine between the image\n     and the name returned for it (raw name, as FiNDR's voting uses; a parse failure scores 0).\n     Highest score wins; ties go to the candidate seen most often in step 1.\n  4. If the winner differs from the metadata used in Pilot C v1, run the main prompt of the\n     winner on all `longtail` discovery images; `longtail_missing20` reuses those answers as in v1.\n     If the winner is the same, the method returns the v1 result unchanged.\n  5. Scoring as Pilot C v1 (pilot_a.run_local.evaluate, 10 seeds). Success criterion of Pilot C:\n     cACC >= v1 cACC + 3 in the same scenario. Secondary (reported, not used for the choice):\n     self-retrieval rate = share of probe images whose own name is CLIP's top-1 among all names\n     returned for the probe under that candidate.\nStages: plan, probe, select, main, import, eval, report.",
+  "datasets": {
+    "pets": {
+      "candidates": {
+        "animal / species / zoologist": {
+          "category_singular": "animal",
+          "category_plural": "animals",
+          "unit_singular": "species",
+          "unit_plural": "species",
+          "expert_name": "zoologist"
+        },
+        "pet / animal / veterinarian": {
+          "category_singular": "pet",
+          "category_plural": "pets",
+          "unit_singular": "animal",
+          "unit_plural": "animals",
+          "expert_name": "veterinarian"
+        },
+        "dog / breed / canine specialist": {
+          "category_singular": "dog",
+          "category_plural": "dogs",
+          "unit_singular": "breed",
+          "unit_plural": "breeds",
+          "expert_name": "canine specialist"
+        },
+        "cat / breed / feline specialist": {
+          "category_singular": "cat",
+          "category_plural": "cats",
+          "unit_singular": "breed",
+          "unit_plural": "breeds",
+          "expert_name": "feline specialist"
+        }
+      },
+      "counts": {
+        "animal / species / zoologist": 6,
+        "pet / animal / veterinarian": 1,
+        "dog / breed / canine specialist": 2,
+        "cat / breed / feline specialist": 1
+      },
+      "v1_meta": "animal / species / zoologist",
+      "probe_keys": [
+        "pilot_c_pets/Abyssinian_126",
+        "pilot_c_pets/Abyssinian_148",
+        "pilot_c_pets/Abyssinian_150",
+        "pilot_c_pets/Bengal_153",
+        "pilot_c_pets/Bengal_180",
+        "pilot_c_pets/Bombay_179",
+        "pilot_c_pets/Egyptian_Mau_110",
+        "pilot_c_pets/Egyptian_Mau_126",
+        "pilot_c_pets/Ragdoll_130",
+        "pilot_c_pets/Russian_Blue_140",
+        "pilot_c_pets/Siamese_104",
+        "pilot_c_pets/Sphynx_169",
+        "pilot_c_pets/american_bulldog_10",
+        "pilot_c_pets/american_bulldog_172",
+        "pilot_c_pets/american_bulldog_201",
+        "pilot_c_pets/american_pit_bull_terrier_115",
+        "pilot_c_pets/american_pit_bull_terrier_118",
+        "pilot_c_pets/american_pit_bull_terrier_133",
+        "pilot_c_pets/american_pit_bull_terrier_136",
+        "pilot_c_pets/american_pit_bull_terrier_139",
+        "pilot_c_pets/american_pit_bull_terrier_151",
+        "pilot_c_pets/american_pit_bull_terrier_152",
+        "pilot_c_pets/american_pit_bull_terrier_155",
+        "pilot_c_pets/american_pit_bull_terrier_158",
+        "pilot_c_pets/american_pit_bull_terrier_190",
+        "pilot_c_pets/basset_hound_129",
+        "pilot_c_pets/boxer_126",
+        "pilot_c_pets/great_pyrenees_103",
+        "pilot_c_pets/japanese_chin_101",
+        "pilot_c_pets/keeshond_118",
+        "pilot_c_pets/miniature_pinscher_126",
+        "pilot_c_pets/pug_186",
+        "pilot_c_pets/samoyed_153",
+        "pilot_c_pets/samoyed_157",
+        "pilot_c_pets/samoyed_180",
+        "pilot_c_pets/scottish_terrier_113",
+        "pilot_c_pets/shiba_inu_115",
+        "pilot_c_pets/shiba_inu_161",
+        "pilot_c_pets/shiba_inu_178",
+        "pilot_c_pets/wheaten_terrier_102"
+      ],
+      "meta_calls_sha256": "3bd1c4125b84747d80df986b94880fd20661aeaf2c72151dd57e201de4c72e38"
+    },
+    "birds": {
+      "candidates": {
+        "bird / species / ornithologist": {
+          "category_singular": "bird",
+          "category_plural": "birds",
+          "unit_singular": "species",
+          "unit_plural": "species",
+          "expert_name": "ornithologist"
+        },
+        "animal / species / zoologist": {
+          "category_singular": "animal",
+          "category_plural": "animals",
+          "unit_singular": "species",
+          "unit_plural": "species",
+          "expert_name": "zoologist"
+        }
+      },
+      "counts": {
+        "bird / species / ornithologist": 9,
+        "animal / species / zoologist": 1
+      },
+      "v1_meta": "bird / species / ornithologist",
+      "probe_keys": [
+        "pilot_c_birds/10620",
+        "pilot_c_birds/10739",
+        "pilot_c_birds/10774",
+        "pilot_c_birds/10817",
+        "pilot_c_birds/11251",
+        "pilot_c_birds/11326",
+        "pilot_c_birds/11616",
+        "pilot_c_birds/11671",
+        "pilot_c_birds/1456",
+        "pilot_c_birds/1749",
+        "pilot_c_birds/2261",
+        "pilot_c_birds/2642",
+        "pilot_c_birds/2903",
+        "pilot_c_birds/2954",
+        "pilot_c_birds/3158",
+        "pilot_c_birds/3320",
+        "pilot_c_birds/3887",
+        "pilot_c_birds/3932",
+        "pilot_c_birds/4091",
+        "pilot_c_birds/5577",
+        "pilot_c_birds/5637",
+        "pilot_c_birds/5874",
+        "pilot_c_birds/5963",
+        "pilot_c_birds/6169",
+        "pilot_c_birds/6181",
+        "pilot_c_birds/663",
+        "pilot_c_birds/6809",
+        "pilot_c_birds/7296",
+        "pilot_c_birds/730",
+        "pilot_c_birds/7366",
+        "pilot_c_birds/7525",
+        "pilot_c_birds/7528",
+        "pilot_c_birds/7554",
+        "pilot_c_birds/7699",
+        "pilot_c_birds/7729",
+        "pilot_c_birds/798",
+        "pilot_c_birds/813",
+        "pilot_c_birds/834",
+        "pilot_c_birds/8970",
+        "pilot_c_birds/9002"
+      ],
+      "meta_calls_sha256": "798c4e541cd37286f49e0f57df579c27acad5b200e581176146878434fcc6007"
+    }
+  }
+}

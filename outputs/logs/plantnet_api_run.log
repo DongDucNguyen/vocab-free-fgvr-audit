@@ -1,0 +1,50 @@
+10 meta requests
+  upstream_first_middle_last plant / species / botanist
+  stability_1 plant / species / botanist
+  stability_2 plant / species / botanist
+  stability_3 plant / species / botanist
+  stability_4 flower / species / botanist
+  stability_5 flower / species / botanist
+  stability_6 plant / species / botanist
+  stability_7 plant / species / botanist
+  stability_8 plant / species / botanist
+  stability_9 plant / species / botanist
+835 discovery images, 0 saved, 835 to send
+  25/835; last '{\n  "class_name": "Tradescantia zebrina"\n}'
+  50/835; last '{"class_name": "Humulus lupulus"}'
+  75/835; last '{\n  "class_name": "Taraxacum officinale"\n}'
+  100/835; last '{"class_name":"Hypericum perforatum"}'
+  125/835; last '{"class_name":"Trifolium campestre"}'
+  150/835; last '{"class_name":"Malva sylvestris"}'
+  175/835; last '{"class_name":"Atropa belladonna"}'
+  200/835; last '{\n  "class_name": "Ornithogalum narbonense"\n}'
+  225/835; last '{"class_name":"Epipactis palustris"}'
+  250/835; last '{"class_name":"Ambrosia artemisiifolia"}'
+  275/835; last '{\n  "class_name": "Papaver somniferum"\n}'
+  300/835; last '{\n  "class_name": "Phalaris arundinacea \'Picta\'"\n}'
+  325/835; last '{"class_name": "Barbarea vulgaris"}'
+  350/835; last '{"class_name":"Rudbeckia laciniata"}'
+  375/835; last '{\n  "class_name": "Stephanotis floribunda"\n}'
+  400/835; last '{\n  "class_name": "Cucurbita pepo"\n}'
+  425/835; last '{"class_name": "Cow parsley"}'
+  450/835; last '{"class_name":"Daphne odora"}'
+  475/835; last '{"class_name":"Brassica nigra"}'
+  500/835; last '{"class_name":"Conopholis americana"}'
+  525/835; last '{\n  "class_name": "Stellaria media"\n}'
+  550/835; last '{\n  "class_name": "Hepatica americana"\n}'
+  575/835; last '{"class_name": "Anemone patens"}'
+  600/835; last '{\n  "class_name": "Trifolium pratense"\n}'
+  625/835; last '{"class_name": "Actaea simplex"}'
+  650/835; last '{"class_name":"Potentilla sterilis"}'
+  675/835; last '{"class_name":"Petasites hybridus"}'
+  700/835; last '{"class_name":"Calycanthus floridus"}'
+  725/835; last '{"class_name": "Butternut squash"}'
+  750/835; last '{"class_name":"Cotinus coggygria"}'
+  775/835; last '{"class_name": "Peperomia caperata"}'
+  800/835; last '{"class_name":"Sedum palmeri"}'
+  825/835; last '{\n  "class_name": "Stachys byzantina"\n}'
+  835/835; last '{"class_name":"Echeveria agavoides"}'
+balanced3 300 records
+longtail 554 records
+
+[exited with code 0]

@@ -1,0 +1,601 @@
+﻿image_key,ground_truth,prediction,automatic_status,human_category,evidence,sbert_cosine,reviewer
+clean_birds/32,Black-footed Albatross,Short-tailed Shearwater,needs_semantic_review,sai,loài khác,0.2507,claude_ai_names_only_v1
+clean_birds/21,Black-footed Albatross,Black-footed Albatross,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/30,Black-footed Albatross,Black-footed Albatross,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/80,Laysan Albatross,Laysan Albatross,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/89,Laysan Albatross,Wandering Albatross,needs_semantic_review,sai,loài khác,0.6949,claude_ai_names_only_v1
+clean_birds/104,Laysan Albatross,Laysan Albatross,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/159,Sooty Albatross,Black-footed Albatross,needs_semantic_review,sai,loài khác,0.6801,claude_ai_names_only_v1
+clean_birds/148,Sooty Albatross,Shearwater,needs_semantic_review,sai,loài khác,0.3082,claude_ai_names_only_v1
+clean_birds/125,Sooty Albatross,Black-browed Albatross,needs_semantic_review,sai,loài khác,0.6855,claude_ai_names_only_v1
+clean_birds/204,Groove-billed Ani,Groove-billed Ani,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/213,Groove-billed Ani,Smooth-billed Ani,needs_semantic_review,sai,loài khác,0.7715,claude_ai_names_only_v1
+clean_birds/202,Groove-billed Ani,Groove-billed Ani,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/278,Crested Auklet,Crested Auklet,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/258,Crested Auklet,Crested Auklet,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/276,Crested Auklet,Tufted Puffin,needs_semantic_review,sai,loài khác,0.5855,claude_ai_names_only_v1
+clean_birds/287,Least Auklet,Pigeon Guillemot,needs_semantic_review,sai,loài khác,0.2507,claude_ai_names_only_v1
+clean_birds/310,Least Auklet,Little Auk,needs_semantic_review,sai,loài khác,0.6044,claude_ai_names_only_v1
+clean_birds/313,Least Auklet,Little Auk,needs_semantic_review,sai,loài khác,0.6044,claude_ai_names_only_v1
+clean_birds/358,Parakeet Auklet,Tufted Puffin,needs_semantic_review,sai,loài khác,0.4598,claude_ai_names_only_v1
+clean_birds/375,Parakeet Auklet,Atlantic Puffin,needs_semantic_review,sai,loài khác,0.4889,claude_ai_names_only_v1
+clean_birds/362,Parakeet Auklet,Tufted Puffin,needs_semantic_review,sai,loài khác,0.4598,claude_ai_names_only_v1
+clean_birds/416,Rhinoceros Auklet,Northern Gannet,needs_semantic_review,sai,loài khác,0.2557,claude_ai_names_only_v1
+clean_birds/396,Rhinoceros Auklet,Tufted Puffin,needs_semantic_review,sai,loài khác,0.4082,claude_ai_names_only_v1
+clean_birds/398,Rhinoceros Auklet,Cassins Auklet,needs_semantic_review,sai,loài khác,0.4632,claude_ai_names_only_v1
+clean_birds/471,Brewer Blackbird,Boat-tailed Grackle,needs_semantic_review,sai,loài khác,0.3798,claude_ai_names_only_v1
+clean_birds/466,Brewer Blackbird,Rusty Blackbird,needs_semantic_review,sai,loài khác,0.7022,claude_ai_names_only_v1
+clean_birds/479,Brewer Blackbird,Rusty Blackbird,needs_semantic_review,sai,loài khác,0.7022,claude_ai_names_only_v1
+clean_birds/529,Red-winged Blackbird,Red-winged Blackbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/505,Red-winged Blackbird,Red-winged Blackbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/527,Red-winged Blackbird,Red-winged Blackbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/593,Rusty Blackbird,Rusty Blackbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/566,Rusty Blackbird,Rusty Blackbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/544,Rusty Blackbird,Rusty Blackbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/617,Yellow-headed Blackbird,Yellow-headed Blackbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/629,Yellow-headed Blackbird,Yellow-headed Blackbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/625,Yellow-headed Blackbird,Yellow-headed Blackbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/663,Bobolink,Bobolink,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/670,Bobolink,Bobolink,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/706,Bobolink,Bobolink,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/732,Indigo Bunting,Indigo Bunting,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/734,Indigo Bunting,Indigo Bunting,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/760,Indigo Bunting,Indigo Bunting,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/814,Lazuli Bunting,Lazuli Bunting,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/835,Lazuli Bunting,Painted Bunting,needs_semantic_review,sai,loài khác,0.6265,claude_ai_names_only_v1
+clean_birds/819,Lazuli Bunting,Lazuli Bunting,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/881,Painted Bunting,Painted Bunting,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/888,Painted Bunting,Painted Bunting,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/872,Painted Bunting,Painted Bunting,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/922,Cardinal,Northern Cardinal,needs_semantic_review,dong_nghia,"lớp ""Cardinal"" của CUB là Northern Cardinal",0.7749,claude_ai_names_only_v1
+clean_birds/898,Cardinal,Northern Cardinal,needs_semantic_review,dong_nghia,"lớp ""Cardinal"" của CUB là Northern Cardinal",0.7749,claude_ai_names_only_v1
+clean_birds/906,Cardinal,Northern Cardinal,needs_semantic_review,dong_nghia,"lớp ""Cardinal"" của CUB là Northern Cardinal",0.7749,claude_ai_names_only_v1
+clean_birds/990,Spotted Catbird,Green Barbet,needs_semantic_review,sai,loài khác,0.2101,claude_ai_names_only_v1
+clean_birds/994,Spotted Catbird,Spotted Bowerbird,needs_semantic_review,sai,loài khác,0.7836,claude_ai_names_only_v1
+clean_birds/967,Spotted Catbird,Golden Collared Manakin,needs_semantic_review,sai,loài khác,0.3777,claude_ai_names_only_v1
+clean_birds/1000,Gray Catbird,Gray Catbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1004,Gray Catbird,Gray Catbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1039,Gray Catbird,Gray Catbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1087,Yellow-breasted Chat,Yellow-breasted Chat,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1094,Yellow-breasted Chat,Yellow-breasted Chat,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1083,Yellow-breasted Chat,Yellow-breasted Chat,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1141,Eastern Towhee,Eastern Towhee,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1134,Eastern Towhee,Eastern Towhee,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1163,Eastern Towhee,Eastern Towhee,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1219,Chuck-will Widow,Common Nighthawk,needs_semantic_review,sai,loài khác,0.2145,claude_ai_names_only_v1
+clean_birds/1201,Chuck-will Widow,Common Potoo,needs_semantic_review,sai,loài khác,0.2175,claude_ai_names_only_v1
+clean_birds/1210,Chuck-will Widow,Eurasian Nightjar,needs_semantic_review,sai,loài khác,0.1071,claude_ai_names_only_v1
+clean_birds/1290,Brandt Cormorant,Neotropic Cormorant,needs_semantic_review,sai,loài khác,0.5740,claude_ai_names_only_v1
+clean_birds/1248,Brandt Cormorant,Neotropic Cormorant,needs_semantic_review,sai,loài khác,0.5740,claude_ai_names_only_v1
+clean_birds/1287,Brandt Cormorant,Neotropic Cormorant,needs_semantic_review,sai,loài khác,0.5740,claude_ai_names_only_v1
+clean_birds/1327,Red-faced Cormorant,Double-crested Cormorant,needs_semantic_review,sai,loài khác,0.7239,claude_ai_names_only_v1
+clean_birds/1329,Red-faced Cormorant,Double-crested Cormorant,needs_semantic_review,sai,loài khác,0.7239,claude_ai_names_only_v1
+clean_birds/1291,Red-faced Cormorant,Double-crested Cormorant,needs_semantic_review,sai,loài khác,0.7239,claude_ai_names_only_v1
+clean_birds/1344,Pelagic Cormorant,Neotropic Cormorant,needs_semantic_review,sai,loài khác,0.7293,claude_ai_names_only_v1
+clean_birds/1354,Pelagic Cormorant,Neotropic Cormorant,needs_semantic_review,sai,loài khác,0.7293,claude_ai_names_only_v1
+clean_birds/1369,Pelagic Cormorant,Neotropic Cormorant,needs_semantic_review,sai,loài khác,0.7293,claude_ai_names_only_v1
+clean_birds/1438,Bronzed Cowbird,American Crow,needs_semantic_review,sai,loài khác,0.5226,claude_ai_names_only_v1
+clean_birds/1408,Bronzed Cowbird,Boat-tailed Grackle,needs_semantic_review,sai,loài khác,0.4552,claude_ai_names_only_v1
+clean_birds/1461,Bronzed Cowbird,Great-tailed Grackle,needs_semantic_review,sai,loài khác,0.4606,claude_ai_names_only_v1
+clean_birds/1493,Shiny Cowbird,Brown-headed Cowbird,needs_semantic_review,sai,loài khác,0.6678,claude_ai_names_only_v1
+clean_birds/1469,Shiny Cowbird,American Crow,needs_semantic_review,sai,loài khác,0.4447,claude_ai_names_only_v1
+clean_birds/1470,Shiny Cowbird,American Crow,needs_semantic_review,sai,loài khác,0.4447,claude_ai_names_only_v1
+clean_birds/1540,Brown Creeper,Brown Creeper,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1533,Brown Creeper,Brown Creeper,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1537,Brown Creeper,Brown Creeper,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1588,American Crow,House Crow,needs_semantic_review,sai,loài khác,0.7500,claude_ai_names_only_v1
+clean_birds/1598,American Crow,American Crow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1587,American Crow,American Crow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1689,Fish Crow,Common Grackle,needs_semantic_review,sai,loài khác,0.4599,claude_ai_names_only_v1
+clean_birds/1645,Fish Crow,American Crow,needs_semantic_review,sai,loài khác,0.7336,claude_ai_names_only_v1
+clean_birds/1647,Fish Crow,American Crow,needs_semantic_review,sai,loài khác,0.7336,claude_ai_names_only_v1
+clean_birds/1749,Black-billed Cuckoo,Gray Catbird,needs_semantic_review,sai,loài khác,0.5373,claude_ai_names_only_v1
+clean_birds/1720,Black-billed Cuckoo,Black-billed Cuckoo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1744,Black-billed Cuckoo,Black-billed Cuckoo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1781,Mangrove Cuckoo,Yellow-billed Cuckoo,needs_semantic_review,sai,loài khác,0.6701,claude_ai_names_only_v1
+clean_birds/1792,Mangrove Cuckoo,Gray Kingbird,needs_semantic_review,sai,loài khác,0.4022,claude_ai_names_only_v1
+clean_birds/1809,Mangrove Cuckoo,Black-billed Cuckoo,needs_semantic_review,sai,loài khác,0.7291,claude_ai_names_only_v1
+clean_birds/1863,Yellow-billed Cuckoo,Gray Kingbird,needs_semantic_review,sai,loài khác,0.5826,claude_ai_names_only_v1
+clean_birds/1824,Yellow-billed Cuckoo,Yellow-billed Cuckoo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1817,Yellow-billed Cuckoo,Yellow-billed Cuckoo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1897,Gray-crowned-Rosy Finch,Gray-crowned Rosy-Finch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,0.9892,claude_ai_names_only_v1
+clean_birds/1895,Gray-crowned-Rosy Finch,Linnet,needs_semantic_review,sai,loài khác,0.1774,claude_ai_names_only_v1
+clean_birds/1899,Gray-crowned-Rosy Finch,Linnet,needs_semantic_review,sai,loài khác,0.1774,claude_ai_names_only_v1
+clean_birds/1981,Purple Finch,Purple Finch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1941,Purple Finch,Purple Finch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1974,Purple Finch,Purple Finch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/1998,Northern Flicker,Northern Flicker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2028,Northern Flicker,Northern Flicker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2011,Northern Flicker,Northern Flicker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2065,Acadian Flycatcher,Eastern Phoebe,needs_semantic_review,sai,loài khác,0.4378,claude_ai_names_only_v1
+clean_birds/2110,Acadian Flycatcher,Acadian Flycatcher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2055,Acadian Flycatcher,Willow Flycatcher,needs_semantic_review,sai,loài khác,0.7329,claude_ai_names_only_v1
+clean_birds/2118,Great-Crested Flycatcher,Great Crested Flycatcher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,0.9695,claude_ai_names_only_v1
+clean_birds/2165,Great-Crested Flycatcher,Great Crested Flycatcher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,0.9695,claude_ai_names_only_v1
+clean_birds/2157,Great-Crested Flycatcher,Great Crested Flycatcher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,0.9695,claude_ai_names_only_v1
+clean_birds/2217,Least Flycatcher,Willow Flycatcher,needs_semantic_review,sai,loài khác,0.7027,claude_ai_names_only_v1
+clean_birds/2208,Least Flycatcher,Eastern Phoebe,needs_semantic_review,sai,loài khác,0.3252,claude_ai_names_only_v1
+clean_birds/2175,Least Flycatcher,Willow Flycatcher,needs_semantic_review,sai,loài khác,0.7027,claude_ai_names_only_v1
+clean_birds/2248,Olive-sided Flycatcher,Eastern Phoebe,needs_semantic_review,sai,loài khác,0.4090,claude_ai_names_only_v1
+clean_birds/2247,Olive-sided Flycatcher,Eastern Phoebe,needs_semantic_review,sai,loài khác,0.4090,claude_ai_names_only_v1
+clean_birds/2259,Olive-sided Flycatcher,Brown-crested Flycatcher,needs_semantic_review,sai,loài khác,0.6893,claude_ai_names_only_v1
+clean_birds/2334,Scissor-tailed Flycatcher,Scissor-tailed Flycatcher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2325,Scissor-tailed Flycatcher,Scissor-tailed Flycatcher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2337,Scissor-tailed Flycatcher,Scissor-tailed Flycatcher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2388,Vermilion Flycatcher,Vermillion Flycatcher,needs_semantic_review,dung,"đúng loài, viết sai chính tả ""Vermillion""",0.9266,claude_ai_names_only_v1
+clean_birds/2396,Vermilion Flycatcher,Scarlet Tanager,needs_semantic_review,sai,loài khác,0.3060,claude_ai_names_only_v1
+clean_birds/2383,Vermilion Flycatcher,Vermilion Flycatcher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2424,Yellow-bellied Flycatcher,Eastern Wood-Pewee,needs_semantic_review,sai,loài khác,0.2765,claude_ai_names_only_v1
+clean_birds/2425,Yellow-bellied Flycatcher,Least Flycatcher,needs_semantic_review,sai,loài khác,0.6363,claude_ai_names_only_v1
+clean_birds/2451,Yellow-bellied Flycatcher,Willow Flycatcher,needs_semantic_review,sai,loài khác,0.7054,claude_ai_names_only_v1
+clean_birds/2490,Frigatebird,Magnificent Frigatebird,needs_semantic_review,chua_ro,GT ở mức chi; dự đoán là một loài trong chi,0.8733,claude_ai_names_only_v1
+clean_birds/2471,Frigatebird,Great Frigatebird,needs_semantic_review,chua_ro,GT ở mức chi; dự đoán là một loài trong chi,0.9010,claude_ai_names_only_v1
+clean_birds/2502,Frigatebird,Great Frigatebird,needs_semantic_review,chua_ro,GT ở mức chi; dự đoán là một loài trong chi,0.9010,claude_ai_names_only_v1
+clean_birds/2565,Northern Fulmar,Northern Fulmar,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2554,Northern Fulmar,Northern Fulmar,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2537,Northern Fulmar,Northern Fulmar,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2639,Gadwall,Gadwall,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2602,Gadwall,Mallard,needs_semantic_review,sai,loài khác,0.3507,claude_ai_names_only_v1
+clean_birds/2601,Gadwall,Gadwall,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2688,American Goldfinch,American Goldfinch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2690,American Goldfinch,American Goldfinch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2679,American Goldfinch,American Goldfinch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2720,European Goldfinch,European Goldfinch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2768,European Goldfinch,European Goldfinch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2743,European Goldfinch,European Goldfinch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2828,Boat-tailed Grackle,Great-tailed Grackle,needs_semantic_review,sai,loài khác,0.8748,claude_ai_names_only_v1
+clean_birds/2786,Boat-tailed Grackle,Boat-tailed Grackle,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2781,Boat-tailed Grackle,Boat-tailed Grackle,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2832,Eared Grebe,Black-necked Grebe,needs_semantic_review,dong_nghia,"cùng loài Podiceps nigricollis, tên dùng ở Á-Âu",0.7402,claude_ai_names_only_v1
+clean_birds/2872,Eared Grebe,Black-necked Grebe,needs_semantic_review,dong_nghia,"cùng loài Podiceps nigricollis, tên dùng ở Á-Âu",0.7402,claude_ai_names_only_v1
+clean_birds/2850,Eared Grebe,Black-necked Grebe,needs_semantic_review,dong_nghia,"cùng loài Podiceps nigricollis, tên dùng ở Á-Âu",0.7402,claude_ai_names_only_v1
+clean_birds/2945,Horned Grebe,Horned Grebe,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2939,Horned Grebe,Western Grebe,needs_semantic_review,sai,loài khác,0.6953,claude_ai_names_only_v1
+clean_birds/2911,Horned Grebe,Horned Grebe,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2980,Pied-billed Grebe,Pied-billed Grebe,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2989,Pied-billed Grebe,Pied-billed Grebe,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/2950,Pied-billed Grebe,Pied-billed Grebe,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3052,Western Grebe,Western Grebe,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3014,Western Grebe,Western Grebe,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3035,Western Grebe,Western Grebe,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3122,Blue Grosbeak,Blue Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3092,Blue Grosbeak,Indigo Bunting,needs_semantic_review,sai,loài khác,0.3620,claude_ai_names_only_v1
+clean_birds/3073,Blue Grosbeak,Blue Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3161,Evening Grosbeak,Evening Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3141,Evening Grosbeak,Evening Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3178,Evening Grosbeak,Evening Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3229,Pine Grosbeak,Pine Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3217,Pine Grosbeak,Pine Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3241,Pine Grosbeak,Pine Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3263,Rose-breasted Grosbeak,Rose-breasted Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3277,Rose-breasted Grosbeak,Rose-breasted Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3266,Rose-breasted Grosbeak,Rose-breasted Grosbeak,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3346,Pigeon Guillemot,Black Guillemot,needs_semantic_review,sai,loài khác,0.7337,claude_ai_names_only_v1
+clean_birds/3341,Pigeon Guillemot,Pigeon Guillemot,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3332,Pigeon Guillemot,Pigeon Guillemot,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3389,California Gull,Herring Gull,needs_semantic_review,sai,loài khác,0.7690,claude_ai_names_only_v1
+clean_birds/3415,California Gull,Herring Gull,needs_semantic_review,sai,loài khác,0.7690,claude_ai_names_only_v1
+clean_birds/3369,California Gull,Herring Gull,needs_semantic_review,sai,loài khác,0.7690,claude_ai_names_only_v1
+clean_birds/3443,Glaucous-winged Gull,Herring Gull,needs_semantic_review,sai,loài khác,0.7479,claude_ai_names_only_v1
+clean_birds/3476,Glaucous-winged Gull,Glaucous-winged Gull,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3431,Glaucous-winged Gull,Herring Gull,needs_semantic_review,sai,loài khác,0.7479,claude_ai_names_only_v1
+clean_birds/3507,Heermann Gull,Heermanns Gull,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9711,claude_ai_names_only_v1
+clean_birds/3504,Heermann Gull,Heermanns Gull,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9711,claude_ai_names_only_v1
+clean_birds/3540,Heermann Gull,California Gull,needs_semantic_review,sai,loài khác,0.5555,claude_ai_names_only_v1
+clean_birds/3555,Herring Gull,Herring Gull,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3588,Herring Gull,Herring Gull,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3586,Herring Gull,Laughing Gull,needs_semantic_review,sai,loài khác,0.6468,claude_ai_names_only_v1
+clean_birds/3653,Ivory Gull,Ivory Gull,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3611,Ivory Gull,Ivory Gull,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3645,Ivory Gull,Ivory Gull,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3725,Ring-billed Gull,Ring-billed Gull,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3676,Ring-billed Gull,Black-headed Gull,needs_semantic_review,sai,loài khác,0.7709,claude_ai_names_only_v1
+clean_birds/3703,Ring-billed Gull,Yellow-legged Gull,needs_semantic_review,sai,loài khác,0.7579,claude_ai_names_only_v1
+clean_birds/3764,Slaty-backed Gull,Herring Gull,needs_semantic_review,sai,loài khác,0.8003,claude_ai_names_only_v1
+clean_birds/3747,Slaty-backed Gull,Herring Gull,needs_semantic_review,sai,loài khác,0.8003,claude_ai_names_only_v1
+clean_birds/3743,Slaty-backed Gull,Herring Gull,needs_semantic_review,sai,loài khác,0.8003,claude_ai_names_only_v1
+clean_birds/3792,Western Gull,Western Gull,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3781,Western Gull,Western Gull,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3807,Western Gull,Glaucous-winged Gull,needs_semantic_review,sai,loài khác,0.7486,claude_ai_names_only_v1
+clean_birds/3873,Anna Hummingbird,Annas Hummingbird,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9450,claude_ai_names_only_v1
+clean_birds/3843,Anna Hummingbird,Annas Hummingbird,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9450,claude_ai_names_only_v1
+clean_birds/3889,Anna Hummingbird,Annas Hummingbird,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9450,claude_ai_names_only_v1
+clean_birds/3913,Ruby-throated Hummingbird,Ruby-throated Hummingbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3902,Ruby-throated Hummingbird,Ruby-throated Hummingbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/3912,Ruby-throated Hummingbird,Ruby-throated Hummingbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4005,Rufous Hummingbird,Broad-tailed Hummingbird,needs_semantic_review,sai,loài khác,0.7568,claude_ai_names_only_v1
+clean_birds/4012,Rufous Hummingbird,Annas Hummingbird,needs_semantic_review,sai,loài khác,0.7033,claude_ai_names_only_v1
+clean_birds/3962,Rufous Hummingbird,Rufous Hummingbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4074,Green Violetear,Violet-crowned Woodnymph,needs_semantic_review,sai,loài khác,0.5630,claude_ai_names_only_v1
+clean_birds/4027,Green Violetear,Rufous-tailed Hummingbird,needs_semantic_review,sai,loài khác,0.2197,claude_ai_names_only_v1
+clean_birds/4075,Green Violetear,Violet-crowned Woodnymph,needs_semantic_review,sai,loài khác,0.5630,claude_ai_names_only_v1
+clean_birds/4131,Long-tailed Jaeger,Great Skua,needs_semantic_review,sai,loài khác,0.1934,claude_ai_names_only_v1
+clean_birds/4090,Long-tailed Jaeger,Arctic Skua,needs_semantic_review,sai,loài khác,0.2668,claude_ai_names_only_v1
+clean_birds/4117,Long-tailed Jaeger,Arctic Skua,needs_semantic_review,sai,loài khác,0.2668,claude_ai_names_only_v1
+clean_birds/4147,Pomarine Jaeger,Great Shearwater,needs_semantic_review,sai,loài khác,0.2630,claude_ai_names_only_v1
+clean_birds/4188,Pomarine Jaeger,Northern Fulmar,needs_semantic_review,sai,loài khác,0.3538,claude_ai_names_only_v1
+clean_birds/4157,Pomarine Jaeger,Great Black-backed Gull,needs_semantic_review,sai,loài khác,0.3251,claude_ai_names_only_v1
+clean_birds/4239,Blue Jay,Blue Jay,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4218,Blue Jay,Blue Jay,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4208,Blue Jay,Blue Jay,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4309,Florida Jay,Florida Scrub-Jay,needs_semantic_review,dong_nghia,tên hiện hành của cùng loài,0.8195,claude_ai_names_only_v1
+clean_birds/4296,Florida Jay,Florida Scrub-Jay,needs_semantic_review,dong_nghia,tên hiện hành của cùng loài,0.8195,claude_ai_names_only_v1
+clean_birds/4306,Florida Jay,Florida Scrub-Jay,needs_semantic_review,dong_nghia,tên hiện hành của cùng loài,0.8195,claude_ai_names_only_v1
+clean_birds/4343,Green Jay,Green Jay,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4341,Green Jay,Green Jay,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4352,Green Jay,Green Jay,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4385,Dark-eyed Junco,Dark-eyed Junco,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4428,Dark-eyed Junco,Dark-eyed Junco,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4427,Dark-eyed Junco,Dark-eyed Junco,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4490,Tropical Kingbird,Tropical Kingbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4489,Tropical Kingbird,Eastern Kingbird,needs_semantic_review,sai,loài khác,0.8192,claude_ai_names_only_v1
+clean_birds/4435,Tropical Kingbird,Gray-crowned Yellowthroat,needs_semantic_review,sai,loài khác,0.6206,claude_ai_names_only_v1
+clean_birds/4534,Gray Kingbird,Gray Kingbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4509,Gray Kingbird,Gray Kingbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4546,Gray Kingbird,Gray Kingbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4581,Belted Kingfisher,Ringed Kingfisher,needs_semantic_review,sai,loài khác,0.8408,claude_ai_names_only_v1
+clean_birds/4570,Belted Kingfisher,Ringed Kingfisher,needs_semantic_review,sai,loài khác,0.8408,claude_ai_names_only_v1
+clean_birds/4580,Belted Kingfisher,Pied Kingfisher,needs_semantic_review,sai,loài khác,0.7312,claude_ai_names_only_v1
+clean_birds/4616,Green Kingfisher,Ringed Kingfisher,needs_semantic_review,sai,loài khác,0.7602,claude_ai_names_only_v1
+clean_birds/4645,Green Kingfisher,Green Kingfisher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4661,Green Kingfisher,Ringed Kingfisher,needs_semantic_review,sai,loài khác,0.7602,claude_ai_names_only_v1
+clean_birds/4727,Pied Kingfisher,Pied Kingfisher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4674,Pied Kingfisher,Pied Kingfisher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4694,Pied Kingfisher,Pied Kingfisher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4767,Ringed Kingfisher,Ringed Kingfisher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4792,Ringed Kingfisher,Ringed Kingfisher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4768,Ringed Kingfisher,Ringed Kingfisher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4840,White-breasted Kingfisher,White-throated Kingfisher,needs_semantic_review,dong_nghia,cùng loài Halcyon smyrnensis,0.9357,claude_ai_names_only_v1
+clean_birds/4839,White-breasted Kingfisher,White-throated Kingfisher,needs_semantic_review,dong_nghia,cùng loài Halcyon smyrnensis,0.9357,claude_ai_names_only_v1
+clean_birds/4801,White-breasted Kingfisher,White-throated Kingfisher,needs_semantic_review,dong_nghia,cùng loài Halcyon smyrnensis,0.9357,claude_ai_names_only_v1
+clean_birds/4858,Red-legged Kittiwake,Kittiwake,needs_semantic_review,rong_hon,chỉ nói tên chi (thường hiểu là Black-legged Kittiwake),0.5406,claude_ai_names_only_v1
+clean_birds/4877,Red-legged Kittiwake,Icelandic Gull,needs_semantic_review,sai,loài khác,0.4256,claude_ai_names_only_v1
+clean_birds/4853,Red-legged Kittiwake,Black-legged Kittiwake,needs_semantic_review,sai,loài khác cùng chi,0.8209,claude_ai_names_only_v1
+clean_birds/4947,Horned Lark,Horned Lark,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4906,Horned Lark,Horned Lark,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/4959,Horned Lark,Horned Lark,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5022,Pacific Loon,Common Loon,needs_semantic_review,sai,loài khác,0.7105,claude_ai_names_only_v1
+clean_birds/4992,Pacific Loon,Common Loon,needs_semantic_review,sai,loài khác,0.7105,claude_ai_names_only_v1
+clean_birds/5011,Pacific Loon,Red-throated Loon,needs_semantic_review,sai,loài khác,0.6008,claude_ai_names_only_v1
+clean_birds/5073,Mallard,Mallard,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5053,Mallard,Mallard,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5064,Mallard,Mallard,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5099,Western Meadowlark,Western Meadowlark,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5144,Western Meadowlark,Western Meadowlark,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5112,Western Meadowlark,Eastern Meadowlark,needs_semantic_review,sai,loài khác,0.8837,claude_ai_names_only_v1
+clean_birds/5200,Hooded Merganser,Hooded Merganser,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5153,Hooded Merganser,Hooded Merganser,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5149,Hooded Merganser,Hooded Merganser,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5222,Red-breasted Merganser,Red-breasted Merganser,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5215,Red-breasted Merganser,Red-breasted Merganser,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5230,Red-breasted Merganser,Red-breasted Merganser,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5302,Mockingbird,Northern Mockingbird,needs_semantic_review,dong_nghia,"lớp ""Mockingbird"" của CUB là Northern Mockingbird",0.8976,claude_ai_names_only_v1
+clean_birds/5287,Mockingbird,Northern Mockingbird,needs_semantic_review,dong_nghia,"lớp ""Mockingbird"" của CUB là Northern Mockingbird",0.8976,claude_ai_names_only_v1
+clean_birds/5295,Mockingbird,Northern Mockingbird,needs_semantic_review,dong_nghia,"lớp ""Mockingbird"" của CUB là Northern Mockingbird",0.8976,claude_ai_names_only_v1
+clean_birds/5354,Nighthawk,Common Nighthawk,needs_semantic_review,dong_nghia,"lớp ""Nighthawk"" của CUB là Common Nighthawk",0.8321,claude_ai_names_only_v1
+clean_birds/5348,Nighthawk,Common Nighthawk,needs_semantic_review,dong_nghia,"lớp ""Nighthawk"" của CUB là Common Nighthawk",0.8321,claude_ai_names_only_v1
+clean_birds/5375,Nighthawk,Common Nighthawk,needs_semantic_review,dong_nghia,"lớp ""Nighthawk"" của CUB là Common Nighthawk",0.8321,claude_ai_names_only_v1
+clean_birds/5442,Clark Nutcracker,Clarks Nutcracker,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.8683,claude_ai_names_only_v1
+clean_birds/5400,Clark Nutcracker,Clarks Nutcracker,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.8683,claude_ai_names_only_v1
+clean_birds/5397,Clark Nutcracker,Clarks Nutcracker,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.8683,claude_ai_names_only_v1
+clean_birds/5465,White-breasted Nuthatch,White-breasted Nuthatch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5504,White-breasted Nuthatch,White-breasted Nuthatch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5484,White-breasted Nuthatch,White-breasted Nuthatch,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5534,Baltimore Oriole,Baltimore Oriole,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5549,Baltimore Oriole,Baltimore Oriole,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5517,Baltimore Oriole,Baltimore Oriole,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5593,Hooded Oriole,Hooded Oriole,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5619,Hooded Oriole,Baltimore Oriole,needs_semantic_review,sai,loài khác,0.5306,claude_ai_names_only_v1
+clean_birds/5601,Hooded Oriole,Hooded Oriole,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5681,Orchard Oriole,Orchard Oriole,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5666,Orchard Oriole,Lesser Kiskadee Flycatcher,needs_semantic_review,sai,loài khác,0.2863,claude_ai_names_only_v1
+clean_birds/5661,Orchard Oriole,Baltimore Oriole,needs_semantic_review,sai,loài khác,0.5311,claude_ai_names_only_v1
+clean_birds/5701,Scott Oriole,Hooded Oriole,needs_semantic_review,sai,loài khác,0.4641,claude_ai_names_only_v1
+clean_birds/5704,Scott Oriole,Hooded Oriole,needs_semantic_review,sai,loài khác,0.4641,claude_ai_names_only_v1
+clean_birds/5702,Scott Oriole,Yellow-headed Blackbird,needs_semantic_review,sai,loài khác,0.1442,claude_ai_names_only_v1
+clean_birds/5761,Ovenbird,Yellow-throated Warbler,needs_semantic_review,sai,loài khác,0.4755,claude_ai_names_only_v1
+clean_birds/5771,Ovenbird,Ovenbird,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5754,Ovenbird,Clay-colored Thrush,needs_semantic_review,sai,loài khác,0.1255,claude_ai_names_only_v1
+clean_birds/5824,Brown Pelican,Brown Pelican,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5836,Brown Pelican,Brown Pelican,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/5822,Brown Pelican,Peruvian Pelican,needs_semantic_review,sai,loài khác,0.8016,claude_ai_names_only_v1
+clean_birds/5888,White Pelican,Great White Pelican,needs_semantic_review,sai,loài khác,0.9146,claude_ai_names_only_v1
+clean_birds/5906,White Pelican,American White Pelican,needs_semantic_review,dong_nghia,tên đầy đủ của cùng loài,0.8931,claude_ai_names_only_v1
+clean_birds/5869,White Pelican,American White Pelican,needs_semantic_review,dong_nghia,tên đầy đủ của cùng loài,0.8931,claude_ai_names_only_v1
+clean_birds/5932,Western-Wood Pewee,Northern Rough-winged Swallow,needs_semantic_review,sai,loài khác,0.3237,claude_ai_names_only_v1
+clean_birds/5945,Western-Wood Pewee,Western Wood-Pewee,exact_normalized_match,dung,khớp GT sau chuẩn hóa,0.9257,claude_ai_names_only_v1
+clean_birds/5960,Western-Wood Pewee,Eastern Phoebe,needs_semantic_review,sai,loài khác,0.3079,claude_ai_names_only_v1
+clean_birds/5980,Sayornis,Eastern Phoebe,needs_semantic_review,chua_ro,GT ở mức chi; dự đoán là một loài trong chi,0.3569,claude_ai_names_only_v1
+clean_birds/6004,Sayornis,Ash-throated Flycatcher,needs_semantic_review,sai,loài khác,0.2403,claude_ai_names_only_v1
+clean_birds/5995,Sayornis,Says Phoebe,needs_semantic_review,chua_ro,GT ở mức chi; dự đoán là một loài trong chi,0.2063,claude_ai_names_only_v1
+clean_birds/6044,American Pipit,Yellow Wagtail,needs_semantic_review,sai,loài khác,0.3682,claude_ai_names_only_v1
+clean_birds/6040,American Pipit,Water Pipit,needs_semantic_review,sai,loài khác,0.5881,claude_ai_names_only_v1
+clean_birds/6083,American Pipit,Northern Pipit,needs_semantic_review,sai,loài khác,0.7350,claude_ai_names_only_v1
+clean_birds/6142,Whip-poor Will,Common Potoo,needs_semantic_review,sai,loài khác,0.1452,claude_ai_names_only_v1
+clean_birds/6120,Whip-poor Will,Common Poorwill,needs_semantic_review,sai,loài khác,0.5011,claude_ai_names_only_v1
+clean_birds/6099,Whip-poor Will,Common Poorwill,needs_semantic_review,sai,loài khác,0.5011,claude_ai_names_only_v1
+clean_birds/6196,Horned Puffin,Horned Puffin,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6191,Horned Puffin,Horned Puffin,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6146,Horned Puffin,Tufted Puffin,needs_semantic_review,sai,loài khác,0.8223,claude_ai_names_only_v1
+clean_birds/6208,Common Raven,Common Raven,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6247,Common Raven,Common Raven,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6213,Common Raven,American Crow,needs_semantic_review,sai,loài khác,0.5613,claude_ai_names_only_v1
+clean_birds/6318,White-necked Raven,Australian Raven,needs_semantic_review,sai,loài khác,0.7906,claude_ai_names_only_v1
+clean_birds/6319,White-necked Raven,Northern Raven,needs_semantic_review,sai,loài khác,0.7775,claude_ai_names_only_v1
+clean_birds/6302,White-necked Raven,Fan-tailed Raven,needs_semantic_review,sai,loài khác,0.8001,claude_ai_names_only_v1
+clean_birds/6373,American Redstart,Eastern Towhee,needs_semantic_review,sai,loài khác,0.3366,claude_ai_names_only_v1
+clean_birds/6345,American Redstart,American Redstart,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6363,American Redstart,American Redstart,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6399,Geococcyx,Greater Roadrunner,needs_semantic_review,dong_nghia,GT là tên chi; lớp này trong CUB là Greater Roadrunner,0.1952,claude_ai_names_only_v1
+clean_birds/6394,Geococcyx,Greater Roadrunner,needs_semantic_review,dong_nghia,GT là tên chi; lớp này trong CUB là Greater Roadrunner,0.1952,claude_ai_names_only_v1
+clean_birds/6435,Geococcyx,Greater Roadrunner,needs_semantic_review,dong_nghia,GT là tên chi; lớp này trong CUB là Greater Roadrunner,0.1952,claude_ai_names_only_v1
+clean_birds/6489,Loggerhead Shrike,Loggerhead Shrike,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6465,Loggerhead Shrike,Northern Shrike,needs_semantic_review,sai,loài khác,0.5968,claude_ai_names_only_v1
+clean_birds/6477,Loggerhead Shrike,Northern Shrike,needs_semantic_review,sai,loài khác,0.5968,claude_ai_names_only_v1
+clean_birds/6539,Great-Grey Shrike,Great Grey Shrike,exact_normalized_match,dung,khớp GT sau chuẩn hóa,0.9697,claude_ai_names_only_v1
+clean_birds/6514,Great-Grey Shrike,Eurasian shrike,needs_semantic_review,rong_hon,"tên chung chung, không phải tên loài",0.8517,claude_ai_names_only_v1
+clean_birds/6533,Great-Grey Shrike,Northern Shrike,needs_semantic_review,chua_ro,"Northern Shrike từng là quần thể Bắc Mỹ của Great Grey Shrike, tách năm 2017",0.8425,claude_ai_names_only_v1
+clean_birds/6607,Baird Sparrow,Henslows Sparrow,needs_semantic_review,sai,loài khác,0.7869,claude_ai_names_only_v1
+clean_birds/6604,Baird Sparrow,Grasshopper Sparrow,needs_semantic_review,sai,loài khác,0.7258,claude_ai_names_only_v1
+clean_birds/6566,Baird Sparrow,Savannah Sparrow,needs_semantic_review,sai,loài khác,0.7271,claude_ai_names_only_v1
+clean_birds/6647,Black-throated Sparrow,Black-throated Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6662,Black-throated Sparrow,Black-throated Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6627,Black-throated Sparrow,Black-throated Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6725,Brewer Sparrow,Reed Bunting,needs_semantic_review,sai,loài khác,0.3013,claude_ai_names_only_v1
+clean_birds/6715,Brewer Sparrow,Field Sparrow,needs_semantic_review,sai,loài khác,0.7390,claude_ai_names_only_v1
+clean_birds/6683,Brewer Sparrow,Brewers Sparrow,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9352,claude_ai_names_only_v1
+clean_birds/6734,Chipping Sparrow,Chipping Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6754,Chipping Sparrow,Chipping Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6768,Chipping Sparrow,Chipping Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6805,Clay-colored Sparrow,Brewers Sparrow,needs_semantic_review,sai,loài khác,0.5810,claude_ai_names_only_v1
+clean_birds/6828,Clay-colored Sparrow,Chipping Sparrow,needs_semantic_review,sai,loài khác,0.6607,claude_ai_names_only_v1
+clean_birds/6822,Clay-colored Sparrow,Brewers Sparrow,needs_semantic_review,sai,loài khác,0.5810,claude_ai_names_only_v1
+clean_birds/6878,House Sparrow,House Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6869,House Sparrow,House Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6892,House Sparrow,House Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6955,Field Sparrow,Field Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6926,Field Sparrow,Field Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6961,Field Sparrow,Chipping Sparrow,needs_semantic_review,sai,loài khác,0.7109,claude_ai_names_only_v1
+clean_birds/6987,Fox Sparrow,Fox Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6989,Fox Sparrow,Fox Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/6980,Fox Sparrow,Fox Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7071,Grasshopper Sparrow,Grasshopper Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7039,Grasshopper Sparrow,Grasshopper Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7044,Grasshopper Sparrow,Savannah Sparrow,needs_semantic_review,sai,loài khác,0.7357,claude_ai_names_only_v1
+clean_birds/7109,Harris Sparrow,Dark-eyed Junco,needs_semantic_review,sai,loài khác,0.4172,claude_ai_names_only_v1
+clean_birds/7145,Harris Sparrow,White-throated Sparrow,needs_semantic_review,sai,loài khác,0.5963,claude_ai_names_only_v1
+clean_birds/7129,Harris Sparrow,Chipping Sparrow,needs_semantic_review,sai,loài khác,0.6213,claude_ai_names_only_v1
+clean_birds/7171,Henslow Sparrow,Savannah Sparrow,needs_semantic_review,sai,loài khác,0.7493,claude_ai_names_only_v1
+clean_birds/7186,Henslow Sparrow,Henslows Sparrow,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9665,claude_ai_names_only_v1
+clean_birds/7157,Henslow Sparrow,Saltmarsh Sparrow,needs_semantic_review,sai,loài khác,0.7149,claude_ai_names_only_v1
+clean_birds/7243,Le-Conte Sparrow,Yellow-breasted Chat,needs_semantic_review,sai,loài khác,0.2911,claude_ai_names_only_v1
+clean_birds/7265,Le-Conte Sparrow,Bairds Sparrow,needs_semantic_review,sai,loài khác,0.6811,claude_ai_names_only_v1
+clean_birds/7211,Le-Conte Sparrow,Savannah Sparrow,needs_semantic_review,sai,loài khác,0.6516,claude_ai_names_only_v1
+clean_birds/7324,Lincoln Sparrow,Savannah Sparrow,needs_semantic_review,sai,loài khác,0.7636,claude_ai_names_only_v1
+clean_birds/7275,Lincoln Sparrow,Song Sparrow,needs_semantic_review,sai,loài khác,0.7139,claude_ai_names_only_v1
+clean_birds/7322,Lincoln Sparrow,Lincolns Sparrow,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9126,claude_ai_names_only_v1
+clean_birds/7370,Nelson-Sharp-tailed Sparrow,Sedge Warbler,needs_semantic_review,sai,loài khác,0.4387,claude_ai_names_only_v1
+clean_birds/7362,Nelson-Sharp-tailed Sparrow,Harriss Sparrow,needs_semantic_review,sai,loài khác,0.7386,claude_ai_names_only_v1
+clean_birds/7371,Nelson-Sharp-tailed Sparrow,Nelsons Sparrow,needs_semantic_review,dong_nghia,tên hiện hành (từ 2009) của cùng loài Ammospiza nelsoni,0.8730,claude_ai_names_only_v1
+clean_birds/7432,Savannah Sparrow,Song Sparrow,needs_semantic_review,sai,loài khác,0.7325,claude_ai_names_only_v1
+clean_birds/7423,Savannah Sparrow,Song Sparrow,needs_semantic_review,sai,loài khác,0.7325,claude_ai_names_only_v1
+clean_birds/7444,Savannah Sparrow,Song Sparrow,needs_semantic_review,sai,loài khác,0.7325,claude_ai_names_only_v1
+clean_birds/7467,Seaside Sparrow,Saltmarsh Sparrow,needs_semantic_review,sai,loài khác,0.8140,claude_ai_names_only_v1
+clean_birds/7455,Seaside Sparrow,Yellow-rumped Shama,needs_semantic_review,sai,tên có vẻ không phải loài có thật,0.4037,claude_ai_names_only_v1
+clean_birds/7461,Seaside Sparrow,Saltmarsh Sparrow,needs_semantic_review,sai,loài khác,0.8140,claude_ai_names_only_v1
+clean_birds/7547,Song Sparrow,Song Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7555,Song Sparrow,House Sparrow,needs_semantic_review,sai,loài khác,0.7937,claude_ai_names_only_v1
+clean_birds/7519,Song Sparrow,Song Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7600,Tree Sparrow,Tree Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7618,Tree Sparrow,Chipping Sparrow,needs_semantic_review,sai,loài khác,0.7340,claude_ai_names_only_v1
+clean_birds/7608,Tree Sparrow,Tree Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7673,Vesper Sparrow,Savannah Sparrow,needs_semantic_review,sai,loài khác,0.7305,claude_ai_names_only_v1
+clean_birds/7677,Vesper Sparrow,Bairds Sparrow,needs_semantic_review,sai,loài khác,0.6829,claude_ai_names_only_v1
+clean_birds/7662,Vesper Sparrow,Vesper Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7698,White-crowned Sparrow,White-crowned Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7708,White-crowned Sparrow,White-crowned Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7704,White-crowned Sparrow,White-crowned Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7773,White-throated Sparrow,White-throated Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7764,White-throated Sparrow,White-throated Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7767,White-throated Sparrow,White-throated Sparrow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7826,Cape-Glossy Starling,Superb Starling,needs_semantic_review,sai,loài khác,0.5800,claude_ai_names_only_v1
+clean_birds/7834,Cape-Glossy Starling,Superb Starling,needs_semantic_review,sai,loài khác,0.5800,claude_ai_names_only_v1
+clean_birds/7848,Cape-Glossy Starling,Violet-backed Starling,needs_semantic_review,sai,loài khác,0.6801,claude_ai_names_only_v1
+clean_birds/7873,Bank Swallow,Bank Swallow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7896,Bank Swallow,Barn Swallow,needs_semantic_review,sai,loài khác,0.6962,claude_ai_names_only_v1
+clean_birds/7912,Bank Swallow,Barn Swallow,needs_semantic_review,sai,loài khác,0.6962,claude_ai_names_only_v1
+clean_birds/7935,Barn Swallow,Barn Swallow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7959,Barn Swallow,Barn Swallow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/7958,Barn Swallow,Red-rumped Swallow,needs_semantic_review,sai,loài khác,0.7238,claude_ai_names_only_v1
+clean_birds/8010,Cliff Swallow,Cliff Swallow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8002,Cliff Swallow,Barn Swallow,needs_semantic_review,sai,loài khác,0.7034,claude_ai_names_only_v1
+clean_birds/8019,Cliff Swallow,Cave Swallow,needs_semantic_review,sai,loài khác,0.7195,claude_ai_names_only_v1
+clean_birds/8090,Tree Swallow,Tree Swallow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8046,Tree Swallow,Tree Swallow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8062,Tree Swallow,Tree Swallow,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8144,Scarlet Tanager,Scarlet Tanager,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8116,Scarlet Tanager,Scarlet Tanager,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8113,Scarlet Tanager,Scarlet Tanager,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8192,Summer Tanager,Summer Tanager,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8209,Summer Tanager,Summer Tanager,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8211,Summer Tanager,Summer Tanager,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8230,Artic Tern,Common Tern,needs_semantic_review,sai,loài khác,0.5342,claude_ai_names_only_v1
+clean_birds/8256,Artic Tern,Common Tern,needs_semantic_review,sai,loài khác,0.5342,claude_ai_names_only_v1
+clean_birds/8236,Artic Tern,Arctic Tern,needs_semantic_review,dung,"GT viết sai chính tả ""Artic""",0.5752,claude_ai_names_only_v1
+clean_birds/8291,Black Tern,Black Tern,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8337,Black Tern,Little Tern,needs_semantic_review,sai,loài khác,0.7044,claude_ai_names_only_v1
+clean_birds/8321,Black Tern,Little Black Tern,needs_semantic_review,sai,loài khác,0.8681,claude_ai_names_only_v1
+clean_birds/8369,Caspian Tern,Common Tern,needs_semantic_review,sai,loài khác,0.7197,claude_ai_names_only_v1
+clean_birds/8374,Caspian Tern,Royal Tern,needs_semantic_review,sai,loài khác,0.6975,claude_ai_names_only_v1
+clean_birds/8350,Caspian Tern,Royal Tern,needs_semantic_review,sai,loài khác,0.6975,claude_ai_names_only_v1
+clean_birds/8450,Common Tern,Common Tern,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8410,Common Tern,Common Tern,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8419,Common Tern,Common Tern,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8472,Elegant Tern,Royal Tern,needs_semantic_review,sai,loài khác,0.6582,claude_ai_names_only_v1
+clean_birds/8480,Elegant Tern,Great Crested Tern,needs_semantic_review,sai,loài khác,0.4399,claude_ai_names_only_v1
+clean_birds/8486,Elegant Tern,Royal Tern,needs_semantic_review,sai,loài khác,0.6582,claude_ai_names_only_v1
+clean_birds/8556,Forsters Tern,Common Tern,needs_semantic_review,sai,loài khác,0.4914,claude_ai_names_only_v1
+clean_birds/8540,Forsters Tern,Least Tern,needs_semantic_review,sai,loài khác,0.5219,claude_ai_names_only_v1
+clean_birds/8570,Forsters Tern,Common Tern,needs_semantic_review,sai,loài khác,0.4914,claude_ai_names_only_v1
+clean_birds/8642,Least Tern,Least Tern,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8607,Least Tern,Little Tern,needs_semantic_review,chua_ro,"từng được xếp cùng loài, nay tách thành hai loài",0.7827,claude_ai_names_only_v1
+clean_birds/8635,Least Tern,Least Tern,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8688,Green-tailed Towhee,Green-tailed Towhee,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8668,Green-tailed Towhee,Green-tailed Towhee,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8703,Green-tailed Towhee,Green-tailed Towhee,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8711,Brown Thrasher,Brown Thrasher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8745,Brown Thrasher,Brown Thrasher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8725,Brown Thrasher,Brown Thrasher,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8766,Sage Thrasher,Northern Mockingbird,needs_semantic_review,sai,loài khác,0.2460,claude_ai_names_only_v1
+clean_birds/8787,Sage Thrasher,Northern Mockingbird,needs_semantic_review,sai,loài khác,0.2460,claude_ai_names_only_v1
+clean_birds/8801,Sage Thrasher,Hermit Thrush,needs_semantic_review,sai,loài khác,0.1926,claude_ai_names_only_v1
+clean_birds/8848,Black-capped Vireo,Black-capped Chickadee,needs_semantic_review,sai,loài khác,0.5087,claude_ai_names_only_v1
+clean_birds/8833,Black-capped Vireo,Black-capped Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8823,Black-capped Vireo,Black-capped Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8913,Blue-headed Vireo,Blue-headed Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8916,Blue-headed Vireo,Blue-headed Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8928,Blue-headed Vireo,Blue-headed Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/8948,Philadelphia Vireo,Blue-headed Vireo,needs_semantic_review,sai,loài khác,0.4340,claude_ai_names_only_v1
+clean_birds/8989,Philadelphia Vireo,Warbling Vireo,needs_semantic_review,sai,loài khác,0.4429,claude_ai_names_only_v1
+clean_birds/8985,Philadelphia Vireo,Golden-crowned Kinglet,needs_semantic_review,sai,loài khác,0.2229,claude_ai_names_only_v1
+clean_birds/9036,Red-eyed Vireo,Red-eyed Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9000,Red-eyed Vireo,Red-eyed Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9002,Red-eyed Vireo,Red-eyed Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9092,Warbling Vireo,Red-eyed Vireo,needs_semantic_review,sai,loài khác,0.5688,claude_ai_names_only_v1
+clean_birds/9068,Warbling Vireo,Blue-headed Vireo,needs_semantic_review,sai,loài khác,0.5485,claude_ai_names_only_v1
+clean_birds/9089,Warbling Vireo,Red-eyed Vireo,needs_semantic_review,sai,loài khác,0.5688,claude_ai_names_only_v1
+clean_birds/9134,White-eyed Vireo,Yellow-throated Vireo,needs_semantic_review,sai,loài khác,0.7242,claude_ai_names_only_v1
+clean_birds/9166,White-eyed Vireo,Yellow-throated Vireo,needs_semantic_review,sai,loài khác,0.7242,claude_ai_names_only_v1
+clean_birds/9144,White-eyed Vireo,Yellow-throated Vireo,needs_semantic_review,sai,loài khác,0.7242,claude_ai_names_only_v1
+clean_birds/9214,Yellow-throated Vireo,Yellow-throated Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9192,Yellow-throated Vireo,Yellow-throated Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9228,Yellow-throated Vireo,Yellow-throated Vireo,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9247,Bay-breasted Warbler,Chestnut-sided Warbler,needs_semantic_review,sai,loài khác,0.7850,claude_ai_names_only_v1
+clean_birds/9234,Bay-breasted Warbler,Bairds Sparrow,needs_semantic_review,sai,loài khác,0.5972,claude_ai_names_only_v1
+clean_birds/9286,Bay-breasted Warbler,Chestnut-sided Warbler,needs_semantic_review,sai,loài khác,0.7850,claude_ai_names_only_v1
+clean_birds/9292,Black-and-white Warbler,Black-and-white Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9332,Black-and-white Warbler,Black-and-white Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9328,Black-and-white Warbler,Black-and-white Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9374,Black-throated-Blue Warbler,Black-throated Blue Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,0.9929,claude_ai_names_only_v1
+clean_birds/9394,Black-throated-Blue Warbler,Black-throated Blue Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,0.9929,claude_ai_names_only_v1
+clean_birds/9408,Black-throated-Blue Warbler,Black-throated Blue Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,0.9929,claude_ai_names_only_v1
+clean_birds/9421,Blue-winged Warbler,Blue-winged Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9425,Blue-winged Warbler,Blue-winged Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9432,Blue-winged Warbler,Blue-winged Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9499,Canada Warbler,Canada Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9526,Canada Warbler,Canada Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9511,Canada Warbler,Yellow-throated Warbler,needs_semantic_review,sai,loài khác,0.6600,claude_ai_names_only_v1
+clean_birds/9545,Cape-May Warbler,Palm Warbler,needs_semantic_review,sai,loài khác,0.7235,claude_ai_names_only_v1
+clean_birds/9572,Cape-May Warbler,Cape May Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,0.9567,claude_ai_names_only_v1
+clean_birds/9568,Cape-May Warbler,Yellow-throated Warbler,needs_semantic_review,sai,loài khác,0.7423,claude_ai_names_only_v1
+clean_birds/9596,Cerulean Warbler,Black-throated Blue Warbler,needs_semantic_review,sai,loài khác,0.6067,claude_ai_names_only_v1
+clean_birds/9601,Cerulean Warbler,Black-throated Blue Warbler,needs_semantic_review,sai,loài khác,0.6067,claude_ai_names_only_v1
+clean_birds/9609,Cerulean Warbler,Blue-headed Vireo,needs_semantic_review,sai,loài khác,0.3587,claude_ai_names_only_v1
+clean_birds/9674,Chestnut-sided Warbler,Chestnut-sided Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9657,Chestnut-sided Warbler,Chestnut-sided Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9682,Chestnut-sided Warbler,Blue-headed Vireo,needs_semantic_review,sai,loài khác,0.3188,claude_ai_names_only_v1
+clean_birds/9749,Golden-winged Warbler,Yellow-throated Warbler,needs_semantic_review,sai,loài khác,0.7988,claude_ai_names_only_v1
+clean_birds/9751,Golden-winged Warbler,Yellow-throated Warbler,needs_semantic_review,sai,loài khác,0.7988,claude_ai_names_only_v1
+clean_birds/9760,Golden-winged Warbler,Golden-winged Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9793,Hooded Warbler,Yellow Warbler,needs_semantic_review,sai,loài khác,0.7983,claude_ai_names_only_v1
+clean_birds/9788,Hooded Warbler,Hooded Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9811,Hooded Warbler,Wilsons Warbler,needs_semantic_review,sai,loài khác,0.6547,claude_ai_names_only_v1
+clean_birds/9874,Kentucky Warbler,Common Yellowthroat,needs_semantic_review,sai,loài khác,0.4566,claude_ai_names_only_v1
+clean_birds/9846,Kentucky Warbler,Vermilion Flycatcher,needs_semantic_review,sai,loài khác,0.5365,claude_ai_names_only_v1
+clean_birds/9858,Kentucky Warbler,Yellowthroat,needs_semantic_review,sai,loài khác,0.4077,claude_ai_names_only_v1
+clean_birds/9936,Magnolia Warbler,Magnolia Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9929,Magnolia Warbler,Magnolia Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9909,Magnolia Warbler,Mangrove Warbler,needs_semantic_review,sai,loài khác,0.6931,claude_ai_names_only_v1
+clean_birds/9964,Mourning Warbler,Yellow Warbler,needs_semantic_review,sai,loài khác,0.7505,claude_ai_names_only_v1
+clean_birds/9995,Mourning Warbler,Mourning Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/9977,Mourning Warbler,Common Yellowthroat,needs_semantic_review,sai,loài khác,0.4526,claude_ai_names_only_v1
+clean_birds/10060,Myrtle Warbler,Yellow-rumped Warbler,needs_semantic_review,rong_hon,Myrtle là nhóm phân loài của Yellow-rumped Warbler,0.6540,claude_ai_names_only_v1
+clean_birds/10015,Myrtle Warbler,Myrtle Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10036,Myrtle Warbler,Yellow-rumped Warbler,needs_semantic_review,rong_hon,Myrtle là nhóm phân loài của Yellow-rumped Warbler,0.6540,claude_ai_names_only_v1
+clean_birds/10125,Nashville Warbler,Nashville Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10107,Nashville Warbler,Yellow Warbler,needs_semantic_review,sai,loài khác,0.5902,claude_ai_names_only_v1
+clean_birds/10119,Nashville Warbler,Nashville Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10144,Orange-crowned Warbler,Yellow Warbler,needs_semantic_review,sai,loài khác,0.7993,claude_ai_names_only_v1
+clean_birds/10183,Orange-crowned Warbler,Yellow-throated Vireo,needs_semantic_review,sai,loài khác,0.4898,claude_ai_names_only_v1
+clean_birds/10166,Orange-crowned Warbler,Yellow Warbler,needs_semantic_review,sai,loài khác,0.7993,claude_ai_names_only_v1
+clean_birds/10227,Palm Warbler,Palm Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10213,Palm Warbler,Palm Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10240,Palm Warbler,Yellow Warbler,needs_semantic_review,sai,loài khác,0.7232,claude_ai_names_only_v1
+clean_birds/10304,Pine Warbler,Pine Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10280,Pine Warbler,Pine Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10291,Pine Warbler,Yellow Warbler,needs_semantic_review,sai,loài khác,0.7613,claude_ai_names_only_v1
+clean_birds/10354,Prairie Warbler,Prairie Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10309,Prairie Warbler,Yellow-throated Warbler,needs_semantic_review,sai,loài khác,0.7274,claude_ai_names_only_v1
+clean_birds/10349,Prairie Warbler,Prairie Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10414,Prothonotary Warbler,Prothonotary Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10382,Prothonotary Warbler,Prothonotary Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10418,Prothonotary Warbler,Prothonotary Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10461,Swainson Warbler,Yellow-throated Vireo,needs_semantic_review,sai,loài khác,0.4168,claude_ai_names_only_v1
+clean_birds/10428,Swainson Warbler,Red-throated Pipit,needs_semantic_review,sai,loài khác,0.3272,claude_ai_names_only_v1
+clean_birds/10451,Swainson Warbler,Northern Waterthrush,needs_semantic_review,sai,loài khác,0.3774,claude_ai_names_only_v1
+clean_birds/10530,Tennessee Warbler,Firecrest,needs_semantic_review,sai,loài khác,0.3600,claude_ai_names_only_v1
+clean_birds/10503,Tennessee Warbler,Common Chiffchaff,needs_semantic_review,sai,loài khác,0.2689,claude_ai_names_only_v1
+clean_birds/10486,Tennessee Warbler,Philadelphia Vireo,needs_semantic_review,sai,loài khác,0.3512,claude_ai_names_only_v1
+clean_birds/10574,Wilson Warbler,Wilsons Warbler,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9236,claude_ai_names_only_v1
+clean_birds/10589,Wilson Warbler,Wilsons Warbler,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9236,claude_ai_names_only_v1
+clean_birds/10560,Wilson Warbler,Wilsons Warbler,needs_semantic_review,dung,khác cách viết/sở hữu cách,0.9236,claude_ai_names_only_v1
+clean_birds/10630,Worm-eating Warbler,Yellow-throated Vireo,needs_semantic_review,sai,loài khác,0.3338,claude_ai_names_only_v1
+clean_birds/10658,Worm-eating Warbler,Yellow-throated Warbler,needs_semantic_review,sai,loài khác,0.6071,claude_ai_names_only_v1
+clean_birds/10612,Worm-eating Warbler,Willow Warbler,needs_semantic_review,sai,loài khác,0.5799,claude_ai_names_only_v1
+clean_birds/10692,Yellow Warbler,Yellow Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10674,Yellow Warbler,Yellow Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10701,Yellow Warbler,Yellow Warbler,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10743,Northern Waterthrush,Northern Waterthrush,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10757,Northern Waterthrush,Northern Waterthrush,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10724,Northern Waterthrush,Northern Waterthrush,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10789,Louisiana Waterthrush,Northern Waterthrush,needs_semantic_review,sai,loài khác,0.8039,claude_ai_names_only_v1
+clean_birds/10788,Louisiana Waterthrush,Northern Waterthrush,needs_semantic_review,sai,loài khác,0.8039,claude_ai_names_only_v1
+clean_birds/10800,Louisiana Waterthrush,Louisiana Waterthrush,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10895,Bohemian Waxwing,Eurasian Waxwing,needs_semantic_review,dong_nghia,"cùng loài Bombycilla garrulus, tên ít dùng hơn",0.8039,claude_ai_names_only_v1
+clean_birds/10885,Bohemian Waxwing,Bohemian Waxwing,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10893,Bohemian Waxwing,Eurasian Waxwing,needs_semantic_review,dong_nghia,"cùng loài Bombycilla garrulus, tên ít dùng hơn",0.8039,claude_ai_names_only_v1
+clean_birds/10941,Cedar Waxwing,Cedar Waxwing,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10954,Cedar Waxwing,Cedar Waxwing,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10961,Cedar Waxwing,Cedar Waxwing,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/10982,American-Three-toed Woodpecker,Three-toed Woodpecker,needs_semantic_review,rong_hon,"tên cũ trước khi tách loài (2003), nay gồm cả loài Á-Âu",0.9346,claude_ai_names_only_v1
+clean_birds/10980,American-Three-toed Woodpecker,Three-toed Woodpecker,needs_semantic_review,rong_hon,"tên cũ trước khi tách loài (2003), nay gồm cả loài Á-Âu",0.9346,claude_ai_names_only_v1
+clean_birds/10968,American-Three-toed Woodpecker,Three-toed Woodpecker,needs_semantic_review,rong_hon,"tên cũ trước khi tách loài (2003), nay gồm cả loài Á-Âu",0.9346,claude_ai_names_only_v1
+clean_birds/11071,Pileated Woodpecker,Pileated Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11061,Pileated Woodpecker,Pileated Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11014,Pileated Woodpecker,Pileated Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11092,Red-bellied Woodpecker,Red-bellied Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11113,Red-bellied Woodpecker,Red-bellied Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11088,Red-bellied Woodpecker,Red-bellied Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11155,Red-cockaded Woodpecker,Eurasian Three-toed Woodpecker,needs_semantic_review,sai,loài khác,0.7461,claude_ai_names_only_v1
+clean_birds/11158,Red-cockaded Woodpecker,Ladder-backed Woodpecker,needs_semantic_review,sai,loài khác,0.8035,claude_ai_names_only_v1
+clean_birds/11156,Red-cockaded Woodpecker,Ladder-backed Woodpecker,needs_semantic_review,sai,loài khác,0.8035,claude_ai_names_only_v1
+clean_birds/11211,Red-headed Woodpecker,Red-headed Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11216,Red-headed Woodpecker,Pileated Woodpecker,needs_semantic_review,sai,loài khác,0.7832,claude_ai_names_only_v1
+clean_birds/11248,Red-headed Woodpecker,Red-headed Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11264,Downy Woodpecker,Downy Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11291,Downy Woodpecker,Downy Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11252,Downy Woodpecker,Downy Woodpecker,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11347,Bewick Wren,Rock Wren,needs_semantic_review,sai,loài khác,0.6561,claude_ai_names_only_v1
+clean_birds/11333,Bewick Wren,House Wren,needs_semantic_review,sai,loài khác,0.6625,claude_ai_names_only_v1
+clean_birds/11341,Bewick Wren,Cactus Wren,needs_semantic_review,sai,loài khác,0.5809,claude_ai_names_only_v1
+clean_birds/11376,Cactus Wren,Cactus Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11403,Cactus Wren,Cactus Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11392,Cactus Wren,Cactus Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11468,Carolina Wren,Marsh Wren,needs_semantic_review,sai,loài khác,0.7644,claude_ai_names_only_v1
+clean_birds/11475,Carolina Wren,Carolina Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11479,Carolina Wren,Carolina Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11516,House Wren,House Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11529,House Wren,Carolina Wren,needs_semantic_review,sai,loài khác,0.7464,claude_ai_names_only_v1
+clean_birds/11522,House Wren,Winter Wren,needs_semantic_review,sai,loài khác,0.7312,claude_ai_names_only_v1
+clean_birds/11558,Marsh Wren,Marsh Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11584,Marsh Wren,Carolina Wren,needs_semantic_review,sai,loài khác,0.7644,claude_ai_names_only_v1
+clean_birds/11579,Marsh Wren,Marsh Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11636,Rock Wren,Rock Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11667,Rock Wren,Rock Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11633,Rock Wren,Rock Wren,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11718,Winter Wren,Song Sparrow,needs_semantic_review,sai,loài khác,0.5076,claude_ai_names_only_v1
+clean_birds/11706,Winter Wren,Pacific Wren,needs_semantic_review,chua_ro,cùng một loài Winter Wren trước khi tách năm 2010; cần xem ảnh,0.7188,claude_ai_names_only_v1
+clean_birds/11685,Winter Wren,House Wren,needs_semantic_review,sai,loài khác,0.7312,claude_ai_names_only_v1
+clean_birds/11731,Common Yellowthroat,Common Yellowthroat,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11760,Common Yellowthroat,Common Yellowthroat,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1
+clean_birds/11752,Common Yellowthroat,Common Yellowthroat,exact_normalized_match,dung,khớp GT sau chuẩn hóa,1.0000,claude_ai_names_only_v1

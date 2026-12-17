@@ -1,0 +1,10 @@
+{
+  "total": 370,
+  "failures": [
+    {
+      "key": "food_v5/peking_duck/388951",
+      "error": "Invalid class_name",
+      "raw": "{\n    \"class_name\": \"\"\n}"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+pets [pet / animal / veterinarian]: 537 to send
+  25/537
+  50/537
+  75/537
+  100/537
+  125/537
+  150/537
+  175/537
+  200/537
+  225/537
+  250/537
+  275/537
+  300/537
+  325/537
+  350/537
+  375/537
+  400/537
+  425/537
+  450/537
+  475/537
+  500/537
+  525/537
+  537/537
+longtail 537
+longtail_missing20 468
+| Bộ | Kịch bản | Metadata v1 | Metadata chọn | FiNDR v1 cACC | Phương pháp cACC | Chênh | ≥ +3 | sACC v1 → mới |
+|---|---|---|---|---:|---:|---:|---|---|
+| Pets | `longtail` | animal / species / zoologist | pet / animal / veterinarian | 75.91 | 74.60 | -1.32 | không | 81.49 → 80.82 |
+| Pets | `longtail_missing20` | animal / species / zoologist | pet / animal / veterinarian | 66.54 | 65.11 | -1.43 | không | 75.55 → 74.75 |
+| Birds | `longtail` | bird / species / ornithologist | bird / species / ornithologist | 57.14 | 57.14 | +0.00 | không | 76.88 → 76.88 |
+| Birds | `longtail_missing20` | bird / species / ornithologist | bird / species / ornithologist | 51.47 | 51.47 | +0.00 | không | 73.71 → 73.71 |
+
+Chi phí API của phương pháp: 0.1617 USD.
+
+[exited with code 0]

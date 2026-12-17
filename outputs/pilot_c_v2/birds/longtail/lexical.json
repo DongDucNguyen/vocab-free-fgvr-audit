@@ -1,0 +1,101 @@
+{
+  "dataset": "birds",
+  "scenario": "longtail",
+  "candidate_names": 241,
+  "selected_before_merge": 196,
+  "selected_after_merge": 195,
+  "merged_selected_names": [
+    [
+      "Yellowthroat",
+      "Common Yellowthroat"
+    ]
+  ],
+  "runs": [
+    {
+      "seed": 1,
+      "cACC": 57.23161891612012,
+      "sACC": 76.93156003952026,
+      "NMI": 79.72288621386106,
+      "selected_names": 195
+    },
+    {
+      "seed": 2,
+      "cACC": 57.38695201933034,
+      "sACC": 76.99798941612244,
+      "NMI": 79.82253653204974,
+      "selected_names": 195
+    },
+    {
+      "seed": 3,
+      "cACC": 57.024508111839836,
+      "sACC": 76.81187987327576,
+      "NMI": 79.65311505851561,
+      "selected_names": 195
+    },
+    {
+      "seed": 4,
+      "cACC": 57.26613738350017,
+      "sACC": 76.99425220489502,
+      "NMI": 79.69882456837831,
+      "selected_names": 195
+    },
+    {
+      "seed": 5,
+      "cACC": 57.47324818778047,
+      "sACC": 76.92694067955017,
+      "NMI": 79.78119452737235,
+      "selected_names": 195
+    },
+    {
+      "seed": 6,
+      "cACC": 57.04176734552986,
+      "sACC": 76.78140997886658,
+      "NMI": 79.62185400159423,
+      "selected_names": 195
+    },
+    {
+      "seed": 7,
+      "cACC": 57.43872972040042,
+      "sACC": 76.94320678710938,
+      "NMI": 79.75431447203948,
+      "selected_names": 195
+    },
+    {
+      "seed": 8,
+      "cACC": 57.38695201933034,
+      "sACC": 76.93215608596802,
+      "NMI": 79.77299017382215,
+      "selected_names": 195
+    },
+    {
+      "seed": 9,
+      "cACC": 57.179841215050054,
+      "sACC": 77.00896263122559,
+      "NMI": 79.78108261154195,
+      "selected_names": 195
+    },
+    {
+      "seed": 10,
+      "cACC": 57.43872972040042,
+      "sACC": 77.10162401199341,
+      "NMI": 79.78322381503284,
+      "selected_names": 195
+    }
+  ],
+  "metrics": {
+    "cACC": {
+      "mean": 57.286848463928195,
+      "std_sample": 0.16490372640521575
+    },
+    "sACC": {
+      "mean": 76.94299817085266,
+      "std_sample": 0.09367408068008329
+    },
+    "NMI": {
+      "mean": 79.73920219742077,
+      "std_sample": 0.06398611480942396
+    }
+  },
+  "records_sha256": "a9a5bed0d242dc8010a27b7e2e69b1b0ab046307a6d7578a35d38a012cbe3d81",
+  "manifest_sha256": "8057e04b5b5428eb6f05237aa3d0eb0f659ad6ef8c88f3d94f66e40fce6d3cc8"
+}

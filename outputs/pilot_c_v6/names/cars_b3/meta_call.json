@@ -1,0 +1,38 @@
+{
+  "image_keys": [
+    "000.AM_General_Hummer_SUV_2000/000.AM_General_Hummer_SUV_2000_00946.jpg",
+    "098.FIAT_500_Abarth_2012/098.FIAT_500_Abarth_2012_05508.jpg",
+    "195.smart_fortwo_Convertible_2012/195.smart_fortwo_Convertible_2012_06759.jpg"
+  ],
+  "response": {
+    "raw_text": "{\n    \"category_singular\": \"car\",\n    \"category_plural\": \"cars\",\n    \"unit_singular\": \"model\",\n    \"unit_plural\": \"models\",\n    \"expert_name\": \"automotive engineer\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 2219,
+      "completion_tokens": 45,
+      "total_tokens": 2264,
+      "cost": 0.0018202,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0018202,
+        "upstream_inference_prompt_cost": 0.0017752,
+        "upstream_inference_completions_cost": 4.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1797505951-odU8xdGqQknVi3h9dQEH",
+    "seconds": 5.267976522445679,
+    "sent_at_unix": 1797505950.6612988
+  }
+}

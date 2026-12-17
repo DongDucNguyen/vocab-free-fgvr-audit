@@ -1,0 +1,289 @@
+{
+  "stamp": {
+    "implementation_sha256": "84b9899ced1f5dd4bd25af4751f18505e7de26fe1aa96b854baebee34a3f5f47",
+    "shared_code_sha256": "80fc586aa351a343c0d747e6fe817654264518136b2a1f5580fd45143aff2897",
+    "protocol_sha256": "9f8d8f9de7708c515cd2e2c306cdaaec923f1d99f86041eeaa65804c7efd09ea",
+    "manifest_sha256": "99b7dbbe2615cf0ef72644bec7633ea8cb52bcb096d66de95f1b380699684465",
+    "clean_manifest_sha256": "e6c28241454eec7ec8a666704207d3f4a03bb13ffbc3f08caa2e191b0250d890",
+    "reference_summary_sha256": "6c66408ba1a64e908f7675ba30fa138b97ff7d37e1f9671ed8869bb0d0c6bdae",
+    "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4"
+  },
+  "frozen_selection_sha256": "5633e220a7524d662310a1bbcce36cd7ebd8184ea22cfb2cb6432d11cb21066b",
+  "test_images": 5194,
+  "results": {
+    "B16": {
+      "id": "B16_clip_raw_all_cos_a0.5",
+      "config": {
+        "encoder": "B16",
+        "preprocessing": "clip",
+        "prompt": "raw",
+        "retention": "all",
+        "normalize_mixed": true,
+        "alpha": 0.5
+      },
+      "cACC_mean": 57.42010011551789,
+      "cACC_std": 0.09353067232569119,
+      "sACC_mean": 76.10976934432983,
+      "sACC_std": 0.06230117305225713,
+      "per_seed": [
+        {
+          "cACC": 57.47015787447054,
+          "sACC": 76.10299587249756
+        },
+        {
+          "cACC": 57.54716981132076,
+          "sACC": 76.04541778564453
+        },
+        {
+          "cACC": 57.31613400077013,
+          "sACC": 76.1648178100586
+        },
+        {
+          "cACC": 57.4894108586831,
+          "sACC": 76.18306875228882
+        },
+        {
+          "cACC": 57.4894108586831,
+          "sACC": 76.06503367424011
+        },
+        {
+          "cACC": 57.450904890257995,
+          "sACC": 76.1876106262207
+        },
+        {
+          "cACC": 57.393145937620325,
+          "sACC": 76.0753870010376
+        },
+        {
+          "cACC": 57.29688101655756,
+          "sACC": 76.13911032676697
+        },
+        {
+          "cACC": 57.27762803234502,
+          "sACC": 76.00154280662537
+        },
+        {
+          "cACC": 57.47015787447054,
+          "sACC": 76.13270878791809
+        }
+      ],
+      "selected_names": 259,
+      "validation": {
+        "cACC_mean": 59.18000000000001,
+        "sACC_mean": 76.08810365200043
+      }
+    },
+    "overall": {
+      "id": "L14_clip_ensemble_all_cos_a0.7",
+      "config": {
+        "encoder": "L14",
+        "preprocessing": "clip",
+        "prompt": "ensemble",
+        "retention": "all",
+        "normalize_mixed": true,
+        "alpha": 0.7
+      },
+      "cACC_mean": 63.46361185983828,
+      "cACC_std": 0.10230082416126553,
+      "sACC_mean": 78.87989699840546,
+      "sACC_std": 0.03721132809483647,
+      "per_seed": [
+        {
+          "cACC": 63.53484790142472,
+          "sACC": 78.92460823059082
+        },
+        {
+          "cACC": 63.32306507508664,
+          "sACC": 78.79092693328857
+        },
+        {
+          "cACC": 63.4193299961494,
+          "sACC": 78.86921167373657
+        },
+        {
+          "cACC": 63.59260685406238,
+          "sACC": 78.90602350234985
+        },
+        {
+          "cACC": 63.40007701193685,
+          "sACC": 78.90145778656006
+        },
+        {
+          "cACC": 63.51559491721217,
+          "sACC": 78.86584401130676
+        },
+        {
+          "cACC": 63.40007701193685,
+          "sACC": 78.90952825546265
+        },
+        {
+          "cACC": 63.554100885637276,
+          "sACC": 78.88808846473694
+        },
+        {
+          "cACC": 63.573353869849825,
+          "sACC": 78.87348532676697
+        },
+        {
+          "cACC": 63.32306507508664,
+          "sACC": 78.86979579925537
+        }
+      ],
+      "selected_names": 259,
+      "validation": {
+        "cACC_mean": 64.36,
+        "sACC_mean": 77.87955284118652
+      }
+    },
+    "pets_B16": {
+      "id": "B16_clip_raw_all_dot_a0.9",
+      "config": {
+        "encoder": "B16",
+        "preprocessing": "clip",
+        "prompt": "raw",
+        "retention": "all",
+        "normalize_mixed": false,
+        "alpha": 0.9
+      },
+      "cACC_mean": 56.93299961494032,
+      "cACC_std": 0.10794269918599485,
+      "sACC_mean": 76.33169829845428,
+      "sACC_std": 0.04133293931973581,
+      "per_seed": [
+        {
+          "cACC": 57.04659222179438,
+          "sACC": 76.3900637626648
+        },
+        {
+          "cACC": 57.00808625336927,
+          "sACC": 76.31043195724487
+        },
+        {
+          "cACC": 56.81555641124374,
+          "sACC": 76.33447647094727
+        },
+        {
+          "cACC": 56.93107431651906,
+          "sACC": 76.24863386154175
+        },
+        {
+          "cACC": 57.14285714285714,
+          "sACC": 76.37624144554138
+        },
+        {
+          "cACC": 56.8348093954563,
+          "sACC": 76.30792260169983
+        },
+        {
+          "cACC": 56.8348093954563,
+          "sACC": 76.33602023124695
+        },
+        {
+          "cACC": 56.969580284944165,
+          "sACC": 76.3483464717865
+        },
+        {
+          "cACC": 56.85406237966885,
+          "sACC": 76.30273103713989
+        },
+        {
+          "cACC": 56.89256834809395,
+          "sACC": 76.36211514472961
+        }
+      ],
+      "selected_names": 259,
+      "validation": {
+        "cACC_mean": 58.3,
+        "sACC_mean": 75.819371342659
+      }
+    },
+    "pets_overall": {
+      "id": "L14_clip_raw_voted_cos_a1.0",
+      "config": {
+        "encoder": "L14",
+        "preprocessing": "clip",
+        "prompt": "raw",
+        "retention": "voted",
+        "normalize_mixed": true,
+        "alpha": 1.0
+      },
+      "cACC_mean": 61.85983827493261,
+      "cACC_std": 0.0,
+      "sACC_mean": 79.2020857334137,
+      "sACC_std": 0.0,
+      "per_seed": [
+        {
+          "cACC": 61.85983827493261,
+          "sACC": 79.2020857334137
+        },
+        {
+          "cACC": 61.85983827493261,
+          "sACC": 79.2020857334137
+        },
+        {
+          "cACC": 61.85983827493261,
+          "sACC": 79.2020857334137
+        },
+        {
+          "cACC": 61.85983827493261,
+          "sACC": 79.2020857334137
+        },
+        {
+          "cACC": 61.85983827493261,
+          "sACC": 79.2020857334137
+        },
+        {
+          "cACC": 61.85983827493261,
+          "sACC": 79.2020857334137
+        },
+        {
+          "cACC": 61.85983827493261,
+          "sACC": 79.2020857334137
+        },
+        {
+          "cACC": 61.85983827493261,
+          "sACC": 79.2020857334137
+        },
+        {
+          "cACC": 61.85983827493261,
+          "sACC": 79.2020857334137
+        },
+        {
+          "cACC": 61.85983827493261,
+          "sACC": 79.2020857334137
+        }
+      ],
+      "selected_names": 201,
+      "validation": {
+        "cACC_mean": 61.5,
+        "sACC_mean": 78.56307625770569
+      }
+    }
+  },
+  "reference": {
+    "cACC": {
+      "mean": 57.69926838659992,
+      "std_sample": 0.1958070458026292
+    },
+    "sACC": {
+      "mean": 76.56731009483337,
+      "std_sample": 0.08629554738923467
+    },
+    "NMI": {
+      "mean": 79.4959319765467,
+      "std_sample": 0.12184595771457621
+    },
+    "ARI": {
+      "mean": 42.59375444619806,
+      "std_sample": 0.3192533786490706
+    }
+  },
+  "test_encoding_seconds": {
+    "B16": 18.82428429999709,
+    "L14": 30.86162169999443
+  },
+  "api_calls": 0,
+  "supervised_validation_tuning": true,
+  "fresh_vlm_generation": false,
+  "comparable_to_table1": false
+}

@@ -1,0 +1,49 @@
+pets/longtail dev_c 75 names, 3669 test, 3 seeds
+pets/longtail_missing20 dev_c 65 names, 3669 test, 3 seeds
+birds/longtail dev_c 241 names, 5794 test, 3 seeds
+birds/longtail_missing20 dev_c 217 names, 5794 test, 3 seeds
+plantnet/balanced3 dev_c 184 names, 3857 test, 3 seeds
+plantnet/longtail dev_c 248 names, 3857 test, 3 seeds
+vnmed/balanced3 dev_c 207 names, 4577 test, 3 seeds
+vnmed/longtail dev_c 316 names, 4577 test, 3 seeds
+flowers/longtail v4_conf 158 names, 6149 test, 3 seeds
+flowers/longtail_missing20 v4_conf 130 names, 6149 test, 3 seeds
+plantnet2/longtail v4_conf 238 names, 3917 test, 3 seeds
+plantnet2/longtail_missing20 v4_conf 214 names, 3917 test, 3 seeds
+cars/longtail v4x 251 names, 8041 test, 3 seeds
+cars/longtail_missing20 v4x 213 names, 8041 test, 3 seeds
+dogs/longtail v4x 132 names, 8580 test, 3 seeds
+dogs/longtail_missing20 v4x 113 names, 8580 test, 3 seeds
+dogs/balanced_published balanced 141 names, 8580 test, 3 seeds
+dogs/balanced_fresh balanced 130 names, 8580 test, 3 seeds
+cars/balanced_published balanced 489 names, 8041 test, 3 seeds
+aircraft/longtail v5_conf 129 names, 3333 test, 3 seeds
+aircraft/longtail_missing20 v5_conf 114 names, 3333 test, 3 seeds
+food/longtail v5_conf 250 names, 5050 test, 3 seeds
+food/longtail_missing20 v5_conf 215 names, 5050 test, 3 seeds
+dogs_r2/longtail v5_conf 132 names, 8580 test, 3 seeds
+dogs_r2/longtail_missing20 v5_conf 114 names, 8580 test, 3 seeds
+birds/balanced_fresh_run1 balanced 244 names, 5794 test, 3 seeds
+birds/balanced_fresh_run2 balanced 242 names, 5794 test, 3 seeds
+birds/balanced_fresh_run3 balanced 243 names, 5794 test, 3 seeds
+pets/balanced_fresh_run1 balanced 50 names, 3669 test, 3 seeds
+pets/balanced_fresh_run2 balanced 48 names, 3669 test, 3 seeds
+pets/balanced_fresh_run3 balanced 47 names, 3669 test, 3 seeds
+pets/balanced_published balanced 56 names, 3669 test, 3 seeds
+flowers/balanced_published balanced 217 names, 6149 test, 3 seeds
+vnmed2/longtail v6_conf 313 names, 4840 test, 3 seeds
+vnmed2/longtail_missing20 v6_conf 287 names, 4840 test, 3 seeds
+dtd/longtail v6_conf 149 names, 1880 test, 3 seeds
+dtd/longtail_missing20 v6_conf 132 names, 1880 test, 3 seeds
+aircraft_r2/longtail lmm_repeat 133 names, 3333 test, 3 seeds
+aircraft_r2/longtail_missing20 lmm_repeat 118 names, 3333 test, 3 seeds
+aircraft_r3/longtail lmm_repeat 128 names, 3333 test, 3 seeds
+aircraft_r3/longtail_missing20 lmm_repeat 113 names, 3333 test, 3 seeds
+food_r2/longtail lmm_repeat 248 names, 5050 test, 3 seeds
+food_r2/longtail_missing20 lmm_repeat 214 names, 5050 test, 3 seeds
+food_r3/longtail records or merge call not ready
+food_r3/longtail_missing20 records or merge call not ready
+dogs_r3/longtail records or merge call not ready
+dogs_r3/longtail_missing20 records or merge call not ready
+cars/balanced_fresh_run1 records or merge call not ready
+flowers/balanced_fresh_run1 records or merge call not ready

@@ -1,0 +1,13 @@
+{
+  "baseline_device_MiB": 886,
+  "peak_device_MiB": 887,
+  "samples": [
+    886,
+    887,
+    887,
+    887,
+    887,
+    887
+  ],
+  "note": "Whole GPU sampled each second, includes desktop and other processes; not process-exclusive VRAM."
+}

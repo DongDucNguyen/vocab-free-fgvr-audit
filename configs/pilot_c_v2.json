@@ -1,0 +1,274 @@
+{
+  "version": "pilot_c_v2",
+  "fixed_at_unix": 1796803907.951531,
+  "script_sha256": "5c1d2f0103fea17b38e45205828e3eddee270f2427ddd26ed210c1ac1d4f1b97",
+  "description": "Pilot C, method v2: name consolidation (the \"buoc hop nhat ten\" of the proposal) + multi-image metadata.\n\nWhy (diagnosis of v1, 09/12/2026, on Pets/Birds only): on the long-tailed discovery sets FiNDR keeps\nfar more names than classes (Pets: 60 selected names for 37 classes, 24 of them second names of a class\nthat already has one, e.g. \"Abyssinian\" + \"Abyssinian cat\"). cACC uses a one-to-one Hungarian match,\nso every extra name that wins test images costs accuracy: on Pets `longtail` the many-to-one accuracy\nof the same predictions is 84.6 against a cACC of 75.6 (Birds: 58.9 against 57.1).\n\nMethod v2 (fixed in `plan`, written to configs/pilot_c_v2.json before any v2 request is sent and\nbefore v2 is scored on Pl@ntNet or the medicinal plants):\n  1. Multi-image metadata (API): 3 calls, each with 9 discovery images drawn at random (seed\n     20261209) from the union of the dataset's scenarios, with MULTI_META_PROMPT. Majority over the\n     (category, unit) pairs, lowercased; tie -> first call. If the majority pair equals the v1\n     metadata, the v1 per-image names are kept (no new main requests). Otherwise every discovery\n     image is named again with the v1 main prompt built from the new metadata.\n  2. Lexical consolidation (no API): names that are equal after lowercasing and replacing\n     punctuation/hyphens/apostrophes by spaces form one group; a name whose word set is a strict\n     subset of the word set of exactly one other (normalised) name joins that name's group.\n  3. LLM consolidation (API, text only, 1 call per dataset): the same model is given the union of\n     candidate names of the dataset and asked to group names that denote exactly the same unit\n     (MERGE_PROMPT). Unknown names are ignored, groups are merged transitively with step 2.\n  Scoring is FiNDR's (pilot_a.run_local logic: CLIP L/14 votes over all candidate names, B/16 test\n  features, 10 augmentation seeds, alpha 0.7). After the votes, every name is replaced by its\n  group's canonical name, which is the member with most voted discovery images (ties: most VLM\n  answers, then alphabetical). The classifier of a group is alpha * text(canonical) + (1 - alpha) *\n  mean of the views of all images voted to any member, i.e. upstream `combine` on the mapped votes.\n\nCells: Pets and Birds `longtail` and `longtail_missing20` (Pilot C v1), Pl@ntNet-300K and the\nVietnamese medicinal plants `balanced3` and `longtail` (week 4). Primary endpoint: mean cACC gain of\nfull v2 over FiNDR v1 (recomputed here) over the 6 long-tail cells; Pilot C passes if it is >= 3.0.\nReported for every cell, with ablations (lexical only, LLM only, metadata only).\nDevelopment note: step 2 was tried on Pets/Birds before this protocol was fixed (dev); Pl@ntNet and\nthe medicinal plants were not scored with any v2 step before the protocol was fixed (confirmation).\n\nStages: plan, offline (step 2 only, no API), meta, main, import, merge, eval, report.\n`meta`, `main` and `merge` need --send and OPENROUTER_API_KEY; without --send they only print what\nthey would send.",
+  "seed": 20261209,
+  "threshold_cACC": 3.0,
+  "primary_cells": [
+    [
+      "pets",
+      "longtail"
+    ],
+    [
+      "pets",
+      "longtail_missing20"
+    ],
+    [
+      "birds",
+      "longtail"
+    ],
+    [
+      "birds",
+      "longtail_missing20"
+    ],
+    [
+      "plantnet",
+      "longtail"
+    ],
+    [
+      "vnmed",
+      "longtail"
+    ]
+  ],
+  "cells": {
+    "pets": [
+      "longtail",
+      "longtail_missing20"
+    ],
+    "birds": [
+      "longtail",
+      "longtail_missing20"
+    ],
+    "plantnet": [
+      "balanced3",
+      "longtail"
+    ],
+    "vnmed": [
+      "balanced3",
+      "longtail"
+    ]
+  },
+  "meta_calls": 3,
+  "meta_images": 9,
+  "multi_meta_prompt": "You are given a random sample of images from a larger collection. The whole collection has to be sorted into its finest commonly recognised sub-categories. Analyze all the images together and provide:\n1. The narrowest category that covers the main object of every image (singular and plural forms).\n2. The finest unit of this category that experts routinely use to tell such objects apart (singular and plural forms). Choose the finest level at which these objects are usually named, not a broader level.\n3. The word typically used to describe a recognized expert or professional who is able to easily distinguish these units.\n\nPlease provide this information in this specific format as a JSON object with the following fields:\n{\n    \"category_singular\": \"<category_singular>\",\n    \"category_plural\": \"<category_plural>\",\n    \"unit_singular\": \"<unit_singular>\",\n    \"unit_plural\": \"<unit_plural>\",\n    \"expert_name\": \"<expert_name>\"\n}",
+  "merge_prompt": "Below is a list of names of {category} {units}, produced by an automatic system. Some entries may be different names for the same {unit}: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same {unit}. Do not group names of different {units}, even very similar or closely related ones.\n\nReturn only a JSON object {{\"groups\": [[\"name\", \"name\"], ...]}} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\n{names}",
+  "datasets": {
+    "pets": {
+      "v1_meta": {
+        "category_singular": "animal",
+        "category_plural": "animals",
+        "unit_singular": "species",
+        "unit_plural": "species",
+        "expert_name": "zoologist"
+      },
+      "meta_samples": [
+        [
+          "pilot_c_pets/basset_hound_186",
+          "pilot_c_pets/wheaten_terrier_101",
+          "pilot_c_pets/english_cocker_spaniel_126",
+          "pilot_c_pets/american_bulldog_178",
+          "pilot_c_pets/Egyptian_Mau_111",
+          "pilot_c_pets/Abyssinian_179",
+          "pilot_c_pets/pug_156",
+          "pilot_c_pets/newfoundland_114",
+          "pilot_c_pets/miniature_pinscher_136"
+        ],
+        [
+          "pilot_c_pets/great_pyrenees_188",
+          "pilot_c_pets/basset_hound_132",
+          "pilot_c_pets/British_Shorthair_201",
+          "pilot_c_pets/Maine_Coon_176",
+          "pilot_c_pets/american_pit_bull_terrier_155",
+          "pilot_c_pets/Siamese_18",
+          "pilot_c_pets/Ragdoll_130",
+          "pilot_c_pets/Ragdoll_155",
+          "pilot_c_pets/scottish_terrier_113"
+        ],
+        [
+          "pilot_c_pets/leonberger_103",
+          "pilot_c_pets/chihuahua_111",
+          "pilot_c_pets/basset_hound_186",
+          "pilot_c_pets/Russian_Blue_198",
+          "pilot_c_pets/Sphynx_172",
+          "pilot_c_pets/newfoundland_179",
+          "pilot_c_pets/american_pit_bull_terrier_134",
+          "pilot_c_pets/Ragdoll_138",
+          "pilot_c_pets/Siamese_113"
+        ]
+      ],
+      "v1_inputs": {
+        "longtail": {
+          "manifest": "002415fe271c063b711cda0af87dc014664589087d2f78e629be4b6a08f4d4b8",
+          "records": "abf4d1b48988392b26e93b1379ac9e95b60b45f9efcabc2439f734ca0dfe7f97"
+        },
+        "longtail_missing20": {
+          "manifest": "3a86793424376d8a7f45cad557ab53caca3f6b2e860a7a68d60024de5206189e",
+          "records": "484759dcadc742d97057030105eb5437ad83f5d0d5edeba28e3b1070d49cb95c"
+        }
+      }
+    },
+    "birds": {
+      "v1_meta": {
+        "category_singular": "bird",
+        "category_plural": "birds",
+        "unit_singular": "species",
+        "unit_plural": "species",
+        "expert_name": "ornithologist"
+      },
+      "meta_samples": [
+        [
+          "pilot_c_birds/10005",
+          "pilot_c_birds/6238",
+          "pilot_c_birds/9225",
+          "pilot_c_birds/2687",
+          "pilot_c_birds/3467",
+          "pilot_c_birds/6588",
+          "pilot_c_birds/3848",
+          "pilot_c_birds/164",
+          "pilot_c_birds/9210"
+        ],
+        [
+          "pilot_c_birds/925",
+          "pilot_c_birds/7515",
+          "pilot_c_birds/10203",
+          "pilot_c_birds/10606",
+          "pilot_c_birds/3388",
+          "pilot_c_birds/7871",
+          "pilot_c_birds/4349",
+          "pilot_c_birds/822",
+          "pilot_c_birds/1533"
+        ],
+        [
+          "pilot_c_birds/3503",
+          "pilot_c_birds/7621",
+          "pilot_c_birds/2240",
+          "pilot_c_birds/6008",
+          "pilot_c_birds/10972",
+          "pilot_c_birds/11065",
+          "pilot_c_birds/822",
+          "pilot_c_birds/1207",
+          "pilot_c_birds/7528"
+        ]
+      ],
+      "v1_inputs": {
+        "longtail": {
+          "manifest": "8057e04b5b5428eb6f05237aa3d0eb0f659ad6ef8c88f3d94f66e40fce6d3cc8",
+          "records": "75afb8d5ef8c654ddc58c9b2d661fab7bd3c667821ba01be3424180a60fcc238"
+        },
+        "longtail_missing20": {
+          "manifest": "b0cb18fe442852dcd8b0a7992f42b6e1d065f28e53e925fe97416c34a152f61b",
+          "records": "87c97431963c2dc5712090d966c002e73b087b6453b745494b14a0bd6c6f207d"
+        }
+      }
+    },
+    "plantnet": {
+      "v1_meta": {
+        "category_singular": "plant",
+        "category_plural": "plants",
+        "unit_singular": "species",
+        "unit_plural": "species",
+        "expert_name": "botanist"
+      },
+      "meta_samples": [
+        [
+          "plantnet/1389231/train/b6976e72a84d6d23b5fb31da4e92813c7ff7f4c3.jpg",
+          "plantnet/1394394/train/1c100c1128697da700442733b2485b3ebc77d96d.jpg",
+          "plantnet/1356126/train/7f4ebd90e077568bbf6fa412b41011e07c14a8c3.jpg",
+          "plantnet/1362434/train/b55a05f5a49c2b0e6656e31d2ce4ba06f7107138.jpg",
+          "plantnet/1360555/train/b00686c2e858722a3569f6424dc5a9f527c8ad62.jpg",
+          "plantnet/1359622/train/a68c395b8ead7feaa5e1ab9f6d91d61705d3d7dd.jpg",
+          "plantnet/1363126/train/59eebe25a30e1483ca152d8267c6a912bc3f8b45.jpg",
+          "plantnet/1362294/train/ee2a1aeab45afbc25692414b83a44c57d6c18227.jpg",
+          "plantnet/1358095/train/fb17bcfda48003fd8903687eaad07e35d0adeb2e.jpg"
+        ],
+        [
+          "plantnet/1364159/train/11b899a4fedbb3f90f5e1588678efc1de923846f.jpg",
+          "plantnet/1394420/train/ae7d6bd8fb08853a67021d7958e6c9c80cbd36b3.jpg",
+          "plantnet/1356816/train/18b10bb81d74a2fd769c3ea1e70ef53954461e05.jpg",
+          "plantnet/1405686/train/79a9448808035ac312e9e93f191fa4553a12d286.jpg",
+          "plantnet/1356816/train/174de34257f19ac077c4ab86d192a0393cf1ffc2.jpg",
+          "plantnet/1396842/train/98fde336148aae29179d9e55d1ef2afeb692882b.jpg",
+          "plantnet/1397313/train/8f1098fb01b8de05d97ea26072d9dde9f00f492f.jpg",
+          "plantnet/1409215/train/1fcf11352f3816b3add7a1a1a78abd1cc905d199.jpg",
+          "plantnet/1359525/train/a3493bab4fe412cab4125ea5f90dec3477debf3e.jpg"
+        ],
+        [
+          "plantnet/1357652/train/603c82e8956a27689961b2c5639adf4a57c8e5b2.jpg",
+          "plantnet/1389510/train/c18e3846d728d6595f75e424753dd6105fcfb31e.jpg",
+          "plantnet/1357635/train/1a2ba765ae6cb3fa78da1d1f00eeaa60f2cbf956.jpg",
+          "plantnet/1362294/train/08f2d71fcf773d02d52100705389873ed3940ccf.jpg",
+          "plantnet/1397351/train/0e3eef7b05709e3669525fd1165d714f901f0ee5.jpg",
+          "plantnet/1374048/train/84e2139dfa18e415b1329b644246e7976f82afae.jpg",
+          "plantnet/1393725/train/9a94e412c9be71cd706992aefc3b416759b2dcd5.jpg",
+          "plantnet/1359622/train/34ca50a3c8f26e974202ea91e09ca78b06e39dcb.jpg",
+          "plantnet/1394489/train/fde9dff745b225c0fac513fe6a8e7198c9a7e104.jpg"
+        ]
+      ],
+      "v1_inputs": {
+        "balanced3": {
+          "manifest": "5731bb06f1d23ff146464bb911d02564e7443ba4654a50d9a0edb42d471170c9",
+          "records": "f04c69b5ffb175ffc8c1ec22b05451cd624fec9d16717a77792ccb03ce219733"
+        },
+        "longtail": {
+          "manifest": "47bc6356431332145f33bce7faa6c4ce6d7ecbc24cb3fa1a587f6e6e96acaea9",
+          "records": "1926d3756088fe721dff6c3708c263920972250ff6ac24e3a8e388317569019b"
+        }
+      }
+    },
+    "vnmed": {
+      "v1_meta": {
+        "category_singular": "plant",
+        "category_plural": "plants",
+        "unit_singular": "species",
+        "unit_plural": "species",
+        "expert_name": "botanist"
+      },
+      "meta_samples": [
+        [
+          "vnmed/2910886/original_112.jpg",
+          "vnmed/2931076/original_23.jpeg",
+          "vnmed/2705781/original_119.jpg",
+          "vnmed/7290072/original_105.jpeg",
+          "vnmed/2874725/original_0.jpeg",
+          "vnmed/3084883/original_74.jpg",
+          "vnmed/2874484/original_106.jpg",
+          "vnmed/8404220/original_93.jpg",
+          "vnmed/3114400/original_78.jpeg"
+        ],
+        [
+          "vnmed/3172622/original_12.jpg",
+          "vnmed/7307233/original_112.jpg",
+          "vnmed/11253557/original_6.jpg",
+          "vnmed/5415460/original_71.jpeg",
+          "vnmed/5403117/original_54.jpg",
+          "vnmed/3118284/original_59.jpeg",
+          "vnmed/2928565/original_98.jpg",
+          "vnmed/5415460/original_0.jpg",
+          "vnmed/5403117/original_93.jpeg"
+        ],
+        [
+          "vnmed/2874484/original_87.jpg",
+          "vnmed/5536040/original_17.jpeg",
+          "vnmed/3829341/original_24.jpeg",
+          "vnmed/3139958/original_34.jpeg",
+          "vnmed/8544796/original_57.jpg",
+          "vnmed/2952236/original_70.jpeg",
+          "vnmed/2928699/original_10.jpeg",
+          "vnmed/2931076/original_0.jpg",
+          "vnmed/7307233/original_123.jpg"
+        ]
+      ],
+      "v1_inputs": {
+        "balanced3": {
+          "manifest": "0b492a209233a706349688d581001fb3dbb860338357b67acbcd74d967ad5a68",
+          "records": "a7eda853951746a70028cbcd4d384d7797bb9ab0dddc514a55f005aef3c8feea"
+        },
+        "longtail": {
+          "manifest": "ec2fa69e9f25642350f92d02401f46e54ad05bcfa1025e250170495a38e19e4f",
+          "records": "dc7f1cb6c66c319f14456370b7a1bae819505c1c718905c146a9bc088614025a"
+        }
+      }
+    }
+  }
+}

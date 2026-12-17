@@ -1,0 +1,4 @@
+dogs_r3: 1 text-only merge request, 133 names
+  retry 1/5 after 5s: HTTP Error 402: Payment Required
+  retry 2/5 after 10s: HTTP Error 402: Payment Required
+  2 groups

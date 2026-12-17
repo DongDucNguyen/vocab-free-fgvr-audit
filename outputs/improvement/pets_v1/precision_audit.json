@@ -1,0 +1,11 @@
+{
+  "changed_votes": 1,
+  "discovery_images": 111,
+  "changes": [
+    {
+      "index": 29,
+      "fp16": "British Shorthair",
+      "fp32": "British Shorthair Cat"
+    }
+  ]
+}

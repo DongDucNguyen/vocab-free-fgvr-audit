@@ -1,0 +1,105 @@
+{
+  "dataset": "vnmed",
+  "scenario": "longtail",
+  "candidate_names": 316,
+  "selected_before_merge": 176,
+  "selected_after_merge": 174,
+  "merged_selected_names": [
+    [
+      "Pueraria montana var. lobata",
+      "Pueraria montana"
+    ],
+    [
+      "Smilax glauca",
+      "Smilax"
+    ]
+  ],
+  "runs": [
+    {
+      "seed": 1,
+      "cACC": 28.861699803364647,
+      "sACC": 44.242143630981445,
+      "NMI": 52.96953189582655,
+      "selected_names": 174
+    },
+    {
+      "seed": 2,
+      "cACC": 28.271793751365525,
+      "sACC": 44.34249699115753,
+      "NMI": 52.52051623909001,
+      "selected_names": 174
+    },
+    {
+      "seed": 3,
+      "cACC": 28.861699803364647,
+      "sACC": 44.24537420272827,
+      "NMI": 53.06188255439482,
+      "selected_names": 174
+    },
+    {
+      "seed": 4,
+      "cACC": 28.643216080402013,
+      "sACC": 44.34646666049957,
+      "NMI": 52.869727643767064,
+      "selected_names": 174
+    },
+    {
+      "seed": 5,
+      "cACC": 28.818003058772124,
+      "sACC": 44.454652070999146,
+      "NMI": 53.03654107739867,
+      "selected_names": 174
+    },
+    {
+      "seed": 6,
+      "cACC": 28.490277474328163,
+      "sACC": 44.235581159591675,
+      "NMI": 52.99904150438805,
+      "selected_names": 174
+    },
+    {
+      "seed": 7,
+      "cACC": 28.643216080402013,
+      "sACC": 44.25494968891144,
+      "NMI": 52.813265713275825,
+      "selected_names": 174
+    },
+    {
+      "seed": 8,
+      "cACC": 28.512125846624425,
+      "sACC": 44.15760338306427,
+      "NMI": 53.12120921005492,
+      "selected_names": 174
+    },
+    {
+      "seed": 9,
+      "cACC": 28.796154686475855,
+      "sACC": 44.42495107650757,
+      "NMI": 52.736488011677565,
+      "selected_names": 174
+    },
+    {
+      "seed": 10,
+      "cACC": 28.446580729735633,
+      "sACC": 44.168660044670105,
+      "NMI": 52.92809217373339,
+      "selected_names": 174
+    }
+  ],
+  "metrics": {
+    "cACC": {
+      "mean": 28.634476731483506,
+      "std_sample": 0.20161627235304913
+    },
+    "sACC": {
+      "mean": 44.2872878909111,
+      "std_sample": 0.10105929902695907
+    },
+    "NMI": {
+      "mean": 52.90562960236068,
+      "std_sample": 0.17891103907903264
+    }
+  },
+  "records_sha256": "3916e832d7bc7c76db1c5fbc8bb0a80e941800fb025a91139cb8c29932fed0dd",
+  "manifest_sha256": "ec2fa69e9f25642350f92d02401f46e54ad05bcfa1025e250170495a38e19e4f"
+}

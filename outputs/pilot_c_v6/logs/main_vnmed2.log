@@ -1,0 +1,70 @@
+vnmed2: 554 images, 103 saved, 451 to send
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 25/451; last '{\n  "class_name": "Asplenium nidus"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 50/451; last '{\n  "class_name": "Cestrum nocturnum"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 75/451; last '{\n  "class_name": "Quercus"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 100/451; last '{\n  "class_name": "Mentha spicata"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 125/451; last '{\n  "class_name": "Freesia leichtlinii"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 150/451; last '{\n    "class_name": "Hypoestes aristata"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 175/451; last '{"class_name":"Miscanthus sinensis"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 200/451; last '{\n  "class_name": "Syzygium samarangense"\n}'
+  vnmed2 225/451; last '{\n    "class_name": "Bambusa vulgaris"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 250/451; last '{\n  "class_name": "Epipremnum aureum"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 275/451; last '{\n  "class_name": "Carissa carandas"\n}'
+  vnmed2 300/451; last '{\n  "class_name": "Rosmarinus officinalis"\n}'
+  vnmed2 325/451; last '{"class_name":"Selaginella kraussiana"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 350/451; last '{\n  "class_name": "Cirsium vulgare"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  vnmed2 375/451; last '{\n    "class_name": "Purslane"\n}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  vnmed2 400/451; last '{\n  "class_name": "Acanthus mollis"\n}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  retry 3/39 after 15s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  vnmed2 425/451; last '{\n  "class_name": "Polypodium glycyrrhiza"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  vnmed2 450/451; last '{\n  "class_name": "Zea mays"\n}'
+  vnmed2 451/451; last '{\n    "class_name": "Cornus canadensis"\n}'

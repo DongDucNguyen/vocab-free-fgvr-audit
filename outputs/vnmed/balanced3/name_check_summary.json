@@ -1,0 +1,18 @@
+{
+  "images": 300,
+  "counts": {
+    "khac": 212,
+    "dung_latin": 39,
+    "dung_chi": 40,
+    "dung_ten_anh": 7,
+    "dung_ten_dong_nghia_latin": 2
+  },
+  "percent": {
+    "khac": 70.66666666666667,
+    "dung_latin": 13.0,
+    "dung_chi": 13.333333333333334,
+    "dung_ten_anh": 2.3333333333333335,
+    "dung_ten_dong_nghia_latin": 0.6666666666666666
+  },
+  "note": "Automatic exact matching only; \"khac\" includes English common names missing from the table. Needs a human sample check."
+}

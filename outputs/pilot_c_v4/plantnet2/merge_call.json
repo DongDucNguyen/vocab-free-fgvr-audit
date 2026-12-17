@@ -1,0 +1,985 @@
+{
+  "names": [
+    "Acacia",
+    "Acacia dealbata",
+    "Acer platanoides",
+    "Achillea millefolium",
+    "Achillea ptarmica",
+    "Actaea rubra",
+    "Adiantum capillus-veneris",
+    "Adonis vernalis",
+    "African Daisy",
+    "Alcea rosea",
+    "Alchemilla mollis",
+    "Alfalfa",
+    "Allium hollandicum",
+    "Anemone blanda",
+    "Anemone canadensis",
+    "Anemone coronaria",
+    "Anemone hupehensis",
+    "Anemone nemorosa",
+    "Anemone quinquefolia",
+    "Anemone ranunculoides",
+    "Anemone sylvestris",
+    "Angelica sylvestris",
+    "Anthericum liliago",
+    "Anthericum ramosum",
+    "Anthriscus cerefolium",
+    "Arabidopsis thaliana",
+    "Artemisia absinthium",
+    "Asphodelus fistulosus",
+    "Asplenium nidus",
+    "Birds-foot trefoil",
+    "Black Cohosh",
+    "Black Medick",
+    "Boston fern",
+    "Bryophyllum daigremontianum",
+    "Bull Thistle",
+    "Butomus umbellatus",
+    "Butterfly Orchid",
+    "Calendula officinalis",
+    "Carduus nutans",
+    "Casuarina cunninghamiana",
+    "Casuarina equisetifolia",
+    "Catananche caerulea",
+    "Cayratia japonica",
+    "Celandine poppy",
+    "Centranthus ruber",
+    "Cephalanthera damasonium",
+    "Cerastium arvense",
+    "Cereus peruvianus",
+    "Chamaeleucium suaveolens",
+    "Chamaemelum nobile",
+    "Chenopodium album",
+    "Chlorogalum pomeridianum",
+    "Chlorophytum comosum",
+    "Cichorium intybus",
+    "Cicuta virosa",
+    "Cineraria",
+    "Cirsium arvense",
+    "Cirsium horridulum",
+    "Cirsium japonicum",
+    "Cirsium oleraceum",
+    "Cirsium rivulare",
+    "Cirsium spinosissimum",
+    "Cirsium vulgare",
+    "Cleistocactus winteri",
+    "Clubmoss",
+    "Cockscomb",
+    "Common Sow-thistle",
+    "Cotoneaster",
+    "Cotyledon tomentosa",
+    "Cow parsley",
+    "Creeping thistle",
+    "Crimson Clover",
+    "Crithmum maritimum",
+    "Cuminum cyminum",
+    "Cymbidium aloifolium",
+    "Cynanchum acutum",
+    "Cyperus alternifolius",
+    "Daphne gnidium",
+    "Daphne laureola",
+    "Daphne odora",
+    "Datura stramonium",
+    "Dead-nettle",
+    "Dendrobium",
+    "Dryopteris filix-mas",
+    "Early spider orchid",
+    "Echeveria",
+    "Echeveria elegans",
+    "Echeveria glauca",
+    "Echeveria laui",
+    "Echeveria setosa",
+    "Echinopsis chamaecereus",
+    "Empetrum nigrum",
+    "Epipactis helleborine",
+    "Epipactis palustris",
+    "Epiphyllum oxypetalum",
+    "Eriogonum umbellatum",
+    "Eucalyptus globulus",
+    "Euphorbia characias",
+    "Euphorbia ingens",
+    "Euphorbia lathyris",
+    "Euphorbia obesa",
+    "European Beech",
+    "Ficus benjamini",
+    "Ficus lyrata",
+    "Fiddle Leaf Fig",
+    "Foeniculum vulgare",
+    "Geranium pratense",
+    "Gerbera jamesonii",
+    "Grapevine",
+    "Graptopetalum paraguayense",
+    "Greater burdock",
+    "Grevillea robusta",
+    "Gypsophila paniculata",
+    "Hawkbit",
+    "Hawkweed",
+    "Haworthiopsis fasciata",
+    "Henbit",
+    "Hibiscus moscheutos",
+    "Hibiscus syriacus",
+    "Hippophae rhamnoides",
+    "Hollyhock",
+    "Honckenya peploides",
+    "Humulus lupulus",
+    "Hylotelephium caucasicum",
+    "Hypericum androsaemum",
+    "Hypericum calycinum",
+    "Hypericum perforatum",
+    "Hypochoeris glabra",
+    "Inula britannica",
+    "Inula helenium",
+    "Jasminum officinale",
+    "Lactuca sativa",
+    "Lady Fern",
+    "Lamium album",
+    "Lamium galeobdolon",
+    "Lamium maculatum",
+    "Lamium purpureum",
+    "Lapsana communis",
+    "Lavandula angustifolia",
+    "Lavandula stoechas",
+    "Leptospermum scoparium",
+    "Limonium vulgare",
+    "Liriodendron tulipifera",
+    "Lithops",
+    "Lobelia inflata",
+    "Loropetalum chinense",
+    "Lupinus angustifolius",
+    "Lupinus arboreus",
+    "Lupinus perennis",
+    "Lupinus polyphyllus",
+    "Lysimachia arvensis",
+    "Maianthemum racemosum",
+    "Malva neglecta",
+    "Medicago falcata",
+    "Medicago lupulina",
+    "Medicago sativa",
+    "Melilotus albus",
+    "Melilotus officinalis",
+    "Mercurialis annua",
+    "Mercurialis perennis",
+    "Milk Thistle",
+    "Milk thistle",
+    "Milkweed",
+    "Momordica cochinchinensis",
+    "Mycelis muralis",
+    "Nandina domestica",
+    "Nephrolepis cordifolia",
+    "Nymphaea",
+    "Ophrys apifera",
+    "Ophrys bombyliflora",
+    "Ophrys insectifera",
+    "Ophrys lutea",
+    "Ophrys sphegodes",
+    "Opuntia microdasys",
+    "Orchis mascula",
+    "Osmunda regalis",
+    "Papaver alpinum",
+    "Papaver orientale",
+    "Papaver rhoeas",
+    "Papaver somniferum",
+    "Pelargonium",
+    "Pelargonium zonale",
+    "Petrea volubilis",
+    "Pinus halepensis",
+    "Pulsatilla vulgaris",
+    "Punica granatum",
+    "Purple Dead-nettle",
+    "Queen Annes Lace",
+    "Queen Annes lace",
+    "Ranunculus acris",
+    "Ranunculus repens",
+    "Red Clover",
+    "Red Dead-nettle",
+    "Red clover",
+    "Sambucus nigra",
+    "Sea buckthorn",
+    "Sedum acre",
+    "Sedum album",
+    "Sedum burrito",
+    "Sedum morganianum",
+    "Sedum pachyphyllum",
+    "Sedum rubrotinctum",
+    "Sedum sarmentosum",
+    "Sedum spathulifolium",
+    "Sedum spectabile",
+    "Senecio angulatus",
+    "Senecio articulatus",
+    "Senecio rowleyanus",
+    "Senecio serpens",
+    "Sisymbrium officinale",
+    "Smilax aspera",
+    "Stellaria media",
+    "Stinging Nettle",
+    "String of Pearls",
+    "Sweet wormwood",
+    "Teucrium",
+    "Tradescantia ohiensis",
+    "Tradescantia pallida",
+    "Tradescantia virginiana",
+    "Trifolium arvense",
+    "Trifolium campestre",
+    "Trifolium hybridum",
+    "Trifolium incarnatum",
+    "Trifolium pratense",
+    "Trifolium repens",
+    "Trifolium resupinatum",
+    "Trifolium rubens",
+    "Trillium grandiflorum",
+    "Tulip Tree",
+    "Veronica persica",
+    "Veronicastrum virginicum",
+    "Viburnum opulus",
+    "White Clover",
+    "White Dead-nettle",
+    "Wood Anemone",
+    "Yellow Archangel",
+    "Zamioculcas zamiifolia",
+    "Zephyranthes candida"
+  ],
+  "prompt": "Below is a list of names of plant species, produced by an automatic system. Some entries may be different names for the same species: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same species. Do not group names of different species, even very similar or closely related ones.\n\nReturn only a JSON object {\"groups\": [[\"name\", \"name\"], ...]} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\nAcacia\nAcacia dealbata\nAcer platanoides\nAchillea millefolium\nAchillea ptarmica\nActaea rubra\nAdiantum capillus-veneris\nAdonis vernalis\nAfrican Daisy\nAlcea rosea\nAlchemilla mollis\nAlfalfa\nAllium hollandicum\nAnemone blanda\nAnemone canadensis\nAnemone coronaria\nAnemone hupehensis\nAnemone nemorosa\nAnemone quinquefolia\nAnemone ranunculoides\nAnemone sylvestris\nAngelica sylvestris\nAnthericum liliago\nAnthericum ramosum\nAnthriscus cerefolium\nArabidopsis thaliana\nArtemisia absinthium\nAsphodelus fistulosus\nAsplenium nidus\nBirds-foot trefoil\nBlack Cohosh\nBlack Medick\nBoston fern\nBryophyllum daigremontianum\nBull Thistle\nButomus umbellatus\nButterfly Orchid\nCalendula officinalis\nCarduus nutans\nCasuarina cunninghamiana\nCasuarina equisetifolia\nCatananche caerulea\nCayratia japonica\nCelandine poppy\nCentranthus ruber\nCephalanthera damasonium\nCerastium arvense\nCereus peruvianus\nChamaeleucium suaveolens\nChamaemelum nobile\nChenopodium album\nChlorogalum pomeridianum\nChlorophytum comosum\nCichorium intybus\nCicuta virosa\nCineraria\nCirsium arvense\nCirsium horridulum\nCirsium japonicum\nCirsium oleraceum\nCirsium rivulare\nCirsium spinosissimum\nCirsium vulgare\nCleistocactus winteri\nClubmoss\nCockscomb\nCommon Sow-thistle\nCotoneaster\nCotyledon tomentosa\nCow parsley\nCreeping thistle\nCrimson Clover\nCrithmum maritimum\nCuminum cyminum\nCymbidium aloifolium\nCynanchum acutum\nCyperus alternifolius\nDaphne gnidium\nDaphne laureola\nDaphne odora\nDatura stramonium\nDead-nettle\nDendrobium\nDryopteris filix-mas\nEarly spider orchid\nEcheveria\nEcheveria elegans\nEcheveria glauca\nEcheveria laui\nEcheveria setosa\nEchinopsis chamaecereus\nEmpetrum nigrum\nEpipactis helleborine\nEpipactis palustris\nEpiphyllum oxypetalum\nEriogonum umbellatum\nEucalyptus globulus\nEuphorbia characias\nEuphorbia ingens\nEuphorbia lathyris\nEuphorbia obesa\nEuropean Beech\nFicus benjamini\nFicus lyrata\nFiddle Leaf Fig\nFoeniculum vulgare\nGeranium pratense\nGerbera jamesonii\nGrapevine\nGraptopetalum paraguayense\nGreater burdock\nGrevillea robusta\nGypsophila paniculata\nHawkbit\nHawkweed\nHaworthiopsis fasciata\nHenbit\nHibiscus moscheutos\nHibiscus syriacus\nHippophae rhamnoides\nHollyhock\nHonckenya peploides\nHumulus lupulus\nHylotelephium caucasicum\nHypericum androsaemum\nHypericum calycinum\nHypericum perforatum\nHypochoeris glabra\nInula britannica\nInula helenium\nJasminum officinale\nLactuca sativa\nLady Fern\nLamium album\nLamium galeobdolon\nLamium maculatum\nLamium purpureum\nLapsana communis\nLavandula angustifolia\nLavandula stoechas\nLeptospermum scoparium\nLimonium vulgare\nLiriodendron tulipifera\nLithops\nLobelia inflata\nLoropetalum chinense\nLupinus angustifolius\nLupinus arboreus\nLupinus perennis\nLupinus polyphyllus\nLysimachia arvensis\nMaianthemum racemosum\nMalva neglecta\nMedicago falcata\nMedicago lupulina\nMedicago sativa\nMelilotus albus\nMelilotus officinalis\nMercurialis annua\nMercurialis perennis\nMilk Thistle\nMilk thistle\nMilkweed\nMomordica cochinchinensis\nMycelis muralis\nNandina domestica\nNephrolepis cordifolia\nNymphaea\nOphrys apifera\nOphrys bombyliflora\nOphrys insectifera\nOphrys lutea\nOphrys sphegodes\nOpuntia microdasys\nOrchis mascula\nOsmunda regalis\nPapaver alpinum\nPapaver orientale\nPapaver rhoeas\nPapaver somniferum\nPelargonium\nPelargonium zonale\nPetrea volubilis\nPinus halepensis\nPulsatilla vulgaris\nPunica granatum\nPurple Dead-nettle\nQueen Annes Lace\nQueen Annes lace\nRanunculus acris\nRanunculus repens\nRed Clover\nRed Dead-nettle\nRed clover\nSambucus nigra\nSea buckthorn\nSedum acre\nSedum album\nSedum burrito\nSedum morganianum\nSedum pachyphyllum\nSedum rubrotinctum\nSedum sarmentosum\nSedum spathulifolium\nSedum spectabile\nSenecio angulatus\nSenecio articulatus\nSenecio rowleyanus\nSenecio serpens\nSisymbrium officinale\nSmilax aspera\nStellaria media\nStinging Nettle\nString of Pearls\nSweet wormwood\nTeucrium\nTradescantia ohiensis\nTradescantia pallida\nTradescantia virginiana\nTrifolium arvense\nTrifolium campestre\nTrifolium hybridum\nTrifolium incarnatum\nTrifolium pratense\nTrifolium repens\nTrifolium resupinatum\nTrifolium rubens\nTrillium grandiflorum\nTulip Tree\nVeronica persica\nVeronicastrum virginicum\nViburnum opulus\nWhite Clover\nWhite Dead-nettle\nWood Anemone\nYellow Archangel\nZamioculcas zamiifolia\nZephyranthes candida",
+  "response": {
+    "raw_text": "```json\n{\n  \"groups\": [\n    [\"Acacia dealbata\", \"Silver Wattle\"],\n    [\"African Daisy\", \"Dimorphotheca ecklonis\"],\n    [\"Alfalfa\", \"Medicago sativa\"],\n    [\"Birds-foot trefoil\", \"Lotus corniculatus\"],\n    [\"Black Cohosh\", \"Actaea racemosa\"],\n    [\"Black Medick\", \"Medicago lupulina\"],\n    [\"Boston fern\", \"Nephrolepis exaltata\"],\n    [\"Bull Thistle\", \"Cirsium vulgare\"],\n    [\"Cats-ear\", \"Hypochaeris radicata\"],\n    [\"Chamaeleucium suaveolens\", \"Chamaeleucium uniflorum\"],\n    [\"Chamaemelum nobile\", \"Anthemis nobilis\"],\n    [\"Chenopodium album\", \"Fat Hen\"],\n    [\"Chlorophytum comosum\", \"Spider Plant\"],\n    [\"Cichorium intybus\", \"Chicory\"],\n    [\"Cineraria\", \"Pericallis cruenta\"],\n    [\"Cirsium arvense\", \"Creeping thistle\"],\n    [\"Cirsium oleraceum\", \"Garden Thistle\"],\n    [\"Cirsium rivulare\", \"Marsh Thistle\"],\n    [\"Cirsium spinosissimum\", \"Spiny Thistle\"],\n    [\"Cleistocactus winteri\", \"Cleistocactus samaipatanus\"],\n    [\"Clubmoss\", \"Lycopodium clavatum\"],\n    [\"Cockscomb\", \"Celosia argentea\"],\n    [\"Common Sow-thistle\", \"Sonchus oleraceus\"],\n    [\"Cow parsley\", \"Anthriscus sylvestris\"],\n    [\"Crithmum maritimum\", \"Rock Samphire\"],\n    [\"Cuminum cyminum\", \"Cumin\"],\n    [\"Cymbidium aloifolium\", \"Cymbidium finlaysonianum\"],\n    [\"Dead-nettle\", \"Lamium purpureum\"],\n    [\"Dendrobium\", \"Dendrobium nobile\"],\n    [\"Dryopteris filix-mas\", \"Male Fern\"],\n    [\"Early spider orchid\", \"Ophrys sphegodes\"],\n    [\"Echeveria\", \"Echeveria elegans\"],\n    [\"Echeveria\", \"Echeveria glauca\"],\n    [\"Echeveria\", \"Echeveria laui\"],\n    [\"Echeveria\", \"Echeveria setosa\"],\n    [\"Echinopsis chamaecereus\", \"Echinopsis chamaecereus\"],\n    [\"European Beech\", \"Fagus sylvatica\"],\n    [\"Fiddle Leaf Fig\", \"Ficus lyrata\"],\n    [\"Foeniculum vulgare\", \"Fennel\"],\n    [\"Geranium pratense\", \"Meadow Cranesbill\"],\n    [\"Gerbera jamesonii\", \"Barberton Daisy\"],\n    [\"Grapevine\", \"Vitis vinifera\"],\n    [\"Graptopetalum paraguayense\", \"Ghost Plant\"],\n    [\"Haworthiopsis fasciata\", \"Haworthia fasciata\"],\n    [\"Hollyhock\", \"Alcea rosea\"],\n    [\"Honckenya peploides\", \"Sea Sandwort\"],\n    [\"Humulus lupulus\", \"Hop\"],\n    [\"Hypericum androsaemum\", \"St. John's Wort\"],\n    [\"Hypericum calycinum\", \"Trailing St. John's Wort\"],\n    [\"Hypericum perforatum\", \"St. John's Wort\"],\n    [\"Hypochoeris glabra\", \"Smooth Cat's-ear\"],\n    [\"Inula britannica\", \"Elecampane\"],\n    [\"Inula helenium\", \"Elecampane\"],\n    [\"Jasminum officinale\", \"Common Jasmine\"],\n    [\"Lady Fern\", \"Athyrium filix-femina\"],\n    [\"Lamium album\", \"White Dead-nettle\"],\n    [\"Lamium galeobdolon\", \"Yellow Archangel\"],\n    [\"Lamium maculatum\", \"Spotted Dead-nettle\"],\n    [\"Lamium purpureum\", \"Red Dead-nettle\"],\n    [\"Lapsana communis\", \"Nipplewort\"],\n    [\"Lavandula angustifolia\", \"English Lavender\"],\n    [\"Lavandula stoechas\", \"French Lavender\"],\n    [\"Leptospermum scoparium\", \"Manuka\"],\n    [\"Liriodendron tulipifera\", \"Tulip Tree\"],\n    [\"Lithops\", \"Living Stones\"],\n    [\"Lobelia inflata\", \"Indian Tobacco\"],\n    [\"Loropetalum chinense\", \"Chinese Fringe Flower\"],\n    [\"Lupinus angustifolius\", \"Blue Lupin\"],\n    [\"Lupinus arboreus\", \"Bush Lupin\"],\n    [\"Lupinus perennis\", \"Perennial Lupin\"],\n    [\"Lupinus polyphyllus\", \"Large-leaved Lupin\"],\n    [\"Lysimachia arvensis\", \"Moneywort\"],\n    [\"Maianthemum racemosum\", \"False Solomon's Seal\"],\n    [\"Malva neglecta\", \"Small Mallow\"],\n    [\"Medicago falcata\", \"Yellow Medick\"],\n    [\"Medicago lupulina\", \"Black Medick\"],\n    [\"Medicago sativa\", \"Alfalfa\"],\n    [\"Melilotus albus\", \"White Sweetclover\"],\n    [\"Melilotus officinalis\", \"Yellow Sweetclover\"],\n    [\"Milk Thistle\", \"Silybum marianum\"],\n    [\"Milk thistle\", \"Silybum marianum\"],\n    [\"Momordica cochinchinensis\", \"Bitter Gourd\"],\n    [\"Mycelis muralis\", \"Wallflower\"],\n    [\"Nephrolepis cordifolia\", \"Bird's Nest Fern\"],\n    [\"Nymphaea\", \"Water Lily\"],\n    [\"Ophrys apifera\", \"Bee Orchid\"],\n    [\"Ophrys bombyliflora\", \"Bumblebee Orchid\"],\n    [\"Ophrys insectifera\", \"Fly Orchid\"],\n    [\"Ophrys lutea\", \"Yellow Bee Orchid\"],\n    [\"Ophrys sphegodes\", \"Early Spider Orchid\"],\n    [\"Opuntia microdasys\", \"Angel Wings\"],\n    [\"Orchis mascula\", \"Early Purple Orchid\"],\n    [\"Osmunda regalis\", \"Royal Fern\"],\n    [\"Papaver alpinum\", \"Alpine Poppy\"],\n    [\"Papaver orientale\", \"Oriental Poppy\"],\n    [\"Papaver rhoeas\", \"Corn Poppy\"],\n    [\"Papaver somniferum\", \"Opium Poppy\"],\n    [\"Pelargonium\", \"Pelargonium zonale\"],\n    [\"Petrea volubilis\", \"Sandpaper Vine\"],\n    [\"Pinus halepensis\", \"Aleppo Pine\"],\n    [\"Pulsatilla vulgaris\", \"Pasque Flower\"],\n    [\"Punica granatum\", \"Pomegranate\"],\n    [\"Purple Dead-nettle\", \"Lamium purpureum\"],\n    [\"Queen Annes Lace\", \"Daucus carota\"],\n    [\"Queen Annes lace\", \"Daucus carota\"],\n    [\"Red Clover\", \"Trifolium pratense\"],\n    [\"Red clover\", \"Trifolium pratense\"],\n    [\"Sambucus nigra\", \"Elderberry\"],\n    [\"Sea buckthorn\", \"Hippophae rhamnoides\"],\n    [\"Sedum acre\", \"Goldmoss Stonecrop\"],\n    [\"Sedum album\", \"White Stonecrop\"],\n    [\"Sedum burrito\", \"Burro's Tail\"],\n    [\"Sedum morganianum\", \"Donkey's Tail\"],\n    [\"Sedum pachyphyllum\", \"Jelly Bean Plant\"],\n    [\"Sedum rubrotinctum\", \"Jelly Bean Plant\"],\n    [\"Sedum sarmentosum\", \"String of Buttons\"],\n    [\"Sedum spathulifolium\", \"Broadleaf Stonecrop\"],\n    [\"Sedum spectabile\", \"Ice Plant\"],\n    [\"Senecio angulatus\", \"Trailing Groundsel\"],\n    [\"Senecio articulatus\", \"Cane Plant\"],\n    [\"Senecio rowleyanus\", \"String of Pearls\"],\n    [\"Senecio serpens\", \"Blue Chalksticks\"],\n    [\"Sisymbrium officinale\", \"Hedge Mustard\"],\n    [\"Smilax aspera\", \"Canary Islands Greenbrier\"],\n    [\"Stellaria media\", \"Common Chickweed\"],\n    [\"Stinging Nettle\", \"Urtica dioica\"],\n    [\"String of Pearls\", \"Senecio rowleyanus\"],\n    [\"Sweet wormwood\", \"Artemisia annua\"],\n    [\"Tradescantia ohiensis\", \"Ohio Spiderwort\"],\n    [\"Tradescantia pallida\", \"Purple Heart\"],\n    [\"Tradescantia virginiana\", \"Virginia Spiderwort\"],\n    [\"Trifolium arvense\", \"Corn Shamrock\"],\n    [\"Trifolium campestre\", \"Low Hop Trefoil\"],\n    [\"Trifolium hybridum\", \"Alsike Clover\"],\n    [\"Trifolium incarnatum\", \"Crimson Clover\"],\n    [\"Trifolium pratense\", \"Red Clover\"],\n    [\"Trifolium repens\", \"White Clover\"],\n    [\"Trifolium resupinatum\", \"Buck's Horn Clover\"],\n    [\"Trifolium rubens\", \"Slender Crimson Clover\"],\n    [\"Tulip Tree\", \"Liriodendron tulipifera\"],\n    [\"Veronica persica\", \"Persian Speedwell\"],\n    [\"Veronicastrum virginicum\", \"Culver's Root\"],\n    [\"Viburnum opulus\", \"Guelder Rose\"],\n    [\"White Clover\", \"Trifolium repens\"],\n    [\"White Dead-nettle\", \"Lamium album\"],\n    [\"Wood Anemone\", \"Anemone nemorosa\"],\n    [\"Yellow Archangel\", \"Lamium galeobdolon\"],\n    [\"Zamioculcas zamiifolia\", \"ZZ Plant\"],\n    [\"Zephyranthes candida\", \"Rain Lily\"]\n  ]\n}\n```",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 1719,
+      "completion_tokens": 2215,
+      "total_tokens": 3934,
+      "cost": 0.0035902,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0035902,
+        "upstream_inference_prompt_cost": 0.0013752,
+        "upstream_inference_completions_cost": 0.002215
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796823143-FxHn5HNd6nlrNmq6ELU6",
+    "seconds": 60.202465295791626,
+    "sent_at_unix": 1796823142.9754639
+  },
+  "groups": [
+    [
+      "Acacia dealbata",
+      "Silver Wattle"
+    ],
+    [
+      "African Daisy",
+      "Dimorphotheca ecklonis"
+    ],
+    [
+      "Alfalfa",
+      "Medicago sativa"
+    ],
+    [
+      "Birds-foot trefoil",
+      "Lotus corniculatus"
+    ],
+    [
+      "Black Cohosh",
+      "Actaea racemosa"
+    ],
+    [
+      "Black Medick",
+      "Medicago lupulina"
+    ],
+    [
+      "Boston fern",
+      "Nephrolepis exaltata"
+    ],
+    [
+      "Bull Thistle",
+      "Cirsium vulgare"
+    ],
+    [
+      "Cats-ear",
+      "Hypochaeris radicata"
+    ],
+    [
+      "Chamaeleucium suaveolens",
+      "Chamaeleucium uniflorum"
+    ],
+    [
+      "Chamaemelum nobile",
+      "Anthemis nobilis"
+    ],
+    [
+      "Chenopodium album",
+      "Fat Hen"
+    ],
+    [
+      "Chlorophytum comosum",
+      "Spider Plant"
+    ],
+    [
+      "Cichorium intybus",
+      "Chicory"
+    ],
+    [
+      "Cineraria",
+      "Pericallis cruenta"
+    ],
+    [
+      "Cirsium arvense",
+      "Creeping thistle"
+    ],
+    [
+      "Cirsium oleraceum",
+      "Garden Thistle"
+    ],
+    [
+      "Cirsium rivulare",
+      "Marsh Thistle"
+    ],
+    [
+      "Cirsium spinosissimum",
+      "Spiny Thistle"
+    ],
+    [
+      "Cleistocactus winteri",
+      "Cleistocactus samaipatanus"
+    ],
+    [
+      "Clubmoss",
+      "Lycopodium clavatum"
+    ],
+    [
+      "Cockscomb",
+      "Celosia argentea"
+    ],
+    [
+      "Common Sow-thistle",
+      "Sonchus oleraceus"
+    ],
+    [
+      "Cow parsley",
+      "Anthriscus sylvestris"
+    ],
+    [
+      "Crithmum maritimum",
+      "Rock Samphire"
+    ],
+    [
+      "Cuminum cyminum",
+      "Cumin"
+    ],
+    [
+      "Cymbidium aloifolium",
+      "Cymbidium finlaysonianum"
+    ],
+    [
+      "Dead-nettle",
+      "Lamium purpureum"
+    ],
+    [
+      "Dendrobium",
+      "Dendrobium nobile"
+    ],
+    [
+      "Dryopteris filix-mas",
+      "Male Fern"
+    ],
+    [
+      "Early spider orchid",
+      "Ophrys sphegodes"
+    ],
+    [
+      "Echeveria",
+      "Echeveria elegans"
+    ],
+    [
+      "Echeveria",
+      "Echeveria glauca"
+    ],
+    [
+      "Echeveria",
+      "Echeveria laui"
+    ],
+    [
+      "Echeveria",
+      "Echeveria setosa"
+    ],
+    [
+      "Echinopsis chamaecereus",
+      "Echinopsis chamaecereus"
+    ],
+    [
+      "European Beech",
+      "Fagus sylvatica"
+    ],
+    [
+      "Fiddle Leaf Fig",
+      "Ficus lyrata"
+    ],
+    [
+      "Foeniculum vulgare",
+      "Fennel"
+    ],
+    [
+      "Geranium pratense",
+      "Meadow Cranesbill"
+    ],
+    [
+      "Gerbera jamesonii",
+      "Barberton Daisy"
+    ],
+    [
+      "Grapevine",
+      "Vitis vinifera"
+    ],
+    [
+      "Graptopetalum paraguayense",
+      "Ghost Plant"
+    ],
+    [
+      "Haworthiopsis fasciata",
+      "Haworthia fasciata"
+    ],
+    [
+      "Hollyhock",
+      "Alcea rosea"
+    ],
+    [
+      "Honckenya peploides",
+      "Sea Sandwort"
+    ],
+    [
+      "Humulus lupulus",
+      "Hop"
+    ],
+    [
+      "Hypericum androsaemum",
+      "St. John's Wort"
+    ],
+    [
+      "Hypericum calycinum",
+      "Trailing St. John's Wort"
+    ],
+    [
+      "Hypericum perforatum",
+      "St. John's Wort"
+    ],
+    [
+      "Hypochoeris glabra",
+      "Smooth Cat's-ear"
+    ],
+    [
+      "Inula britannica",
+      "Elecampane"
+    ],
+    [
+      "Inula helenium",
+      "Elecampane"
+    ],
+    [
+      "Jasminum officinale",
+      "Common Jasmine"
+    ],
+    [
+      "Lady Fern",
+      "Athyrium filix-femina"
+    ],
+    [
+      "Lamium album",
+      "White Dead-nettle"
+    ],
+    [
+      "Lamium galeobdolon",
+      "Yellow Archangel"
+    ],
+    [
+      "Lamium maculatum",
+      "Spotted Dead-nettle"
+    ],
+    [
+      "Lamium purpureum",
+      "Red Dead-nettle"
+    ],
+    [
+      "Lapsana communis",
+      "Nipplewort"
+    ],
+    [
+      "Lavandula angustifolia",
+      "English Lavender"
+    ],
+    [
+      "Lavandula stoechas",
+      "French Lavender"
+    ],
+    [
+      "Leptospermum scoparium",
+      "Manuka"
+    ],
+    [
+      "Liriodendron tulipifera",
+      "Tulip Tree"
+    ],
+    [
+      "Lithops",
+      "Living Stones"
+    ],
+    [
+      "Lobelia inflata",
+      "Indian Tobacco"
+    ],
+    [
+      "Loropetalum chinense",
+      "Chinese Fringe Flower"
+    ],
+    [
+      "Lupinus angustifolius",
+      "Blue Lupin"
+    ],
+    [
+      "Lupinus arboreus",
+      "Bush Lupin"
+    ],
+    [
+      "Lupinus perennis",
+      "Perennial Lupin"
+    ],
+    [
+      "Lupinus polyphyllus",
+      "Large-leaved Lupin"
+    ],
+    [
+      "Lysimachia arvensis",
+      "Moneywort"
+    ],
+    [
+      "Maianthemum racemosum",
+      "False Solomon's Seal"
+    ],
+    [
+      "Malva neglecta",
+      "Small Mallow"
+    ],
+    [
+      "Medicago falcata",
+      "Yellow Medick"
+    ],
+    [
+      "Medicago lupulina",
+      "Black Medick"
+    ],
+    [
+      "Medicago sativa",
+      "Alfalfa"
+    ],
+    [
+      "Melilotus albus",
+      "White Sweetclover"
+    ],
+    [
+      "Melilotus officinalis",
+      "Yellow Sweetclover"
+    ],
+    [
+      "Milk Thistle",
+      "Silybum marianum"
+    ],
+    [
+      "Milk thistle",
+      "Silybum marianum"
+    ],
+    [
+      "Momordica cochinchinensis",
+      "Bitter Gourd"
+    ],
+    [
+      "Mycelis muralis",
+      "Wallflower"
+    ],
+    [
+      "Nephrolepis cordifolia",
+      "Bird's Nest Fern"
+    ],
+    [
+      "Nymphaea",
+      "Water Lily"
+    ],
+    [
+      "Ophrys apifera",
+      "Bee Orchid"
+    ],
+    [
+      "Ophrys bombyliflora",
+      "Bumblebee Orchid"
+    ],
+    [
+      "Ophrys insectifera",
+      "Fly Orchid"
+    ],
+    [
+      "Ophrys lutea",
+      "Yellow Bee Orchid"
+    ],
+    [
+      "Ophrys sphegodes",
+      "Early Spider Orchid"
+    ],
+    [
+      "Opuntia microdasys",
+      "Angel Wings"
+    ],
+    [
+      "Orchis mascula",
+      "Early Purple Orchid"
+    ],
+    [
+      "Osmunda regalis",
+      "Royal Fern"
+    ],
+    [
+      "Papaver alpinum",
+      "Alpine Poppy"
+    ],
+    [
+      "Papaver orientale",
+      "Oriental Poppy"
+    ],
+    [
+      "Papaver rhoeas",
+      "Corn Poppy"
+    ],
+    [
+      "Papaver somniferum",
+      "Opium Poppy"
+    ],
+    [
+      "Pelargonium",
+      "Pelargonium zonale"
+    ],
+    [
+      "Petrea volubilis",
+      "Sandpaper Vine"
+    ],
+    [
+      "Pinus halepensis",
+      "Aleppo Pine"
+    ],
+    [
+      "Pulsatilla vulgaris",
+      "Pasque Flower"
+    ],
+    [
+      "Punica granatum",
+      "Pomegranate"
+    ],
+    [
+      "Purple Dead-nettle",
+      "Lamium purpureum"
+    ],
+    [
+      "Queen Annes Lace",
+      "Daucus carota"
+    ],
+    [
+      "Queen Annes lace",
+      "Daucus carota"
+    ],
+    [
+      "Red Clover",
+      "Trifolium pratense"
+    ],
+    [
+      "Red clover",
+      "Trifolium pratense"
+    ],
+    [
+      "Sambucus nigra",
+      "Elderberry"
+    ],
+    [
+      "Sea buckthorn",
+      "Hippophae rhamnoides"
+    ],
+    [
+      "Sedum acre",
+      "Goldmoss Stonecrop"
+    ],
+    [
+      "Sedum album",
+      "White Stonecrop"
+    ],
+    [
+      "Sedum burrito",
+      "Burro's Tail"
+    ],
+    [
+      "Sedum morganianum",
+      "Donkey's Tail"
+    ],
+    [
+      "Sedum pachyphyllum",
+      "Jelly Bean Plant"
+    ],
+    [
+      "Sedum rubrotinctum",
+      "Jelly Bean Plant"
+    ],
+    [
+      "Sedum sarmentosum",
+      "String of Buttons"
+    ],
+    [
+      "Sedum spathulifolium",
+      "Broadleaf Stonecrop"
+    ],
+    [
+      "Sedum spectabile",
+      "Ice Plant"
+    ],
+    [
+      "Senecio angulatus",
+      "Trailing Groundsel"
+    ],
+    [
+      "Senecio articulatus",
+      "Cane Plant"
+    ],
+    [
+      "Senecio rowleyanus",
+      "String of Pearls"
+    ],
+    [
+      "Senecio serpens",
+      "Blue Chalksticks"
+    ],
+    [
+      "Sisymbrium officinale",
+      "Hedge Mustard"
+    ],
+    [
+      "Smilax aspera",
+      "Canary Islands Greenbrier"
+    ],
+    [
+      "Stellaria media",
+      "Common Chickweed"
+    ],
+    [
+      "Stinging Nettle",
+      "Urtica dioica"
+    ],
+    [
+      "String of Pearls",
+      "Senecio rowleyanus"
+    ],
+    [
+      "Sweet wormwood",
+      "Artemisia annua"
+    ],
+    [
+      "Tradescantia ohiensis",
+      "Ohio Spiderwort"
+    ],
+    [
+      "Tradescantia pallida",
+      "Purple Heart"
+    ],
+    [
+      "Tradescantia virginiana",
+      "Virginia Spiderwort"
+    ],
+    [
+      "Trifolium arvense",
+      "Corn Shamrock"
+    ],
+    [
+      "Trifolium campestre",
+      "Low Hop Trefoil"
+    ],
+    [
+      "Trifolium hybridum",
+      "Alsike Clover"
+    ],
+    [
+      "Trifolium incarnatum",
+      "Crimson Clover"
+    ],
+    [
+      "Trifolium pratense",
+      "Red Clover"
+    ],
+    [
+      "Trifolium repens",
+      "White Clover"
+    ],
+    [
+      "Trifolium resupinatum",
+      "Buck's Horn Clover"
+    ],
+    [
+      "Trifolium rubens",
+      "Slender Crimson Clover"
+    ],
+    [
+      "Tulip Tree",
+      "Liriodendron tulipifera"
+    ],
+    [
+      "Veronica persica",
+      "Persian Speedwell"
+    ],
+    [
+      "Veronicastrum virginicum",
+      "Culver's Root"
+    ],
+    [
+      "Viburnum opulus",
+      "Guelder Rose"
+    ],
+    [
+      "White Clover",
+      "Trifolium repens"
+    ],
+    [
+      "White Dead-nettle",
+      "Lamium album"
+    ],
+    [
+      "Wood Anemone",
+      "Anemone nemorosa"
+    ],
+    [
+      "Yellow Archangel",
+      "Lamium galeobdolon"
+    ],
+    [
+      "Zamioculcas zamiifolia",
+      "ZZ Plant"
+    ],
+    [
+      "Zephyranthes candida",
+      "Rain Lily"
+    ]
+  ],
+  "unknown_names_ignored": [
+    "Actaea racemosa",
+    "Aleppo Pine",
+    "Alpine Poppy",
+    "Alsike Clover",
+    "Angel Wings",
+    "Anthemis nobilis",
+    "Anthriscus sylvestris",
+    "Artemisia annua",
+    "Athyrium filix-femina",
+    "Barberton Daisy",
+    "Bee Orchid",
+    "Bird's Nest Fern",
+    "Bitter Gourd",
+    "Blue Chalksticks",
+    "Blue Lupin",
+    "Broadleaf Stonecrop",
+    "Buck's Horn Clover",
+    "Bumblebee Orchid",
+    "Burro's Tail",
+    "Bush Lupin",
+    "Canary Islands Greenbrier",
+    "Cane Plant",
+    "Cats-ear",
+    "Celosia argentea",
+    "Chamaeleucium uniflorum",
+    "Chicory",
+    "Chinese Fringe Flower",
+    "Cleistocactus samaipatanus",
+    "Common Chickweed",
+    "Common Jasmine",
+    "Corn Poppy",
+    "Corn Shamrock",
+    "Culver's Root",
+    "Cumin",
+    "Cymbidium finlaysonianum",
+    "Daucus carota",
+    "Dendrobium nobile",
+    "Dimorphotheca ecklonis",
+    "Donkey's Tail",
+    "Early Purple Orchid",
+    "Early Spider Orchid",
+    "Elderberry",
+    "Elecampane",
+    "English Lavender",
+    "Fagus sylvatica",
+    "False Solomon's Seal",
+    "Fat Hen",
+    "Fennel",
+    "Fly Orchid",
+    "French Lavender",
+    "Garden Thistle",
+    "Ghost Plant",
+    "Goldmoss Stonecrop",
+    "Guelder Rose",
+    "Haworthia fasciata",
+    "Hedge Mustard",
+    "Hop",
+    "Hypochaeris radicata",
+    "Ice Plant",
+    "Indian Tobacco",
+    "Jelly Bean Plant",
+    "Large-leaved Lupin",
+    "Living Stones",
+    "Lotus corniculatus",
+    "Low Hop Trefoil",
+    "Lycopodium clavatum",
+    "Male Fern",
+    "Manuka",
+    "Marsh Thistle",
+    "Meadow Cranesbill",
+    "Moneywort",
+    "Nephrolepis exaltata",
+    "Nipplewort",
+    "Ohio Spiderwort",
+    "Opium Poppy",
+    "Oriental Poppy",
+    "Pasque Flower",
+    "Perennial Lupin",
+    "Pericallis cruenta",
+    "Persian Speedwell",
+    "Pomegranate",
+    "Purple Heart",
+    "Rain Lily",
+    "Rock Samphire",
+    "Royal Fern",
+    "Sandpaper Vine",
+    "Sea Sandwort",
+    "Silver Wattle",
+    "Silybum marianum",
+    "Slender Crimson Clover",
+    "Small Mallow",
+    "Smooth Cat's-ear",
+    "Sonchus oleraceus",
+    "Spider Plant",
+    "Spiny Thistle",
+    "Spotted Dead-nettle",
+    "St. John's Wort",
+    "String of Buttons",
+    "Trailing Groundsel",
+    "Trailing St. John's Wort",
+    "Urtica dioica",
+    "Virginia Spiderwort",
+    "Vitis vinifera",
+    "Wallflower",
+    "Water Lily",
+    "White Stonecrop",
+    "White Sweetclover",
+    "Yellow Bee Orchid",
+    "Yellow Medick",
+    "Yellow Sweetclover",
+    "ZZ Plant"
+  ]
+}

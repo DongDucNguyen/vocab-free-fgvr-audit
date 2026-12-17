@@ -1,0 +1,105 @@
+{
+  "dataset": "plantnet",
+  "scenario": "longtail",
+  "candidate_names": 248,
+  "selected_before_merge": 161,
+  "selected_after_merge": 159,
+  "merged_selected_names": [
+    [
+      "Clover",
+      "Red Clover"
+    ],
+    [
+      "Miscanthus sinensis",
+      "Miscanthus sinensis Variegatus"
+    ]
+  ],
+  "runs": [
+    {
+      "seed": 1,
+      "cACC": 46.33134560539279,
+      "sACC": 55.16819357872009,
+      "NMI": 69.63979573063924,
+      "selected_names": 159
+    },
+    {
+      "seed": 2,
+      "cACC": 46.04614985740213,
+      "sACC": 54.962074756622314,
+      "NMI": 69.54677292641848,
+      "selected_names": 159
+    },
+    {
+      "seed": 3,
+      "cACC": 46.17578428830698,
+      "sACC": 54.97978329658508,
+      "NMI": 69.51258899438758,
+      "selected_names": 159
+    },
+    {
+      "seed": 4,
+      "cACC": 46.253564946849885,
+      "sACC": 55.01616597175598,
+      "NMI": 69.58424259361863,
+      "selected_names": 159
+    },
+    {
+      "seed": 5,
+      "cACC": 46.46098003629764,
+      "sACC": 55.16478419303894,
+      "NMI": 69.83105955823973,
+      "selected_names": 159
+    },
+    {
+      "seed": 6,
+      "cACC": 46.43505315011667,
+      "sACC": 55.129408836364746,
+      "NMI": 69.55716114260153,
+      "selected_names": 159
+    },
+    {
+      "seed": 7,
+      "cACC": 45.91651542649728,
+      "sACC": 55.16611337661743,
+      "NMI": 69.51812594310405,
+      "selected_names": 159
+    },
+    {
+      "seed": 8,
+      "cACC": 46.04614985740213,
+      "sACC": 55.31817674636841,
+      "NMI": 69.58528420001261,
+      "selected_names": 159
+    },
+    {
+      "seed": 9,
+      "cACC": 45.812807881773395,
+      "sACC": 55.038297176361084,
+      "NMI": 69.54897777428606,
+      "selected_names": 159
+    },
+    {
+      "seed": 10,
+      "cACC": 46.04614985740213,
+      "sACC": 55.12495040893555,
+      "NMI": 69.62615622087242,
+      "selected_names": 159
+    }
+  ],
+  "metrics": {
+    "cACC": {
+      "mean": 46.1524500907441,
+      "std_sample": 0.21673043555585114
+    },
+    "sACC": {
+      "mean": 55.10679483413696,
+      "std_sample": 0.10860527059048505
+    },
+    "NMI": {
+      "mean": 69.59501650841804,
+      "std_sample": 0.09278916839317634
+    }
+  },
+  "records_sha256": "e19456331454416d9a5f69d538bd8d5e2e8cb46c3cb8773b504caef0a1c33f7f",
+  "manifest_sha256": "47bc6356431332145f33bce7faa6c4ce6d7ecbc24cb3fa1a587f6e6e96acaea9"
+}

@@ -1,0 +1,45 @@
+pets/longtail                        dev_c      v1  75.93 | v3  +4.16 v4  +1.12 v5  +4.07 v6  +5.33 km -25.59
+pets/longtail_missing20              dev_c      v1  66.54 | v3  +4.67 v4  +8.42 v5  +6.87 v6  +8.77 km -16.03
+birds/longtail                       dev_c      v1  57.14 | v3  +1.02 v4  +4.44 v5  +3.29 v6  +5.25 km -13.48
+birds/longtail_missing20             dev_c      v1  51.45 | v3  +1.18 v4  +4.83 v5  +3.40 v6  +5.72 km  -9.93
+plantnet/balanced3                   dev_c      v1  42.74 | v3  -0.51 v4  +5.07 v5  +2.79 v6  +6.22 km  +4.42
+plantnet/longtail                    dev_c      v1  46.11 | v3  -0.11 v4  +4.09 v5  +2.76 v6  +6.03 km  -0.11
+vnmed/balanced3                      dev_c      v1  27.73 | v3  +0.37 v4  +4.86 v5  +2.88 v6  +4.57 km  +4.58
+vnmed/longtail                       dev_c      v1  28.55 | v3  +0.06 v4  +4.13 v5  +2.52 v6  +5.83 km  +4.07
+flowers/longtail                     v4_conf    v1  83.60 | v3  -0.66 v4  +2.67 v5  +2.03 v6  +4.03 km -10.57
+flowers/longtail_missing20           v4_conf    v1  72.26 | v3  -0.89 v4  +5.77 v5  +4.25 v6  +6.53 km  +0.57
+plantnet2/longtail                   v4_conf    v1  45.50 | v3  +0.46 v4  +3.49 v5  +2.71 v6  +4.75 km  -0.71
+plantnet2/longtail_missing20         v4_conf    v1  43.13 | v3  +0.58 v4  +4.75 v5  +3.06 v6  +5.92 km  +1.94
+cars/longtail                        v4x        v1  55.89 | v3  -0.97 v4  +0.86 v5  +1.25 v6  +2.53 km -16.97
+cars/longtail_missing20              v4x        v1  49.28 | v3  -0.44 v4  +2.07 v5  +2.06 v6  +3.13 km -12.49
+dogs/longtail                        v4x        v1  57.28 | v3  +1.50 v4  -1.97 v5  +1.44 v6  +2.28 km -34.38
+dogs/longtail_missing20              v4x        v1  49.98 | v3  +0.82 v4  -1.02 v5  +0.87 v6  +1.81 km -28.00
+dogs/balanced_published              balanced   v1  56.18 | v3  +3.22 v4  +0.26 v5  +3.48 v6  +4.11 km -33.20
+dogs/balanced_fresh                  balanced   v1  58.07 | v3  +2.28 v4  +0.43 v5  +3.51 v6  +4.29 km -35.10
+cars/balanced_published              balanced   v1  56.64 | v3  +2.61 v4  +3.23 v5  +3.52 v6  +4.72 km -14.74
+aircraft/longtail                    v5_conf    v1  30.54 | v3  +0.14 v4  +0.72 v5  +0.95 v6  +1.01 km  -6.57
+aircraft/longtail_missing20          v5_conf    v1  28.65 | v3  -0.12 v4  +0.69 v5  +0.64 v6  +0.84 km  -5.79
+food/longtail                        v5_conf    v1  71.77 | v3  +4.58 v4  +3.43 v5  +4.69 v6  +5.82 km  -8.70
+food/longtail_missing20              v5_conf    v1  64.13 | v3  +3.70 v4  +8.27 v5  +6.76 v6  +8.59 km  -0.36
+dogs_r2/longtail                     v5_conf    v1  57.03 | v3  +1.52 v4  -2.02 v5  +1.41 v6  +2.25 km -34.19
+dogs_r2/longtail_missing20           v5_conf    v1  49.01 | v3  +0.79 v4  -1.18 v5  +0.66 v6  +1.47 km -27.03
+birds/balanced_fresh_run1            balanced   v1  58.07 | v3  +0.75 v4  +3.37 v5  +2.90 v6  +4.75 km -14.58
+birds/balanced_fresh_run2            balanced   v1  57.78 | v3  +0.67 v4  +3.86 v5  +2.97 v6  +4.82 km -14.66
+birds/balanced_fresh_run3            balanced   v1  58.16 | v3  +0.82 v4  +4.06 v5  +3.25 v6  +5.04 km -15.04
+pets/balanced_fresh_run1             balanced   v1  79.33 | v3 -73.88 v4 -73.88 v5 -73.88 v6 -73.88 km -73.88
+pets/balanced_fresh_run2             balanced   v1  81.63 | v3  +1.68 v4  +2.06 v5  +2.83 v6  +3.55 km -32.02
+pets/balanced_fresh_run3             balanced   v1  80.22 | v3  -0.13 v4  +1.06 v5  +0.58 v6  +1.40 km -30.29
+pets/balanced_published              balanced   v1  85.03 | v3  +0.14 v4  +0.52 v5  +0.90 v6  +1.74 km -34.71
+flowers/balanced_published           balanced   v1  80.51 | v3  +3.26 v4  +8.41 v5  +6.86 v6  +8.46 km  -8.54
+aircraft_r2/longtail                 lmm_repeat v1  31.40 | v3  +0.76 v4  +1.84 v5  +1.82 v6  +2.03 km  -6.46
+aircraft_r2/longtail_missing20       lmm_repeat v1  28.86 | v3  +0.52 v4  +1.69 v5  +1.53 v6  +1.58 km  -4.74
+aircraft_r3/longtail                 lmm_repeat v1  31.53 | v3  +1.15 v4  +1.91 v5  +1.72 v6  +1.97 km  -6.43
+aircraft_r3/longtail_missing20       lmm_repeat v1  28.80 | v3  +0.59 v4  +1.83 v5  +1.91 v6  +2.03 km  -4.66
+food_r2/longtail                     lmm_repeat v1  72.29 | v3  +4.73 v4  +4.17 v5  +4.94 v6  +6.13 km  -8.93
+food_r2/longtail_missing20           lmm_repeat v1  65.02 | v3  +2.66 v4  +7.95 v5  +5.98 v6  +7.98 km  -1.62
+food_r3/longtail no cache
+food_r3/longtail_missing20 no cache
+dogs_r3/longtail no cache
+dogs_r3/longtail_missing20 no cache
+cars/balanced_fresh_run1 no cache
+flowers/balanced_fresh_run1 no cache

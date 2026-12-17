@@ -1,0 +1,11 @@
+{
+  "total": 328,
+  "failures": [
+    {
+      "key": "food_v5/peking_duck/388951",
+      "error": "Invalid class_name",
+      "raw": "{\n    \"class_name\": \"\"\n}"
+    }
+  ],
+  "deviation": "Empty class_name after 3 attempts (1 original + 2 --redo-failed, 17/12); kept as a failed record (no name), as upstream treats failed calls. Declared deviation from import_stage, which stops on failures."
+}

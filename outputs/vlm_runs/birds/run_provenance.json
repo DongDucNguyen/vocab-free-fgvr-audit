@@ -1,0 +1,6 @@
+{
+  "model": "qwen/qwen2.5-vl-72b-instruct",
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "main_jobs_sha256": "090e58c27d0e19958228c7ee0185cc0d56e1dc14e3c96c39d248c7967e49a5a4",
+  "meta_sha256": "c45a6ce855cee384f209f7ec50a425a6d0e03ae34163eb42de7a70f670e29781"
+}

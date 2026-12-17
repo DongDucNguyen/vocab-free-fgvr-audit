@@ -1,0 +1,6 @@
+{
+  "model": "qwen/qwen2.5-vl-72b-instruct",
+  "system": "You are a professional botanist and an expert in plant classification.\n    ",
+  "prompt": "What is the exact plant species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+  "protocol_sha256": "5fb6bbe5d4fd5e90b96b863a59f175380ca74bd58051475585540a18117e5a38"
+}

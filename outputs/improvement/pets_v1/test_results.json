@@ -1,0 +1,149 @@
+{
+  "stamp": {
+    "implementation_sha256": "80fc586aa351a343c0d747e6fe817654264518136b2a1f5580fd45143aff2897",
+    "protocol_sha256": "c449ab9d131e1d7abb6b3e7876dfe9c6666614de3d38e47bc24861cd1f3a4961",
+    "reference_manifest_sha256": "4e806d55dd67bfdf5236048288ca4f4cc22862fb8035d07d6e089ac644141238",
+    "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4"
+  },
+  "frozen_selection_sha256": "b8965621c47f75b453680a6f768be6fe1f82f96f897a29cf81d4bcb99ade0bca",
+  "test_images": 3669,
+  "results": {
+    "B16": {
+      "config": {
+        "encoder": "B16",
+        "preprocessing": "legacy",
+        "prompt": "raw",
+        "retention": "all",
+        "normalize_mixed": false,
+        "alpha": 0.9
+      },
+      "cACC_mean": 88.28018533660398,
+      "cACC_std": 0.07037309614258866,
+      "sACC_mean": 84.58417356014252,
+      "sACC_std": 0.034814016573574,
+      "per_seed": [
+        {
+          "cACC": 88.25292995366584,
+          "sACC": 84.58065390586853
+        },
+        {
+          "cACC": 88.33469610248024,
+          "sACC": 84.61638689041138
+        },
+        {
+          "cACC": 88.28018533660398,
+          "sACC": 84.55273509025574
+        },
+        {
+          "cACC": 88.3892068683565,
+          "sACC": 84.63736176490784
+        },
+        {
+          "cACC": 88.28018533660398,
+          "sACC": 84.57279205322266
+        },
+        {
+          "cACC": 88.33469610248024,
+          "sACC": 84.60562229156494
+        },
+        {
+          "cACC": 88.1984191877896,
+          "sACC": 84.54955220222473
+        },
+        {
+          "cACC": 88.30744071954211,
+          "sACC": 84.6195936203003
+        },
+        {
+          "cACC": 88.28018533660398,
+          "sACC": 84.57716703414917
+        },
+        {
+          "cACC": 88.14390842191332,
+          "sACC": 84.5298707485199
+        }
+      ],
+      "test_encoding_seconds": 13.736691400001291,
+      "selected_names": 56
+    },
+    "overall": {
+      "config": {
+        "encoder": "L14",
+        "preprocessing": "legacy",
+        "prompt": "raw",
+        "retention": "voted",
+        "normalize_mixed": true,
+        "alpha": 1.0
+      },
+      "cACC_mean": 89.86099754701554,
+      "cACC_std": 1.4979556132593925e-14,
+      "sACC_mean": 85.6382668018341,
+      "sACC_std": 0.0,
+      "per_seed": [
+        {
+          "cACC": 89.86099754701553,
+          "sACC": 85.6382668018341
+        },
+        {
+          "cACC": 89.86099754701553,
+          "sACC": 85.6382668018341
+        },
+        {
+          "cACC": 89.86099754701553,
+          "sACC": 85.6382668018341
+        },
+        {
+          "cACC": 89.86099754701553,
+          "sACC": 85.6382668018341
+        },
+        {
+          "cACC": 89.86099754701553,
+          "sACC": 85.6382668018341
+        },
+        {
+          "cACC": 89.86099754701553,
+          "sACC": 85.6382668018341
+        },
+        {
+          "cACC": 89.86099754701553,
+          "sACC": 85.6382668018341
+        },
+        {
+          "cACC": 89.86099754701553,
+          "sACC": 85.6382668018341
+        },
+        {
+          "cACC": 89.86099754701553,
+          "sACC": 85.6382668018341
+        },
+        {
+          "cACC": 89.86099754701553,
+          "sACC": 85.6382668018341
+        }
+      ],
+      "test_encoding_seconds": 21.6920020999969,
+      "selected_names": 42
+    }
+  },
+  "reference": {
+    "cACC": {
+      "mean": 85.02861815208504,
+      "std_sample": 0.26551275830924326
+    },
+    "sACC": {
+      "mean": 83.62766861915588,
+      "std_sample": 0.08520110428431096
+    },
+    "NMI": {
+      "mean": 87.94669492343628,
+      "std_sample": 0.0951548474890354
+    },
+    "ARI": {
+      "mean": 77.50861561658624,
+      "std_sample": 0.26637913884444453
+    }
+  },
+  "api_calls": 0,
+  "supervised_validation_tuning": true,
+  "fresh_vlm_generation": false
+}

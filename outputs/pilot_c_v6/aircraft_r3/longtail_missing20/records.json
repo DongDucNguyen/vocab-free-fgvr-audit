@@ -1,0 +1,2626 @@
+{
+  "aircraft_v5/0760910": {
+    "guessed_classnames": {
+      "1": "Boeing 707"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 707\"}"
+  },
+  "aircraft_v5/0901498": {
+    "guessed_classnames": {
+      "1": "Boeing 707-320"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 707-320\"}"
+  },
+  "aircraft_v5/1346004": {
+    "guessed_classnames": {
+      "1": "Boeing 707-320"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 707-320\"}"
+  },
+  "aircraft_v5/0699599": {
+    "guessed_classnames": {
+      "1": "Boeing 727-200F"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 727-200F\"}"
+  },
+  "aircraft_v5/0994986": {
+    "guessed_classnames": {
+      "1": "Boeing 727"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 727\"}"
+  },
+  "aircraft_v5/1019011": {
+    "guessed_classnames": {
+      "1": "Boeing 727"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 727\"}"
+  },
+  "aircraft_v5/0337947": {
+    "guessed_classnames": {
+      "1": "Boeing 737-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-200\"}"
+  },
+  "aircraft_v5/0894315": {
+    "guessed_classnames": {
+      "1": "Boeing 737-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-200\"}"
+  },
+  "aircraft_v5/0740907": {
+    "guessed_classnames": {
+      "1": "Boeing 737-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-400\"}"
+  },
+  "aircraft_v5/0768400": {
+    "guessed_classnames": {
+      "1": "Boeing 737-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-400\"}"
+  },
+  "aircraft_v5/1702255": {
+    "guessed_classnames": {
+      "1": "Boeing 737-600"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-600\"}"
+  },
+  "aircraft_v5/1384649": {
+    "guessed_classnames": {
+      "1": "Boeing 737-500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Boeing 737-500\"}"
+  },
+  "aircraft_v5/1620906": {
+    "guessed_classnames": {
+      "1": "Boeing 737-500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-500\"}"
+  },
+  "aircraft_v5/1691483": {
+    "guessed_classnames": {
+      "1": "Boeing 737-500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-500\"}"
+  },
+  "aircraft_v5/1891664": {
+    "guessed_classnames": {
+      "1": "Boeing 737-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-400\"}"
+  },
+  "aircraft_v5/0442918": {
+    "guessed_classnames": {
+      "1": "Boeing 737-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Boeing 737-400\"\n}"
+  },
+  "aircraft_v5/0961750": {
+    "guessed_classnames": {
+      "1": "Boeing 737-600"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-600\"}"
+  },
+  "aircraft_v5/1229599": {
+    "guessed_classnames": {
+      "1": "Boeing 737-600"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-600\"}"
+  },
+  "aircraft_v5/1084518": {
+    "guessed_classnames": {
+      "1": "Boeing 737-500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-500\"}"
+  },
+  "aircraft_v5/1428644": {
+    "guessed_classnames": {
+      "1": "Boeing 737-700"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-700\"}"
+  },
+  "aircraft_v5/0097108": {
+    "guessed_classnames": {
+      "1": "Boeing 737-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-400\"}"
+  },
+  "aircraft_v5/0710454": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/0875563": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/1043795": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/1067929": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Boeing 737-800\"\n}"
+  },
+  "aircraft_v5/1190718": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/1237622": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/1320110": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/1375368": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boeing 737-800\"}"
+  },
+  "aircraft_v5/1398924": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boeing 737-800\"}"
+  },
+  "aircraft_v5/1470793": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/1603035": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/1712591": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/2239287": {
+    "guessed_classnames": {
+      "1": "Boeing 737-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-200\"}"
+  },
+  "aircraft_v5/0192179": {
+    "guessed_classnames": {
+      "1": "Boeing 737-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-400\"}"
+  },
+  "aircraft_v5/0723572": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/1582314": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/2195500": {
+    "guessed_classnames": {
+      "1": "Boeing 737-800"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 737-800\"}"
+  },
+  "aircraft_v5/0685282": {
+    "guessed_classnames": {
+      "1": "Boeing 747-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boeing 747-200\"}"
+  },
+  "aircraft_v5/0989834": {
+    "guessed_classnames": {
+      "1": "Boeing 747-100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 747-100\"}"
+  },
+  "aircraft_v5/1008872": {
+    "guessed_classnames": {
+      "1": "Boeing 747-100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 747-100\"}"
+  },
+  "aircraft_v5/1224263": {
+    "guessed_classnames": {
+      "1": "Boeing 747-400F"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 747-400F\"}"
+  },
+  "aircraft_v5/1283510": {
+    "guessed_classnames": {
+      "1": "Boeing 747-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 747-400\"}"
+  },
+  "aircraft_v5/1985184": {
+    "guessed_classnames": {
+      "1": "Boeing 747-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 747-200\"}"
+  },
+  "aircraft_v5/1088007": {
+    "guessed_classnames": {
+      "1": "Boeing 747-400F"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 747-400F\"}"
+  },
+  "aircraft_v5/1305614": {
+    "guessed_classnames": {
+      "1": "Boeing 747-400F"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 747-400F\"}"
+  },
+  "aircraft_v5/1662017": {
+    "guessed_classnames": {
+      "1": "Boeing 747-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Boeing 747-400\"\n}"
+  },
+  "aircraft_v5/1928510": {
+    "guessed_classnames": {
+      "1": "Boeing 747-400F"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boeing 747-400F\"}"
+  },
+  "aircraft_v5/1997878": {
+    "guessed_classnames": {
+      "1": "Boeing 747-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 747-400\"}"
+  },
+  "aircraft_v5/0218812": {
+    "guessed_classnames": {
+      "1": "Boeing 757-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 757-200\"}"
+  },
+  "aircraft_v5/0765781": {
+    "guessed_classnames": {
+      "1": "Boeing 757-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 757-200\"}"
+  },
+  "aircraft_v5/0908596": {
+    "guessed_classnames": {
+      "1": "Boeing 767-300ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 767-300ER\"}"
+  },
+  "aircraft_v5/1306316": {
+    "guessed_classnames": {
+      "1": "Boeing 767-300ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 767-300ER\"}"
+  },
+  "aircraft_v5/2004902": {
+    "guessed_classnames": {
+      "1": "Boeing 767-300ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Boeing 767-300ER\"\n}"
+  },
+  "aircraft_v5/2124427": {
+    "guessed_classnames": {
+      "1": "Boeing 767-200ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 767-200ER\"}"
+  },
+  "aircraft_v5/2227599": {
+    "guessed_classnames": {
+      "1": "Boeing 767-300ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 767-300ER\"}"
+  },
+  "aircraft_v5/0478909": {
+    "guessed_classnames": {
+      "1": "Boeing 767-300ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Boeing 767-300ER\"}"
+  },
+  "aircraft_v5/1838649": {
+    "guessed_classnames": {
+      "1": "Boeing 767-300ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 767-300ER\"}"
+  },
+  "aircraft_v5/1031445": {
+    "guessed_classnames": {
+      "1": "Boeing 767-300ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 767-300ER\"}"
+  },
+  "aircraft_v5/1103084": {
+    "guessed_classnames": {
+      "1": "Boeing 757-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Boeing 757-200\"}"
+  },
+  "aircraft_v5/1134122": {
+    "guessed_classnames": {
+      "1": "Boeing 767-300ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 767-300ER\"}"
+  },
+  "aircraft_v5/1658595": {
+    "guessed_classnames": {
+      "1": "Boeing 767-400ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 767-400ER\"}"
+  },
+  "aircraft_v5/1798066": {
+    "guessed_classnames": {
+      "1": "Boeing 767-300ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 767-300ER\"}"
+  },
+  "aircraft_v5/1913767": {
+    "guessed_classnames": {
+      "1": "Boeing 757-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 757-200\"}"
+  },
+  "aircraft_v5/2004856": {
+    "guessed_classnames": {
+      "1": "Boeing 767-300ER"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 767-300ER\"}"
+  },
+  "aircraft_v5/0507685": {
+    "guessed_classnames": {
+      "1": "Boeing 747-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 747-400\"}"
+  },
+  "aircraft_v5/2230359": {
+    "guessed_classnames": {
+      "1": "Boeing 777-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 777-200\"}"
+  },
+  "aircraft_v5/1099212": {
+    "guessed_classnames": {
+      "1": "Boeing 777-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 777-300\"}"
+  },
+  "aircraft_v5/1709112": {
+    "guessed_classnames": {
+      "1": "Boeing 777-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 777-300\"}"
+  },
+  "aircraft_v5/0185316": {
+    "guessed_classnames": {
+      "1": "Airbus A310"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A310\"}"
+  },
+  "aircraft_v5/0523221": {
+    "guessed_classnames": {
+      "1": "Airbus A300-600R"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A300-600R\"}"
+  },
+  "aircraft_v5/1298765": {
+    "guessed_classnames": {
+      "1": "Airbus A319"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A319\"}"
+  },
+  "aircraft_v5/1356441": {
+    "guessed_classnames": {
+      "1": "Airbus A319"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A319\"}"
+  },
+  "aircraft_v5/1686856": {
+    "guessed_classnames": {
+      "1": "Airbus A319"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A319\"}"
+  },
+  "aircraft_v5/2090080": {
+    "guessed_classnames": {
+      "1": "Airbus A319"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Airbus A319\"\n}"
+  },
+  "aircraft_v5/1363952": {
+    "guessed_classnames": {
+      "1": "Airbus A320-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A320-200\"}"
+  },
+  "aircraft_v5/1564781": {
+    "guessed_classnames": {
+      "1": "Airbus A319"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A319\"}"
+  },
+  "aircraft_v5/2142238": {
+    "guessed_classnames": {
+      "1": "Airbus A319"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A319\"}"
+  },
+  "aircraft_v5/2146985": {
+    "guessed_classnames": {
+      "1": "Airbus A320"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Airbus A320\"\n}"
+  },
+  "aircraft_v5/0115072": {
+    "guessed_classnames": {
+      "1": "Airbus A320-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A320-200\"}"
+  },
+  "aircraft_v5/0237111": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas MD-87"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas MD-87\"}"
+  },
+  "aircraft_v5/0851314": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/1370959": {
+    "guessed_classnames": {
+      "1": "Airbus A320-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A320-200\"}"
+  },
+  "aircraft_v5/0062131": {
+    "guessed_classnames": {
+      "1": "Airbus A321-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A321-200\"}"
+  },
+  "aircraft_v5/0684562": {
+    "guessed_classnames": {
+      "1": "Airbus A320"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A320\"}"
+  },
+  "aircraft_v5/1218795": {
+    "guessed_classnames": {
+      "1": "Airbus A320"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A320\"}"
+  },
+  "aircraft_v5/0846826": {
+    "guessed_classnames": {
+      "1": "Airbus A330"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A330\"}"
+  },
+  "aircraft_v5/1017290": {
+    "guessed_classnames": {
+      "1": "Airbus A320-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A320-200\"}"
+  },
+  "aircraft_v5/1549128": {
+    "guessed_classnames": {
+      "1": "Airbus A340-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Airbus A340-300\"}"
+  },
+  "aircraft_v5/2239590": {
+    "guessed_classnames": {
+      "1": "Airbus A330-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A330-200\"}"
+  },
+  "aircraft_v5/1531355": {
+    "guessed_classnames": {
+      "1": "Airbus A330-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Airbus A330-300\"}"
+  },
+  "aircraft_v5/1939758": {
+    "guessed_classnames": {
+      "1": "Airbus A330-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Airbus A330-200\"\n}"
+  },
+  "aircraft_v5/2162934": {
+    "guessed_classnames": {
+      "1": "Airbus A330-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A330-200\"}"
+  },
+  "aircraft_v5/0457464": {
+    "guessed_classnames": {
+      "1": "Airbus A340-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Airbus A340-300\"\n}"
+  },
+  "aircraft_v5/0918184": {
+    "guessed_classnames": {
+      "1": "Airbus A340-600"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A340-600\"}"
+  },
+  "aircraft_v5/1234832": {
+    "guessed_classnames": {
+      "1": "Airbus A340-500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A340-500\"}"
+  },
+  "aircraft_v5/0174852": {
+    "guessed_classnames": {
+      "1": "Airbus A340-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A340-300\"}"
+  },
+  "aircraft_v5/1413317": {
+    "guessed_classnames": {
+      "1": "Airbus A340-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A340-200\"}"
+  },
+  "aircraft_v5/1469661": {
+    "guessed_classnames": {
+      "1": "Airbus A340-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A340-300\"}"
+  },
+  "aircraft_v5/2064021": {
+    "guessed_classnames": {
+      "1": "Airbus A340-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Airbus A340-300\"\n}"
+  },
+  "aircraft_v5/1013667": {
+    "guessed_classnames": {
+      "1": "Airbus A340-500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Airbus A340-500\"}"
+  },
+  "aircraft_v5/1540100": {
+    "guessed_classnames": {
+      "1": "Airbus A340-600"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A340-600\"}"
+  },
+  "aircraft_v5/0570728": {
+    "guessed_classnames": {
+      "1": "Airbus A340-600"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A340-600\"}"
+  },
+  "aircraft_v5/1204296": {
+    "guessed_classnames": {
+      "1": "Airbus A340-600"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A340-600\"}"
+  },
+  "aircraft_v5/1417441": {
+    "guessed_classnames": {
+      "1": "Airbus A380"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A380\"}"
+  },
+  "aircraft_v5/1855197": {
+    "guessed_classnames": {
+      "1": "Airbus A380"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A380\"}"
+  },
+  "aircraft_v5/1973442": {
+    "guessed_classnames": {
+      "1": "Airbus A380"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Airbus A380\"\n}"
+  },
+  "aircraft_v5/2233490": {
+    "guessed_classnames": {
+      "1": "Airbus A380"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Airbus A380\"}"
+  },
+  "aircraft_v5/0091356": {
+    "guessed_classnames": {
+      "1": "ATR 42"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"ATR 42\"}"
+  },
+  "aircraft_v5/0447941": {
+    "guessed_classnames": {
+      "1": "ATR 42"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"ATR 42\"}"
+  },
+  "aircraft_v5/0562558": {
+    "guessed_classnames": {
+      "1": "ATR 72"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"ATR 72\"}"
+  },
+  "aircraft_v5/0136161": {
+    "guessed_classnames": {
+      "1": "Fokker 70"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 70\"}"
+  },
+  "aircraft_v5/0332910": {
+    "guessed_classnames": {
+      "1": "ATR 72"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"ATR 72\"}"
+  },
+  "aircraft_v5/0454747": {
+    "guessed_classnames": {
+      "1": "ATR 72"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"ATR 72\"}"
+  },
+  "aircraft_v5/2072219": {
+    "guessed_classnames": {
+      "1": "ATR 72"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"ATR 72\"}"
+  },
+  "aircraft_v5/2080563": {
+    "guessed_classnames": {
+      "1": "ATR 72"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"ATR 72\"}"
+  },
+  "aircraft_v5/2132459": {
+    "guessed_classnames": {
+      "1": "ATR 72"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"ATR 72\"}"
+  },
+  "aircraft_v5/0572863": {
+    "guessed_classnames": {
+      "1": "Antonov An-12"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Antonov An-12\"}"
+  },
+  "aircraft_v5/0764132": {
+    "guessed_classnames": {
+      "1": "Antonov An-12"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Antonov An-12\"}"
+  },
+  "aircraft_v5/0237115": {
+    "guessed_classnames": {
+      "1": "BAe 146-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAe 146-300\"}"
+  },
+  "aircraft_v5/0525834": {
+    "guessed_classnames": {
+      "1": "BAe 146-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAe 146-200\"}"
+  },
+  "aircraft_v5/0979659": {
+    "guessed_classnames": {
+      "1": "BAe 146-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAe 146-300\"}"
+  },
+  "aircraft_v5/1076891": {
+    "guessed_classnames": {
+      "1": "BAe 146-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAe 146-200\"}"
+  },
+  "aircraft_v5/1158113": {
+    "guessed_classnames": {
+      "1": "BAe 146-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"BAe 146-200\"}"
+  },
+  "aircraft_v5/1864425": {
+    "guessed_classnames": {
+      "1": "BAe 146-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"BAe 146-300\"\n}"
+  },
+  "aircraft_v5/1895885": {
+    "guessed_classnames": {
+      "1": "BAe 146-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAe 146-200\"}"
+  },
+  "aircraft_v5/2162994": {
+    "guessed_classnames": {
+      "1": "BAe 146-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAe 146-200\"}"
+  },
+  "aircraft_v5/0083356": {
+    "guessed_classnames": {
+      "1": "Beechcraft Super King Air"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beechcraft Super King Air\"}"
+  },
+  "aircraft_v5/1041825": {
+    "guessed_classnames": {
+      "1": "Bombardier Challenger 604"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bombardier Challenger 604\"}"
+  },
+  "aircraft_v5/2104252": {
+    "guessed_classnames": {
+      "1": "Beechcraft 1900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beechcraft 1900\"}"
+  },
+  "aircraft_v5/0063286": {
+    "guessed_classnames": {
+      "1": "Embraer EMB-120 Brasilia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer EMB-120 Brasilia\"}"
+  },
+  "aircraft_v5/0067473": {
+    "guessed_classnames": {
+      "1": "Beechcraft 1900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beechcraft 1900\"}"
+  },
+  "aircraft_v5/0299647": {
+    "guessed_classnames": {
+      "1": "Beechcraft 1900D"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beechcraft 1900D\"}"
+  },
+  "aircraft_v5/1036822": {
+    "guessed_classnames": {
+      "1": "Beechcraft 1900D"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beechcraft 1900D\"}"
+  },
+  "aircraft_v5/1355211": {
+    "guessed_classnames": {
+      "1": "Beechcraft 1900D"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beechcraft 1900D\"}"
+  },
+  "aircraft_v5/1548200": {
+    "guessed_classnames": {
+      "1": "Beechcraft 1900D"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beechcraft 1900D\"}"
+  },
+  "aircraft_v5/0706206": {
+    "guessed_classnames": {
+      "1": "Lockheed C-130 Hercules"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lockheed C-130 Hercules\"}"
+  },
+  "aircraft_v5/0771794": {
+    "guessed_classnames": {
+      "1": "Lockheed C-130 Hercules"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lockheed C-130 Hercules\"}"
+  },
+  "aircraft_v5/0875344": {
+    "guessed_classnames": {
+      "1": "Antonov An-26"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Antonov An-26\"}"
+  },
+  "aircraft_v5/1195674": {
+    "guessed_classnames": {
+      "1": "Lockheed C-130 Hercules"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lockheed C-130 Hercules\"}"
+  },
+  "aircraft_v5/0576251": {
+    "guessed_classnames": {
+      "1": "Douglas DC-3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-3\"}"
+  },
+  "aircraft_v5/0726925": {
+    "guessed_classnames": {
+      "1": "Douglas DC-3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-3\"}"
+  },
+  "aircraft_v5/1237704": {
+    "guessed_classnames": {
+      "1": "Bombardier CRJ-900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bombardier CRJ-900\"}"
+  },
+  "aircraft_v5/1379398": {
+    "guessed_classnames": {
+      "1": "Bombardier CRJ-900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bombardier CRJ-900\"}"
+  },
+  "aircraft_v5/2204027": {
+    "guessed_classnames": {
+      "1": "Bombardier CRJ-900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bombardier CRJ-900\"}"
+  },
+  "aircraft_v5/0602762": {
+    "guessed_classnames": {
+      "1": "Boeing 727-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 727-200\"}"
+  },
+  "aircraft_v5/0963959": {
+    "guessed_classnames": {
+      "1": "Cessna Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cessna Caravan\"}"
+  },
+  "aircraft_v5/1036821": {
+    "guessed_classnames": {
+      "1": "Cessna 208 Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cessna 208 Caravan\"}"
+  },
+  "aircraft_v5/1158577": {
+    "guessed_classnames": {
+      "1": "Pilatus PC-12"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pilatus PC-12\"}"
+  },
+  "aircraft_v5/1468804": {
+    "guessed_classnames": {
+      "1": "Cessna Citation Excel"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cessna Citation Excel\"}"
+  },
+  "aircraft_v5/0781272": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dassault Falcon 900\"}"
+  },
+  "aircraft_v5/1254187": {
+    "guessed_classnames": {
+      "1": "Bombardier Global Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bombardier Global Express\"}"
+  },
+  "aircraft_v5/1312882": {
+    "guessed_classnames": {
+      "1": "Bombardier Global Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bombardier Global Express\"}"
+  },
+  "aircraft_v5/2137132": {
+    "guessed_classnames": {
+      "1": "Bombardier Global Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bombardier Global Express\"}"
+  },
+  "aircraft_v5/0318420": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas DC-10"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas DC-10\"}"
+  },
+  "aircraft_v5/0478314": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas DC-10"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas DC-10\"}"
+  },
+  "aircraft_v5/0586256": {
+    "guessed_classnames": {
+      "1": "Douglas DC-3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-3\"}"
+  },
+  "aircraft_v5/1287591": {
+    "guessed_classnames": {
+      "1": "Douglas DC-3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-3\"}"
+  },
+  "aircraft_v5/1335117": {
+    "guessed_classnames": {
+      "1": "Douglas DC-3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-3\"}"
+  },
+  "aircraft_v5/1569778": {
+    "guessed_classnames": {
+      "1": "Douglas DC-3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-3\"}"
+  },
+  "aircraft_v5/0144930": {
+    "guessed_classnames": {
+      "1": "Douglas DC-6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-6\"}"
+  },
+  "aircraft_v5/0457892": {
+    "guessed_classnames": {
+      "1": "Douglas DC-6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-6\"}"
+  },
+  "aircraft_v5/0538259": {
+    "guessed_classnames": {
+      "1": "Douglas DC-6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-6\"}"
+  },
+  "aircraft_v5/0734984": {
+    "guessed_classnames": {
+      "1": "Douglas DC-6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-6\"}"
+  },
+  "aircraft_v5/0768399": {
+    "guessed_classnames": {
+      "1": "Douglas DC-6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-6\"}"
+  },
+  "aircraft_v5/1418871": {
+    "guessed_classnames": {
+      "1": "Douglas DC-6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-6\"}"
+  },
+  "aircraft_v5/1601486": {
+    "guessed_classnames": {
+      "1": "Douglas DC-6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-6\"}"
+  },
+  "aircraft_v5/1763588": {
+    "guessed_classnames": {
+      "1": "Douglas DC-6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-6\"}"
+  },
+  "aircraft_v5/1776807": {
+    "guessed_classnames": {
+      "1": "Douglas DC-6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Douglas DC-6\"}"
+  },
+  "aircraft_v5/0136377": {
+    "guessed_classnames": {
+      "1": "Boeing 727"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 727\"}"
+  },
+  "aircraft_v5/0732526": {
+    "guessed_classnames": {
+      "1": "Boeing 727"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 727\"}"
+  },
+  "aircraft_v5/0738966": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas DC-9"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas DC-9\"}"
+  },
+  "aircraft_v5/0984284": {
+    "guessed_classnames": {
+      "1": "Fokker C.V"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker C.V\"}"
+  },
+  "aircraft_v5/1041757": {
+    "guessed_classnames": {
+      "1": "de Havilland DH.82 Tiger Moth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"de Havilland DH.82 Tiger Moth\"}"
+  },
+  "aircraft_v5/1398071": {
+    "guessed_classnames": {
+      "1": "de Havilland DH.82 Tiger Moth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"de Havilland DH.82 Tiger Moth\"}"
+  },
+  "aircraft_v5/0056333": {
+    "guessed_classnames": {
+      "1": "De Havilland Canada Dash 8-100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"De Havilland Canada Dash 8-100\"}"
+  },
+  "aircraft_v5/0063926": {
+    "guessed_classnames": {
+      "1": "De Havilland Canada Dash 8-100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"De Havilland Canada Dash 8-100\"}"
+  },
+  "aircraft_v5/0942394": {
+    "guessed_classnames": {
+      "1": "Antonov An-24"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Antonov An-24\"}"
+  },
+  "aircraft_v5/1059775": {
+    "guessed_classnames": {
+      "1": "De Havilland Canada Dash 8-Q400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"De Havilland Canada Dash 8-Q400\"}"
+  },
+  "aircraft_v5/1675546": {
+    "guessed_classnames": {
+      "1": "De Havilland Canada Dash 8-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"De Havilland Canada Dash 8-300\"}"
+  },
+  "aircraft_v5/2106882": {
+    "guessed_classnames": {
+      "1": "De Havilland Canada Dash 8-400"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"De Havilland Canada Dash 8-400\"}"
+  },
+  "aircraft_v5/0335182": {
+    "guessed_classnames": {
+      "1": "Dornier 328"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dornier 328\"}"
+  },
+  "aircraft_v5/1046407": {
+    "guessed_classnames": {
+      "1": "De Havilland Canada Dash 8-300"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"De Havilland Canada Dash 8-300\"\n}"
+  },
+  "aircraft_v5/1122575": {
+    "guessed_classnames": {
+      "1": "Dornier 328"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dornier 328\"}"
+  },
+  "aircraft_v5/1213738": {
+    "guessed_classnames": {
+      "1": "Dornier 328"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dornier 328\"}"
+  },
+  "aircraft_v5/1810960": {
+    "guessed_classnames": {
+      "1": "Dornier 328"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dornier 328\"}"
+  },
+  "aircraft_v5/0907298": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/0996668": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/1643027": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/1870652": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/1801068": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-190"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-190\"}"
+  },
+  "aircraft_v5/1818400": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-190"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-190\"}"
+  },
+  "aircraft_v5/2259021": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-190"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-190\"}"
+  },
+  "aircraft_v5/1176910": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-190"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-190\"}"
+  },
+  "aircraft_v5/1720750": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-190"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-190\"}"
+  },
+  "aircraft_v5/1905022": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-190"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Embraer ERJ-190\"}"
+  },
+  "aircraft_v5/1966259": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-190"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-190\"}"
+  },
+  "aircraft_v5/2022236": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-190"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Embraer ERJ-190\"\n}"
+  },
+  "aircraft_v5/2154734": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-190"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Embraer ERJ-190\"\n}"
+  },
+  "aircraft_v5/2227561": {
+    "guessed_classnames": {
+      "1": "Bombardier CRJ-900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bombardier CRJ-900\"}"
+  },
+  "aircraft_v5/0413335": {
+    "guessed_classnames": {
+      "1": "Embraer EMB-120 Brasilia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer EMB-120 Brasilia\"}"
+  },
+  "aircraft_v5/1716010": {
+    "guessed_classnames": {
+      "1": "Embraer EMB-120 Brasilia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer EMB-120 Brasilia\"}"
+  },
+  "aircraft_v5/0067670": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/1170152": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/1550713": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/1410103": {
+    "guessed_classnames": {
+      "1": "Embraer Legacy 600"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Embraer Legacy 600\"\n}"
+  },
+  "aircraft_v5/1730212": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-135"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-135\"}"
+  },
+  "aircraft_v5/2123927": {
+    "guessed_classnames": {
+      "1": "Embraer Legacy 600"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Embraer Legacy 600\"}"
+  },
+  "aircraft_v5/1220155": {
+    "guessed_classnames": {
+      "1": "Eurofighter Typhoon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Eurofighter Typhoon\"}"
+  },
+  "aircraft_v5/1242253": {
+    "guessed_classnames": {
+      "1": "Eurofighter Typhoon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Eurofighter Typhoon\"}"
+  },
+  "aircraft_v5/1660305": {
+    "guessed_classnames": {
+      "1": "Eurofighter Typhoon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Eurofighter Typhoon\"}"
+  },
+  "aircraft_v5/1085193": {
+    "guessed_classnames": {
+      "1": "F-16 Fighting Falcon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"F-16 Fighting Falcon\"}"
+  },
+  "aircraft_v5/1592597": {
+    "guessed_classnames": {
+      "1": "F-16 Fighting Falcon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"F-16 Fighting Falcon\"\n}"
+  },
+  "aircraft_v5/1771999": {
+    "guessed_classnames": {
+      "1": "F-16 Fighting Falcon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"F-16 Fighting Falcon\"\n}"
+  },
+  "aircraft_v5/2114079": {
+    "guessed_classnames": {
+      "1": "F-16AM Fighting Falcon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"F-16AM Fighting Falcon\"}"
+  },
+  "aircraft_v5/0081864": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 20"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dassault Falcon 20\"}"
+  },
+  "aircraft_v5/1026503": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dassault Falcon 900\"}"
+  },
+  "aircraft_v5/1154703": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 2000"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dassault Falcon 2000\"}"
+  },
+  "aircraft_v5/1198138": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 2000"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dassault Falcon 2000\"}"
+  },
+  "aircraft_v5/1412287": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 2000"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dassault Falcon 2000\"}"
+  },
+  "aircraft_v5/2057965": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dassault Falcon 900\"}"
+  },
+  "aircraft_v5/1213100": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dassault Falcon 900\"}"
+  },
+  "aircraft_v5/1323017": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dassault Falcon 900\"}"
+  },
+  "aircraft_v5/1878591": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dassault Falcon 900\"}"
+  },
+  "aircraft_v5/0066424": {
+    "guessed_classnames": {
+      "1": "Fokker 100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 100\"}"
+  },
+  "aircraft_v5/0716371": {
+    "guessed_classnames": {
+      "1": "Boeing 727-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 727-200\"}"
+  },
+  "aircraft_v5/0717211": {
+    "guessed_classnames": {
+      "1": "Boeing 727"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 727\"}"
+  },
+  "aircraft_v5/1014414": {
+    "guessed_classnames": {
+      "1": "Fokker 70"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fokker 70\"}"
+  },
+  "aircraft_v5/1253247": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas MD-82"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas MD-82\"}"
+  },
+  "aircraft_v5/1283512": {
+    "guessed_classnames": {
+      "1": "Fokker 100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 100\"}"
+  },
+  "aircraft_v5/1351480": {
+    "guessed_classnames": {
+      "1": "Fokker 100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 100\"}"
+  },
+  "aircraft_v5/1429838": {
+    "guessed_classnames": {
+      "1": "BAe 146-200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAe 146-200\"}"
+  },
+  "aircraft_v5/0114438": {
+    "guessed_classnames": {
+      "1": "Fokker 50"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 50\"}"
+  },
+  "aircraft_v5/0123332": {
+    "guessed_classnames": {
+      "1": "Dornier Do 228"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dornier Do 228\"}"
+  },
+  "aircraft_v5/0447439": {
+    "guessed_classnames": {
+      "1": "Fokker 50"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 50\"}"
+  },
+  "aircraft_v5/1382259": {
+    "guessed_classnames": {
+      "1": "Fokker F27 Friendship"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker F27 Friendship\"}"
+  },
+  "aircraft_v5/1562161": {
+    "guessed_classnames": {
+      "1": "Fokker 50"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 50\"}"
+  },
+  "aircraft_v5/0418567": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/0517893": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/0792288": {
+    "guessed_classnames": {
+      "1": "Fokker 100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 100\"}"
+  },
+  "aircraft_v5/0872249": {
+    "guessed_classnames": {
+      "1": "Fokker 70"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 70\"}"
+  },
+  "aircraft_v5/1099308": {
+    "guessed_classnames": {
+      "1": "Fokker 70"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 70\"}"
+  },
+  "aircraft_v5/1190655": {
+    "guessed_classnames": {
+      "1": "Boeing 717"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Boeing 717\"\n}"
+  },
+  "aircraft_v5/1296002": {
+    "guessed_classnames": {
+      "1": "Fokker 100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fokker 100\"}"
+  },
+  "aircraft_v5/1323008": {
+    "guessed_classnames": {
+      "1": "Fokker 70"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fokker 70\"}"
+  },
+  "aircraft_v5/1385519": {
+    "guessed_classnames": {
+      "1": "Fokker 100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 100\"}"
+  },
+  "aircraft_v5/1674735": {
+    "guessed_classnames": {
+      "1": "Fokker 100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fokker 100\"}"
+  },
+  "aircraft_v5/1403152": {
+    "guessed_classnames": {
+      "1": "Dassault Falcon 900"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dassault Falcon 900\"}"
+  },
+  "aircraft_v5/1527708": {
+    "guessed_classnames": {
+      "1": "Bombardier Global Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bombardier Global Express\"}"
+  },
+  "aircraft_v5/1602047": {
+    "guessed_classnames": {
+      "1": "Boeing E-3 Sentry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing E-3 Sentry\"}"
+  },
+  "aircraft_v5/0302209": {
+    "guessed_classnames": {
+      "1": "Gulfstream IV"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Gulfstream IV\"}"
+  },
+  "aircraft_v5/1093824": {
+    "guessed_classnames": {
+      "1": "Gulfstream G-IV"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Gulfstream G-IV\"}"
+  },
+  "aircraft_v5/1700389": {
+    "guessed_classnames": {
+      "1": "Gulfstream IV"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Gulfstream IV\"}"
+  },
+  "aircraft_v5/1672425": {
+    "guessed_classnames": {
+      "1": "Gulfstream G200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gulfstream G200\"}"
+  },
+  "aircraft_v5/1796772": {
+    "guessed_classnames": {
+      "1": "Gulfstream G550"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Gulfstream G550\"}"
+  },
+  "aircraft_v5/0880533": {
+    "guessed_classnames": {
+      "1": "BAE Systems Hawk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAE Systems Hawk\"}"
+  },
+  "aircraft_v5/0935016": {
+    "guessed_classnames": {
+      "1": "BAe Hawk T1"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"BAe Hawk T1\"\n}"
+  },
+  "aircraft_v5/1344996": {
+    "guessed_classnames": {
+      "1": "BAE Systems Hawk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAE Systems Hawk\"}"
+  },
+  "aircraft_v5/1472586": {
+    "guessed_classnames": {
+      "1": "BAe Hawk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAe Hawk\"}"
+  },
+  "aircraft_v5/1506678": {
+    "guessed_classnames": {
+      "1": "BAE Hawk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAE Hawk\"}"
+  },
+  "aircraft_v5/1574584": {
+    "guessed_classnames": {
+      "1": "BAE Systems Hawk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAE Systems Hawk\"}"
+  },
+  "aircraft_v5/1577806": {
+    "guessed_classnames": {
+      "1": "BAe Hawk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAe Hawk\"}"
+  },
+  "aircraft_v5/1606078": {
+    "guessed_classnames": {
+      "1": "BAE Systems Hawk T1"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAE Systems Hawk T1\"}"
+  },
+  "aircraft_v5/1859253": {
+    "guessed_classnames": {
+      "1": "BAe Systems Hawk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"BAe Systems Hawk\"\n}"
+  },
+  "aircraft_v5/2073908": {
+    "guessed_classnames": {
+      "1": "BAE Systems Hawk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAE Systems Hawk\"}"
+  },
+  "aircraft_v5/2159929": {
+    "guessed_classnames": {
+      "1": "BAE Systems Hawk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAE Systems Hawk\"}"
+  },
+  "aircraft_v5/2172310": {
+    "guessed_classnames": {
+      "1": "BAE Systems Hawk"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BAE Systems Hawk\"}"
+  },
+  "aircraft_v5/0738224": {
+    "guessed_classnames": {
+      "1": "Ilyushin Il-76"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ilyushin Il-76\"}"
+  },
+  "aircraft_v5/1063985": {
+    "guessed_classnames": {
+      "1": "Ilyushin Il-76"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ilyushin Il-76\"}"
+  },
+  "aircraft_v5/1202520": {
+    "guessed_classnames": {
+      "1": "Ilyushin Il-76"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ilyushin Il-76\"}"
+  },
+  "aircraft_v5/0072368": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas MD-80"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas MD-80\"}"
+  },
+  "aircraft_v5/0851298": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas MD-80"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas MD-80\"}"
+  },
+  "aircraft_v5/1311620": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas MD-83"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas MD-83\"}"
+  },
+  "aircraft_v5/0924092": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas MD-87"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"McDonnell Douglas MD-87\"}"
+  },
+  "aircraft_v5/1772017": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas MD-82"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas MD-82\"}"
+  },
+  "aircraft_v5/2021865": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas MD-87"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas MD-87\"}"
+  },
+  "aircraft_v5/1366848": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas MD-87"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"McDonnell Douglas MD-87\"\n}"
+  },
+  "aircraft_v5/1388982": {
+    "guessed_classnames": {
+      "1": "Boeing 717"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Boeing 717\"}"
+  },
+  "aircraft_v5/2118114": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas MD-83"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas MD-83\"}"
+  },
+  "aircraft_v5/0132987": {
+    "guessed_classnames": {
+      "1": "Fairchild Swearingen Metroliner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fairchild Swearingen Metroliner\"}"
+  },
+  "aircraft_v5/1026571": {
+    "guessed_classnames": {
+      "1": "Piper PA-31T Cheyenne"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Piper PA-31T Cheyenne\"}"
+  },
+  "aircraft_v5/1122803": {
+    "guessed_classnames": {
+      "1": "Britten-Norman Islander"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Britten-Norman Islander\"}"
+  },
+  "aircraft_v5/1146072": {
+    "guessed_classnames": {
+      "1": "Embraer EMB-120 Brasilia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer EMB-120 Brasilia\"}"
+  },
+  "aircraft_v5/1336517": {
+    "guessed_classnames": {
+      "1": "Pilatus PC-12"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pilatus PC-12\"}"
+  },
+  "aircraft_v5/1293480": {
+    "guessed_classnames": {
+      "1": "Beechcraft King Air 350"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Beechcraft King Air 350\"}"
+  },
+  "aircraft_v5/1766203": {
+    "guessed_classnames": {
+      "1": "Embraer EMB-120 Brasilia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer EMB-120 Brasilia\"}"
+  },
+  "aircraft_v5/0869956": {
+    "guessed_classnames": {
+      "1": "Piper PA-28 Cherokee"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Piper PA-28 Cherokee\"}"
+  },
+  "aircraft_v5/1405302": {
+    "guessed_classnames": {
+      "1": "Piper PA-28 Cherokee"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Piper PA-28 Cherokee\"}"
+  },
+  "aircraft_v5/1423432": {
+    "guessed_classnames": {
+      "1": "Piper PA-28 Warrior III"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Piper PA-28 Warrior III\"}"
+  },
+  "aircraft_v5/0966761": {
+    "guessed_classnames": {
+      "1": "Cirrus SR20"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cirrus SR20\"}"
+  },
+  "aircraft_v5/1583942": {
+    "guessed_classnames": {
+      "1": "Cirrus SR22"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cirrus SR22\"}"
+  },
+  "aircraft_v5/1909087": {
+    "guessed_classnames": {
+      "1": "Cirrus SR20"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cirrus SR20\"}"
+  },
+  "aircraft_v5/0219261": {
+    "guessed_classnames": {
+      "1": "Saab 340"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Saab 340\"}"
+  },
+  "aircraft_v5/0698730": {
+    "guessed_classnames": {
+      "1": "Saab 340"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Saab 340\"}"
+  },
+  "aircraft_v5/1543285": {
+    "guessed_classnames": {
+      "1": "Saab 340"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Saab 340\"}"
+  },
+  "aircraft_v5/0752004": {
+    "guessed_classnames": {
+      "1": "Supermarine Spitfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Supermarine Spitfire\"}"
+  },
+  "aircraft_v5/1567021": {
+    "guessed_classnames": {
+      "1": "Supermarine Spitfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Supermarine Spitfire\"}"
+  },
+  "aircraft_v5/1688961": {
+    "guessed_classnames": {
+      "1": "Supermarine Spitfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Supermarine Spitfire\"}"
+  },
+  "aircraft_v5/1259067": {
+    "guessed_classnames": {
+      "1": "Panavia Tornado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Panavia Tornado\"}"
+  },
+  "aircraft_v5/1272291": {
+    "guessed_classnames": {
+      "1": "Panavia Tornado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Panavia Tornado\"}"
+  },
+  "aircraft_v5/2186725": {
+    "guessed_classnames": {
+      "1": "Panavia Tornado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Panavia Tornado\"}"
+  },
+  "aircraft_v5/0105827": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0127652": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0522948": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0523057": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0523144": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0523272": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134UBS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134UBS\"}"
+  },
+  "aircraft_v5/0618972": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0632009": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0716334": {
+    "guessed_classnames": {
+      "1": "McDonnell Douglas DC-9-30"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McDonnell Douglas DC-9-30\"}"
+  },
+  "aircraft_v5/0759971": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0907410": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0907419": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0920420": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0921289": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0944241": {
+    "guessed_classnames": {
+      "1": "Embraer ERJ-145"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Embraer ERJ-145\"}"
+  },
+  "aircraft_v5/1166761": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134UBS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134UBS\"}"
+  },
+  "aircraft_v5/1594711": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/1597802": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/1700374": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/1745775": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0522861": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-154"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-154\"}"
+  },
+  "aircraft_v5/0822344": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-154"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-154\"}"
+  },
+  "aircraft_v5/1097303": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-154"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-154\"}"
+  },
+  "aircraft_v5/1597762": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-154"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-154\"}"
+  },
+  "aircraft_v5/1869869": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-154"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-154\"}"
+  },
+  "aircraft_v5/0302870": {
+    "guessed_classnames": {
+      "1": "Tupolev Tu-134"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tupolev Tu-134\"}"
+  },
+  "aircraft_v5/0512072": {
+    "guessed_classnames": {
+      "1": "Yakovlev Yak-42"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Yakovlev Yak-42\"}"
+  }
+}

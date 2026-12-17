@@ -1,0 +1,3842 @@
+{
+  "cars_v4x/00462.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummer H2\"}"
+  },
+  "cars_v4x/06174.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H1"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummer H1\"}"
+  },
+  "cars_v4x/00691.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Avalon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Avalon\"}"
+  },
+  "cars_v4x/02314.jpg": {
+    "guessed_classnames": {
+      "1": "Acura RL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura RL\"}"
+  },
+  "cars_v4x/02669.jpg": {
+    "guessed_classnames": {
+      "1": "Acura RL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Acura RL\"}"
+  },
+  "cars_v4x/05259.jpg": {
+    "guessed_classnames": {
+      "1": "Acura RL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Acura RL\"}"
+  },
+  "cars_v4x/06839.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TSX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura TSX\"}"
+  },
+  "cars_v4x/07897.jpg": {
+    "guessed_classnames": {
+      "1": "Acura RL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura RL\"}"
+  },
+  "cars_v4x/06751.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura TL\"}"
+  },
+  "cars_v4x/07346.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura TL\"}"
+  },
+  "cars_v4x/02124.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura TL\"}"
+  },
+  "cars_v4x/03512.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Acura TL\"}"
+  },
+  "cars_v4x/00410.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Avalon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Avalon\"}"
+  },
+  "cars_v4x/02739.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TSX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura TSX\"}"
+  },
+  "cars_v4x/01012.jpg": {
+    "guessed_classnames": {
+      "1": "Acura Integra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura Integra\"}"
+  },
+  "cars_v4x/01255.jpg": {
+    "guessed_classnames": {
+      "1": "Acura Integra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura Integra\"}"
+  },
+  "cars_v4x/01864.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Integra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Honda Integra\"}"
+  },
+  "cars_v4x/00244.jpg": {
+    "guessed_classnames": {
+      "1": "Acura ZDX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura ZDX\"}"
+  },
+  "cars_v4x/04608.jpg": {
+    "guessed_classnames": {
+      "1": "Acura ZDX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Acura ZDX\"\n}"
+  },
+  "cars_v4x/04825.jpg": {
+    "guessed_classnames": {
+      "1": "Acura ZDX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura ZDX\"}"
+  },
+  "cars_v4x/00065.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin V8 Vantage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Aston Martin V8 Vantage\"}"
+  },
+  "cars_v4x/03379.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin DB9 Volante"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aston Martin DB9 Volante\"\n}"
+  },
+  "cars_v4x/00370.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin Virage Volante"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aston Martin Virage Volante\"\n}"
+  },
+  "cars_v4x/02484.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin Vanquish"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Aston Martin Vanquish\"}"
+  },
+  "cars_v4x/05143.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin Virage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Aston Martin Virage\"}"
+  },
+  "cars_v4x/08044.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin V8 Vantage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Aston Martin V8 Vantage\"}"
+  },
+  "cars_v4x/02797.jpg": {
+    "guessed_classnames": {
+      "1": "Audi RS4 Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi RS4 Cabriolet\"}"
+  },
+  "cars_v4x/04379.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5 Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A5 Cabriolet\"}"
+  },
+  "cars_v4x/04497.jpg": {
+    "guessed_classnames": {
+      "1": "Audi RS4 Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi RS4 Cabriolet\"}"
+  },
+  "cars_v4x/00548.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A5\"}"
+  },
+  "cars_v4x/05315.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi A5\"\n}"
+  },
+  "cars_v4x/07976.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi A5\"}"
+  },
+  "cars_v4x/02766.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi TT\"}"
+  },
+  "cars_v4x/03547.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi TT\"}"
+  },
+  "cars_v4x/06600.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi TT\"}"
+  },
+  "cars_v4x/01496.jpg": {
+    "guessed_classnames": {
+      "1": "Audi R8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi R8\"}"
+  },
+  "cars_v4x/05086.jpg": {
+    "guessed_classnames": {
+      "1": "Audi R8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi R8\"\n}"
+  },
+  "cars_v4x/03791.jpg": {
+    "guessed_classnames": {
+      "1": "Audi 100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi 100\"}"
+  },
+  "cars_v4x/05802.jpg": {
+    "guessed_classnames": {
+      "1": "Audi V8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi V8\"\n}"
+  },
+  "cars_v4x/04549.jpg": {
+    "guessed_classnames": {
+      "1": "Audi 200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Audi 200\"\n}"
+  },
+  "cars_v4x/08010.jpg": {
+    "guessed_classnames": {
+      "1": "Audi Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi Coupe\"\n}"
+  },
+  "cars_v4x/02341.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 3 Series\"}"
+  },
+  "cars_v4x/04744.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4 Avant"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A4 Avant\"}"
+  },
+  "cars_v4x/05408.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi TT\"}"
+  },
+  "cars_v4x/06071.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Audi TT\"\n}"
+  },
+  "cars_v4x/06545.jpg": {
+    "guessed_classnames": {
+      "1": "Audi S5 Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi S5 Cabriolet\"\n}"
+  },
+  "cars_v4x/06969.jpg": {
+    "guessed_classnames": {
+      "1": "Audi S5 Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi S5 Cabriolet\"}"
+  },
+  "cars_v4x/06756.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi A5\"\n}"
+  },
+  "cars_v4x/06826.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A5\"}"
+  },
+  "cars_v4x/02800.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi A4\"}"
+  },
+  "cars_v4x/04940.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A4\"}"
+  },
+  "cars_v4x/06956.jpg": {
+    "guessed_classnames": {
+      "1": "Audi S4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi S4\"\n}"
+  },
+  "cars_v4x/03087.jpg": {
+    "guessed_classnames": {
+      "1": "Audi S4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi S4\"}"
+  },
+  "cars_v4x/07258.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Audi A4\"\n}"
+  },
+  "cars_v4x/08026.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A4\"}"
+  },
+  "cars_v4x/02764.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT RS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi TT RS\"}"
+  },
+  "cars_v4x/04822.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi TT\"}"
+  },
+  "cars_v4x/03360.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 5 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 5 Series\"}"
+  },
+  "cars_v4x/05330.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 5 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 5 Series\"}"
+  },
+  "cars_v4x/06107.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 5 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 5 Series\"}"
+  },
+  "cars_v4x/01493.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 3 Series\"}"
+  },
+  "cars_v4x/02465.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW 3 Series\"\n}"
+  },
+  "cars_v4x/02787.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 3 Series\"}"
+  },
+  "cars_v4x/02188.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series Touring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW 3 Series Touring\"\n}"
+  },
+  "cars_v4x/08004.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series Touring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 3 Series Touring\"}"
+  },
+  "cars_v4x/01129.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 6 Series Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW 6 Series Convertible\"\n}"
+  },
+  "cars_v4x/06823.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 6 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 6 Series\"}"
+  },
+  "cars_v4x/00579.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X6 M"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW X6 M\"}"
+  },
+  "cars_v4x/01681.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"BMW X6\"}"
+  },
+  "cars_v4x/01122.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW M3\"\n}"
+  },
+  "cars_v4x/01993.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M3\"}"
+  },
+  "cars_v4x/03451.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M3\"}"
+  },
+  "cars_v4x/03865.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M3\"}"
+  },
+  "cars_v4x/05584.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"BMW M3\"}"
+  },
+  "cars_v4x/08032.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M3\"}"
+  },
+  "cars_v4x/06203.jpg": {
+    "guessed_classnames": {
+      "1": "BMW Z4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW Z4\"}"
+  },
+  "cars_v4x/08033.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 6 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 6 Series\"}"
+  },
+  "cars_v4x/01079.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW X3\"}"
+  },
+  "cars_v4x/03339.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW X3\"}"
+  },
+  "cars_v4x/05094.jpg": {
+    "guessed_classnames": {
+      "1": "BMW Z4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW Z4\"}"
+  },
+  "cars_v4x/07812.jpg": {
+    "guessed_classnames": {
+      "1": "BMW Z4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW Z4\"}"
+  },
+  "cars_v4x/02381.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental GT Convertible\"}"
+  },
+  "cars_v4x/02528.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental GT\"}"
+  },
+  "cars_v4x/02593.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT Speed Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bentley Continental GT Speed Convertible\"\n}"
+  },
+  "cars_v4x/04399.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental GT\"}"
+  },
+  "cars_v4x/08015.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Arnage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Arnage\"}"
+  },
+  "cars_v4x/08124.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Arnage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bentley Arnage\"\n}"
+  },
+  "cars_v4x/02718.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Mulsanne"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Mulsanne\"}"
+  },
+  "cars_v4x/05928.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Mulsanne"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bentley Mulsanne\"\n}"
+  },
+  "cars_v4x/00926.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental GT\"}"
+  },
+  "cars_v4x/04126.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental GT\"}"
+  },
+  "cars_v4x/06800.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bentley Continental GT\"\n}"
+  },
+  "cars_v4x/00749.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental Flying Spur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental Flying Spur\"}"
+  },
+  "cars_v4x/03149.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental Flying Spur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bentley Continental Flying Spur\"}"
+  },
+  "cars_v4x/04120.jpg": {
+    "guessed_classnames": {
+      "1": "Bugatti Veyron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bugatti Veyron\"}"
+  },
+  "cars_v4x/06467.jpg": {
+    "guessed_classnames": {
+      "1": "Bugatti Veyron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bugatti Veyron\"}"
+  },
+  "cars_v4x/00279.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Regal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Regal\"}"
+  },
+  "cars_v4x/01614.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Regal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Regal\"}"
+  },
+  "cars_v4x/00439.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Verano"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Verano\"}"
+  },
+  "cars_v4x/00758.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Verano"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Verano\"}"
+  },
+  "cars_v4x/03578.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Excelle GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Excelle GT\"}"
+  },
+  "cars_v4x/01691.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Enclave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Buick Enclave\"}"
+  },
+  "cars_v4x/02303.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Enclave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Enclave\"}"
+  },
+  "cars_v4x/05758.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Enclave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Enclave\"}"
+  },
+  "cars_v4x/05081.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac CTS-V"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac CTS-V\"}"
+  },
+  "cars_v4x/07538.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac CTS-V"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac CTS-V\"}"
+  },
+  "cars_v4x/00866.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cadillac SRX\"\n}"
+  },
+  "cars_v4x/01185.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cadillac SRX\"}"
+  },
+  "cars_v4x/01811.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac SRX\"}"
+  },
+  "cars_v4x/02002.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac SRX\"}"
+  },
+  "cars_v4x/02019.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac SRX\"}"
+  },
+  "cars_v4x/04757.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac SRX\"}"
+  },
+  "cars_v4x/05881.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac SRX\"}"
+  },
+  "cars_v4x/07569.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Cadillac SRX\"\n}"
+  },
+  "cars_v4x/07853.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cadillac SRX\"\n}"
+  },
+  "cars_v4x/07426.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac Escalade"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac Escalade\"}"
+  },
+  "cars_v4x/07490.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac Escalade"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cadillac Escalade\"\n}"
+  },
+  "cars_v4x/00626.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "cars_v4x/03195.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "cars_v4x/05208.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette C4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Corvette C4\"}"
+  },
+  "cars_v4x/06589.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette C6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Corvette C6\"\n}"
+  },
+  "cars_v4x/03544.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Corvette\"}"
+  },
+  "cars_v4x/06314.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Corvette\"}"
+  },
+  "cars_v4x/02276.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette ZR1"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Corvette ZR1\"}"
+  },
+  "cars_v4x/03733.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette Z06"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Corvette Z06\"}"
+  },
+  "cars_v4x/00486.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Traverse\"\n}"
+  },
+  "cars_v4x/03624.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Traverse\"}"
+  },
+  "cars_v4x/03845.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Traverse\"}"
+  },
+  "cars_v4x/04182.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Traverse\"}"
+  },
+  "cars_v4x/04310.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Traverse\"}"
+  },
+  "cars_v4x/04463.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Traverse\"}"
+  },
+  "cars_v4x/06354.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Traverse\"}"
+  },
+  "cars_v4x/00997.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet HHR"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet HHR\"}"
+  },
+  "cars_v4x/01752.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet HHR"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet HHR\"}"
+  },
+  "cars_v4x/07122.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet HHR SS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet HHR SS\"}"
+  },
+  "cars_v4x/00492.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Impala\"}"
+  },
+  "cars_v4x/00661.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Impala\"}"
+  },
+  "cars_v4x/01062.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Impala\"}"
+  },
+  "cars_v4x/03597.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Impala\"\n}"
+  },
+  "cars_v4x/03737.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Impala\"}"
+  },
+  "cars_v4x/03831.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Impala\"}"
+  },
+  "cars_v4x/00942.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Tahoe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Tahoe\"\n}"
+  },
+  "cars_v4x/07261.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Tahoe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Tahoe\"\n}"
+  },
+  "cars_v4x/00725.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Sonic"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Sonic\"}"
+  },
+  "cars_v4x/00995.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Sonic"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Sonic\"}"
+  },
+  "cars_v4x/03304.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Sonic"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Sonic\"}"
+  },
+  "cars_v4x/05759.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Sonic"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Sonic\"}"
+  },
+  "cars_v4x/02316.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Express\"}"
+  },
+  "cars_v4x/03651.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Express\"}"
+  },
+  "cars_v4x/04111.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Express\"}"
+  },
+  "cars_v4x/08049.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Express\"}"
+  },
+  "cars_v4x/01881.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Chevrolet Malibu\"\n}"
+  },
+  "cars_v4x/03411.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Malibu\"}"
+  },
+  "cars_v4x/03484.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Malibu\"\n}"
+  },
+  "cars_v4x/02486.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet TrailBlazer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet TrailBlazer\"}"
+  },
+  "cars_v4x/03896.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet TrailBlazer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet TrailBlazer\"\n}"
+  },
+  "cars_v4x/05942.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet TrailBlazer SS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet TrailBlazer SS\"\n}"
+  },
+  "cars_v4x/06459.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet TrailBlazer SS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet TrailBlazer SS\"\n}"
+  },
+  "cars_v4x/07085.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet TrailBlazer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet TrailBlazer\"}"
+  },
+  "cars_v4x/03539.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "cars_v4x/06640.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado 2500HD"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado 2500HD\"}"
+  },
+  "cars_v4x/01009.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "cars_v4x/01967.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "cars_v4x/01712.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Express\"}"
+  },
+  "cars_v4x/01949.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Express\"\n}"
+  },
+  "cars_v4x/02564.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Express\"}"
+  },
+  "cars_v4x/03482.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Express\"}"
+  },
+  "cars_v4x/00215.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Impala\"}"
+  },
+  "cars_v4x/05000.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Monte Carlo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Monte Carlo\"\n}"
+  },
+  "cars_v4x/01087.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Cobalt"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Cobalt\"}"
+  },
+  "cars_v4x/04032.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Malibu\"}"
+  },
+  "cars_v4x/04259.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Malibu\"}"
+  },
+  "cars_v4x/01230.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "cars_v4x/03752.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "cars_v4x/00615.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado 1500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado 1500\"}"
+  },
+  "cars_v4x/00876.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "cars_v4x/04258.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Aspen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Aspen\"}"
+  },
+  "cars_v4x/04300.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Durango"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Durango\"}"
+  },
+  "cars_v4x/01241.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Sebring\"}"
+  },
+  "cars_v4x/02075.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Sebring\"}"
+  },
+  "cars_v4x/03944.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chrysler Sebring\"}"
+  },
+  "cars_v4x/04116.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chrysler Sebring\"}"
+  },
+  "cars_v4x/04512.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Sebring\"}"
+  },
+  "cars_v4x/05070.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chrysler Sebring\"\n}"
+  },
+  "cars_v4x/05715.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chrysler Sebring Convertible\"\n}"
+  },
+  "cars_v4x/07763.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Sebring\"}"
+  },
+  "cars_v4x/01063.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Town & Country"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chrysler Town & Country\"}"
+  },
+  "cars_v4x/01152.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Town & Country"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Chrysler Town & Country\"\n}"
+  },
+  "cars_v4x/01939.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Town & Country"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Town & Country\"}"
+  },
+  "cars_v4x/02855.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Town & Country"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Chrysler Town & Country\"\n}"
+  },
+  "cars_v4x/06025.jpg": {
+    "guessed_classnames": {
+      "1": "Lancia Voyager"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lancia Voyager\"}"
+  },
+  "cars_v4x/01057.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler 300C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chrysler 300C\"\n}"
+  },
+  "cars_v4x/04309.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler 300C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler 300C\"}"
+  },
+  "cars_v4x/01359.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Crossfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Crossfire\"}"
+  },
+  "cars_v4x/01367.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Crossfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Crossfire\"}"
+  },
+  "cars_v4x/02709.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler PT Cruiser"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler PT Cruiser\"}"
+  },
+  "cars_v4x/08100.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler PT Cruiser"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler PT Cruiser\"}"
+  },
+  "cars_v4x/00768.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caravan\"}"
+  },
+  "cars_v4x/07973.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu Maxx"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Malibu Maxx\"}"
+  },
+  "cars_v4x/05184.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caliber\"}"
+  },
+  "cars_v4x/05961.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caliber\"}"
+  },
+  "cars_v4x/02545.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caliber\"}"
+  },
+  "cars_v4x/03280.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caliber\"}"
+  },
+  "cars_v4x/06868.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caliber\"}"
+  },
+  "cars_v4x/02956.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caravan\"}"
+  },
+  "cars_v4x/04170.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Caravan\"\n}"
+  },
+  "cars_v4x/05102.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Caravan\"\n}"
+  },
+  "cars_v4x/07378.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caravan\"}"
+  },
+  "cars_v4x/07565.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dodge Caravan\"}"
+  },
+  "cars_v4x/00495.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram\"}"
+  },
+  "cars_v4x/00542.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram 3500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram 3500\"}"
+  },
+  "cars_v4x/00846.jpg": {
+    "guessed_classnames": {
+      "1": "Ram 2500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Ram 2500\"\n}"
+  },
+  "cars_v4x/01947.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Ram\"\n}"
+  },
+  "cars_v4x/02518.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram\"}"
+  },
+  "cars_v4x/04318.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Ram\"\n}"
+  },
+  "cars_v4x/04938.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Dodge Ram\"\n}"
+  },
+  "cars_v4x/05004.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram\"}"
+  },
+  "cars_v4x/05130.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram 1500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram 1500\"}"
+  },
+  "cars_v4x/06888.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dodge Ram\"}"
+  },
+  "cars_v4x/00743.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram 2500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram 2500\"}"
+  },
+  "cars_v4x/04950.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram 2500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Dodge Ram 2500\"\n}"
+  },
+  "cars_v4x/01040.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Transit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Transit\"}"
+  },
+  "cars_v4x/04225.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz Sprinter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz Sprinter\"}"
+  },
+  "cars_v4x/00618.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Journey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Journey\"}"
+  },
+  "cars_v4x/04919.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Journey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dodge Journey\"}"
+  },
+  "cars_v4x/05927.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Journey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dodge Journey\"}"
+  },
+  "cars_v4x/06073.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Journey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Journey\"}"
+  },
+  "cars_v4x/06460.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Journey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Journey\"}"
+  },
+  "cars_v4x/00483.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Dakota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Dakota\"}"
+  },
+  "cars_v4x/05575.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-150\"}"
+  },
+  "cars_v4x/06796.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Dakota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Dakota\"}"
+  },
+  "cars_v4x/08090.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Dakota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Dakota\"}"
+  },
+  "cars_v4x/02877.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Dodge Ram\"\n}"
+  },
+  "cars_v4x/03040.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Dakota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Dakota\"}"
+  },
+  "cars_v4x/03803.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Magnum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Magnum\"}"
+  },
+  "cars_v4x/05209.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Magnum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Magnum\"}"
+  },
+  "cars_v4x/06319.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Durango"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Durango\"}"
+  },
+  "cars_v4x/07855.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Durango"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Durango\"}"
+  },
+  "cars_v4x/03096.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Charger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Charger\"}"
+  },
+  "cars_v4x/04485.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Charger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Charger\"}"
+  },
+  "cars_v4x/00550.jpg": {
+    "guessed_classnames": {
+      "1": "Pontiac Sunfire Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pontiac Sunfire Coupe\"}"
+  },
+  "cars_v4x/01434.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Eclipse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mitsubishi Eclipse\"}"
+  },
+  "cars_v4x/01676.jpg": {
+    "guessed_classnames": {
+      "1": "Pontiac Sunfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pontiac Sunfire\"}"
+  },
+  "cars_v4x/02532.jpg": {
+    "guessed_classnames": {
+      "1": "Pontiac Sunfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pontiac Sunfire\"}"
+  },
+  "cars_v4x/02710.jpg": {
+    "guessed_classnames": {
+      "1": "Eagle Talon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Eagle Talon\"}"
+  },
+  "cars_v4x/02838.jpg": {
+    "guessed_classnames": {
+      "1": "Mazda MX-6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mazda MX-6\"}"
+  },
+  "cars_v4x/03058.jpg": {
+    "guessed_classnames": {
+      "1": "Pontiac Firebird"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pontiac Firebird\"\n}"
+  },
+  "cars_v4x/03270.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Cavalier Xtreme"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Cavalier Xtreme\"}"
+  },
+  "cars_v4x/03671.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Eclipse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Mitsubishi Eclipse\"\n}"
+  },
+  "cars_v4x/03674.jpg": {
+    "guessed_classnames": {
+      "1": "Eagle Talon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Eagle Talon\"}"
+  },
+  "cars_v4x/04331.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Eclipse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mitsubishi Eclipse\"}"
+  },
+  "cars_v4x/04528.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Eclipse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mitsubishi Eclipse\"}"
+  },
+  "cars_v4x/04701.jpg": {
+    "guessed_classnames": {
+      "1": "Eagle Talon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Eagle Talon\"\n}"
+  },
+  "cars_v4x/04953.jpg": {
+    "guessed_classnames": {
+      "1": "Eagle Talon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Eagle Talon\"}"
+  },
+  "cars_v4x/05061.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Camaro"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Camaro\"}"
+  },
+  "cars_v4x/05084.jpg": {
+    "guessed_classnames": {
+      "1": "Pontiac Firebird"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pontiac Firebird\"\n}"
+  },
+  "cars_v4x/06306.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Neon Sport Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Neon Sport Coupe\"\n}"
+  },
+  "cars_v4x/07091.jpg": {
+    "guessed_classnames": {
+      "1": "Pontiac Sunfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Pontiac Sunfire\"\n}"
+  },
+  "cars_v4x/07576.jpg": {
+    "guessed_classnames": {
+      "1": "Eagle Talon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Eagle Talon\"}"
+  },
+  "cars_v4x/07768.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Eclipse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mitsubishi Eclipse\"}"
+  },
+  "cars_v4x/00380.jpg": {
+    "guessed_classnames": {
+      "1": "Fiat 500 Abarth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fiat 500 Abarth\"}"
+  },
+  "cars_v4x/00437.jpg": {
+    "guessed_classnames": {
+      "1": "Fiat 500 Abarth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Fiat 500 Abarth\"\n}"
+  },
+  "cars_v4x/04261.jpg": {
+    "guessed_classnames": {
+      "1": "Fiat 500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Fiat 500\"\n}"
+  },
+  "cars_v4x/05427.jpg": {
+    "guessed_classnames": {
+      "1": "Fiat 500C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fiat 500C\"}"
+  },
+  "cars_v4x/01558.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari FF"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari FF\"}"
+  },
+  "cars_v4x/06648.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari FF"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari FF\"}"
+  },
+  "cars_v4x/03726.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari California"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari California\"}"
+  },
+  "cars_v4x/07829.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari California"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ferrari California\"\n}"
+  },
+  "cars_v4x/03658.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 458 Spider"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari 458 Spider\"}"
+  },
+  "cars_v4x/04789.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 458 Spider"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari 458 Spider\"}"
+  },
+  "cars_v4x/01426.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 458 Italia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari 458 Italia\"}"
+  },
+  "cars_v4x/05884.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari F12berlinetta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari F12berlinetta\"}"
+  },
+  "cars_v4x/07783.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 458 Italia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Ferrari 458 Italia\"\n}"
+  },
+  "cars_v4x/00947.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Mustang"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Mustang\"}"
+  },
+  "cars_v4x/02857.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Mustang"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford Mustang\"\n}"
+  },
+  "cars_v4x/07464.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Mustang"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Mustang\"}"
+  },
+  "cars_v4x/01773.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Freestar"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Freestar\"}"
+  },
+  "cars_v4x/02863.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Freestar"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Freestar\"}"
+  },
+  "cars_v4x/06385.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Expedition"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Expedition\"}"
+  },
+  "cars_v4x/06761.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Expedition"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford Expedition\"\n}"
+  },
+  "cars_v4x/03643.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Edge"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford Edge\"\n}"
+  },
+  "cars_v4x/06737.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Edge"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Edge\"}"
+  },
+  "cars_v4x/00235.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Ranger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Ranger\"}"
+  },
+  "cars_v4x/03312.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Ranger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ford Ranger\"}"
+  },
+  "cars_v4x/06609.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Ranger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford Ranger\"\n}"
+  },
+  "cars_v4x/03192.jpg": {
+    "guessed_classnames": {
+      "1": "Ford GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ford GT\"}"
+  },
+  "cars_v4x/04496.jpg": {
+    "guessed_classnames": {
+      "1": "Ford GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford GT\"}"
+  },
+  "cars_v4x/00345.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-150\"}"
+  },
+  "cars_v4x/05609.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-150\"}"
+  },
+  "cars_v4x/00824.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-150\"}"
+  },
+  "cars_v4x/05495.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford F-150\"\n}"
+  },
+  "cars_v4x/05649.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-150\"}"
+  },
+  "cars_v4x/06825.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ford F-150\"}"
+  },
+  "cars_v4x/01855.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Focus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Focus\"}"
+  },
+  "cars_v4x/04586.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Focus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Focus\"}"
+  },
+  "cars_v4x/04233.jpg": {
+    "guessed_classnames": {
+      "1": "Ford E-Series Van"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford E-Series Van\"}"
+  },
+  "cars_v4x/05693.jpg": {
+    "guessed_classnames": {
+      "1": "Ford E-Series Wagon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford E-Series Wagon\"}"
+  },
+  "cars_v4x/01402.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Terrain"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Terrain\"}"
+  },
+  "cars_v4x/05952.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Terrain"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"GMC Terrain\"}"
+  },
+  "cars_v4x/00528.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Enclave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Enclave\"}"
+  },
+  "cars_v4x/01849.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Acadia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Acadia\"}"
+  },
+  "cars_v4x/02361.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Equinox"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Equinox\"}"
+  },
+  "cars_v4x/07794.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Enclave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Enclave\"}"
+  },
+  "cars_v4x/00178.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Canyon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"GMC Canyon\"\n}"
+  },
+  "cars_v4x/05704.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Canyon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Canyon\"}"
+  },
+  "cars_v4x/07183.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Canyon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Canyon\"}"
+  },
+  "cars_v4x/00757.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H3T"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummer H3T\"}"
+  },
+  "cars_v4x/05843.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H3T"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummer H3T\"}"
+  },
+  "cars_v4x/03481.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hummer H2\"\n}"
+  },
+  "cars_v4x/04184.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummer H2\"}"
+  },
+  "cars_v4x/01332.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Odyssey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Odyssey\"}"
+  },
+  "cars_v4x/02430.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Odyssey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Odyssey\"}"
+  },
+  "cars_v4x/02725.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Accord"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Accord\"}"
+  },
+  "cars_v4x/04169.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Accord Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Honda Accord Coupe\"\n}"
+  },
+  "cars_v4x/05411.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Accord"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Accord\"}"
+  },
+  "cars_v4x/01885.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Veloster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Veloster\"}"
+  },
+  "cars_v4x/05220.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Veloster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Veloster\"}"
+  },
+  "cars_v4x/08084.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Veloster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Veloster\"}"
+  },
+  "cars_v4x/01754.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Tucson"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai Tucson\"}"
+  },
+  "cars_v4x/02511.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Tucson"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Tucson\"}"
+  },
+  "cars_v4x/07299.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Tucson"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Tucson\"}"
+  },
+  "cars_v4x/02080.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Venza"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Toyota Venza\"}"
+  },
+  "cars_v4x/03688.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Veracruz"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Veracruz\"}"
+  },
+  "cars_v4x/00850.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Sonata Hybrid"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai Sonata Hybrid\"}"
+  },
+  "cars_v4x/01213.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Sonata Hybrid"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai Sonata Hybrid\"}"
+  },
+  "cars_v4x/03664.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Veloster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Veloster\"}"
+  },
+  "cars_v4x/04815.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Sonata Hybrid"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Sonata Hybrid\"}"
+  },
+  "cars_v4x/06095.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Sonata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Sonata\"}"
+  },
+  "cars_v4x/06733.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Genesis Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Genesis Coupe\"}"
+  },
+  "cars_v4x/07323.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Sonata Hybrid"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyundai Sonata Hybrid\"\n}"
+  },
+  "cars_v4x/07329.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Sonata Hybrid"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyundai Sonata Hybrid\"\n}"
+  },
+  "cars_v4x/00791.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Elantra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Elantra\"}"
+  },
+  "cars_v4x/04709.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Elantra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyundai Elantra\"\n}"
+  },
+  "cars_v4x/00129.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Solaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Solaris\"}"
+  },
+  "cars_v4x/01508.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Accent"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Accent\"}"
+  },
+  "cars_v4x/01304.jpg": {
+    "guessed_classnames": {
+      "1": "Genesis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Genesis\"\n}"
+  },
+  "cars_v4x/02277.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Genesis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai Genesis\"}"
+  },
+  "cars_v4x/00539.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Elantra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Elantra\"}"
+  },
+  "cars_v4x/02356.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Elantra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai Elantra\"}"
+  },
+  "cars_v4x/02665.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai i30cw"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai i30cw\"}"
+  },
+  "cars_v4x/03021.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Touring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyundai Touring\"\n}"
+  },
+  "cars_v4x/05356.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai i30"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai i30\"}"
+  },
+  "cars_v4x/06686.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Azera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai Azera\"}"
+  },
+  "cars_v4x/07078.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Azera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Azera\"}"
+  },
+  "cars_v4x/08006.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Azera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Azera\"}"
+  },
+  "cars_v4x/02647.jpg": {
+    "guessed_classnames": {
+      "1": "Infiniti G37 Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Infiniti G37 Coupe\"}"
+  },
+  "cars_v4x/04202.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan 350Z"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan 350Z\"}"
+  },
+  "cars_v4x/07063.jpg": {
+    "guessed_classnames": {
+      "1": "Infiniti G37 Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Infiniti G37 Coupe\"}"
+  },
+  "cars_v4x/04524.jpg": {
+    "guessed_classnames": {
+      "1": "Infiniti QX80"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Infiniti QX80\"}"
+  },
+  "cars_v4x/05966.jpg": {
+    "guessed_classnames": {
+      "1": "Infiniti QX56"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Infiniti QX56\"}"
+  },
+  "cars_v4x/02159.jpg": {
+    "guessed_classnames": {
+      "1": "Jaguar F-Type"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jaguar F-Type\"}"
+  },
+  "cars_v4x/05153.jpg": {
+    "guessed_classnames": {
+      "1": "Jaguar XK"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Jaguar XK\"}"
+  },
+  "cars_v4x/04106.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Patriot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Jeep Patriot\"}"
+  },
+  "cars_v4x/05022.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Patriot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Patriot\"}"
+  },
+  "cars_v4x/05776.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Patriot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Jeep Patriot\"}"
+  },
+  "cars_v4x/00299.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Liberty"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Jeep Liberty\"\n}"
+  },
+  "cars_v4x/04654.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Liberty"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Jeep Liberty\"}"
+  },
+  "cars_v4x/07617.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Liberty"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Liberty\"}"
+  },
+  "cars_v4x/01718.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Compass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Jeep Compass\"}"
+  },
+  "cars_v4x/02161.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Compass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Jeep Compass\"\n}"
+  },
+  "cars_v4x/02607.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Compass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Jeep Compass\"}"
+  },
+  "cars_v4x/03362.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Compass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Compass\"}"
+  },
+  "cars_v4x/05780.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Compass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Jeep Compass\"}"
+  },
+  "cars_v4x/07145.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Compass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Compass\"}"
+  },
+  "cars_v4x/02925.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Estoque"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lamborghini Estoque\"}"
+  },
+  "cars_v4x/04646.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Reventon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lamborghini Reventon\"}"
+  },
+  "cars_v4x/01196.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Aventador"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamborghini Aventador\"}"
+  },
+  "cars_v4x/04739.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Aventador"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamborghini Aventador\"}"
+  },
+  "cars_v4x/03753.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Murcielago"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamborghini Murcielago\"}"
+  },
+  "cars_v4x/07199.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Gallardo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lamborghini Gallardo\"\n}"
+  },
+  "cars_v4x/02960.jpg": {
+    "guessed_classnames": {
+      "1": "Range Rover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Range Rover\"}"
+  },
+  "cars_v4x/05139.jpg": {
+    "guessed_classnames": {
+      "1": "Range Rover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Range Rover\"}"
+  },
+  "cars_v4x/00179.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover LR4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Land Rover LR4\"}"
+  },
+  "cars_v4x/01024.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover Freelander"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Land Rover Freelander\"\n}"
+  },
+  "cars_v4x/03303.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover Freelander"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Land Rover Freelander\"}"
+  },
+  "cars_v4x/03809.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover LR2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Land Rover LR2\"\n}"
+  },
+  "cars_v4x/05131.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover LR2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Land Rover LR2\"}"
+  },
+  "cars_v4x/05277.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover Freelander"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Land Rover Freelander\"\n}"
+  },
+  "cars_v4x/08109.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover Freelander"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Land Rover Freelander\"}"
+  },
+  "cars_v4x/05014.jpg": {
+    "guessed_classnames": {
+      "1": "Lincoln Town Car"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lincoln Town Car\"}"
+  },
+  "cars_v4x/05756.jpg": {
+    "guessed_classnames": {
+      "1": "Lincoln Town Car"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lincoln Town Car\"}"
+  },
+  "cars_v4x/01350.jpg": {
+    "guessed_classnames": {
+      "1": "Mini Cooper S Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mini Cooper S Convertible\"}"
+  },
+  "cars_v4x/04935.jpg": {
+    "guessed_classnames": {
+      "1": "MINI Cooper S Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"MINI Cooper S Convertible\"\n}"
+  },
+  "cars_v4x/05230.jpg": {
+    "guessed_classnames": {
+      "1": "MINI Cooper S Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"MINI Cooper S Convertible\"}"
+  },
+  "cars_v4x/04412.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz S-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz S-Class\"}"
+  },
+  "cars_v4x/07124.jpg": {
+    "guessed_classnames": {
+      "1": "Maybach 57"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Maybach 57\"}"
+  },
+  "cars_v4x/01287.jpg": {
+    "guessed_classnames": {
+      "1": "McLaren 650S"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McLaren 650S\"}"
+  },
+  "cars_v4x/02201.jpg": {
+    "guessed_classnames": {
+      "1": "McLaren MP4-12C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McLaren MP4-12C\"}"
+  },
+  "cars_v4x/07476.jpg": {
+    "guessed_classnames": {
+      "1": "McLaren MP4-12C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McLaren MP4-12C\"}"
+  },
+  "cars_v4x/00120.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz SL-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz SL-Class\"}"
+  },
+  "cars_v4x/01976.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz SL-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz SL-Class\"}"
+  },
+  "cars_v4x/04435.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz SL-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz SL-Class\"}"
+  },
+  "cars_v4x/01551.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz SL-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz SL-Class\"}"
+  },
+  "cars_v4x/06232.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz SL65 AMG"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz SL65 AMG\"}"
+  },
+  "cars_v4x/06096.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz E-Class Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mercedes-Benz E-Class Coupe\"}"
+  },
+  "cars_v4x/07851.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz E-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mercedes-Benz E-Class\"}"
+  },
+  "cars_v4x/00726.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz S-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz S-Class\"}"
+  },
+  "cars_v4x/01149.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz S-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Mercedes-Benz S-Class\"\n}"
+  },
+  "cars_v4x/03778.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz Sprinter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz Sprinter\"}"
+  },
+  "cars_v4x/07055.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz Sprinter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mercedes-Benz Sprinter\"}"
+  },
+  "cars_v4x/01875.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Lancer Evolution"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mitsubishi Lancer Evolution\"}"
+  },
+  "cars_v4x/03338.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Lancer Evolution"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mitsubishi Lancer Evolution\"}"
+  },
+  "cars_v4x/04455.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Lancer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mitsubishi Lancer\"}"
+  },
+  "cars_v4x/04773.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Lancer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mitsubishi Lancer\"}"
+  },
+  "cars_v4x/01019.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Leaf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nissan Leaf\"}"
+  },
+  "cars_v4x/01910.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Leaf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan Leaf\"}"
+  },
+  "cars_v4x/04229.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Leaf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nissan Leaf\"}"
+  },
+  "cars_v4x/07113.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Leaf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan Leaf\"}"
+  },
+  "cars_v4x/00342.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan NV"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan NV\"}"
+  },
+  "cars_v4x/06517.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan NV Cargo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan NV Cargo\"}"
+  },
+  "cars_v4x/01561.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Juke-R"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Nissan Juke-R\"\n}"
+  },
+  "cars_v4x/03125.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Juke"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan Juke\"}"
+  },
+  "cars_v4x/04143.jpg": {
+    "guessed_classnames": {
+      "1": "Mazda RX-7"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mazda RX-7\"}"
+  },
+  "cars_v4x/06415.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan 240SX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Nissan 240SX\"\n}"
+  },
+  "cars_v4x/02968.jpg": {
+    "guessed_classnames": {
+      "1": "Porsche Panamera Turbo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Porsche Panamera Turbo\"\n}"
+  },
+  "cars_v4x/03958.jpg": {
+    "guessed_classnames": {
+      "1": "Porsche Panamera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Porsche Panamera\"}"
+  },
+  "cars_v4x/00594.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Grand Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Grand Caravan\"}"
+  },
+  "cars_v4x/00766.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Grand Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Grand Caravan\"\n}"
+  },
+  "cars_v4x/02711.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Grand Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Grand Caravan\"}"
+  },
+  "cars_v4x/06697.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Grand Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Grand Caravan\"}"
+  },
+  "cars_v4x/07356.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Grand Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Grand Caravan\"}"
+  },
+  "cars_v4x/02812.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Phantom"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Rolls-Royce Phantom\"\n}"
+  },
+  "cars_v4x/05914.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Phantom"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rolls-Royce Phantom\"}"
+  },
+  "cars_v4x/00544.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Spyder\"}"
+  },
+  "cars_v4x/02208.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 LM85"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 LM85\"}"
+  },
+  "cars_v4x/02727.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Laviolette SWB"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Laviolette SWB\"}"
+  },
+  "cars_v4x/03153.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin V8 Vantage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Aston Martin V8 Vantage\"}"
+  },
+  "cars_v4x/03564.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Spyder\"}"
+  },
+  "cars_v4x/04231.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8\"}"
+  },
+  "cars_v4x/04276.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 575GTC"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari 575GTC\"}"
+  },
+  "cars_v4x/04577.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Spyder\"}"
+  },
+  "cars_v4x/05440.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Laviolette"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Spyker C8 Laviolette\"}"
+  },
+  "cars_v4x/05629.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Spyder\"}"
+  },
+  "cars_v4x/06371.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Spyker C8 Spyder\"}"
+  },
+  "cars_v4x/06769.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Spyder\"}"
+  },
+  "cars_v4x/07630.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Spyder\"}"
+  },
+  "cars_v4x/07799.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Spyder\"}"
+  },
+  "cars_v4x/00400.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Corolla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Corolla\"}"
+  },
+  "cars_v4x/01858.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Yaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Yaris\"}"
+  },
+  "cars_v4x/06374.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Mirage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mitsubishi Mirage\"}"
+  },
+  "cars_v4x/08098.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Corolla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Corolla\"}"
+  },
+  "cars_v4x/01488.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Cruze"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Cruze\"}"
+  },
+  "cars_v4x/06427.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki Kizashi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Suzuki Kizashi\"}"
+  },
+  "cars_v4x/00572.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki SX4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Suzuki SX4\"}"
+  },
+  "cars_v4x/03487.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki SX4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Suzuki SX4\"}"
+  },
+  "cars_v4x/06602.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki SX4 Sport"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Suzuki SX4 Sport\"}"
+  },
+  "cars_v4x/02952.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki SX4 Sedan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Suzuki SX4 Sedan\"}"
+  },
+  "cars_v4x/05872.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki SX4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Suzuki SX4\"}"
+  },
+  "cars_v4x/01265.jpg": {
+    "guessed_classnames": {
+      "1": "Tesla Model S"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tesla Model S\"}"
+  },
+  "cars_v4x/04583.jpg": {
+    "guessed_classnames": {
+      "1": "Tesla Model S"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tesla Model S\"\n}"
+  },
+  "cars_v4x/06168.jpg": {
+    "guessed_classnames": {
+      "1": "Tesla Model S"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Tesla Model S\"\n}"
+  },
+  "cars_v4x/06867.jpg": {
+    "guessed_classnames": {
+      "1": "Tesla Model S"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tesla Model S\"}"
+  },
+  "cars_v4x/03109.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Sequoia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toyota Sequoia\"\n}"
+  },
+  "cars_v4x/04314.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Sequoia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Sequoia\"}"
+  },
+  "cars_v4x/07280.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Camry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Camry\"}"
+  },
+  "cars_v4x/08104.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Camry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toyota Camry\"\n}"
+  },
+  "cars_v4x/00409.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota 4Runner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toyota 4Runner\"\n}"
+  },
+  "cars_v4x/01111.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota 4Runner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota 4Runner\"}"
+  },
+  "cars_v4x/04801.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota 4Runner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Toyota 4Runner\"}"
+  },
+  "cars_v4x/06673.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota 4Runner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toyota 4Runner\"\n}"
+  },
+  "cars_v4x/05848.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Golf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Golf\"}"
+  },
+  "cars_v4x/07823.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Golf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Volkswagen Golf\"\n}"
+  },
+  "cars_v4x/03300.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Golf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Golf\"}"
+  },
+  "cars_v4x/04526.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Golf GTI"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Golf GTI\"}"
+  },
+  "cars_v4x/00958.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Beetle\"}"
+  },
+  "cars_v4x/01379.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Beetle\"}"
+  },
+  "cars_v4x/02086.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Volkswagen Beetle\"\n}"
+  },
+  "cars_v4x/02997.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volkswagen Beetle\"}"
+  },
+  "cars_v4x/03593.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Beetle\"}"
+  },
+  "cars_v4x/03748.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle Turbo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volkswagen Beetle Turbo\"}"
+  },
+  "cars_v4x/04546.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Beetle\"}"
+  },
+  "cars_v4x/06462.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Beetle\"}"
+  },
+  "cars_v4x/06783.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle Turbo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Volkswagen Beetle Turbo\"\n}"
+  },
+  "cars_v4x/07551.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volkswagen Beetle\"}"
+  },
+  "cars_v4x/07634.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volkswagen Beetle\"}"
+  },
+  "cars_v4x/07659.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volkswagen Beetle\"}"
+  },
+  "cars_v4x/03555.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo V40"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volvo V40\"}"
+  },
+  "cars_v4x/05890.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo C30"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volvo C30\"}"
+  },
+  "cars_v4x/03613.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo 240"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volvo 240\"}"
+  },
+  "cars_v4x/05120.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo 240"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volvo 240\"}"
+  }
+}

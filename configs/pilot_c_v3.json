@@ -1,0 +1,67 @@
+{
+  "version": "pilot_c_v3",
+  "fixed_at_unix": 1796810889.639386,
+  "script_sha256": "c7df338eb14f03148f74c05e4cf0a2091dad5fb56b73e532a1e672ccb54652f9",
+  "description": "Pilot C, method v3: v2 name consolidation + a cosine (row-normalised) FiNDR classifier. No API.\n\nWhy (analysis of 09/12/2026, outputs/pilot_c_v3_analysis/):\n  * Oracle ceilings (labels used, analysis only), mean cACC gain over the 6 long-tail cells:\n    perfect merge of names by discovery-image class +2.86; perfect VLM names for every discovery\n    image +4.15. Image-verified merging (the idea proposed after v2) therefore cannot reach +3 on the\n    primary endpoint even if it were perfect, so it is not run.\n  * Upstream FiNDR does not normalise the mixed classifier rows alpha*text + (1-alpha)*mean(views)\n    (released eval.py). The norm of a row then depends on how many and how varied its discovery\n    images are, which the long-tailed sets make very uneven. On the development cells (Pets, Birds;\n    alpha kept at 0.7, not tuned) normalising the rows gave +0.7 to +2.4 cACC.\n\nMethod v3 (fixed in `plan`, written to configs/pilot_c_v3.json before v3 is scored on Pl@ntNet or the\nmedicinal plants): exactly v2 \"full\" (scripts/pilot_c_v2.py: v1 per-image names, since the multi-image\nmetadata matched v1 everywhere; lexical consolidation; the LLM groups already returned in\noutputs/pilot_c_v2/<dataset>/merge_call.json, applied as returned), then every classifier row is\nL2-normalised before the test images are scored. Nothing else changes (L/14 votes, B/16 features,\n10 augmentation seeds, alpha 0.7).\nPrimary endpoint as v2: mean cACC gain over FiNDR v1 on the 6 long-tail cells; passes if >= 3.0.\nAblation: normalisation alone (v1 names, no merge).\nDevelopment note: normalisation (alone) was tried on the 4 Pets/Birds cells before this protocol was\nfixed; Pl@ntNet and the medicinal plants are the confirmation cells.\n\nStages: plan, eval, report.",
+  "alpha": 0.7,
+  "threshold_cACC": 3.0,
+  "primary_cells": [
+    [
+      "pets",
+      "longtail"
+    ],
+    [
+      "pets",
+      "longtail_missing20"
+    ],
+    [
+      "birds",
+      "longtail"
+    ],
+    [
+      "birds",
+      "longtail_missing20"
+    ],
+    [
+      "plantnet",
+      "longtail"
+    ],
+    [
+      "vnmed",
+      "longtail"
+    ]
+  ],
+  "variants": {
+    "v1": [
+      false,
+      false
+    ],
+    "norm": [
+      false,
+      true
+    ],
+    "v2": [
+      true,
+      false
+    ],
+    "v3": [
+      true,
+      true
+    ]
+  },
+  "merge_calls_sha256": {
+    "pets": "933adbf75c9c16690101c87e578b08619d91d0b2e71af2ade79fe9aec4104361",
+    "birds": "4cac5bff5efa906dab40ac3f34874c0effee9d0c84cf2f587fad9f10ece8988a",
+    "plantnet": "35aaa48b9e2477a7c397c9f03bd44fa55c1ce59b9df60597a37b647384e75d20",
+    "vnmed": "8858e1e1b7c9c2aa8fdc0851b6cf51b63b85eb4e358e78a032b92d8b0a526837"
+  },
+  "v2_script_sha256": "5c1d2f0103fea17b38e45205828e3eddee270f2427ddd26ed210c1ac1d4f1b97",
+  "scored_before_fixing": {
+    "norm": [
+      "pets/longtail",
+      "pets/longtail_missing20",
+      "birds/longtail",
+      "birds/longtail_missing20"
+    ]
+  }
+}

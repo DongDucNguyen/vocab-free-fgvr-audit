@@ -1,0 +1,1242 @@
+{
+  "pilot_c_birds/10620": {
+    "raw_text": "{\"class_name\":\"Yellow-browed Warbler\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 12,
+      "total_tokens": 291,
+      "cost": 0.000216,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000216,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.2e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550875-LeCA1jCPgfk0Xn2qhEuV",
+    "seconds": 1.3006012439727783,
+    "sent_at_unix": 1796550874.7059748
+  },
+  "pilot_c_birds/10739": {
+    "raw_text": "{\"class_name\":\"Northern Waterthrush\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 10,
+      "total_tokens": 289,
+      "cost": 0.000214,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000214,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550876-YyShiL5MRzTF3hewhCIi",
+    "seconds": 1.0406317710876465,
+    "sent_at_unix": 1796550876.007564
+  },
+  "pilot_c_birds/10774": {
+    "raw_text": "{\"class_name\": \"Northern Waterthrush\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 351,
+      "completion_tokens": 11,
+      "total_tokens": 362,
+      "cost": 0.0002726,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002726,
+        "upstream_inference_prompt_cost": 0.0002616,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550877-nXFJwUiPS8ybs1CrTM1e",
+    "seconds": 1.194366216659546,
+    "sent_at_unix": 1796550877.0501883
+  },
+  "pilot_c_birds/10817": {
+    "raw_text": "{\"class_name\":\"Northern Waterthrush\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 203,
+      "completion_tokens": 10,
+      "total_tokens": 213,
+      "cost": 0.0001532,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001532,
+        "upstream_inference_prompt_cost": 0.0001432,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550878-Bkzl8QRegNkKoJ6WlAL9",
+    "seconds": 0.8530523777008057,
+    "sent_at_unix": 1796550878.2455866
+  },
+  "pilot_c_birds/11251": {
+    "raw_text": "{\n  \"class_name\": \"Downy Woodpecker\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 15,
+      "total_tokens": 294,
+      "cost": 0.000219,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000219,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550879-4E94aWOjEHb49LYfauJP",
+    "seconds": 1.0902364253997803,
+    "sent_at_unix": 1796550879.1006396
+  },
+  "pilot_c_birds/11326": {
+    "raw_text": "{\n    \"class_name\": \"Cactus Wren\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 159,
+      "completion_tokens": 14,
+      "total_tokens": 173,
+      "cost": 0.000122,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000122,
+        "upstream_inference_prompt_cost": 0.000108,
+        "upstream_inference_completions_cost": 1.4e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550880-Iyjl4a50tZ9CXD6N88YH",
+    "seconds": 1.0602052211761475,
+    "sent_at_unix": 1796550880.1928828
+  },
+  "pilot_c_birds/11616": {
+    "raw_text": "{\"class_name\": \"Rock Wren\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 10,
+      "total_tokens": 307,
+      "cost": 0.0002284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002284,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550881-zKypOtlq3A4JOf3taCuf",
+    "seconds": 0.9196274280548096,
+    "sent_at_unix": 1796550881.254095
+  },
+  "pilot_c_birds/11671": {
+    "raw_text": "{\"class_name\": \"House Wren\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 10,
+      "total_tokens": 307,
+      "cost": 0.0002284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002284,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550882-He2uyu9JbN9exWW1QuM3",
+    "seconds": 0.9959230422973633,
+    "sent_at_unix": 1796550882.1757145
+  },
+  "pilot_c_birds/1456": {
+    "raw_text": "{\"class_name\":\"Red-winged Blackbird\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 387,
+      "completion_tokens": 11,
+      "total_tokens": 398,
+      "cost": 0.0003014,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0003014,
+        "upstream_inference_prompt_cost": 0.0002904,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550883-Ics07LLMWhbxTvzbS3Vq",
+    "seconds": 1.1029469966888428,
+    "sent_at_unix": 1796550883.1726406
+  },
+  "pilot_c_birds/1749": {
+    "raw_text": "{\"class_name\":\"Gray Catbird\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 301,
+      "completion_tokens": 9,
+      "total_tokens": 310,
+      "cost": 0.0002306,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002306,
+        "upstream_inference_prompt_cost": 0.0002216,
+        "upstream_inference_completions_cost": 9e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550884-ntEc8PJyitjh8ptJ0rS3",
+    "seconds": 1.3146042823791504,
+    "sent_at_unix": 1796550884.2775872
+  },
+  "pilot_c_birds/2261": {
+    "raw_text": "{\n    \"class_name\": \"Western Wood-Pewee\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 15,
+      "total_tokens": 294,
+      "cost": 0.000219,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000219,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550886-2h4Y9fpkmxm4VU2aXg6u",
+    "seconds": 1.853586196899414,
+    "sent_at_unix": 1796550885.5941846
+  },
+  "pilot_c_birds/2642": {
+    "raw_text": "{\"class_name\":\"Gadwall\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 9,
+      "total_tokens": 324,
+      "cost": 0.0002418,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002418,
+        "upstream_inference_prompt_cost": 0.0002328,
+        "upstream_inference_completions_cost": 9e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550888-UAjuwx47tZrOyOnbcBH5",
+    "seconds": 1.0573506355285645,
+    "sent_at_unix": 1796550887.4497635
+  },
+  "pilot_c_birds/2903": {
+    "raw_text": "{\"class_name\":\"Black-necked Grebe\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 11,
+      "total_tokens": 326,
+      "cost": 0.0002438,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002438,
+        "upstream_inference_prompt_cost": 0.0002328,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550889-m407nLMWxiZ7vRfU4Ejz",
+    "seconds": 1.0522141456604004,
+    "sent_at_unix": 1796550888.5091057
+  },
+  "pilot_c_birds/2954": {
+    "raw_text": "{\"class_name\": \"Pied-billed Grebe\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 13,
+      "total_tokens": 310,
+      "cost": 0.0002314,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002314,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1.3e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550890-IAk5wFax054dmDAwv8vL",
+    "seconds": 1.251600742340088,
+    "sent_at_unix": 1796550889.5633204
+  },
+  "pilot_c_birds/3158": {
+    "raw_text": "{\"class_name\":\"Evening Grosbeak\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 11,
+      "total_tokens": 326,
+      "cost": 0.0002438,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002438,
+        "upstream_inference_prompt_cost": 0.0002328,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550891-aCZNCZUT1pgdKfXkuLje",
+    "seconds": 1.1880590915679932,
+    "sent_at_unix": 1796550890.815913
+  },
+  "pilot_c_birds/3320": {
+    "raw_text": "{\"class_name\":\"Common Murre\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 9,
+      "total_tokens": 324,
+      "cost": 0.0002418,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002418,
+        "upstream_inference_prompt_cost": 0.0002328,
+        "upstream_inference_completions_cost": 9e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550892-fb8MYjMHgwCSCBG4Ujwp",
+    "seconds": 1.1216731071472168,
+    "sent_at_unix": 1796550892.0059776
+  },
+  "pilot_c_birds/3887": {
+    "raw_text": "{\"class_name\":\"Anna's Hummingbird\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 11,
+      "total_tokens": 308,
+      "cost": 0.0002294,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002294,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550893-SQPlHKKpChwCGQwEypMq",
+    "seconds": 0.99607253074646,
+    "sent_at_unix": 1796550893.1296508
+  },
+  "pilot_c_birds/3932": {
+    "raw_text": "{\"class_name\": \"Ruby-throated Hummingbird\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 14,
+      "total_tokens": 311,
+      "cost": 0.0002324,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002324,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1.4e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550894-WIoQnX5ivNFqsBC3pORl",
+    "seconds": 1.089522361755371,
+    "sent_at_unix": 1796550894.127716
+  },
+  "pilot_c_birds/4091": {
+    "raw_text": "{\"class_name\": \"Great Skua\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 10,
+      "total_tokens": 289,
+      "cost": 0.000214,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000214,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550895-Ey0y1tLayBS38bLauXTb",
+    "seconds": 1.1666204929351807,
+    "sent_at_unix": 1796550895.2182388
+  },
+  "pilot_c_birds/5577": {
+    "raw_text": "{\"class_name\": \"Baltimore Oriole\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 11,
+      "total_tokens": 290,
+      "cost": 0.000215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000215,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550896-Rve54DNph9hXRyxAjfSd",
+    "seconds": 1.0296339988708496,
+    "sent_at_unix": 1796550896.3873687
+  },
+  "pilot_c_birds/5637": {
+    "raw_text": "{\"class_name\": \"Baltimore Oriole\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 11,
+      "total_tokens": 308,
+      "cost": 0.0002294,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002294,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550897-21qkf5xpTotUk3LfrZ1x",
+    "seconds": 1.0565929412841797,
+    "sent_at_unix": 1796550897.417995
+  },
+  "pilot_c_birds/5874": {
+    "raw_text": "{\"class_name\":\"American White Pelican\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 10,
+      "total_tokens": 289,
+      "cost": 0.000214,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000214,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550899-ru33RCjbEtVxwHvA9DpR",
+    "seconds": 1.0738439559936523,
+    "sent_at_unix": 1796550898.4755876
+  },
+  "pilot_c_birds/5963": {
+    "raw_text": "{\"class_name\": \"Eastern Wood-Pewee\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 12,
+      "total_tokens": 309,
+      "cost": 0.0002304,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002304,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1.2e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550900-nCUtQ7e2tk4YafF5rRwD",
+    "seconds": 1.0886156558990479,
+    "sent_at_unix": 1796550899.5514238
+  },
+  "pilot_c_birds/6169": {
+    "raw_text": "{\"class_name\": \"Tufted Puffin\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 13,
+      "total_tokens": 292,
+      "cost": 0.000217,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000217,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.3e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550901-PbXty8q2Dx9YsyIo8glr",
+    "seconds": 1.086519479751587,
+    "sent_at_unix": 1796550900.6420317
+  },
+  "pilot_c_birds/6181": {
+    "raw_text": "{\"class_name\": \"Tufted Puffin\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 351,
+      "completion_tokens": 13,
+      "total_tokens": 364,
+      "cost": 0.0002746,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002746,
+        "upstream_inference_prompt_cost": 0.0002616,
+        "upstream_inference_completions_cost": 1.3e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550902-BVTzPg3C0yf72dTE6tr5",
+    "seconds": 1.190122127532959,
+    "sent_at_unix": 1796550901.7305527
+  },
+  "pilot_c_birds/663": {
+    "raw_text": "{\"class_name\": \"Bobolink\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 10,
+      "total_tokens": 307,
+      "cost": 0.0002284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002284,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550903-fittbrtAHvtEfASQNL8R",
+    "seconds": 0.8955576419830322,
+    "sent_at_unix": 1796550902.9216816
+  },
+  "pilot_c_birds/6809": {
+    "raw_text": "{\"class_name\": \"Chipping Sparrow\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 11,
+      "total_tokens": 290,
+      "cost": 0.000215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000215,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550904-8ruZyHryPlmyX1goEexD",
+    "seconds": 1.3007564544677734,
+    "sent_at_unix": 1796550903.819743
+  },
+  "pilot_c_birds/7296": {
+    "raw_text": "{\"class_name\": \"Lincoln's Sparrow\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 12,
+      "total_tokens": 291,
+      "cost": 0.000216,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000216,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.2e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550905-dyTwVh51cdnF9KzGMF3c",
+    "seconds": 1.190263271331787,
+    "sent_at_unix": 1796550905.1235018
+  },
+  "pilot_c_birds/730": {
+    "raw_text": "{\"class_name\": \"Indigo Bunting\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 11,
+      "total_tokens": 290,
+      "cost": 0.000215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000215,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550906-Ice6V9qXVFCJFfnB9zgY",
+    "seconds": 1.5690739154815674,
+    "sent_at_unix": 1796550906.315765
+  },
+  "pilot_c_birds/7366": {
+    "raw_text": "{\"class_name\":\"Savannah Sparrow\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 11,
+      "total_tokens": 326,
+      "cost": 0.0002438,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002438,
+        "upstream_inference_prompt_cost": 0.0002328,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550908-3mOUwOLR7HqiBD8sexjm",
+    "seconds": 0.9933309555053711,
+    "sent_at_unix": 1796550907.887356
+  },
+  "pilot_c_birds/7525": {
+    "raw_text": "{\"class_name\":\"Song Sparrow\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 9,
+      "total_tokens": 288,
+      "cost": 0.000213,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000213,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 9e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550909-ODjVTCC6SLZzvg5Fh8tk",
+    "seconds": 1.1439719200134277,
+    "sent_at_unix": 1796550908.8826883
+  },
+  "pilot_c_birds/7528": {
+    "raw_text": "{\n  \"class_name\": \"Song Sparrow\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 13,
+      "total_tokens": 310,
+      "cost": 0.0002314,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002314,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1.3e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550910-RQizYthLDQvIatHJAuPQ",
+    "seconds": 1.4332616329193115,
+    "sent_at_unix": 1796550910.0296526
+  },
+  "pilot_c_birds/7554": {
+    "raw_text": "{\"class_name\": \"Song Sparrow\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 10,
+      "total_tokens": 325,
+      "cost": 0.0002428,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002428,
+        "upstream_inference_prompt_cost": 0.0002328,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550912-nQ57IYa22u3mIZ4HJnjJ",
+    "seconds": 1.2486298084259033,
+    "sent_at_unix": 1796550911.4649158
+  },
+  "pilot_c_birds/7699": {
+    "raw_text": "{\"class_name\":\"White-crowned Sparrow\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 11,
+      "total_tokens": 290,
+      "cost": 0.000215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000215,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550913-AH6UKm1tUjiJndC9satA",
+    "seconds": 1.1763529777526855,
+    "sent_at_unix": 1796550912.715145
+  },
+  "pilot_c_birds/7729": {
+    "raw_text": "{\n    \"class_name\": \"White-crowned Sparrow\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 333,
+      "completion_tokens": 15,
+      "total_tokens": 348,
+      "cost": 0.0002622,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002622,
+        "upstream_inference_prompt_cost": 0.0002472,
+        "upstream_inference_completions_cost": 1.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550914-D4AmKGOBlV9F6EjSfPkN",
+    "seconds": 1.2293148040771484,
+    "sent_at_unix": 1796550913.89349
+  },
+  "pilot_c_birds/798": {
+    "raw_text": "{\"class_name\":\"Painted Bunting\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 333,
+      "completion_tokens": 10,
+      "total_tokens": 343,
+      "cost": 0.0002572,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002572,
+        "upstream_inference_prompt_cost": 0.0002472,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550915-WkmQQ8f140yf3g2JrFFK",
+    "seconds": 1.0890815258026123,
+    "sent_at_unix": 1796550915.1258078
+  },
+  "pilot_c_birds/813": {
+    "raw_text": "{\n    \"class_name\": \"Painted Bunting\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 369,
+      "completion_tokens": 14,
+      "total_tokens": 383,
+      "cost": 0.00029,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.00029,
+        "upstream_inference_prompt_cost": 0.000276,
+        "upstream_inference_completions_cost": 1.4e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550916-nwk0thXgpnECK7BvMZ1L",
+    "seconds": 1.4482131004333496,
+    "sent_at_unix": 1796550916.216889
+  },
+  "pilot_c_birds/834": {
+    "raw_text": "{\"class_name\": \"Lazuli Bunting\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 12,
+      "total_tokens": 291,
+      "cost": 0.000216,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000216,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.2e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550918-DQSKes18rfVx0nZThLsk",
+    "seconds": 1.2562918663024902,
+    "sent_at_unix": 1796550917.66811
+  },
+  "pilot_c_birds/8970": {
+    "raw_text": "{\"class_name\":\"Blue-headed Vireo\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 243,
+      "completion_tokens": 11,
+      "total_tokens": 254,
+      "cost": 0.0001862,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001862,
+        "upstream_inference_prompt_cost": 0.0001752,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550919-hQLsP5c4WnPWt72IwiRw",
+    "seconds": 1.1055655479431152,
+    "sent_at_unix": 1796550918.926402
+  },
+  "pilot_c_birds/9002": {
+    "raw_text": "{\"class_name\": \"Red-eyed Vireo\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 12,
+      "total_tokens": 327,
+      "cost": 0.0002448,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002448,
+        "upstream_inference_prompt_cost": 0.0002328,
+        "upstream_inference_completions_cost": 1.2e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550920-be7k7h1pWKy68Y26xQBA",
+    "seconds": 1.1954162120819092,
+    "sent_at_unix": 1796550920.0339603
+  }
+}

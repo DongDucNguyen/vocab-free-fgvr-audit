@@ -1,0 +1,433 @@
+% NEXUS 2026 - Round 2 (Semi-final) presentation, Research Track (Table A). 5-7 min + 5 min Q&A.
+% Structure follows the Round-2 criteria for Table A: problem & objectives, literature, method, plan, contribution.
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs,amsmath,xcolor,url,tikz,array}
+\usetikzlibrary{positioning,arrows.meta}
+
+%---------------- colours (same as the figures) ----------------
+\definecolor{acc}{HTML}{1A5FAE}
+\definecolor{accm}{HTML}{257DE0}
+\definecolor{accl}{HTML}{E8F1FC}
+\definecolor{org}{HTML}{F47230}
+\definecolor{grn}{HTML}{00936E}
+\definecolor{ink}{HTML}{1F2933}
+\definecolor{mute}{HTML}{6B7785}
+\definecolor{rule}{HTML}{D5DCE4}
+
+%---------------- theme ----------------
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=ink}
+\setbeamercolor{structure}{fg=accm}
+\setbeamerfont{frametitle}{series=\bfseries,size=\large}
+\setbeamertemplate{itemize items}[circle]
+\setlength{\leftmargini}{1.2em}
+
+\newcommand{\sect}{}
+\newcommand{\setsect}[1]{\renewcommand{\sect}{#1}}
+\setbeamertemplate{frametitle}{%
+  \vspace{0.55em}%
+  {\scriptsize\color{accm}\bfseries\MakeUppercase{\sect}}\par\vspace{1pt}%
+  {\usebeamerfont{frametitle}\color{acc}\insertframetitle}\par\vspace{2pt}%
+  {\color{rule}\rule{\linewidth}{0.6pt}}}
+\setbeamertemplate{footline}{%
+  \begin{beamercolorbox}[wd=\paperwidth,ht=2.4ex,dp=1.2ex]{}%
+  \hspace{1.6em}\raisebox{-0.25ex}{\includegraphics[height=1.9ex]{logos/ptit_emblem.pdf}}\hspace{0.5em}{\tiny\color{mute}NEXUS 2026 \textbullet\ Student Research \& Innovation Forum \textbullet\ PTIT \textbullet\ Research Track (A)}%
+  \hfill{\tiny\color{mute}\insertframenumber\,/\,\inserttotalframenumber}\hspace{1.6em}%
+  \end{beamercolorbox}}
+\addtobeamertemplate{background canvas}{}{%
+  \begin{tikzpicture}[remember picture,overlay]
+  \fill[acc] (current page.north west) rectangle ([yshift=-3pt]current page.north east);
+  \end{tikzpicture}}
+
+\newcommand{\cacc}{cACC}
+\newcommand{\sacc}{sACC}
+\newcommand{\hl}[1]{{\color{acc}\bfseries #1}}
+\newcommand{\src}[1]{\par\vspace{2pt}{\tiny\color{mute}Source: #1}}
+\newcommand{\takeaway}[1]{%
+  \vfill\begin{tikzpicture}
+  \node[fill=accl,draw=accm,line width=0.6pt,rounded corners=2pt,inner sep=5pt,text width=0.94\textwidth,align=left]
+  {\small\textbf{\color{acc}Finding.}\ #1};
+  \end{tikzpicture}\vspace{2pt}}
+\newcommand{\badge}[2]{\tikz[baseline=(b.base)]\node[fill=#1,text=white,rounded corners=1.5pt,inner sep=1.8pt,font=\tiny\bfseries](b){#2};}
+
+\begin{document}
+
+%==================== 1. TITLE ====================
+{\setbeamertemplate{footline}{}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[acc] (current page.north west) rectangle ([yshift=-1.05cm]current page.north east);
+  \node[anchor=west,text=white,font=\small\bfseries] at ([xshift=0.9cm,yshift=-0.52cm]current page.north west)
+    {NEXUS 2026 \textbullet\ Student Research \& Innovation Forum};
+  \node[anchor=east,text=white,font=\scriptsize] at ([xshift=-0.9cm,yshift=-0.52cm]current page.north east)
+    {Round 2 (Semi-final) \textbullet\ Research Track (Table A)};
+  \fill[accl] (current page.south west) rectangle ([yshift=1.15cm]current page.south east);
+  \node[anchor=west,font=\scriptsize,text=ink] at ([xshift=0.9cm,yshift=0.58cm]current page.south west)
+    {Code, protocols and results: \url{https://github.com/DongDucNguyen/vocab-free-fgvr-audit}};
+  \node[anchor=east,font=\scriptsize,text=mute] at ([xshift=-0.9cm,yshift=0.58cm]current page.south east)
+    {December 2026};
+\end{tikzpicture}
+\vspace{1.0cm}
+
+\includegraphics[height=0.75cm]{logos/ptit_logo_full.pdf}
+\vspace{10pt}
+
+{\color{acc}\LARGE\bfseries What Does Vocabulary-Free Fine-Grained\\[2pt] Recognition Measure?\par}
+\vspace{6pt}
+{\color{ink}\large An Audit of Reproducibility, Name Metrics and Realistic Discovery\par}
+\vspace{14pt}
+{\normalsize\bfseries Duc Nguyen Dong \quad Nhu Quynh Le \quad Van Chien Dang\par}
+\vspace{2pt}
+{\small Supervisor: Dr. Thi Thuy Quynh Dao\par}
+\vspace{3pt}
+{\small Posts and Telecommunications Institute of Technology (PTIT), Hanoi, Vietnam\par}
+\vspace{8pt}
+{\scriptsize\color{mute}Research direction: Artificial Intelligence, Generative AI and Machine Learning Applications\par}
+\end{frame}}
+
+%==================== 2. PROBLEM ====================
+\setsect{Problem and objectives}
+\begin{frame}{Recognising fine-grained classes without a label list}
+\begin{columns}[T,onlytextwidth]
+\column{0.53\textwidth}
+\textbf{Task.} From a few \emph{unlabelled} images, a system must \hl{discover the class names} and then \hl{classify new images}.
+\vspace{6pt}
+
+\textbf{Why it matters.} Expert label lists are missing exactly where recognition is needed, e.g.\ \textbf{Vietnamese medicinal plants}.
+\vspace{6pt}
+
+\textbf{State of the art: FiNDR} (CVPR 2026) [1]
+\begin{itemize}\small
+\item a reasoning LMM (Qwen2.5-VL-72B) names every image,
+\item CLIP filters the names and classifies.
+\end{itemize}
+\column{0.43\textwidth}
+\vspace{2pt}
+\begin{tikzpicture}
+\node[fill=accl,rounded corners=3pt,inner sep=8pt,text width=0.92\linewidth,align=left]{%
+ {\scriptsize\color{mute}\bfseries HEADLINE CLAIM OF FINDR}\\[3pt]
+ {\color{acc}\large ``Surpasses zero-shot CLIP \emph{given the true class names}.''}};
+\end{tikzpicture}
+\vspace{10pt}
+
+{\small\textbf{Our objective.} Test whether this claim is \hl{reproducible}, \hl{correctly measured} and \hl{robust} outside the benchmark, with pre-registered, measurable criteria.}
+\end{columns}
+\end{frame}
+
+%==================== 3. RQs ====================
+\setsect{Problem and objectives}
+\begin{frame}{Research questions and measurable objectives}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}m{0.06\textwidth}>{\raggedright\arraybackslash}m{0.40\textwidth}>{\raggedright\arraybackslash}m{0.26\textwidth}>{\raggedright\arraybackslash}m{0.20\textwidth}@{}}
+\toprule
+ & \textbf{Question} & \textbf{Measure} & \textbf{Criterion (fixed in advance)} \\
+\midrule
+\hl{RQ1} & Does FiNDR \textbf{reproduce} when the LMM is actually re-run? & cACC, 5 datasets, 3 complete re-runs & within $\pm$1.5 of the paper \\
+\hl{RQ2} & Does \sacc{} measure naming, or penalise \textbf{synonyms}? & multi-name \& hierarchical scores & 95\% bootstrap CI \\
+\hl{RQ3} & Does it survive \textbf{realistic discovery} and an \textbf{unfamiliar domain}? & cACC loss, long-tail / 20\% classes unseen & loss vs.\ balanced \\
+\hl{RQ4} & Can a \textbf{pre-registered fix} recover the loss? & gain on never-seen cells & v1--v4: mean $\ge +3$; v5: every cell $\ge 0$; v6: both \\
+\bottomrule
+\end{tabular}
+\vspace{8pt}
+
+{\footnotesize cACC: Hungarian-matched clustering accuracy. sACC: Sentence-BERT similarity between predicted and true name (as in FiNDR).}
+\end{frame}
+
+%==================== 4. LITERATURE ====================
+\setsect{Literature review and research gap}
+\begin{frame}{From fixed vocabularies to vocabulary-free recognition}
+\begin{columns}[T,onlytextwidth]
+\column{0.55\textwidth}
+\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Method} & \textbf{How names are found} & \textbf{Venue} \\
+\midrule
+CLIP [2] & given by an expert & ICML'21 \\
+CaSED [3] & retrieved from a text corpus & NeurIPS'23 \\
+FineR [4] & LLM reasons over attributes & ICLR'24 \\
+E-FineR [5] & + class-specific context & ICCVW'25 \\
+\textbf{FiNDR} [1] & \textbf{LMM names each image} & \textbf{CVPR'26} \\
+\bottomrule
+\end{tabular}
+\vspace{6pt}
+
+{\footnotesize All are evaluated on 5 benchmarks with 3 discovery images per class, using cACC and sACC.}
+\column{0.41\textwidth}
+\textbf{\color{org}Research gap}
+\begin{enumerate}\small
+\item[(a)] No reproduction with \textbf{fresh} LMM outputs (providers, quantisation, sampling change).
+\item[(b)] sACC never tested against \textbf{synonyms} (\emph{Helianthus annuus} vs.\ \emph{sunflower}).
+\item[(c)] Discovery sets are \textbf{balanced and complete}: they leak the number of classes.
+\item[(d)] No test on an \textbf{unfamiliar domain}.
+\end{enumerate}
+\end{columns}
+\end{frame}
+
+%==================== 5. METHOD ====================
+\setsect{Methodology}
+\begin{frame}{Pipeline, data and experimental design}
+\centering
+\begin{tikzpicture}[
+  box/.style={draw=accm,fill=accl,rounded corners=2pt,font=\scriptsize,align=center,minimum height=0.9cm,text width=2.05cm},
+  aud/.style={fill=org,text=white,rounded corners=1.5pt,font=\tiny\bfseries,inner sep=2pt},
+  arr/.style={-{Stealth[length=4pt]},accm,line width=0.8pt}]
+\node[box](d){Unlabelled\\discovery images};
+\node[box,right=0.45cm of d](m){LMM metadata\\(category / expert)};
+\node[box,right=0.45cm of m](n){LMM names\\every image};
+\node[box,right=0.45cm of n](v){CLIP L/14 votes\\$\rightarrow$ vocabulary};
+\node[box,right=0.45cm of v](c){CLIP B/16 text+image\\prototypes $\rightarrow$ test};
+\draw[arr](d)--(m);\draw[arr](m)--(n);\draw[arr](n)--(v);\draw[arr](v)--(c);
+\node[aud,above=2pt of d]{RQ3: long-tail, 20\% unseen};
+\node[aud,above=2pt of m]{RQ1: 3 re-runs};
+\node[aud,above=2pt of n]{RQ2: synonym metrics};
+\node[aud,above=2pt of c]{RQ4: fixes v1--v6};
+\end{tikzpicture}
+\vspace{6pt}
+\raggedright
+
+\begin{columns}[T,onlytextwidth]
+\column{0.48\textwidth}
+\textbf{Data}\par\vspace{2pt}
+\scriptsize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Dataset & Classes & Test images \\
+\midrule
+CUB Birds / Oxford Pets & 200 / 37 & 5,794 / 3,669 \\
+Stanford Dogs / Cars & 120 / 196 & 8,580 / 8,041 \\
+Flowers-102 & 102 & 6,149 \\
+Viet Medi Species [6] / Pl@ntNet & 100 / 100 & 4,577 / 3,857 \\
+Aircraft / Food-101 (v5 test) & 100 / 101 & 3,333 / 5,050 \\
+Viet Medi 2 / DTD (v6 test) & 100 / 47 & 4,840 / 1,880 \\
+\bottomrule
+\end{tabular}
+\column{0.48\textwidth}
+\textbf{Design}\par\vspace{2pt}
+\footnotesize
+\begin{itemize}
+\item Released code (commit \texttt{93ca20b}); identical predictions on all 3,669 Pets test images.
+\item \textbf{Pre-registration}: each protocol frozen with the SHA-256 of its code \emph{before} test data are opened.
+\item Development and confirmation cells kept apart; 10 seeds; paired bootstrap CIs.
+\item $>$8,200 LMM calls, US\$5; 1 local GPU.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+%==================== 6. RQ1 ====================
+\setsect{Results \textbullet\ RQ1 reproducibility}
+\begin{frame}{FiNDR reproduces, except for one fragile step}
+\begin{columns}[c,onlytextwidth]
+\column{0.50\textwidth}
+\includegraphics[width=\linewidth]{../paper/figures/fig_repeats.pdf}
+\src{our experiments, 3 complete re-runs of the naming step.}
+\vspace{6pt}
+
+\scriptsize
+\begin{tabular}{@{}lccc@{}}
+\toprule
+cACC & Paper & Fresh LMM & \\
+\midrule
+Birds & 58.8 & 58.01 $\pm$ 0.21 & \badge{grn}{PASS} \\
+Dogs & 58.1 & 58.07 & \badge{grn}{PASS} \\
+Pets & 86.5 & 80.40 $\pm$ 1.16 & \badge{org}{FAIL} \\
+\bottomrule
+\end{tabular}
+\column{0.46\textwidth}
+\small
+\begin{itemize}
+\item Within $\pm$1.5 on \textbf{Birds, Dogs, Cars, Flowers}.
+\item \textbf{Pets fails in 3/3 re-runs}: the automatic metadata says ``animal / species'' $\rightarrow$ names like \emph{Felis catus}.
+\item Two issues in released artifacts:
+  \begin{itemize}\footnotesize
+  \item Birds discovery images are \textbf{CUB test images};
+  \item a \textbf{Cars label shift} corrupts the published sACC.
+  \end{itemize}
+\end{itemize}
+\end{columns}
+\takeaway{Run-to-run noise is small (SD $\le$ 1.2); the real risk is the \textbf{metadata prompt}.}
+\end{frame}
+
+%==================== 7. RQ2 ====================
+\setsect{Results \textbullet\ RQ2 metric validity}
+\begin{frame}{sACC confuses synonyms with errors}
+\begin{columns}[c,onlytextwidth]
+\column{0.50\textwidth}
+\includegraphics[width=\linewidth]{../paper/figures/fig_metric_gap.pdf}
+\src{our experiments; error bars = 95\% paired bootstrap CI.}
+\column{0.46\textwidth}
+\small
+\begin{itemize}
+\item Reviewed synonym lists: Flowers (481 names), Cars (196 classes).
+\item \textbf{Flowers}: gap \hl{21.2 $\rightarrow$ 2.4} points; hierarchical score: \textbf{no difference} ($-0.2$ [$-1.5$, 1.0]).
+\item \textbf{Cars}: gap is \textbf{real}, 5.7--6.6 points, at the model-year level.
+\item 9 Flowers-102 classes show the wrong plant (9.6\% of test images).
+\end{itemize}
+\end{columns}
+\takeaway{On Flowers the ``naming gap'' is mostly a \textbf{metric artifact}; on Cars it is genuine.}
+\end{frame}
+
+%==================== 8. RQ3 ====================
+\setsect{Results \textbullet\ RQ3 realistic discovery}
+\begin{frame}{Realistic discovery costs up to 13 points}
+\begin{columns}[c,onlytextwidth]
+\column{0.50\textwidth}
+\includegraphics[width=0.86\linewidth]{../paper/figures/fig_settings.pdf}
+\src{our experiments; every setting re-runs the LMM.}
+\column{0.46\textwidth}
+\small
+\begin{itemize}
+\item 20\% of classes unseen: \hl{$-$6 to $-$13} cACC on every dataset.
+\item Long tail alone: up to $-$3.4 (head classes produce stray names).
+\item \textbf{Vietnamese medicinal plants} (100 species):
+  \begin{itemize}\footnotesize
+  \item CLIP with true Latin names: 21.8\% top-1;
+  \item LMM names only \textbf{16\%} of images correctly;
+  \item Pl@ntNet control: 31\% $\rightarrow$ the gap is \emph{unfamiliarity}.
+  \end{itemize}
+\end{itemize}
+\end{columns}
+\takeaway{The benchmark hides a large error source: \textbf{which classes are in the discovery set}.}
+\end{frame}
+
+%==================== 9. RQ4 ====================
+\setsect{Results \textbullet\ RQ4 pre-registered fixes}
+\begin{frame}{A repair confirmed on data never seen before}
+\begin{columns}[T,onlytextwidth]
+\column{0.50\textwidth}
+\scriptsize
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Fix (confirmation cells) & Gain & Worst \\
+\midrule
+v1 metadata via CLIP & $\le 0$ & \\
+v2 name merging & +0.82 & \\
+v3 + normalised prototypes & +1.84 & \\
+v4 + refinement (Flowers, plants) & {\color{grn}+4.18} & +2.68 \\
+v4 frozen (Cars, Dogs) & {\color{org}$-$0.01} & $-$1.97 \\
+v5 anchor 0.7 (Aircraft, Food-101) & {\color{grn}+3.25} & +0.64 \\
+\textbf{v6 + TransCLIP (Viet Medi 2, DTD)} & \textbf{\color{grn}+4.58} & \textbf{+3.65} \\
+\bottomrule
+\end{tabular}
+\src{gain in cACC over FiNDR with the same LMM names; protocol frozen before the data were opened.}
+\column{0.46\textwidth}
+\small
+\begin{itemize}
+\item v5 vs.\ the published transductive method \textbf{TransCLIP} [NeurIPS'24]: TransCLIP wins on \hl{48/49 cells}.
+\item \textbf{v6} = FiNDR names + merge + TransCLIP, \textbf{no tuned constant}; every seed positive (lowest +3.24).
+\item 49 cells, 2 backbones, 3 LMM runs, FiNDR's own setting: \textbf{48/49 positive}; \textbf{49/49} without the LLM merge.
+\end{itemize}
+\end{columns}
+\takeaway{About 4 of the up to 13 lost points are recovered \textbf{without labels}; the method is \textbf{transductive}.}
+\end{frame}
+
+%==================== 9b. WHY ====================
+\setsect{Results \textbullet\ RQ4 where transduction is safe}
+\begin{frame}{Transduction must stay tied to the text}
+\includegraphics[width=\linewidth,height=0.42\textheight,keepaspectratio]{../paper/figures/fig_v6_cells.pdf}
+\src{all 49 cells, CLIP B/16, 10 seeds; bars clipped at $-6$; dots: v6 without the LLM merge (all $>0$).}
+\vspace{2pt}
+\begin{columns}[T,onlytextwidth]
+\column{0.48\textwidth}
+\footnotesize
+Anchored step $c_j \leftarrow \mathrm{normalize}(a\,c_j^0 + (1-a)\,m_j)$:
+\[ \angle(c_j, c_j^0) \le \arcsin\tfrac{1-a}{a} \quad (a>\tfrac12) \]
+$a{=}0.7$: $\le 25.4^\circ$; $a{=}0.5$ (v4): $90^\circ$,\\ any image cluster can capture a prototype.
+\column{0.48\textwidth}
+\footnotesize
+\begin{itemize}
+\item k-means on test images: worse on \hl{41/49} cells (Dogs $-35$).
+\item v4 gain follows cluster quality ($r=0.76$).
+\item TransCLIP: KL term to the text predictions.
+\item 1 failure: LLM merged 46 breeds into ``cat''/``dog''.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+%==================== 10. CONTRIBUTIONS ====================
+\setsect{Contributions and conclusion}
+\begin{frame}{Contributions and preliminary conclusion}
+\begin{columns}[T,onlytextwidth]
+\column{0.52\textwidth}
+\textbf{Contributions}
+\begin{enumerate}\small
+\item \textbf{Independent audit} of the state of the art on all 5 benchmarks, with LMM re-runs; 2 data issues found.
+\item \textbf{Synonym-aware and hierarchical} name metrics with reviewed lists.
+\item \textbf{Realistic-discovery benchmark} + Vietnamese plant domain.
+\item \textbf{Pre-registered repair (v6)} confirmed on 2 new datasets, with an explanation of when transduction is safe.
+\end{enumerate}
+\vspace{4pt}
+\textbf{Conclusion.} {\small FiNDR's numbers reproduce, but rest on a \hl{fragile metadata prompt}, a \hl{metric that punishes synonyms} and an \hl{unrealistic discovery set}.}
+\column{0.44\textwidth}
+\small
+\badge{grn}{ACHIEVED}\par\vspace{2pt}
+\begin{itemize}\footnotesize
+\item All experiments for RQ1--RQ4; v6 confirmed on Viet Medi 2, DTD; 49 cells, 2 backbones
+\item Paper draft (ICCV format), public repository
+\end{itemize}
+\vspace{4pt}
+\badge{org}{EXPECTED}\par\vspace{2pt}
+\begin{itemize}\footnotesize
+\item Confirm the merge guard; a 2nd LMM family
+\item Expert check of the synonym lists
+\end{itemize}
+\vspace{4pt}
+\textbf{\footnotesize Limitations.} {\footnotesize One LMM provider (FP8); no domain experts; synonym review drafted by an LLM and checked by the team.}
+\end{columns}
+\end{frame}
+
+%==================== 11. PLAN ====================
+\setsect{Plan}
+\begin{frame}{Plan until the Final}
+\vfill
+\small
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{@{}p{0.17\textwidth}p{0.50\textwidth}p{0.27\textwidth}@{}}
+\toprule
+\textbf{When} & \textbf{Task} & \textbf{Deliverable} \\
+\midrule
+18--19 Dec & Rehearsal & -- \\
+21--23 Dec & Announcement of the finalists & -- \\
+Until the Final & Confirm the LLM-merge guard on a fresh dataset & v6 section of the paper \\
+Until the Final & Full paper (6--10 pages), 200--300-word abstract, A1 poster, 8--10-minute talk & Final materials \\
+After the competition & 2nd LMM family; expert check of synonym lists; submission (ICCV 2027 or TMLR) & Paper submission \\
+\bottomrule
+\end{tabular}
+\vspace{10pt}
+
+{\footnotesize\color{mute}Final-round requirements (Table A): research paper, 200--300-word abstract, A1 poster, slides; 8--10-minute talk in English.}
+\vfill
+\end{frame}
+
+%==================== 12. THANKS ====================
+\setsect{}
+\begin{frame}{Thank you}
+\begin{columns}[T,onlytextwidth]
+\column{0.46\textwidth}
+\vspace{8pt}
+{\color{acc}\Large\bfseries Questions?\par}
+\vspace{8pt}
+{\footnotesize\bfseries Duc Nguyen Dong, Nhu Quynh Le,\\ Van Chien Dang\par}{\footnotesize Supervisor: Dr. Thi Thuy Quynh Dao\par}{\footnotesize\vspace{2pt}
+Posts and Telecommunications Institute of Technology (PTIT), Hanoi\par}
+\vspace{8pt}
+{\scriptsize Code, protocols, results and logs:\\ \url{https://github.com/DongDucNguyen/vocab-free-fgvr-audit}\par}
+\column{0.52\textwidth}
+\textbf{\small Key references}\par\vspace{3pt}
+\tiny
+\begin{enumerate}
+\item[{[1]}] D. Demidov \emph{et al.}, ``Thinking beyond labels: Vocabulary-free fine-grained recognition using reasoning-augmented LMMs,'' CVPR, 2026.
+\item[{[2]}] A. Radford \emph{et al.}, ``Learning transferable visual models from natural language supervision,'' ICML, 2021.
+\item[{[3]}] A. Conti \emph{et al.}, ``Vocabulary-free image classification,'' NeurIPS, 2023.
+\item[{[4]}] M. Liu \emph{et al.}, ``Democratizing fine-grained visual recognition with large language models,'' ICLR, 2024.
+\item[{[5]}] D. Demidov \emph{et al.}, ``Vocabulary-free fine-grained visual recognition via enriched contextually grounded vision-language model,'' ICCV Workshops, 2025.
+\item[{[6]}] T. P. Tran \emph{et al.}, ``Viet Medi Species 2026: A web-accessible multilingual dataset for Vietnamese medicinal biodiversity,'' WWW Companion, 2026.
+\end{enumerate}
+\end{columns}
+\end{frame}
+
+\end{document}

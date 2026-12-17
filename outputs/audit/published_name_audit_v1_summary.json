@@ -1,0 +1,80 @@
+{
+  "method": "Semantic audit of the author-published Qwen names (Pets 111, Birds 600 discovery images).\n\nFills the `pending` rows of outputs/audit/*_published_name_review.csv into new files\n(*_published_name_audit_v1.csv); the original review CSVs are not modified.\n\nCategories (judged from names only, not by looking at the image):\n  dung        same name up to spelling/possessive/format, or with a generic word added\n              (\"Cat\", \"Dog\", \"Duck\", sex/age qualifier) or the full official breed name\n  dong_nghia  a different accepted name for the same taxon/breed (regional, older,\n              scientific or more complete English name)\n  rong_hon    correct but less specific than the ground-truth class (e.g. \"Domestic Cat\")\n  sai         a different breed/species, or a name that does not appear to exist\n  chua_ro     cannot be settled from names alone (GT is a genus, or the two names were\n              one species under older taxonomy); needs the image or an expert\nLabels were assigned by Claude (AI) from general taxonomic knowledge and must be\nspot-checked by a person before publication.",
+  "labeler": "Claude (AI), names only, needs human spot-check",
+  "datasets": {
+    "pets": {
+      "images": 111,
+      "source_sha256": "35c6f1d2cd475a10729066bf41285cba8a075c9423882fbe0dbe05c8d9de6fec",
+      "output": "outputs\\audit\\pets_published_name_audit_v1.csv",
+      "categories": {
+        "dung": {
+          "images": 84,
+          "percent": 75.67567567567568,
+          "mean_sbert_cosine": 0.9249111193986166
+        },
+        "dong_nghia": {
+          "images": 0,
+          "percent": 0.0,
+          "mean_sbert_cosine": null
+        },
+        "rong_hon": {
+          "images": 4,
+          "percent": 3.6036036036036037,
+          "mean_sbert_cosine": 0.25880593806505203
+        },
+        "sai": {
+          "images": 21,
+          "percent": 18.91891891891892,
+          "mean_sbert_cosine": 0.5300678057329995
+        },
+        "chua_ro": {
+          "images": 2,
+          "percent": 1.8018018018018018,
+          "mean_sbert_cosine": 0.9336389303207397
+        }
+      },
+      "strict_correct_percent": 75.67567567567568,
+      "correct_or_synonym_percent": 75.67567567567568,
+      "exact_normalized_match_percent": 50.450450450450454,
+      "mean_sbert_cosine_all": 0.8263612612612612,
+      "nonexistent_name_images": 0
+    },
+    "birds": {
+      "images": 600,
+      "source_sha256": "3c1a5eacc9e76ad15b32fa5293f57f1bb5ecbee751b58be4d893eca5bed23d95",
+      "output": "outputs\\audit\\birds_published_name_audit_v1.csv",
+      "categories": {
+        "dung": {
+          "images": 307,
+          "percent": 51.166666666666664,
+          "mean_sbert_cosine": 0.9804791763473412
+        },
+        "dong_nghia": {
+          "images": 24,
+          "percent": 4.0,
+          "mean_sbert_cosine": 0.7487825856854519
+        },
+        "rong_hon": {
+          "images": 5,
+          "percent": 0.8333333333333334,
+          "mean_sbert_cosine": 0.7415603518486023
+        },
+        "sai": {
+          "images": 256,
+          "percent": 42.666666666666664,
+          "mean_sbert_cosine": 0.5929502645740286
+        },
+        "chua_ro": {
+          "images": 8,
+          "percent": 1.3333333333333333,
+          "mean_sbert_cosine": 0.6590203903615475
+        }
+      },
+      "strict_correct_percent": 51.166666666666664,
+      "correct_or_synonym_percent": 55.166666666666664,
+      "exact_normalized_match_percent": 47.333333333333336,
+      "mean_sbert_cosine_all": 0.7995901666666666,
+      "nonexistent_name_images": 6
+    }
+  }
+}

@@ -1,0 +1,1311 @@
+{
+  "names": [
+    "Acacia auriculiformis",
+    "Acacia dealbata",
+    "Acalypha wilkesiana",
+    "Acanthus mollis",
+    "Acer negundo",
+    "Actaea simplex",
+    "Adiantum",
+    "Adiantum capillus-veneris",
+    "Adiantum raddianum",
+    "Ailanthus altissima",
+    "Albizia julibrissin",
+    "Aleurites moluccanus",
+    "Allium schoenoprasum",
+    "Allium tuberosum",
+    "Alpinia zerumbet",
+    "Amaranthus caudatus",
+    "Amaranthus viridis",
+    "Angelica archangelica",
+    "Annona muricata",
+    "Arctostaphylos uva-ursi",
+    "Aristolochia littoralis",
+    "Artemisia vulgaris",
+    "Arum italicum",
+    "Asarum europaeum",
+    "Asclepias curassavica",
+    "Asclepias tuberosa",
+    "Asparagus horridus",
+    "Asparagus officinalis",
+    "Asplenium",
+    "Asplenium adiantum-nigrum",
+    "Asplenium nidus",
+    "Asplenium trichomanes",
+    "Asystasia intrusa",
+    "Atriplex portulacoides",
+    "Aucuba japonica",
+    "Avicennia marina",
+    "Azolla filiculoides",
+    "Bactris gasipaes",
+    "Bamboo",
+    "Bambusa vulgaris",
+    "Banana",
+    "Bauhinia purpurea",
+    "Bearberry",
+    "Betula pendula",
+    "Bidens alba",
+    "Bidens bipinnata",
+    "Birds-foot Trefoil",
+    "Bletilla striata",
+    "Bombax ceiba",
+    "Breadfruit",
+    "Bryophyllum pinnatum",
+    "Buckwheat",
+    "Bulbine frutescens",
+    "Cabomba caroliniana",
+    "Calabash Tree",
+    "Calanthe discolor",
+    "Calotropis gigantea",
+    "Camellia japonica",
+    "Campsis radicans",
+    "Canna indica",
+    "Carica papaya",
+    "Carissa carandas",
+    "Carissa ovata",
+    "Carya ovata",
+    "Cassia fistula",
+    "Catasetum integerrimum",
+    "Cayratia japonica",
+    "Ceiba pentandra",
+    "Ceiba speciosa",
+    "Ceratophyllum demersum",
+    "Ceratopteris thalictroides",
+    "Cercis canadensis",
+    "Cestrum nocturnum",
+    "Chamaecytisus palmensis",
+    "Chenopodium album",
+    "Chicory",
+    "Chives",
+    "Cichorium intybus",
+    "Cinnamomum camphora",
+    "Cirsium vulgare",
+    "Cissampelos pareira",
+    "Cissus rotundifolia",
+    "Coconut",
+    "Coelogyne cristata",
+    "Coffea arabica",
+    "Coffee arabica",
+    "Commelina erecta",
+    "Common Purslane",
+    "Coprosma robusta",
+    "Cordyline fruticosa",
+    "Corn",
+    "Cornus canadensis",
+    "Corydalis lutea",
+    "Cotoneaster franchetii",
+    "Cotoneaster horizontalis",
+    "Cotyledon tomentosa",
+    "Couroupita guianensis",
+    "Cow parsnip",
+    "Crotalaria juncea",
+    "Cyclamen persicum",
+    "Cynanchum acutum",
+    "Cyperus alternifolius",
+    "Cyperus esculentus",
+    "Cyperus rotundus",
+    "Dandelion",
+    "Debregeasia longifolia",
+    "Debregeasia orientalis",
+    "Dendrobium",
+    "Desert Moss",
+    "Dolichos lablab",
+    "Dryopteris erythrosora",
+    "Duchesnea indica",
+    "Duranta repens",
+    "Durio zibethinus",
+    "Elaphoglossum",
+    "Elodea canadensis",
+    "Elymus repens",
+    "English Ivy",
+    "Ephedra distachya",
+    "Epiphyllum oxypetalum",
+    "Epipremnum aureum",
+    "Equisetum arvense",
+    "Equisetum fluviatile",
+    "Eucalyptus",
+    "Eulophia petersii",
+    "Eupatorium cannabinum",
+    "Euphorbia cyathophora",
+    "Euphorbia heterophylla",
+    "Euphorbia milii",
+    "Fagopyrum esculentum",
+    "Fatsia japonica",
+    "Fern",
+    "Ficus benjamini",
+    "Ficus carica",
+    "Ficus elastica",
+    "Ficus lyrata",
+    "Ficus microcarpa",
+    "Ficus pumila",
+    "Ficus religiosa",
+    "Flame Tree",
+    "Foeniculum vulgare",
+    "Fraxinus excelsior",
+    "Freesia",
+    "Freesia leichtlinii",
+    "Fucus vesiculosus",
+    "Gladiolus carneus",
+    "Goodyera procera",
+    "Goodyera pubescens",
+    "Gymnostachyum wightianum",
+    "Hawkbit",
+    "Hawkweed",
+    "Heartleaf",
+    "Heartleaf Philodendron",
+    "Hedera helix",
+    "Hedychium coronarium",
+    "Hippobroma longiflora",
+    "Hornwort",
+    "Horsetail",
+    "Hoya carnosa",
+    "Hoya kerrii",
+    "Humulus lupulus",
+    "Hymenocallis littoralis",
+    "Hypecoum procumbens",
+    "Hypoestes aristata",
+    "Ilex aquifolium",
+    "Impatiens noli-tangere",
+    "Ipomoea aquatica",
+    "Ipomoea batatas",
+    "Ipomoea hederacea",
+    "Ipomoea nil",
+    "Ipomoea obscura",
+    "Isoetes echinospora",
+    "Japanese knotweed",
+    "Kalanchoe pinnata",
+    "Lachenalia bulbifera",
+    "Lachnocaulon anceps",
+    "Lagarosiphon major",
+    "Lamium purpureum",
+    "Lampranthus spectabilis",
+    "Laurus nobilis",
+    "Lavandula stoechas",
+    "Lemna minor",
+    "Liatris spicata",
+    "Licuala",
+    "Ligustrum lucidum",
+    "Lily",
+    "Linaria vulgaris",
+    "Linum bienne",
+    "Linum perenne",
+    "Linum usitatissimum",
+    "Liparis reflexa",
+    "Lithospermum officinale",
+    "Lomandra longifolia",
+    "Lonicera sempervirens",
+    "Lysimachia clethroides",
+    "Lysimachia nummularia",
+    "Magnolia champaca",
+    "Mahonia japonica",
+    "Maize",
+    "Mangifera indica",
+    "Marsilea drummondii",
+    "Mentha spicata",
+    "Miscanthus sinensis",
+    "Moss",
+    "Murdannia keisak",
+    "Murraya paniculata",
+    "Myriophyllum spicatum",
+    "No Plant Species Present",
+    "Oenanthe javanica",
+    "Ophiopogon japonicus",
+    "Ophiorrhiza japonica",
+    "Orchid",
+    "Orostachys malacophylla",
+    "Panicum amarum",
+    "Parkia speciosa",
+    "Peach",
+    "Pennisetum alopecuroides",
+    "Pennisetum purpureum",
+    "Pentas lanceolata",
+    "Persicaria bistorta",
+    "Petunia integrifolia",
+    "Phalaris arundinacea",
+    "Phoenix canariensis",
+    "Photinia fraserei",
+    "Pilea cadierei",
+    "Pinus massoniana",
+    "Pinus radiata",
+    "Pinus sp.",
+    "Pinus sylvestris",
+    "Pinus taeda",
+    "Piper betle",
+    "Piper nigrum",
+    "Plantago major",
+    "Platanus occidentalis",
+    "Plectranthus ecklonii",
+    "Polypodium glycyrrhiza",
+    "Polypodium vulgare",
+    "Polystichum setiferum",
+    "Portulaca oleracea",
+    "Portulaca umbraticola",
+    "Potentilla indica",
+    "Pothos",
+    "Prunus persica",
+    "Pteridium aquilinum",
+    "Purslane",
+    "Pyrostegia venusta",
+    "Queen Annes Lace",
+    "Quercus",
+    "Quercus ilex",
+    "Quercus robur",
+    "Quercus virginiana",
+    "Red Sandalwood",
+    "Robinia pseudoacacia",
+    "Rosa multiflora",
+    "Rosemary",
+    "Rosmarinus officinalis",
+    "Sabal palmetto",
+    "Salvia officinalis",
+    "Sambucus",
+    "Scaevola taccada",
+    "Schima wallichii",
+    "Sedum rubrotinctum",
+    "Sedum sarmentosum",
+    "Selaginella",
+    "Selaginella apoda",
+    "Selaginella kraussiana",
+    "Selaginella selaginoides",
+    "Selaginella tamariscina",
+    "Selaginella uncinata",
+    "Silene vulgaris",
+    "Smilax",
+    "Smilax bona-nox",
+    "Smilax glyciphylla",
+    "Smilax riparia",
+    "Solanum betaceum",
+    "Solanum dulcamara",
+    "Solanum rostratum",
+    "Spinach",
+    "Spiranthes sinensis",
+    "Spirogyra",
+    "Stephanotis floribunda",
+    "Stevia rebaudiana",
+    "Stinging nettle",
+    "Stolonifera",
+    "Surinam cherry",
+    "Sweet potato",
+    "Syzygium cumini",
+    "Syzygium samarangense",
+    "Tagetes erecta",
+    "Taraxacum officinale",
+    "Terminalia catappa",
+    "Thlaspi arvense",
+    "Toxicodendron radicans",
+    "Trachycarpus fortunei",
+    "Triclemis affinis",
+    "Trifolium repens",
+    "Unknown",
+    "Utricularia bisquamata",
+    "Utricularia gibba",
+    "Utricularia vulgaris",
+    "Vigna unguiculata",
+    "Viola cornuta",
+    "Viola odorata",
+    "Viola philippica",
+    "Viola riviniana",
+    "Viola sororia",
+    "Virginia creeper",
+    "Water fern",
+    "Wheat",
+    "White Snakeroot",
+    "Yellow Pansy",
+    "Yucca filamentosa",
+    "Zea mays"
+  ],
+  "prompt": "Below is a list of names of plant species, produced by an automatic system. Some entries may be different names for the same species: spelling variants, synonyms, a common name and a scientific name, or a name with and without an extra word such as the category.\n\nGroup together only names that refer to exactly the same species. Do not group names of different species, even very similar or closely related ones.\n\nReturn only a JSON object {\"groups\": [[\"name\", \"name\"], ...]} that lists only groups of two or more names, with every name copied exactly from the list. No other text.\n\nNames:\nAcacia auriculiformis\nAcacia dealbata\nAcalypha wilkesiana\nAcanthus mollis\nAcer negundo\nActaea simplex\nAdiantum\nAdiantum capillus-veneris\nAdiantum raddianum\nAilanthus altissima\nAlbizia julibrissin\nAleurites moluccanus\nAllium schoenoprasum\nAllium tuberosum\nAlpinia zerumbet\nAmaranthus caudatus\nAmaranthus viridis\nAngelica archangelica\nAnnona muricata\nArctostaphylos uva-ursi\nAristolochia littoralis\nArtemisia vulgaris\nArum italicum\nAsarum europaeum\nAsclepias curassavica\nAsclepias tuberosa\nAsparagus horridus\nAsparagus officinalis\nAsplenium\nAsplenium adiantum-nigrum\nAsplenium nidus\nAsplenium trichomanes\nAsystasia intrusa\nAtriplex portulacoides\nAucuba japonica\nAvicennia marina\nAzolla filiculoides\nBactris gasipaes\nBamboo\nBambusa vulgaris\nBanana\nBauhinia purpurea\nBearberry\nBetula pendula\nBidens alba\nBidens bipinnata\nBirds-foot Trefoil\nBletilla striata\nBombax ceiba\nBreadfruit\nBryophyllum pinnatum\nBuckwheat\nBulbine frutescens\nCabomba caroliniana\nCalabash Tree\nCalanthe discolor\nCalotropis gigantea\nCamellia japonica\nCampsis radicans\nCanna indica\nCarica papaya\nCarissa carandas\nCarissa ovata\nCarya ovata\nCassia fistula\nCatasetum integerrimum\nCayratia japonica\nCeiba pentandra\nCeiba speciosa\nCeratophyllum demersum\nCeratopteris thalictroides\nCercis canadensis\nCestrum nocturnum\nChamaecytisus palmensis\nChenopodium album\nChicory\nChives\nCichorium intybus\nCinnamomum camphora\nCirsium vulgare\nCissampelos pareira\nCissus rotundifolia\nCoconut\nCoelogyne cristata\nCoffea arabica\nCoffee arabica\nCommelina erecta\nCommon Purslane\nCoprosma robusta\nCordyline fruticosa\nCorn\nCornus canadensis\nCorydalis lutea\nCotoneaster franchetii\nCotoneaster horizontalis\nCotyledon tomentosa\nCouroupita guianensis\nCow parsnip\nCrotalaria juncea\nCyclamen persicum\nCynanchum acutum\nCyperus alternifolius\nCyperus esculentus\nCyperus rotundus\nDandelion\nDebregeasia longifolia\nDebregeasia orientalis\nDendrobium\nDesert Moss\nDolichos lablab\nDryopteris erythrosora\nDuchesnea indica\nDuranta repens\nDurio zibethinus\nElaphoglossum\nElodea canadensis\nElymus repens\nEnglish Ivy\nEphedra distachya\nEpiphyllum oxypetalum\nEpipremnum aureum\nEquisetum arvense\nEquisetum fluviatile\nEucalyptus\nEulophia petersii\nEupatorium cannabinum\nEuphorbia cyathophora\nEuphorbia heterophylla\nEuphorbia milii\nFagopyrum esculentum\nFatsia japonica\nFern\nFicus benjamini\nFicus carica\nFicus elastica\nFicus lyrata\nFicus microcarpa\nFicus pumila\nFicus religiosa\nFlame Tree\nFoeniculum vulgare\nFraxinus excelsior\nFreesia\nFreesia leichtlinii\nFucus vesiculosus\nGladiolus carneus\nGoodyera procera\nGoodyera pubescens\nGymnostachyum wightianum\nHawkbit\nHawkweed\nHeartleaf\nHeartleaf Philodendron\nHedera helix\nHedychium coronarium\nHippobroma longiflora\nHornwort\nHorsetail\nHoya carnosa\nHoya kerrii\nHumulus lupulus\nHymenocallis littoralis\nHypecoum procumbens\nHypoestes aristata\nIlex aquifolium\nImpatiens noli-tangere\nIpomoea aquatica\nIpomoea batatas\nIpomoea hederacea\nIpomoea nil\nIpomoea obscura\nIsoetes echinospora\nJapanese knotweed\nKalanchoe pinnata\nLachenalia bulbifera\nLachnocaulon anceps\nLagarosiphon major\nLamium purpureum\nLampranthus spectabilis\nLaurus nobilis\nLavandula stoechas\nLemna minor\nLiatris spicata\nLicuala\nLigustrum lucidum\nLily\nLinaria vulgaris\nLinum bienne\nLinum perenne\nLinum usitatissimum\nLiparis reflexa\nLithospermum officinale\nLomandra longifolia\nLonicera sempervirens\nLysimachia clethroides\nLysimachia nummularia\nMagnolia champaca\nMahonia japonica\nMaize\nMangifera indica\nMarsilea drummondii\nMentha spicata\nMiscanthus sinensis\nMoss\nMurdannia keisak\nMurraya paniculata\nMyriophyllum spicatum\nNo Plant Species Present\nOenanthe javanica\nOphiopogon japonicus\nOphiorrhiza japonica\nOrchid\nOrostachys malacophylla\nPanicum amarum\nParkia speciosa\nPeach\nPennisetum alopecuroides\nPennisetum purpureum\nPentas lanceolata\nPersicaria bistorta\nPetunia integrifolia\nPhalaris arundinacea\nPhoenix canariensis\nPhotinia fraserei\nPilea cadierei\nPinus massoniana\nPinus radiata\nPinus sp.\nPinus sylvestris\nPinus taeda\nPiper betle\nPiper nigrum\nPlantago major\nPlatanus occidentalis\nPlectranthus ecklonii\nPolypodium glycyrrhiza\nPolypodium vulgare\nPolystichum setiferum\nPortulaca oleracea\nPortulaca umbraticola\nPotentilla indica\nPothos\nPrunus persica\nPteridium aquilinum\nPurslane\nPyrostegia venusta\nQueen Annes Lace\nQuercus\nQuercus ilex\nQuercus robur\nQuercus virginiana\nRed Sandalwood\nRobinia pseudoacacia\nRosa multiflora\nRosemary\nRosmarinus officinalis\nSabal palmetto\nSalvia officinalis\nSambucus\nScaevola taccada\nSchima wallichii\nSedum rubrotinctum\nSedum sarmentosum\nSelaginella\nSelaginella apoda\nSelaginella kraussiana\nSelaginella selaginoides\nSelaginella tamariscina\nSelaginella uncinata\nSilene vulgaris\nSmilax\nSmilax bona-nox\nSmilax glyciphylla\nSmilax riparia\nSolanum betaceum\nSolanum dulcamara\nSolanum rostratum\nSpinach\nSpiranthes sinensis\nSpirogyra\nStephanotis floribunda\nStevia rebaudiana\nStinging nettle\nStolonifera\nSurinam cherry\nSweet potato\nSyzygium cumini\nSyzygium samarangense\nTagetes erecta\nTaraxacum officinale\nTerminalia catappa\nThlaspi arvense\nToxicodendron radicans\nTrachycarpus fortunei\nTriclemis affinis\nTrifolium repens\nUnknown\nUtricularia bisquamata\nUtricularia gibba\nUtricularia vulgaris\nVigna unguiculata\nViola cornuta\nViola odorata\nViola philippica\nViola riviniana\nViola sororia\nVirginia creeper\nWater fern\nWheat\nWhite Snakeroot\nYellow Pansy\nYucca filamentosa\nZea mays",
+  "response": {
+    "raw_text": "```json\n{\n  \"groups\": [\n    [\"Adiantum\", \"Adiantum capillus-veneris\"],\n    [\"Allium schoenoprasum\", \"Chives\"],\n    [\"Allium tuberosum\", \"Garlic chive\"],\n    [\"Asplenium\", \"Asplenium adiantum-nigrum\", \"Asplenium nidus\", \"Asplenium trichomanes\"],\n    [\"Bamboo\", \"Bambusa vulgaris\"],\n    [\"Banana\", \"Musa paradisiaca\"],\n    [\"Bearberry\", \"Arctostaphylos uva-ursi\"],\n    [\"Birds-foot Trefoil\", \"Lotus corniculatus\"],\n    [\"Buckwheat\", \"Fagopyrum esculentum\"],\n    [\"Calabash Tree\", \"Ceiba speciosa\"],\n    [\"Canna indica\", \"Canna indica\"],\n    [\"Carica papaya\", \"Papaya\"],\n    [\"Ceiba pentandra\", \"Ceiba pentandra\"],\n    [\"Ceiba speciosa\", \"Ceiba speciosa\"],\n    [\"Chamaecytisus palmensis\", \"Cytisus scoparius\"],\n    [\"Chenopodium album\", \"Lambsquarters\"],\n    [\"Chicory\", \"Cichorium intybus\"],\n    [\"Chives\", \"Allium schoenoprasum\"],\n    [\"Cinnamomum camphora\", \"Camphor laurel\"],\n    [\"Coffee arabica\", \"Coffea arabica\"],\n    [\"Corn\", \"Zea mays\"],\n    [\"Cornus canadensis\", \"Bunchberry\"],\n    [\"Corydalis lutea\", \"Yellow Corydalis\"],\n    [\"Cotoneaster franchetii\", \"Cotoneaster franchetii\"],\n    [\"Cotoneaster horizontalis\", \"Cotoneaster horizontalis\"],\n    [\"Cotyledon tomentosa\", \"Cotyledon tomentosa\"],\n    [\"Cow parsnip\", \"Heracleum maximum\"],\n    [\"Crotalaria juncea\", \"Sunn hemp\"],\n    [\"Cyclamen persicum\", \"Cyclamen persicum\"],\n    [\"Cyperus alternifolius\", \"Umbrella plant\"],\n    [\"Cyperus esculentus\", \"Chufa\"],\n    [\"Cyperus rotundus\", \"Purple nut sedge\"],\n    [\"Dandelion\", \"Taraxacum officinale\"],\n    [\"English Ivy\", \"Hedera helix\"],\n    [\"Epiphyllum oxypetalum\", \"Queen of the Night\"],\n    [\"Epipremnum aureum\", \"Devil's ivy\"],\n    [\"Equisetum arvense\", \"Horsetail\"],\n    [\"Equisetum fluviatile\", \"Water horsetail\"],\n    [\"Eucalyptus\", \"Eucalyptus globulus\"],\n    [\"Ficus benjamini\", \"Weeping fig\"],\n    [\"Ficus carica\", \"Fig\"],\n    [\"Ficus elastica\", \"Rubber plant\"],\n    [\"Ficus lyrata\", \"Fiddle leaf fig\"],\n    [\"Ficus microcarpa\", \"Chinese banyan\"],\n    [\"Ficus pumila\", \"Creeping fig\"],\n    [\"Ficus religiosa\", \"Sacred fig\"],\n    [\"Flame Tree\", \"Delonix regia\"],\n    [\"Foeniculum vulgare\", \"Fennel\"],\n    [\"Freesia\", \"Freesia leichtlinii\"],\n    [\"Fucus vesiculosus\", \"Bladderwrack\"],\n    [\"Goodyera procera\", \"Goodyera procera\"],\n    [\"Goodyera pubescens\", \"Goodyera pubescens\"],\n    [\"Hawkbit\", \"Leontodon hispidus\"],\n    [\"Hawkweed\", \"Hieracium pilosella\"],\n    [\"Heartleaf\", \"Philodendron scandens\"],\n    [\"Heartleaf Philodendron\", \"Philodendron scandens\"],\n    [\"Hedera helix\", \"English Ivy\"],\n    [\"Hedychium coronarium\", \"White ginger lily\"],\n    [\"Hippobroma longiflora\", \"Hippobroma longiflora\"],\n    [\"Hornwort\", \"Ceratophyllum demersum\"],\n    [\"Horsetail\", \"Equisetum arvense\"],\n    [\"Hoya carnosa\", \"Wax plant\"],\n    [\"Hoya kerrii\", \"Valentine's Hoya\"],\n    [\"Humulus lupulus\", \"Hop\"],\n    [\"Hymenocallis littoralis\", \"Spider lily\"],\n    [\"Hypecoum procumbens\", \"Corydalis lutea\"],\n    [\"Hypoestes aristata\", \"Polka dot plant\"],\n    [\"Ilex aquifolium\", \"Holly\"],\n    [\"Impatiens noli-tangere\", \"Touch-me-not\"],\n    [\"Ipomoea aquatica\", \"Water spinach\"],\n    [\"Ipomoea batatas\", \"Sweet potato\"],\n    [\"Ipomoea hederacea\", \"Bush morning glory\"],\n    [\"Ipomoea nil\", \"Heavenly blue morning glory\"],\n    [\"Ipomoea obscura\", \"Small morning glory\"],\n    [\"Isoetes echinospora\", \"Quillwort\"],\n    [\"Japanese knotweed\", \"Fallopia japonica\"],\n    [\"Kalanchoe pinnata\", \"Bryophyllum pinnatum\"],\n    [\"Laurus nobilis\", \"Bay laurel\"],\n    [\"Lemna minor\", \"Duckweed\"],\n    [\"Licuala\", \"Licuala\"],\n    [\"Lily\", \"Lilium\"],\n    [\"Linaria vulgaris\", \"Toadflax\"],\n    [\"Linum bienne\", \"Blue flax\"],\n    [\"Linum perenne\", \"Perennial flax\"],\n    [\"Linum usitatissimum\", \"Flax\"],\n    [\"Liparis reflexa\", \"Liparis reflexa\"],\n    [\"Lithospermum officinale\", \"Gromwell\"],\n    [\"Lomandra longifolia\", \"Spiny-headed mat-rush\"],\n    [\"Lonicera sempervirens\", \"Trumpet honeysuckle\"],\n    [\"Lysimachia clethroides\", \"Gooseneck loosestrife\"],\n    [\"Lysimachia nummularia\", \"Moneywort\"],\n    [\"Magnolia champaca\", \"Champa\"],\n    [\"Mahonia japonica\", \"Japanese barberry\"],\n    [\"Maize\", \"Zea mays\"],\n    [\"Mangifera indica\", \"Mango\"],\n    [\"Marsilea drummondii\", \"Nardoo\"],\n    [\"Mentha spicata\", \"Spearmint\"],\n    [\"Miscanthus sinensis\", \"Silver grass\"],\n    [\"Moss\", \"Bryophyta\"],\n    [\"Murdannia keisak\", \"Hydrocotyle ranunculoides\"],\n    [\"Murraya paniculata\", \"Orange jasmine\"],\n    [\"Myriophyllum spicatum\", \"Eurasian watermilfoil\"],\n    [\"Ophiopogon japonicus\", \"Lilyturf\"],\n    [\"Ophiorrhiza japonica\", \"Snake-root\"],\n    [\"Orchid\", \"Orchidaceae\"],\n    [\"Orostachys malacophylla\", \"Stonecrop\"],\n    [\"Panicum amarum\", \"Bitter panicgrass\"],\n    [\"Parkia speciosa\", \"Stink bean\"],\n    [\"Peach\", \"Prunus persica\"],\n    [\"Pennisetum alopecuroides\", \"Chinese fountain grass\"],\n    [\"Pennisetum purpureum\", \"Napier grass\"],\n    [\"Pentas lanceolata\", \"Egyptian starcluster\"],\n    [\"Persicaria bistorta\", \"Polygonum bistorta\"],\n    [\"Petunia integrifolia\", \"Petunia\"],\n    [\"Phoenix canariensis\", \"Canary Island date palm\"],\n    [\"Photinia fraserei\", \"Red tip photinia\"],\n    [\"Pilea cadierei\", \"Aluminum plant\"],\n    [\"Pinus massoniana\", \"Masson pine\"],\n    [\"Pinus radiata\", \"Radiata pine\"],\n    [\"Pinus sp.\", \"Pine\"],\n    [\"Pinus sylvestris\", \"Scots pine\"],\n    [\"Pinus taeda\", \"Loblolly pine\"],\n    [\"Piper betle\", \"Betel\"],\n    [\"Piper nigrum\", \"Black pepper\"],\n    [\"Plantago major\", \"Broadleaf plantain\"],\n    [\"Platanus occidentalis\", \"American sycamore\"],\n    [\"Plectranthus ecklonii\", \"Plectranthus ecklonii\"],\n    [\"Polypodium glycyrrhiza\", \"Licorice fern\"],\n    [\"Polypodium vulgare\", \"Common polypody\"],\n    [\"Polystichum setiferum\", \"Soft shield fern\"],\n    [\"Portulaca oleracea\", \"Common purslane\"],\n    [\"Portulaca umbraticola\", \"Rock purslane\"],\n    [\"Potentilla indica\", \"Indian strawberry\"],\n    [\"Pothos\", \"Epipremnum aureum\"],\n    [\"Prunus persica\", \"Peach\"],\n    [\"Pteridium aquilinum\", \"Bracken fern\"],\n    [\"Pyrostegia venusta\", \"Firecracker vine\"],\n    [\"Queen Annes Lace\", \"Daucus carota\"],\n    [\"Quercus\", \"Oak\"],\n    [\"Quercus ilex\", \"Holm oak\"],\n    [\"Quercus robur\", \"English oak\"],\n    [\"Quercus virginiana\", \"Live oak\"],\n    [\"Red Sandalwood\", \"Pterocarpus santalinus\"],\n    [\"Robinia pseudoacacia\", \"Black locust\"],\n    [\"Rosa multiflora\", \"Multiflora rose\"],\n    [\"Rosemary\", \"Rosmarinus officinalis\"],\n    [\"Rosmarinus officinalis\", \"Rosemary\"],\n    [\"Sabal palmetto\", \"Palmetto\"],\n    [\"Salvia officinalis\", \"Sage\"],\n    [\"Sambucus\", \"Elderberry\"],\n    [\"Scaevola taccada\", \"Beach naupaka\"],\n    [\"Schima wallichii\", \"Schima wallichii\"],\n    [\"Selaginella\", \"Club moss\"],\n    [\"Selaginella apoda\", \"Appalachian club moss\"],\n    [\"Selaginella kraussiana\", \"Krauss' club moss\"],\n    [\"Selaginella selaginoides\", \"Selaginella selaginoides\"],\n    [\"Selaginella tamariscina\", \"Resurrection fern\"],\n    [\"Selaginella uncinata\", \"Blue selaginella\"],\n    [\"Silene vulgaris\", \"Bladder campion\"],\n    [\"Smilax\", \"Greenbrier\"],\n    [\"Smilax bona-nox\", \"Bristly greenbrier\"],\n    [\"Smilax glyciphylla\", \"Sweet sarsaparilla\"],\n    [\"Smilax riparia\", \"Riverbank greenbrier\"],\n    [\"Solanum betaceum\", \"Tamarillo\"],\n    [\"Solanum dulcamara\", \"Bittersweet nightshade\"],\n    [\"Solanum rostratum\", \"Buffalo-bur\"],\n    [\"Spinach\", \"Spinach\"],\n    [\"Spiranthes sinensis\", \"Chinese ladies'-tresses\"],\n    [\"Spirogyra\", \"Spirogyra\"],\n    [\"Stephanotis floribunda\", \"Madagascar jasmine\"],\n    [\"Stevia rebaudiana\", \"Stevia\"],\n    [\"Stinging nettle\", \"Urtica dioica\"],\n    [\"Stolonifera\", \"Strawberry\"],\n    [\"Surinam cherry\", \"Eugenia uniflora\"],\n    [\"Sweet potato\", \"Ipomoea batatas\"],\n    [\"Syzygium cumini\", \"Jamun\"],\n    [\"Syzygium samarangense\", \"Wax jambu\"],\n    [\"Tagetes erecta\", \"Mexican sunflower\"],\n    [\"Taraxacum officinale\", \"Dandelion\"],\n    [\"Terminalia catappa\", \"Almond tree\"],\n    [\"Thlaspi arvense\", \"Field pennycress\"],\n    [\"Toxicodendron radicans\", \"Poison ivy\"],\n    [\"Trachycarpus fortunei\", \"Windmill palm\"],\n    [\"Triclemis affinis\", \"Triclemis affinis\"],\n    [\"Trifolium repens\", \"White clover\"],\n    [\"Unknown\", \"Unknown\"],\n    [\"Utricularia bisquamata\", \"Bladderwort\"],\n    [\"Utricularia gibba\", \"Bladderwort\"],\n    [\"Utricularia vulgaris\", \"Bladderwort\"],\n    [\"Vigna unguiculata\", \"Cowpea\"],\n    [\"Viola cornuta\", \"Horned pansy\"],\n    [\"Viola odorata\", \"Sweet violet\"],\n    [\"Viola philippica\", \"Philippine violet\"],\n    [\"Viola riviniana\", \"Riviniana violet\"],\n    [\"Viola sororia\", \"Common blue violet\"],\n    [\"Virginia creeper\", \"Parthenocissus quinquefolia\"],\n    [\"Water fern\", \"Azolla filiculoides\"],\n    [\"Wheat\", \"Triticum aestivum\"],\n    [\"White Snakeroot\", \"Ageratina altissima\"],\n    [\"Yellow Pansy\", \"Viola cornuta\"],\n    [\"Yucca filamentosa\", \"Adam's needle\"],\n    [\"Zea mays\", \"Corn\"]\n  ]\n}\n```",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 2138,
+      "completion_tokens": 2916,
+      "total_tokens": 5054,
+      "cost": 0.0046264,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0046264,
+        "upstream_inference_prompt_cost": 0.0017104,
+        "upstream_inference_completions_cost": 0.002916
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1797507753-BcBpPfwhbVkiWDh410v2",
+    "seconds": 108.2905445098877,
+    "sent_at_unix": 1797507753.077553
+  },
+  "groups": [
+    [
+      "Adiantum",
+      "Adiantum capillus-veneris"
+    ],
+    [
+      "Allium schoenoprasum",
+      "Chives"
+    ],
+    [
+      "Allium tuberosum",
+      "Garlic chive"
+    ],
+    [
+      "Asplenium",
+      "Asplenium adiantum-nigrum",
+      "Asplenium nidus",
+      "Asplenium trichomanes"
+    ],
+    [
+      "Bamboo",
+      "Bambusa vulgaris"
+    ],
+    [
+      "Banana",
+      "Musa paradisiaca"
+    ],
+    [
+      "Bearberry",
+      "Arctostaphylos uva-ursi"
+    ],
+    [
+      "Birds-foot Trefoil",
+      "Lotus corniculatus"
+    ],
+    [
+      "Buckwheat",
+      "Fagopyrum esculentum"
+    ],
+    [
+      "Calabash Tree",
+      "Ceiba speciosa"
+    ],
+    [
+      "Canna indica",
+      "Canna indica"
+    ],
+    [
+      "Carica papaya",
+      "Papaya"
+    ],
+    [
+      "Ceiba pentandra",
+      "Ceiba pentandra"
+    ],
+    [
+      "Ceiba speciosa",
+      "Ceiba speciosa"
+    ],
+    [
+      "Chamaecytisus palmensis",
+      "Cytisus scoparius"
+    ],
+    [
+      "Chenopodium album",
+      "Lambsquarters"
+    ],
+    [
+      "Chicory",
+      "Cichorium intybus"
+    ],
+    [
+      "Chives",
+      "Allium schoenoprasum"
+    ],
+    [
+      "Cinnamomum camphora",
+      "Camphor laurel"
+    ],
+    [
+      "Coffee arabica",
+      "Coffea arabica"
+    ],
+    [
+      "Corn",
+      "Zea mays"
+    ],
+    [
+      "Cornus canadensis",
+      "Bunchberry"
+    ],
+    [
+      "Corydalis lutea",
+      "Yellow Corydalis"
+    ],
+    [
+      "Cotoneaster franchetii",
+      "Cotoneaster franchetii"
+    ],
+    [
+      "Cotoneaster horizontalis",
+      "Cotoneaster horizontalis"
+    ],
+    [
+      "Cotyledon tomentosa",
+      "Cotyledon tomentosa"
+    ],
+    [
+      "Cow parsnip",
+      "Heracleum maximum"
+    ],
+    [
+      "Crotalaria juncea",
+      "Sunn hemp"
+    ],
+    [
+      "Cyclamen persicum",
+      "Cyclamen persicum"
+    ],
+    [
+      "Cyperus alternifolius",
+      "Umbrella plant"
+    ],
+    [
+      "Cyperus esculentus",
+      "Chufa"
+    ],
+    [
+      "Cyperus rotundus",
+      "Purple nut sedge"
+    ],
+    [
+      "Dandelion",
+      "Taraxacum officinale"
+    ],
+    [
+      "English Ivy",
+      "Hedera helix"
+    ],
+    [
+      "Epiphyllum oxypetalum",
+      "Queen of the Night"
+    ],
+    [
+      "Epipremnum aureum",
+      "Devil's ivy"
+    ],
+    [
+      "Equisetum arvense",
+      "Horsetail"
+    ],
+    [
+      "Equisetum fluviatile",
+      "Water horsetail"
+    ],
+    [
+      "Eucalyptus",
+      "Eucalyptus globulus"
+    ],
+    [
+      "Ficus benjamini",
+      "Weeping fig"
+    ],
+    [
+      "Ficus carica",
+      "Fig"
+    ],
+    [
+      "Ficus elastica",
+      "Rubber plant"
+    ],
+    [
+      "Ficus lyrata",
+      "Fiddle leaf fig"
+    ],
+    [
+      "Ficus microcarpa",
+      "Chinese banyan"
+    ],
+    [
+      "Ficus pumila",
+      "Creeping fig"
+    ],
+    [
+      "Ficus religiosa",
+      "Sacred fig"
+    ],
+    [
+      "Flame Tree",
+      "Delonix regia"
+    ],
+    [
+      "Foeniculum vulgare",
+      "Fennel"
+    ],
+    [
+      "Freesia",
+      "Freesia leichtlinii"
+    ],
+    [
+      "Fucus vesiculosus",
+      "Bladderwrack"
+    ],
+    [
+      "Goodyera procera",
+      "Goodyera procera"
+    ],
+    [
+      "Goodyera pubescens",
+      "Goodyera pubescens"
+    ],
+    [
+      "Hawkbit",
+      "Leontodon hispidus"
+    ],
+    [
+      "Hawkweed",
+      "Hieracium pilosella"
+    ],
+    [
+      "Heartleaf",
+      "Philodendron scandens"
+    ],
+    [
+      "Heartleaf Philodendron",
+      "Philodendron scandens"
+    ],
+    [
+      "Hedera helix",
+      "English Ivy"
+    ],
+    [
+      "Hedychium coronarium",
+      "White ginger lily"
+    ],
+    [
+      "Hippobroma longiflora",
+      "Hippobroma longiflora"
+    ],
+    [
+      "Hornwort",
+      "Ceratophyllum demersum"
+    ],
+    [
+      "Horsetail",
+      "Equisetum arvense"
+    ],
+    [
+      "Hoya carnosa",
+      "Wax plant"
+    ],
+    [
+      "Hoya kerrii",
+      "Valentine's Hoya"
+    ],
+    [
+      "Humulus lupulus",
+      "Hop"
+    ],
+    [
+      "Hymenocallis littoralis",
+      "Spider lily"
+    ],
+    [
+      "Hypecoum procumbens",
+      "Corydalis lutea"
+    ],
+    [
+      "Hypoestes aristata",
+      "Polka dot plant"
+    ],
+    [
+      "Ilex aquifolium",
+      "Holly"
+    ],
+    [
+      "Impatiens noli-tangere",
+      "Touch-me-not"
+    ],
+    [
+      "Ipomoea aquatica",
+      "Water spinach"
+    ],
+    [
+      "Ipomoea batatas",
+      "Sweet potato"
+    ],
+    [
+      "Ipomoea hederacea",
+      "Bush morning glory"
+    ],
+    [
+      "Ipomoea nil",
+      "Heavenly blue morning glory"
+    ],
+    [
+      "Ipomoea obscura",
+      "Small morning glory"
+    ],
+    [
+      "Isoetes echinospora",
+      "Quillwort"
+    ],
+    [
+      "Japanese knotweed",
+      "Fallopia japonica"
+    ],
+    [
+      "Kalanchoe pinnata",
+      "Bryophyllum pinnatum"
+    ],
+    [
+      "Laurus nobilis",
+      "Bay laurel"
+    ],
+    [
+      "Lemna minor",
+      "Duckweed"
+    ],
+    [
+      "Licuala",
+      "Licuala"
+    ],
+    [
+      "Lily",
+      "Lilium"
+    ],
+    [
+      "Linaria vulgaris",
+      "Toadflax"
+    ],
+    [
+      "Linum bienne",
+      "Blue flax"
+    ],
+    [
+      "Linum perenne",
+      "Perennial flax"
+    ],
+    [
+      "Linum usitatissimum",
+      "Flax"
+    ],
+    [
+      "Liparis reflexa",
+      "Liparis reflexa"
+    ],
+    [
+      "Lithospermum officinale",
+      "Gromwell"
+    ],
+    [
+      "Lomandra longifolia",
+      "Spiny-headed mat-rush"
+    ],
+    [
+      "Lonicera sempervirens",
+      "Trumpet honeysuckle"
+    ],
+    [
+      "Lysimachia clethroides",
+      "Gooseneck loosestrife"
+    ],
+    [
+      "Lysimachia nummularia",
+      "Moneywort"
+    ],
+    [
+      "Magnolia champaca",
+      "Champa"
+    ],
+    [
+      "Mahonia japonica",
+      "Japanese barberry"
+    ],
+    [
+      "Maize",
+      "Zea mays"
+    ],
+    [
+      "Mangifera indica",
+      "Mango"
+    ],
+    [
+      "Marsilea drummondii",
+      "Nardoo"
+    ],
+    [
+      "Mentha spicata",
+      "Spearmint"
+    ],
+    [
+      "Miscanthus sinensis",
+      "Silver grass"
+    ],
+    [
+      "Moss",
+      "Bryophyta"
+    ],
+    [
+      "Murdannia keisak",
+      "Hydrocotyle ranunculoides"
+    ],
+    [
+      "Murraya paniculata",
+      "Orange jasmine"
+    ],
+    [
+      "Myriophyllum spicatum",
+      "Eurasian watermilfoil"
+    ],
+    [
+      "Ophiopogon japonicus",
+      "Lilyturf"
+    ],
+    [
+      "Ophiorrhiza japonica",
+      "Snake-root"
+    ],
+    [
+      "Orchid",
+      "Orchidaceae"
+    ],
+    [
+      "Orostachys malacophylla",
+      "Stonecrop"
+    ],
+    [
+      "Panicum amarum",
+      "Bitter panicgrass"
+    ],
+    [
+      "Parkia speciosa",
+      "Stink bean"
+    ],
+    [
+      "Peach",
+      "Prunus persica"
+    ],
+    [
+      "Pennisetum alopecuroides",
+      "Chinese fountain grass"
+    ],
+    [
+      "Pennisetum purpureum",
+      "Napier grass"
+    ],
+    [
+      "Pentas lanceolata",
+      "Egyptian starcluster"
+    ],
+    [
+      "Persicaria bistorta",
+      "Polygonum bistorta"
+    ],
+    [
+      "Petunia integrifolia",
+      "Petunia"
+    ],
+    [
+      "Phoenix canariensis",
+      "Canary Island date palm"
+    ],
+    [
+      "Photinia fraserei",
+      "Red tip photinia"
+    ],
+    [
+      "Pilea cadierei",
+      "Aluminum plant"
+    ],
+    [
+      "Pinus massoniana",
+      "Masson pine"
+    ],
+    [
+      "Pinus radiata",
+      "Radiata pine"
+    ],
+    [
+      "Pinus sp.",
+      "Pine"
+    ],
+    [
+      "Pinus sylvestris",
+      "Scots pine"
+    ],
+    [
+      "Pinus taeda",
+      "Loblolly pine"
+    ],
+    [
+      "Piper betle",
+      "Betel"
+    ],
+    [
+      "Piper nigrum",
+      "Black pepper"
+    ],
+    [
+      "Plantago major",
+      "Broadleaf plantain"
+    ],
+    [
+      "Platanus occidentalis",
+      "American sycamore"
+    ],
+    [
+      "Plectranthus ecklonii",
+      "Plectranthus ecklonii"
+    ],
+    [
+      "Polypodium glycyrrhiza",
+      "Licorice fern"
+    ],
+    [
+      "Polypodium vulgare",
+      "Common polypody"
+    ],
+    [
+      "Polystichum setiferum",
+      "Soft shield fern"
+    ],
+    [
+      "Portulaca oleracea",
+      "Common purslane"
+    ],
+    [
+      "Portulaca umbraticola",
+      "Rock purslane"
+    ],
+    [
+      "Potentilla indica",
+      "Indian strawberry"
+    ],
+    [
+      "Pothos",
+      "Epipremnum aureum"
+    ],
+    [
+      "Prunus persica",
+      "Peach"
+    ],
+    [
+      "Pteridium aquilinum",
+      "Bracken fern"
+    ],
+    [
+      "Pyrostegia venusta",
+      "Firecracker vine"
+    ],
+    [
+      "Queen Annes Lace",
+      "Daucus carota"
+    ],
+    [
+      "Quercus",
+      "Oak"
+    ],
+    [
+      "Quercus ilex",
+      "Holm oak"
+    ],
+    [
+      "Quercus robur",
+      "English oak"
+    ],
+    [
+      "Quercus virginiana",
+      "Live oak"
+    ],
+    [
+      "Red Sandalwood",
+      "Pterocarpus santalinus"
+    ],
+    [
+      "Robinia pseudoacacia",
+      "Black locust"
+    ],
+    [
+      "Rosa multiflora",
+      "Multiflora rose"
+    ],
+    [
+      "Rosemary",
+      "Rosmarinus officinalis"
+    ],
+    [
+      "Rosmarinus officinalis",
+      "Rosemary"
+    ],
+    [
+      "Sabal palmetto",
+      "Palmetto"
+    ],
+    [
+      "Salvia officinalis",
+      "Sage"
+    ],
+    [
+      "Sambucus",
+      "Elderberry"
+    ],
+    [
+      "Scaevola taccada",
+      "Beach naupaka"
+    ],
+    [
+      "Schima wallichii",
+      "Schima wallichii"
+    ],
+    [
+      "Selaginella",
+      "Club moss"
+    ],
+    [
+      "Selaginella apoda",
+      "Appalachian club moss"
+    ],
+    [
+      "Selaginella kraussiana",
+      "Krauss' club moss"
+    ],
+    [
+      "Selaginella selaginoides",
+      "Selaginella selaginoides"
+    ],
+    [
+      "Selaginella tamariscina",
+      "Resurrection fern"
+    ],
+    [
+      "Selaginella uncinata",
+      "Blue selaginella"
+    ],
+    [
+      "Silene vulgaris",
+      "Bladder campion"
+    ],
+    [
+      "Smilax",
+      "Greenbrier"
+    ],
+    [
+      "Smilax bona-nox",
+      "Bristly greenbrier"
+    ],
+    [
+      "Smilax glyciphylla",
+      "Sweet sarsaparilla"
+    ],
+    [
+      "Smilax riparia",
+      "Riverbank greenbrier"
+    ],
+    [
+      "Solanum betaceum",
+      "Tamarillo"
+    ],
+    [
+      "Solanum dulcamara",
+      "Bittersweet nightshade"
+    ],
+    [
+      "Solanum rostratum",
+      "Buffalo-bur"
+    ],
+    [
+      "Spinach",
+      "Spinach"
+    ],
+    [
+      "Spiranthes sinensis",
+      "Chinese ladies'-tresses"
+    ],
+    [
+      "Spirogyra",
+      "Spirogyra"
+    ],
+    [
+      "Stephanotis floribunda",
+      "Madagascar jasmine"
+    ],
+    [
+      "Stevia rebaudiana",
+      "Stevia"
+    ],
+    [
+      "Stinging nettle",
+      "Urtica dioica"
+    ],
+    [
+      "Stolonifera",
+      "Strawberry"
+    ],
+    [
+      "Surinam cherry",
+      "Eugenia uniflora"
+    ],
+    [
+      "Sweet potato",
+      "Ipomoea batatas"
+    ],
+    [
+      "Syzygium cumini",
+      "Jamun"
+    ],
+    [
+      "Syzygium samarangense",
+      "Wax jambu"
+    ],
+    [
+      "Tagetes erecta",
+      "Mexican sunflower"
+    ],
+    [
+      "Taraxacum officinale",
+      "Dandelion"
+    ],
+    [
+      "Terminalia catappa",
+      "Almond tree"
+    ],
+    [
+      "Thlaspi arvense",
+      "Field pennycress"
+    ],
+    [
+      "Toxicodendron radicans",
+      "Poison ivy"
+    ],
+    [
+      "Trachycarpus fortunei",
+      "Windmill palm"
+    ],
+    [
+      "Triclemis affinis",
+      "Triclemis affinis"
+    ],
+    [
+      "Trifolium repens",
+      "White clover"
+    ],
+    [
+      "Unknown",
+      "Unknown"
+    ],
+    [
+      "Utricularia bisquamata",
+      "Bladderwort"
+    ],
+    [
+      "Utricularia gibba",
+      "Bladderwort"
+    ],
+    [
+      "Utricularia vulgaris",
+      "Bladderwort"
+    ],
+    [
+      "Vigna unguiculata",
+      "Cowpea"
+    ],
+    [
+      "Viola cornuta",
+      "Horned pansy"
+    ],
+    [
+      "Viola odorata",
+      "Sweet violet"
+    ],
+    [
+      "Viola philippica",
+      "Philippine violet"
+    ],
+    [
+      "Viola riviniana",
+      "Riviniana violet"
+    ],
+    [
+      "Viola sororia",
+      "Common blue violet"
+    ],
+    [
+      "Virginia creeper",
+      "Parthenocissus quinquefolia"
+    ],
+    [
+      "Water fern",
+      "Azolla filiculoides"
+    ],
+    [
+      "Wheat",
+      "Triticum aestivum"
+    ],
+    [
+      "White Snakeroot",
+      "Ageratina altissima"
+    ],
+    [
+      "Yellow Pansy",
+      "Viola cornuta"
+    ],
+    [
+      "Yucca filamentosa",
+      "Adam's needle"
+    ],
+    [
+      "Zea mays",
+      "Corn"
+    ]
+  ],
+  "unknown_names_ignored": [
+    "Adam's needle",
+    "Ageratina altissima",
+    "Almond tree",
+    "Aluminum plant",
+    "American sycamore",
+    "Appalachian club moss",
+    "Bay laurel",
+    "Beach naupaka",
+    "Betel",
+    "Bitter panicgrass",
+    "Bittersweet nightshade",
+    "Black locust",
+    "Black pepper",
+    "Bladder campion",
+    "Bladderwort",
+    "Bladderwrack",
+    "Blue flax",
+    "Blue selaginella",
+    "Bracken fern",
+    "Bristly greenbrier",
+    "Broadleaf plantain",
+    "Bryophyta",
+    "Buffalo-bur",
+    "Bunchberry",
+    "Bush morning glory",
+    "Camphor laurel",
+    "Canary Island date palm",
+    "Champa",
+    "Chinese banyan",
+    "Chinese fountain grass",
+    "Chinese ladies'-tresses",
+    "Chufa",
+    "Club moss",
+    "Common blue violet",
+    "Common polypody",
+    "Common purslane",
+    "Cowpea",
+    "Creeping fig",
+    "Cytisus scoparius",
+    "Daucus carota",
+    "Delonix regia",
+    "Devil's ivy",
+    "Duckweed",
+    "Egyptian starcluster",
+    "Elderberry",
+    "English oak",
+    "Eucalyptus globulus",
+    "Eugenia uniflora",
+    "Eurasian watermilfoil",
+    "Fallopia japonica",
+    "Fennel",
+    "Fiddle leaf fig",
+    "Field pennycress",
+    "Fig",
+    "Firecracker vine",
+    "Flax",
+    "Garlic chive",
+    "Gooseneck loosestrife",
+    "Greenbrier",
+    "Gromwell",
+    "Heavenly blue morning glory",
+    "Heracleum maximum",
+    "Hieracium pilosella",
+    "Holly",
+    "Holm oak",
+    "Hop",
+    "Horned pansy",
+    "Hydrocotyle ranunculoides",
+    "Indian strawberry",
+    "Jamun",
+    "Japanese barberry",
+    "Krauss' club moss",
+    "Lambsquarters",
+    "Leontodon hispidus",
+    "Licorice fern",
+    "Lilium",
+    "Lilyturf",
+    "Live oak",
+    "Loblolly pine",
+    "Lotus corniculatus",
+    "Madagascar jasmine",
+    "Mango",
+    "Masson pine",
+    "Mexican sunflower",
+    "Moneywort",
+    "Multiflora rose",
+    "Musa paradisiaca",
+    "Napier grass",
+    "Nardoo",
+    "Oak",
+    "Orange jasmine",
+    "Orchidaceae",
+    "Palmetto",
+    "Papaya",
+    "Parthenocissus quinquefolia",
+    "Perennial flax",
+    "Petunia",
+    "Philippine violet",
+    "Philodendron scandens",
+    "Pine",
+    "Poison ivy",
+    "Polka dot plant",
+    "Polygonum bistorta",
+    "Pterocarpus santalinus",
+    "Purple nut sedge",
+    "Queen of the Night",
+    "Quillwort",
+    "Radiata pine",
+    "Red tip photinia",
+    "Resurrection fern",
+    "Riverbank greenbrier",
+    "Riviniana violet",
+    "Rock purslane",
+    "Rubber plant",
+    "Sacred fig",
+    "Sage",
+    "Scots pine",
+    "Silver grass",
+    "Small morning glory",
+    "Snake-root",
+    "Soft shield fern",
+    "Spearmint",
+    "Spider lily",
+    "Spiny-headed mat-rush",
+    "Stevia",
+    "Stink bean",
+    "Stonecrop",
+    "Strawberry",
+    "Sunn hemp",
+    "Sweet sarsaparilla",
+    "Sweet violet",
+    "Tamarillo",
+    "Toadflax",
+    "Touch-me-not",
+    "Triticum aestivum",
+    "Trumpet honeysuckle",
+    "Umbrella plant",
+    "Urtica dioica",
+    "Valentine's Hoya",
+    "Water horsetail",
+    "Water spinach",
+    "Wax jambu",
+    "Wax plant",
+    "Weeping fig",
+    "White clover",
+    "White ginger lily",
+    "Windmill palm",
+    "Yellow Corydalis"
+  ]
+}

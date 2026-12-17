@@ -1,0 +1,63 @@
+{
+  "stamp": {
+    "implementation_sha256": "80fc586aa351a343c0d747e6fe817654264518136b2a1f5580fd45143aff2897",
+    "protocol_sha256": "c449ab9d131e1d7abb6b3e7876dfe9c6666614de3d38e47bc24861cd1f3a4961",
+    "reference_manifest_sha256": "4e806d55dd67bfdf5236048288ca4f4cc22862fb8035d07d6e089ac644141238",
+    "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4"
+  },
+  "protocol": {
+    "experiment": "pets_local_improvement_v1",
+    "selection_split": "20 images/class from official trainval excluding published discovery and any byte-identical discovery/test images",
+    "selection_seed": 20261113,
+    "images_per_class": 20,
+    "augmentation_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "encoders": [
+      "B16",
+      "L14"
+    ],
+    "preprocessing": [
+      "legacy",
+      "clip"
+    ],
+    "prompts": [
+      "raw",
+      "ensemble"
+    ],
+    "retention": [
+      "voted",
+      "all"
+    ],
+    "normalize_mixed": [
+      false,
+      true
+    ],
+    "alpha": [
+      0.3,
+      0.5,
+      0.7,
+      0.9,
+      1.0
+    ],
+    "templates": [
+      "a photo of a {}.",
+      "a close-up photo of a {}.",
+      "a photo of the {}."
+    ],
+    "selection_rule": "maximum validation mean cACC, subject to validation mean sACC >= reference minus 0.1 points; ties by mean sACC then config ID",
+    "test_policy": "freeze best B16 and overall configurations before test scoring; no test-based reselection",
+    "labels_usage": "validation labels select hyperparameters only; no labels/GT names in classifier construction",
+    "api_calls": 0
+  },
+  "status": "registered_before_validation_scoring"
+}

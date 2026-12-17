@@ -1,0 +1,12 @@
+{
+  "stamp": {
+    "implementation_sha256": "5570198f1b5fdc8028b9aa792ea930d37a3572393a765ed3585cecd0d318e0d8",
+    "shared_code_sha256": "80fc586aa351a343c0d747e6fe817654264518136b2a1f5580fd45143aff2897",
+    "protocol_sha256": "79a3e0ff91c47c020c7d5ec49ff1016b3d6cc9c931d5d39e2310901204f0b66c",
+    "manifest_sha256": "bd033fb1128d3f4ed5f36722a1b479bb9e26eb06b2c20f581a0afa6bf8a7d499",
+    "records_sha256": "e35a554d615d42466e274f99dd452cb2ff2d8946e7656c1f3e09666d842f9225",
+    "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4"
+  },
+  "validation_images": 1960,
+  "api_calls": 0
+}

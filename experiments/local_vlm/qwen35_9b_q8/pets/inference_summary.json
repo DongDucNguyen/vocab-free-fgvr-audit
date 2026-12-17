@@ -1,0 +1,17 @@
+{
+  "images_completed": 111,
+  "images_required": 111,
+  "complete": true,
+  "remote_inference_calls": 0,
+  "main_seconds_total": 42.23176070005866,
+  "main_seconds_mean": 0.38046631261314107,
+  "main_seconds_median": 0.2776413999963552,
+  "meta": {
+    "category_plural": "animals",
+    "category_singular": "animal",
+    "expert_name": "zoologist",
+    "unit_plural": "species",
+    "unit_singular": "species"
+  },
+  "unique_names": 47
+}

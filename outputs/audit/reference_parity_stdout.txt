@@ -1,0 +1,23 @@
+Number of bad generations:  0
+Number of generated_classnames before:  111
+['Yorkshire Terrier', 'Yorkshire Terrier', 'Yorkshire Terrier', 'Maine Coon', 'Maine Coon', 'Maine Coon', 'Newfoundland Dog', 'Newfoundland Dog', 'Flat Coated Retriever', 'Boxer Dog', 'Boxer', 'Boxer', 'Keeshond', 'Keeshond', 'Keeshond', 'Shiba Inu', 'Shiba Inu', 'Shiba Inu', 'American Staffordshire Terrier', 'Staffordshire Bull Terrier', 'Staffordshire Bull Terrier', 'English Setter', 'English Setter', 'English Setter', 'American Staffordshire Terrier', 'Labrador Retriever', 'English Bulldog', 'Somali Cat', 'Domestic Cat', 'Abyssinian Cat', 'Persian Cat', 'Persian Cat', 'Persian Cat', 'Leonberger', 'Leonberger', 'Leonberger', 'British Shorthair', 'British Shorthair Cat', 'British Shorthair', 'Dalmatian', 'German Shorthaired Pointer', 'German Shorthaired Pointer', 'Sphynx Cat', 'Sphynx Cat', 'Sphynx Cat', 'Beagle', 'Beagle', 'Dachshund', 'English Cocker Spaniel', 'Cocker Spaniel', 'Cocker Spaniel', 'Siamese Cat', 'Siamese Cat', 'Siamese Cat', 'Dog', 'Soft Coated Wheaten Terrier', 'Goldendoodle', 'Domestic Cat', 'Bombay Cat', 'Domestic Cat', 'Pomeranian Dog', 'Pomeranian', 'Pomeranian Dog', 'Chihuahua', 'Jack Russell Terrier', 'Chihuahua', 'Siamese Cat', 'Siamese', 'Ragdoll Cat', 'Egyptian Mau', 'Egyptian Mau', 'Egyptian Mau', 'Russian Blue', 'Russian Blue', 'British Shorthair', 'Japanese Chin', 'Japanese Chin', 'Japanese Chin', 'Miniature Pinscher', 'Dachshund', 'Miniature Pinscher', 'Vizsla', 'American Staffordshire Terrier', 'Labrador Retriever', 'Komondor', 'Havanese', 'Havanese', 'Great Pyrenees', 'Great Pyrenees', 'Great Pyrenees', 'Basset Hound', 'Beagle', 'Basset Hound', 'Samoyed', 'Samoyed Dog', 'Samoyed', 'Pug', 'Pug', 'Pug', 'St. Bernard', 'Saint Bernard', 'Saint Bernard', 'Scottish Terrier', 'Scottish Terrier', 'West Highland White Terrier', 'Ragdoll Cat', 'Ragdoll Cat', 'Ragdoll Kitten', 'Bengal Cat', 'Bengal Cat', 'Bengal Cat']
+Number of generated_classnames after:  56
+['Abyssinian Cat', 'American Staffordshire Terrier', 'Basset Hound', 'Beagle', 'Bengal Cat', 'Bombay Cat', 'Boxer', 'Boxer Dog', 'British Shorthair', 'British Shorthair Cat', 'Chihuahua', 'Cocker Spaniel', 'Dachshund', 'Dalmatian', 'Dog', 'Domestic Cat', 'Egyptian Mau', 'English Bulldog', 'English Cocker Spaniel', 'English Setter', 'Flat Coated Retriever', 'German Shorthaired Pointer', 'Goldendoodle', 'Great Pyrenees', 'Havanese', 'Jack Russell Terrier', 'Japanese Chin', 'Keeshond', 'Komondor', 'Labrador Retriever', 'Leonberger', 'Maine Coon', 'Miniature Pinscher', 'Newfoundland Dog', 'Persian Cat', 'Pomeranian', 'Pomeranian Dog', 'Pug', 'Ragdoll Cat', 'Ragdoll Kitten', 'Russian Blue', 'Saint Bernard', 'Samoyed', 'Samoyed Dog', 'Scottish Terrier', 'Shiba Inu', 'Siamese', 'Siamese Cat', 'Soft Coated Wheaten Terrier', 'Somali Cat', 'Sphynx Cat', 'St. Bernard', 'Staffordshire Bull Terrier', 'Vizsla', 'West Highland White Terrier', 'Yorkshire Terrier']
+Number of guessed_cnames = 56
+Number of guessed_cnames without duplicates:  56
+with duplicates:  56
+without duplicates:  56
+Number of selected candidates = 43
+Candidate names:
+43
+43
+Removed classnames:
+13
+13
+GT names:
+37
+37
+GT excluded names CLIP:
+4
+GT included names CLIP:
+21

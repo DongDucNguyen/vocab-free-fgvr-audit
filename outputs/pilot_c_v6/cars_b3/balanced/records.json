@@ -1,0 +1,4706 @@
+{
+  "000.AM_General_Hummer_SUV_2000/000.AM_General_Hummer_SUV_2000_00946.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummer H2\"}"
+  },
+  "000.AM_General_Hummer_SUV_2000/000.AM_General_Hummer_SUV_2000_02145.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H1"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hummer H1\"\n}"
+  },
+  "000.AM_General_Hummer_SUV_2000/000.AM_General_Hummer_SUV_2000_06052.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H1"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummer H1\"}"
+  },
+  "001.Acura_RL_Sedan_2012/001.Acura_RL_Sedan_2012_02314.jpg": {
+    "guessed_classnames": {
+      "1": "Acura RL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura RL\"}"
+  },
+  "001.Acura_RL_Sedan_2012/001.Acura_RL_Sedan_2012_04011.jpg": {
+    "guessed_classnames": {
+      "1": "Acura RL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Acura RL\"\n}"
+  },
+  "001.Acura_RL_Sedan_2012/001.Acura_RL_Sedan_2012_06624.jpg": {
+    "guessed_classnames": {
+      "1": "Acura RL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Acura RL\"\n}"
+  },
+  "002.Acura_TL_Sedan_2012/002.Acura_TL_Sedan_2012_03881.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Acura TL\"\n}"
+  },
+  "002.Acura_TL_Sedan_2012/002.Acura_TL_Sedan_2012_06751.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura TL\"}"
+  },
+  "002.Acura_TL_Sedan_2012/002.Acura_TL_Sedan_2012_08005.jpg": {
+    "guessed_classnames": {
+      "1": "Acura RL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura RL\"}"
+  },
+  "003.Acura_TL_Type_S_2008/003.Acura_TL_Type_S_2008_07050.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Acura TL\"}"
+  },
+  "003.Acura_TL_Type_S_2008/003.Acura_TL_Type_S_2008_07364.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura TL\"}"
+  },
+  "003.Acura_TL_Type_S_2008/003.Acura_TL_Type_S_2008_07445.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TL"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Acura TL\"}"
+  },
+  "004.Acura_TSX_Sedan_2012/004.Acura_TSX_Sedan_2012_01972.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Accord"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Accord\"}"
+  },
+  "004.Acura_TSX_Sedan_2012/004.Acura_TSX_Sedan_2012_02111.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Passat"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Passat\"}"
+  },
+  "004.Acura_TSX_Sedan_2012/004.Acura_TSX_Sedan_2012_03191.jpg": {
+    "guessed_classnames": {
+      "1": "Acura TSX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura TSX\"}"
+  },
+  "005.Acura_Integra_Type_R_2001/005.Acura_Integra_Type_R_2001_00308.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Eclipse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mitsubishi Eclipse\"}"
+  },
+  "005.Acura_Integra_Type_R_2001/005.Acura_Integra_Type_R_2001_03968.jpg": {
+    "guessed_classnames": {
+      "1": "Acura Integra Type R"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Acura Integra Type R\"}"
+  },
+  "005.Acura_Integra_Type_R_2001/005.Acura_Integra_Type_R_2001_05916.jpg": {
+    "guessed_classnames": {
+      "1": "Acura Integra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Acura Integra\"}"
+  },
+  "006.Acura_ZDX_Hatchback_2012/006.Acura_ZDX_Hatchback_2012_00244.jpg": {
+    "guessed_classnames": {
+      "1": "Acura ZDX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura ZDX\"}"
+  },
+  "006.Acura_ZDX_Hatchback_2012/006.Acura_ZDX_Hatchback_2012_00912.jpg": {
+    "guessed_classnames": {
+      "1": "Acura ZDX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura ZDX\"}"
+  },
+  "006.Acura_ZDX_Hatchback_2012/006.Acura_ZDX_Hatchback_2012_05349.jpg": {
+    "guessed_classnames": {
+      "1": "Acura ZDX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Acura ZDX\"}"
+  },
+  "007.Aston_Martin_V8_Vantage_Convertible_2012/007.Aston_Martin_V8_Vantage_Convertible_2012_04186.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin V8 Vantage Roadster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Aston Martin V8 Vantage Roadster\"}"
+  },
+  "007.Aston_Martin_V8_Vantage_Convertible_2012/007.Aston_Martin_V8_Vantage_Convertible_2012_04216.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin V8 Vantage Roadster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Aston Martin V8 Vantage Roadster\"}"
+  },
+  "007.Aston_Martin_V8_Vantage_Convertible_2012/007.Aston_Martin_V8_Vantage_Convertible_2012_04396.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin V8 Vantage Roadster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Aston Martin V8 Vantage Roadster\"}"
+  },
+  "008.Aston_Martin_V8_Vantage_Coupe_2012/008.Aston_Martin_V8_Vantage_Coupe_2012_04750.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin V8 Vantage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Aston Martin V8 Vantage\"}"
+  },
+  "008.Aston_Martin_V8_Vantage_Coupe_2012/008.Aston_Martin_V8_Vantage_Coupe_2012_05306.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin V8 Vantage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aston Martin V8 Vantage\"\n}"
+  },
+  "008.Aston_Martin_V8_Vantage_Coupe_2012/008.Aston_Martin_V8_Vantage_Coupe_2012_05694.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin V8 Vantage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Aston Martin V8 Vantage\"}"
+  },
+  "009.Aston_Martin_Virage_Convertible_2012/009.Aston_Martin_Virage_Convertible_2012_00292.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin Vanquish Volante"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Aston Martin Vanquish Volante\"}"
+  },
+  "009.Aston_Martin_Virage_Convertible_2012/009.Aston_Martin_Virage_Convertible_2012_05023.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin Vanquish"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Aston Martin Vanquish\"}"
+  },
+  "009.Aston_Martin_Virage_Convertible_2012/009.Aston_Martin_Virage_Convertible_2012_05718.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin Virage Volante"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aston Martin Virage Volante\"\n}"
+  },
+  "010.Aston_Martin_Virage_Coupe_2012/010.Aston_Martin_Virage_Coupe_2012_00206.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin Virage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aston Martin Virage\"\n}"
+  },
+  "010.Aston_Martin_Virage_Coupe_2012/010.Aston_Martin_Virage_Coupe_2012_03905.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin Vanquish"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aston Martin Vanquish\"\n}"
+  },
+  "010.Aston_Martin_Virage_Coupe_2012/010.Aston_Martin_Virage_Coupe_2012_07610.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin DBS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Aston Martin DBS\"}"
+  },
+  "011.Audi_RS_4_Convertible_2008/011.Audi_RS_4_Convertible_2008_00201.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4 Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A4 Cabriolet\"}"
+  },
+  "011.Audi_RS_4_Convertible_2008/011.Audi_RS_4_Convertible_2008_03167.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4 Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Audi A4 Cabriolet\"\n}"
+  },
+  "011.Audi_RS_4_Convertible_2008/011.Audi_RS_4_Convertible_2008_04497.jpg": {
+    "guessed_classnames": {
+      "1": "Audi RS4 Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi RS4 Cabriolet\"}"
+  },
+  "012.Audi_A5_Coupe_2012/012.Audi_A5_Coupe_2012_03233.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi A5\"\n}"
+  },
+  "012.Audi_A5_Coupe_2012/012.Audi_A5_Coupe_2012_03418.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi A5\"\n}"
+  },
+  "012.Audi_A5_Coupe_2012/012.Audi_A5_Coupe_2012_04918.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A5\"}"
+  },
+  "013.Audi_TTS_Coupe_2012/013.Audi_TTS_Coupe_2012_02598.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi TT\"}"
+  },
+  "013.Audi_TTS_Coupe_2012/013.Audi_TTS_Coupe_2012_03838.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi TT\"}"
+  },
+  "013.Audi_TTS_Coupe_2012/013.Audi_TTS_Coupe_2012_06227.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Audi TT\"\n}"
+  },
+  "014.Audi_R8_Coupe_2012/014.Audi_R8_Coupe_2012_05086.jpg": {
+    "guessed_classnames": {
+      "1": "Audi R8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi R8\"}"
+  },
+  "014.Audi_R8_Coupe_2012/014.Audi_R8_Coupe_2012_05138.jpg": {
+    "guessed_classnames": {
+      "1": "Audi R8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi R8\"}"
+  },
+  "014.Audi_R8_Coupe_2012/014.Audi_R8_Coupe_2012_07727.jpg": {
+    "guessed_classnames": {
+      "1": "Audi R8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi R8\"}"
+  },
+  "015.Audi_V8_Sedan_1994/015.Audi_V8_Sedan_1994_03791.jpg": {
+    "guessed_classnames": {
+      "1": "Audi 100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi 100\"}"
+  },
+  "015.Audi_V8_Sedan_1994/015.Audi_V8_Sedan_1994_04312.jpg": {
+    "guessed_classnames": {
+      "1": "Audi V8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi V8\"\n}"
+  },
+  "015.Audi_V8_Sedan_1994/015.Audi_V8_Sedan_1994_04931.jpg": {
+    "guessed_classnames": {
+      "1": "Audi 90"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi 90\"}"
+  },
+  "016.Audi_100_Sedan_1994/016.Audi_100_Sedan_1994_00266.jpg": {
+    "guessed_classnames": {
+      "1": "Audi 200"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi 200\"}"
+  },
+  "016.Audi_100_Sedan_1994/016.Audi_100_Sedan_1994_05326.jpg": {
+    "guessed_classnames": {
+      "1": "Audi 100"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi 100\"}"
+  },
+  "016.Audi_100_Sedan_1994/016.Audi_100_Sedan_1994_05594.jpg": {
+    "guessed_classnames": {
+      "1": "Audi 80"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi 80\"\n}"
+  },
+  "017.Audi_100_Wagon_1994/017.Audi_100_Wagon_1994_01097.jpg": {
+    "guessed_classnames": {
+      "1": "Audi 80"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi 80\"}"
+  },
+  "017.Audi_100_Wagon_1994/017.Audi_100_Wagon_1994_04567.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Taurus Wagon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Taurus Wagon\"}"
+  },
+  "017.Audi_100_Wagon_1994/017.Audi_100_Wagon_1994_04744.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4 Avant"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A4 Avant\"}"
+  },
+  "018.Audi_TT_Hatchback_2011/018.Audi_TT_Hatchback_2011_04702.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi TT\"\n}"
+  },
+  "018.Audi_TT_Hatchback_2011/018.Audi_TT_Hatchback_2011_07142.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi TT\"}"
+  },
+  "018.Audi_TT_Hatchback_2011/018.Audi_TT_Hatchback_2011_07879.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi TT\"}"
+  },
+  "019.Audi_S6_Sedan_2011/019.Audi_S6_Sedan_2011_00772.jpg": {
+    "guessed_classnames": {
+      "1": "Audi S6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi S6\"\n}"
+  },
+  "019.Audi_S6_Sedan_2011/019.Audi_S6_Sedan_2011_05162.jpg": {
+    "guessed_classnames": {
+      "1": "Audi S4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi S4\"}"
+  },
+  "019.Audi_S6_Sedan_2011/019.Audi_S6_Sedan_2011_06151.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi A6\"}"
+  },
+  "020.Audi_S5_Convertible_2012/020.Audi_S5_Convertible_2012_02041.jpg": {
+    "guessed_classnames": {
+      "1": "Audi S5 Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi S5 Cabriolet\"}"
+  },
+  "020.Audi_S5_Convertible_2012/020.Audi_S5_Convertible_2012_02395.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT Roadster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi TT Roadster\"}"
+  },
+  "020.Audi_S5_Convertible_2012/020.Audi_S5_Convertible_2012_07854.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5 Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi A5 Cabriolet\"}"
+  },
+  "021.Audi_S5_Coupe_2012/021.Audi_S5_Coupe_2012_03226.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi A5\"}"
+  },
+  "021.Audi_S5_Coupe_2012/021.Audi_S5_Coupe_2012_06193.jpg": {
+    "guessed_classnames": {
+      "1": "Audi RS5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Audi RS5\"\n}"
+  },
+  "021.Audi_S5_Coupe_2012/021.Audi_S5_Coupe_2012_06778.jpg": {
+    "guessed_classnames": {
+      "1": "Audi RS5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi RS5\"}"
+  },
+  "022.Audi_S4_Sedan_2012/022.Audi_S4_Sedan_2012_02059.jpg": {
+    "guessed_classnames": {
+      "1": "Audi S4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi S4\"}"
+  },
+  "022.Audi_S4_Sedan_2012/022.Audi_S4_Sedan_2012_03103.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A4\"}"
+  },
+  "022.Audi_S4_Sedan_2012/022.Audi_S4_Sedan_2012_06616.jpg": {
+    "guessed_classnames": {
+      "1": "Audi S4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi S4\"}"
+  },
+  "023.Audi_S4_Sedan_2007/023.Audi_S4_Sedan_2007_00446.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A4\"}"
+  },
+  "023.Audi_S4_Sedan_2007/023.Audi_S4_Sedan_2007_02680.jpg": {
+    "guessed_classnames": {
+      "1": "Audi S4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi S4\"}"
+  },
+  "023.Audi_S4_Sedan_2007/023.Audi_S4_Sedan_2007_08026.jpg": {
+    "guessed_classnames": {
+      "1": "Audi A4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi A4\"}"
+  },
+  "024.Audi_TT_RS_Coupe_2012/024.Audi_TT_RS_Coupe_2012_02323.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT RS Plus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi TT RS Plus\"}"
+  },
+  "024.Audi_TT_RS_Coupe_2012/024.Audi_TT_RS_Coupe_2012_03349.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT RS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Audi TT RS\"}"
+  },
+  "024.Audi_TT_RS_Coupe_2012/024.Audi_TT_RS_Coupe_2012_04357.jpg": {
+    "guessed_classnames": {
+      "1": "Audi TT RS Plus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Audi TT RS Plus\"}"
+  },
+  "025.BMW_ActiveHybrid_5_Sedan_2012/025.BMW_ActiveHybrid_5_Sedan_2012_01890.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 5 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"BMW 5 Series\"}"
+  },
+  "025.BMW_ActiveHybrid_5_Sedan_2012/025.BMW_ActiveHybrid_5_Sedan_2012_02835.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 5 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 5 Series\"}"
+  },
+  "025.BMW_ActiveHybrid_5_Sedan_2012/025.BMW_ActiveHybrid_5_Sedan_2012_03360.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 5 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 5 Series\"}"
+  },
+  "026.BMW_1_Series_Convertible_2012/026.BMW_1_Series_Convertible_2012_00798.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 1 Series Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 1 Series Convertible\"}"
+  },
+  "026.BMW_1_Series_Convertible_2012/026.BMW_1_Series_Convertible_2012_03162.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 1 Series Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW 1 Series Convertible\"\n}"
+  },
+  "026.BMW_1_Series_Convertible_2012/026.BMW_1_Series_Convertible_2012_07144.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 1 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 1 Series\"}"
+  },
+  "027.BMW_1_Series_Coupe_2012/027.BMW_1_Series_Coupe_2012_02416.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW M3\"\n}"
+  },
+  "027.BMW_1_Series_Coupe_2012/027.BMW_1_Series_Coupe_2012_02504.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 1 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 1 Series\"}"
+  },
+  "027.BMW_1_Series_Coupe_2012/027.BMW_1_Series_Coupe_2012_02758.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 1 Series M Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 1 Series M Coupe\"}"
+  },
+  "028.BMW_3_Series_Sedan_2012/028.BMW_3_Series_Sedan_2012_01115.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"BMW 3 Series\"}"
+  },
+  "028.BMW_3_Series_Sedan_2012/028.BMW_3_Series_Sedan_2012_01127.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW 3 Series\"\n}"
+  },
+  "028.BMW_3_Series_Sedan_2012/028.BMW_3_Series_Sedan_2012_02367.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 3 Series\"}"
+  },
+  "029.BMW_3_Series_Wagon_2012/029.BMW_3_Series_Wagon_2012_02419.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series Touring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 3 Series Touring\"}"
+  },
+  "029.BMW_3_Series_Wagon_2012/029.BMW_3_Series_Wagon_2012_03214.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series Touring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 3 Series Touring\"}"
+  },
+  "029.BMW_3_Series_Wagon_2012/029.BMW_3_Series_Wagon_2012_07269.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 3 Series Touring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW 3 Series Touring\"\n}"
+  },
+  "030.BMW_6_Series_Convertible_2007/030.BMW_6_Series_Convertible_2007_00257.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 6 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"BMW 6 Series\"}"
+  },
+  "030.BMW_6_Series_Convertible_2007/030.BMW_6_Series_Convertible_2007_04792.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 6 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 6 Series\"}"
+  },
+  "030.BMW_6_Series_Convertible_2007/030.BMW_6_Series_Convertible_2007_07793.jpg": {
+    "guessed_classnames": {
+      "1": "BMW 6 Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW 6 Series\"}"
+  },
+  "031.BMW_X5_SUV_2007/031.BMW_X5_SUV_2007_06907.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW X5\"}"
+  },
+  "031.BMW_X5_SUV_2007/031.BMW_X5_SUV_2007_07308.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW X5\"\n}"
+  },
+  "031.BMW_X5_SUV_2007/031.BMW_X5_SUV_2007_08058.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW X5\"\n}"
+  },
+  "032.BMW_X6_SUV_2012/032.BMW_X6_SUV_2012_02410.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW X6\"\n}"
+  },
+  "032.BMW_X6_SUV_2012/032.BMW_X6_SUV_2012_07651.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW X6\"}"
+  },
+  "032.BMW_X6_SUV_2012/032.BMW_X6_SUV_2012_07678.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"BMW X6\"}"
+  },
+  "033.BMW_M3_Coupe_2012/033.BMW_M3_Coupe_2012_02287.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW M3\"\n}"
+  },
+  "033.BMW_M3_Coupe_2012/033.BMW_M3_Coupe_2012_05477.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M3\"}"
+  },
+  "033.BMW_M3_Coupe_2012/033.BMW_M3_Coupe_2012_06758.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M3\"}"
+  },
+  "034.BMW_M5_Sedan_2010/034.BMW_M5_Sedan_2010_01675.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M5\"}"
+  },
+  "034.BMW_M5_Sedan_2010/034.BMW_M5_Sedan_2010_03111.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M5\"}"
+  },
+  "034.BMW_M5_Sedan_2010/034.BMW_M5_Sedan_2010_03486.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M5"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M5\"}"
+  },
+  "035.BMW_M6_Convertible_2010/035.BMW_M6_Convertible_2010_03066.jpg": {
+    "guessed_classnames": {
+      "1": "BMW Z4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW Z4\"}"
+  },
+  "035.BMW_M6_Convertible_2010/035.BMW_M6_Convertible_2010_04339.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M6\"}"
+  },
+  "035.BMW_M6_Convertible_2010/035.BMW_M6_Convertible_2010_07759.jpg": {
+    "guessed_classnames": {
+      "1": "BMW M6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW M6\"}"
+  },
+  "036.BMW_X3_SUV_2012/036.BMW_X3_SUV_2012_00164.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW X3\"\n}"
+  },
+  "036.BMW_X3_SUV_2012/036.BMW_X3_SUV_2012_01348.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW X3\"\n}"
+  },
+  "036.BMW_X3_SUV_2012/036.BMW_X3_SUV_2012_05897.jpg": {
+    "guessed_classnames": {
+      "1": "BMW X3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"BMW X3\"\n}"
+  },
+  "037.BMW_Z4_Convertible_2012/037.BMW_Z4_Convertible_2012_00337.jpg": {
+    "guessed_classnames": {
+      "1": "BMW Z4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW Z4\"}"
+  },
+  "037.BMW_Z4_Convertible_2012/037.BMW_Z4_Convertible_2012_01593.jpg": {
+    "guessed_classnames": {
+      "1": "BMW Z4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW Z4\"}"
+  },
+  "037.BMW_Z4_Convertible_2012/037.BMW_Z4_Convertible_2012_06051.jpg": {
+    "guessed_classnames": {
+      "1": "BMW Z4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"BMW Z4\"}"
+  },
+  "038.Bentley_Continental_Supersports_Conv._Convertible_2012/038.Bentley_Continental_Supersports_Conv._Convertible_2012_02528.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental GT\"}"
+  },
+  "038.Bentley_Continental_Supersports_Conv._Convertible_2012/038.Bentley_Continental_Supersports_Conv._Convertible_2012_04461.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental GT\"}"
+  },
+  "038.Bentley_Continental_Supersports_Conv._Convertible_2012/038.Bentley_Continental_Supersports_Conv._Convertible_2012_05640.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental Supersports Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bentley Continental Supersports Convertible\"\n}"
+  },
+  "039.Bentley_Arnage_Sedan_2009/039.Bentley_Arnage_Sedan_2009_00513.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Arnage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bentley Arnage\"}"
+  },
+  "039.Bentley_Arnage_Sedan_2009/039.Bentley_Arnage_Sedan_2009_01352.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Arnage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Arnage\"}"
+  },
+  "039.Bentley_Arnage_Sedan_2009/039.Bentley_Arnage_Sedan_2009_08124.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Arnage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bentley Arnage\"\n}"
+  },
+  "040.Bentley_Mulsanne_Sedan_2011/040.Bentley_Mulsanne_Sedan_2011_01552.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Mulsanne"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Mulsanne\"}"
+  },
+  "040.Bentley_Mulsanne_Sedan_2011/040.Bentley_Mulsanne_Sedan_2011_05763.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Mulsanne"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bentley Mulsanne\"}"
+  },
+  "040.Bentley_Mulsanne_Sedan_2011/040.Bentley_Mulsanne_Sedan_2011_07433.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Mulsanne"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bentley Mulsanne\"}"
+  },
+  "041.Bentley_Continental_GT_Coupe_2012/041.Bentley_Continental_GT_Coupe_2012_00146.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bentley Continental GT\"\n}"
+  },
+  "041.Bentley_Continental_GT_Coupe_2012/041.Bentley_Continental_GT_Coupe_2012_00926.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental GT\"}"
+  },
+  "041.Bentley_Continental_GT_Coupe_2012/041.Bentley_Continental_GT_Coupe_2012_07754.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental GT\"}"
+  },
+  "042.Bentley_Continental_GT_Coupe_2007/042.Bentley_Continental_GT_Coupe_2007_01485.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bentley Continental GT\"}"
+  },
+  "042.Bentley_Continental_GT_Coupe_2007/042.Bentley_Continental_GT_Coupe_2007_03975.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental GT\"}"
+  },
+  "042.Bentley_Continental_GT_Coupe_2007/042.Bentley_Continental_GT_Coupe_2007_04353.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bentley Continental GT\"}"
+  },
+  "043.Bentley_Continental_Flying_Spur_Sedan_2007/043.Bentley_Continental_Flying_Spur_Sedan_2007_00749.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental Flying Spur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental Flying Spur\"}"
+  },
+  "043.Bentley_Continental_Flying_Spur_Sedan_2007/043.Bentley_Continental_Flying_Spur_Sedan_2007_02452.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental Flying Spur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bentley Continental Flying Spur\"\n}"
+  },
+  "043.Bentley_Continental_Flying_Spur_Sedan_2007/043.Bentley_Continental_Flying_Spur_Sedan_2007_06635.jpg": {
+    "guessed_classnames": {
+      "1": "Bentley Continental Flying Spur"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bentley Continental Flying Spur\"}"
+  },
+  "044.Bugatti_Veyron_16.4_Convertible_2009/044.Bugatti_Veyron_16.4_Convertible_2009_02155.jpg": {
+    "guessed_classnames": {
+      "1": "Bugatti Veyron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bugatti Veyron\"}"
+  },
+  "044.Bugatti_Veyron_16.4_Convertible_2009/044.Bugatti_Veyron_16.4_Convertible_2009_02541.jpg": {
+    "guessed_classnames": {
+      "1": "Bugatti Veyron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bugatti Veyron\"}"
+  },
+  "044.Bugatti_Veyron_16.4_Convertible_2009/044.Bugatti_Veyron_16.4_Convertible_2009_05351.jpg": {
+    "guessed_classnames": {
+      "1": "Bugatti Veyron 16.4 Grand Sport"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bugatti Veyron 16.4 Grand Sport\"}"
+  },
+  "045.Bugatti_Veyron_16.4_Coupe_2009/045.Bugatti_Veyron_16.4_Coupe_2009_00944.jpg": {
+    "guessed_classnames": {
+      "1": "Bugatti Veyron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bugatti Veyron\"}"
+  },
+  "045.Bugatti_Veyron_16.4_Coupe_2009/045.Bugatti_Veyron_16.4_Coupe_2009_01703.jpg": {
+    "guessed_classnames": {
+      "1": "Bugatti Veyron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bugatti Veyron\"}"
+  },
+  "045.Bugatti_Veyron_16.4_Coupe_2009/045.Bugatti_Veyron_16.4_Coupe_2009_02309.jpg": {
+    "guessed_classnames": {
+      "1": "Bugatti Veyron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bugatti Veyron\"}"
+  },
+  "046.Buick_Regal_GS_2012/046.Buick_Regal_GS_2012_01433.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Regal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Buick Regal\"\n}"
+  },
+  "046.Buick_Regal_GS_2012/046.Buick_Regal_GS_2012_03372.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Regal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Regal\"}"
+  },
+  "046.Buick_Regal_GS_2012/046.Buick_Regal_GS_2012_05374.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Regal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Regal\"}"
+  },
+  "047.Buick_Rainier_SUV_2007/047.Buick_Rainier_SUV_2007_00193.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Rainier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Rainier\"}"
+  },
+  "047.Buick_Rainier_SUV_2007/047.Buick_Rainier_SUV_2007_02109.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Rainier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Rainier\"}"
+  },
+  "047.Buick_Rainier_SUV_2007/047.Buick_Rainier_SUV_2007_02181.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Rainier"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Buick Rainier\"}"
+  },
+  "048.Buick_Verano_Sedan_2012/048.Buick_Verano_Sedan_2012_02450.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Verano"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Buick Verano\"\n}"
+  },
+  "048.Buick_Verano_Sedan_2012/048.Buick_Verano_Sedan_2012_03872.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Regal"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Buick Regal\"\n}"
+  },
+  "048.Buick_Verano_Sedan_2012/048.Buick_Verano_Sedan_2012_07951.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Verano"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Verano\"}"
+  },
+  "049.Buick_Enclave_SUV_2012/049.Buick_Enclave_SUV_2012_02303.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Enclave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Enclave\"}"
+  },
+  "049.Buick_Enclave_SUV_2012/049.Buick_Enclave_SUV_2012_06124.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Enclave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Buick Enclave\"\n}"
+  },
+  "049.Buick_Enclave_SUV_2012/049.Buick_Enclave_SUV_2012_07341.jpg": {
+    "guessed_classnames": {
+      "1": "Buick Enclave"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Buick Enclave\"}"
+  },
+  "050.Cadillac_CTS_V_Sedan_2012/050.Cadillac_CTS_V_Sedan_2012_02586.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac CTS-V"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac CTS-V\"}"
+  },
+  "050.Cadillac_CTS_V_Sedan_2012/050.Cadillac_CTS_V_Sedan_2012_07029.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac CTS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac CTS\"}"
+  },
+  "050.Cadillac_CTS_V_Sedan_2012/050.Cadillac_CTS_V_Sedan_2012_07665.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac CTS-V"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cadillac CTS-V\"}"
+  },
+  "051.Cadillac_SRX_SUV_2012/051.Cadillac_SRX_SUV_2012_03866.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac SRX\"}"
+  },
+  "051.Cadillac_SRX_SUV_2012/051.Cadillac_SRX_SUV_2012_04757.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac SRX\"}"
+  },
+  "051.Cadillac_SRX_SUV_2012/051.Cadillac_SRX_SUV_2012_05054.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac SRX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cadillac SRX\"}"
+  },
+  "052.Cadillac_Escalade_EXT_Crew_Cab_2007/052.Cadillac_Escalade_EXT_Crew_Cab_2007_01026.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Avalanche"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Avalanche\"}"
+  },
+  "052.Cadillac_Escalade_EXT_Crew_Cab_2007/052.Cadillac_Escalade_EXT_Crew_Cab_2007_03879.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac Escalade"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cadillac Escalade\"}"
+  },
+  "052.Cadillac_Escalade_EXT_Crew_Cab_2007/052.Cadillac_Escalade_EXT_Crew_Cab_2007_06556.jpg": {
+    "guessed_classnames": {
+      "1": "Cadillac Escalade"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cadillac Escalade\"\n}"
+  },
+  "053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012/053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012_04478.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012/053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012_04566.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012/053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012_04774.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Chevrolet Silverado\"\n}"
+  },
+  "054.Chevrolet_Corvette_Convertible_2012/054.Chevrolet_Corvette_Convertible_2012_00348.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette C6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Corvette C6\"}"
+  },
+  "054.Chevrolet_Corvette_Convertible_2012/054.Chevrolet_Corvette_Convertible_2012_01573.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette C6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Corvette C6\"}"
+  },
+  "054.Chevrolet_Corvette_Convertible_2012/054.Chevrolet_Corvette_Convertible_2012_08125.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette Z06"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Corvette Z06\"\n}"
+  },
+  "055.Chevrolet_Corvette_ZR1_2012/055.Chevrolet_Corvette_ZR1_2012_00339.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Corvette\"}"
+  },
+  "055.Chevrolet_Corvette_ZR1_2012/055.Chevrolet_Corvette_ZR1_2012_01956.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Corvette\"}"
+  },
+  "055.Chevrolet_Corvette_ZR1_2012/055.Chevrolet_Corvette_ZR1_2012_06270.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette Z06"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Chevrolet Corvette Z06\"\n}"
+  },
+  "056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007/056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007_00418.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette Z06"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Corvette Z06\"\n}"
+  },
+  "056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007/056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007_02667.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette C3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Chevrolet Corvette C3\"}"
+  },
+  "056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007/056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007_07116.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Corvette C6"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Corvette C6\"}"
+  },
+  "057.Chevrolet_Traverse_SUV_2012/057.Chevrolet_Traverse_SUV_2012_00998.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Traverse\"}"
+  },
+  "057.Chevrolet_Traverse_SUV_2012/057.Chevrolet_Traverse_SUV_2012_06354.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Traverse\"}"
+  },
+  "057.Chevrolet_Traverse_SUV_2012/057.Chevrolet_Traverse_SUV_2012_06508.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Traverse\"}"
+  },
+  "058.Chevrolet_Camaro_Convertible_2012/058.Chevrolet_Camaro_Convertible_2012_00407.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Camaro"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Camaro\"}"
+  },
+  "058.Chevrolet_Camaro_Convertible_2012/058.Chevrolet_Camaro_Convertible_2012_02673.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Camaro Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Camaro Convertible\"\n}"
+  },
+  "058.Chevrolet_Camaro_Convertible_2012/058.Chevrolet_Camaro_Convertible_2012_05983.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Camaro"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Camaro\"}"
+  },
+  "059.Chevrolet_HHR_SS_2010/059.Chevrolet_HHR_SS_2010_01071.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet HHR SS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet HHR SS\"}"
+  },
+  "059.Chevrolet_HHR_SS_2010/059.Chevrolet_HHR_SS_2010_01622.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet HHR"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet HHR\"}"
+  },
+  "059.Chevrolet_HHR_SS_2010/059.Chevrolet_HHR_SS_2010_05786.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet HHR"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Chevrolet HHR\"\n}"
+  },
+  "060.Chevrolet_Impala_Sedan_2007/060.Chevrolet_Impala_Sedan_2007_00745.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Impala\"\n}"
+  },
+  "060.Chevrolet_Impala_Sedan_2007/060.Chevrolet_Impala_Sedan_2007_05013.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Impala\"}"
+  },
+  "060.Chevrolet_Impala_Sedan_2007/060.Chevrolet_Impala_Sedan_2007_05338.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Impala\"}"
+  },
+  "061.Chevrolet_Tahoe_Hybrid_SUV_2012/061.Chevrolet_Tahoe_Hybrid_SUV_2012_00978.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Tahoe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Tahoe\"}"
+  },
+  "061.Chevrolet_Tahoe_Hybrid_SUV_2012/061.Chevrolet_Tahoe_Hybrid_SUV_2012_02883.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Yukon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"GMC Yukon\"\n}"
+  },
+  "061.Chevrolet_Tahoe_Hybrid_SUV_2012/061.Chevrolet_Tahoe_Hybrid_SUV_2012_07969.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Tahoe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Tahoe\"}"
+  },
+  "062.Chevrolet_Sonic_Sedan_2012/062.Chevrolet_Sonic_Sedan_2012_00601.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Sonic"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Sonic\"}"
+  },
+  "062.Chevrolet_Sonic_Sedan_2012/062.Chevrolet_Sonic_Sedan_2012_04321.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Sonic"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Sonic\"}"
+  },
+  "062.Chevrolet_Sonic_Sedan_2012/062.Chevrolet_Sonic_Sedan_2012_05141.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Sonic"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Sonic\"}"
+  },
+  "063.Chevrolet_Express_Cargo_Van_2007/063.Chevrolet_Express_Cargo_Van_2007_01679.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Express\"}"
+  },
+  "063.Chevrolet_Express_Cargo_Van_2007/063.Chevrolet_Express_Cargo_Van_2007_02317.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Transit"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Transit\"}"
+  },
+  "063.Chevrolet_Express_Cargo_Van_2007/063.Chevrolet_Express_Cargo_Van_2007_04111.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Express\"}"
+  },
+  "064.Chevrolet_Avalanche_Crew_Cab_2012/064.Chevrolet_Avalanche_Crew_Cab_2012_00058.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Avalanche"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Avalanche\"}"
+  },
+  "064.Chevrolet_Avalanche_Crew_Cab_2012/064.Chevrolet_Avalanche_Crew_Cab_2012_02515.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Avalanche"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Avalanche\"}"
+  },
+  "064.Chevrolet_Avalanche_Crew_Cab_2012/064.Chevrolet_Avalanche_Crew_Cab_2012_05818.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Avalanche"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Avalanche\"}"
+  },
+  "065.Chevrolet_Cobalt_SS_2010/065.Chevrolet_Cobalt_SS_2010_00033.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Cobalt"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Cobalt\"}"
+  },
+  "065.Chevrolet_Cobalt_SS_2010/065.Chevrolet_Cobalt_SS_2010_02368.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Monte Carlo SS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Monte Carlo SS\"}"
+  },
+  "065.Chevrolet_Cobalt_SS_2010/065.Chevrolet_Cobalt_SS_2010_06726.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Cobalt SS"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Cobalt SS\"}"
+  },
+  "066.Chevrolet_Malibu_Hybrid_Sedan_2010/066.Chevrolet_Malibu_Hybrid_Sedan_2010_00341.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Malibu\"}"
+  },
+  "066.Chevrolet_Malibu_Hybrid_Sedan_2010/066.Chevrolet_Malibu_Hybrid_Sedan_2010_03484.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Malibu\"\n}"
+  },
+  "066.Chevrolet_Malibu_Hybrid_Sedan_2010/066.Chevrolet_Malibu_Hybrid_Sedan_2010_07432.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Malibu\"}"
+  },
+  "067.Chevrolet_TrailBlazer_SS_2009/067.Chevrolet_TrailBlazer_SS_2009_00779.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet TrailBlazer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet TrailBlazer\"}"
+  },
+  "067.Chevrolet_TrailBlazer_SS_2009/067.Chevrolet_TrailBlazer_SS_2009_00812.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet TrailBlazer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet TrailBlazer\"}"
+  },
+  "067.Chevrolet_TrailBlazer_SS_2009/067.Chevrolet_TrailBlazer_SS_2009_02854.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet TrailBlazer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet TrailBlazer\"\n}"
+  },
+  "068.Chevrolet_Silverado_2500HD_Regular_Cab_2012/068.Chevrolet_Silverado_2500HD_Regular_Cab_2012_01736.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Silverado\"\n}"
+  },
+  "068.Chevrolet_Silverado_2500HD_Regular_Cab_2012/068.Chevrolet_Silverado_2500HD_Regular_Cab_2012_01905.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado 2500HD"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Chevrolet Silverado 2500HD\"\n}"
+  },
+  "068.Chevrolet_Silverado_2500HD_Regular_Cab_2012/068.Chevrolet_Silverado_2500HD_Regular_Cab_2012_05222.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado 2500HD"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado 2500HD\"}"
+  },
+  "069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007/069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007_01477.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007/069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007_01921.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Silverado\"\n}"
+  },
+  "069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007/069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007_05451.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado 1500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado 1500\"}"
+  },
+  "070.Chevrolet_Express_Van_2007/070.Chevrolet_Express_Van_2007_05020.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Express\"}"
+  },
+  "070.Chevrolet_Express_Van_2007/070.Chevrolet_Express_Van_2007_06971.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Express\"}"
+  },
+  "070.Chevrolet_Express_Van_2007/070.Chevrolet_Express_Van_2007_08037.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Express"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Express\"}"
+  },
+  "071.Chevrolet_Monte_Carlo_Coupe_2007/071.Chevrolet_Monte_Carlo_Coupe_2007_01963.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Monte Carlo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Monte Carlo\"}"
+  },
+  "071.Chevrolet_Monte_Carlo_Coupe_2007/071.Chevrolet_Monte_Carlo_Coupe_2007_06139.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Monte Carlo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Monte Carlo\"}"
+  },
+  "071.Chevrolet_Monte_Carlo_Coupe_2007/071.Chevrolet_Monte_Carlo_Coupe_2007_07548.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Impala"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Impala\"}"
+  },
+  "072.Chevrolet_Malibu_Sedan_2007/072.Chevrolet_Malibu_Sedan_2007_04032.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Malibu\"}"
+  },
+  "072.Chevrolet_Malibu_Sedan_2007/072.Chevrolet_Malibu_Sedan_2007_06033.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Malibu\"}"
+  },
+  "072.Chevrolet_Malibu_Sedan_2007/072.Chevrolet_Malibu_Sedan_2007_07802.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Malibu"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Malibu\"}"
+  },
+  "073.Chevrolet_Silverado_1500_Extended_Cab_2012/073.Chevrolet_Silverado_1500_Extended_Cab_2012_01327.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chevrolet Silverado\"\n}"
+  },
+  "073.Chevrolet_Silverado_1500_Extended_Cab_2012/073.Chevrolet_Silverado_1500_Extended_Cab_2012_04187.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "073.Chevrolet_Silverado_1500_Extended_Cab_2012/073.Chevrolet_Silverado_1500_Extended_Cab_2012_06848.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado 1500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado 1500\"}"
+  },
+  "074.Chevrolet_Silverado_1500_Regular_Cab_2012/074.Chevrolet_Silverado_1500_Regular_Cab_2012_00957.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado 1500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado 1500\"}"
+  },
+  "074.Chevrolet_Silverado_1500_Regular_Cab_2012/074.Chevrolet_Silverado_1500_Regular_Cab_2012_01546.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado 1500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado 1500\"}"
+  },
+  "074.Chevrolet_Silverado_1500_Regular_Cab_2012/074.Chevrolet_Silverado_1500_Regular_Cab_2012_07387.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Silverado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Silverado\"}"
+  },
+  "075.Chrysler_Aspen_SUV_2009/075.Chrysler_Aspen_SUV_2009_01802.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Durango"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Durango\"}"
+  },
+  "075.Chrysler_Aspen_SUV_2009/075.Chrysler_Aspen_SUV_2009_02369.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Tahoe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Tahoe\"}"
+  },
+  "075.Chrysler_Aspen_SUV_2009/075.Chrysler_Aspen_SUV_2009_06590.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Aspen"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chrysler Aspen\"\n}"
+  },
+  "076.Chrysler_Sebring_Convertible_2010/076.Chrysler_Sebring_Convertible_2010_02614.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Sebring\"}"
+  },
+  "076.Chrysler_Sebring_Convertible_2010/076.Chrysler_Sebring_Convertible_2010_06010.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chrysler Sebring\"\n}"
+  },
+  "076.Chrysler_Sebring_Convertible_2010/076.Chrysler_Sebring_Convertible_2010_07763.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Sebring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Sebring\"}"
+  },
+  "077.Chrysler_Town_and_Country_Minivan_2012/077.Chrysler_Town_and_Country_Minivan_2012_02855.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Town & Country"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chrysler Town & Country\"\n}"
+  },
+  "077.Chrysler_Town_and_Country_Minivan_2012/077.Chrysler_Town_and_Country_Minivan_2012_07104.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Town & Country"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Chrysler Town & Country\"\n}"
+  },
+  "077.Chrysler_Town_and_Country_Minivan_2012/077.Chrysler_Town_and_Country_Minivan_2012_07123.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Town & Country"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chrysler Town & Country\"\n}"
+  },
+  "078.Chrysler_300_SRT_8_2010/078.Chrysler_300_SRT_8_2010_04050.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler 300C SRT-8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chrysler 300C SRT-8\"}"
+  },
+  "078.Chrysler_300_SRT_8_2010/078.Chrysler_300_SRT_8_2010_04346.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler 300C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chrysler 300C\"}"
+  },
+  "078.Chrysler_300_SRT_8_2010/078.Chrysler_300_SRT_8_2010_05628.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler 300C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chrysler 300C\"}"
+  },
+  "079.Chrysler_Crossfire_Convertible_2008/079.Chrysler_Crossfire_Convertible_2008_01437.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Crossfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Crossfire\"}"
+  },
+  "079.Chrysler_Crossfire_Convertible_2008/079.Chrysler_Crossfire_Convertible_2008_01577.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Crossfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Crossfire\"}"
+  },
+  "079.Chrysler_Crossfire_Convertible_2008/079.Chrysler_Crossfire_Convertible_2008_05866.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Crossfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Crossfire\"}"
+  },
+  "080.Chrysler_PT_Cruiser_Convertible_2008/080.Chrysler_PT_Cruiser_Convertible_2008_01823.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler PT Cruiser Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Chrysler PT Cruiser Convertible\"\n}"
+  },
+  "080.Chrysler_PT_Cruiser_Convertible_2008/080.Chrysler_PT_Cruiser_Convertible_2008_02596.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler PT Cruiser"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler PT Cruiser\"}"
+  },
+  "080.Chrysler_PT_Cruiser_Convertible_2008/080.Chrysler_PT_Cruiser_Convertible_2008_04043.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler PT Cruiser"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler PT Cruiser\"}"
+  },
+  "081.Daewoo_Nubira_Wagon_2002/081.Daewoo_Nubira_Wagon_2002_00814.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Corolla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Corolla\"}"
+  },
+  "081.Daewoo_Nubira_Wagon_2002/081.Daewoo_Nubira_Wagon_2002_01047.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Altima"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan Altima\"}"
+  },
+  "081.Daewoo_Nubira_Wagon_2002/081.Daewoo_Nubira_Wagon_2002_04525.jpg": {
+    "guessed_classnames": {
+      "1": "Daewoo Nubira"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Daewoo Nubira\"}"
+  },
+  "082.Dodge_Caliber_Wagon_2012/082.Dodge_Caliber_Wagon_2012_00646.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caliber\"}"
+  },
+  "082.Dodge_Caliber_Wagon_2012/082.Dodge_Caliber_Wagon_2012_05184.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caliber\"}"
+  },
+  "082.Dodge_Caliber_Wagon_2012/082.Dodge_Caliber_Wagon_2012_07478.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Caliber\"\n}"
+  },
+  "083.Dodge_Caliber_Wagon_2007/083.Dodge_Caliber_Wagon_2007_01943.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caliber\"}"
+  },
+  "083.Dodge_Caliber_Wagon_2007/083.Dodge_Caliber_Wagon_2007_03650.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caliber\"}"
+  },
+  "083.Dodge_Caliber_Wagon_2007/083.Dodge_Caliber_Wagon_2007_07381.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caliber"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Caliber\"\n}"
+  },
+  "084.Dodge_Caravan_Minivan_1997/084.Dodge_Caravan_Minivan_1997_00014.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caravan\"}"
+  },
+  "084.Dodge_Caravan_Minivan_1997/084.Dodge_Caravan_Minivan_1997_00423.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caravan\"}"
+  },
+  "084.Dodge_Caravan_Minivan_1997/084.Dodge_Caravan_Minivan_1997_05500.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Caravan\"\n}"
+  },
+  "085.Dodge_Ram_Pickup_3500_Crew_Cab_2010/085.Dodge_Ram_Pickup_3500_Crew_Cab_2010_00693.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram 2500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram 2500\"}"
+  },
+  "085.Dodge_Ram_Pickup_3500_Crew_Cab_2010/085.Dodge_Ram_Pickup_3500_Crew_Cab_2010_02684.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram\"}"
+  },
+  "085.Dodge_Ram_Pickup_3500_Crew_Cab_2010/085.Dodge_Ram_Pickup_3500_Crew_Cab_2010_02893.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram 3500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram 3500\"}"
+  },
+  "086.Dodge_Ram_Pickup_3500_Quad_Cab_2009/086.Dodge_Ram_Pickup_3500_Quad_Cab_2009_01481.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Dodge Ram\"\n}"
+  },
+  "086.Dodge_Ram_Pickup_3500_Quad_Cab_2009/086.Dodge_Ram_Pickup_3500_Quad_Cab_2009_01789.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram 1500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram 1500\"}"
+  },
+  "086.Dodge_Ram_Pickup_3500_Quad_Cab_2009/086.Dodge_Ram_Pickup_3500_Quad_Cab_2009_02318.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram 3500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram 3500\"}"
+  },
+  "087.Dodge_Sprinter_Cargo_Van_2009/087.Dodge_Sprinter_Cargo_Van_2009_01788.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Sprinter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Sprinter\"}"
+  },
+  "087.Dodge_Sprinter_Cargo_Van_2009/087.Dodge_Sprinter_Cargo_Van_2009_02483.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Sprinter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Sprinter\"}"
+  },
+  "087.Dodge_Sprinter_Cargo_Van_2009/087.Dodge_Sprinter_Cargo_Van_2009_04062.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz Sprinter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Mercedes-Benz Sprinter\"\n}"
+  },
+  "088.Dodge_Journey_SUV_2012/088.Dodge_Journey_SUV_2012_02522.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Journey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Journey\"}"
+  },
+  "088.Dodge_Journey_SUV_2012/088.Dodge_Journey_SUV_2012_02638.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Journey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Journey\"}"
+  },
+  "088.Dodge_Journey_SUV_2012/088.Dodge_Journey_SUV_2012_05291.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Journey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Journey\"}"
+  },
+  "089.Dodge_Dakota_Crew_Cab_2010/089.Dodge_Dakota_Crew_Cab_2010_02761.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Dakota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Dakota\"}"
+  },
+  "089.Dodge_Dakota_Crew_Cab_2010/089.Dodge_Dakota_Crew_Cab_2010_03984.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Dakota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Dakota\"}"
+  },
+  "089.Dodge_Dakota_Crew_Cab_2010/089.Dodge_Dakota_Crew_Cab_2010_04888.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Dakota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Dakota\"}"
+  },
+  "090.Dodge_Dakota_Club_Cab_2007/090.Dodge_Dakota_Club_Cab_2007_00879.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Dakota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Dakota\"}"
+  },
+  "090.Dodge_Dakota_Club_Cab_2007/090.Dodge_Dakota_Club_Cab_2007_02448.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Dakota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Dakota\"}"
+  },
+  "090.Dodge_Dakota_Club_Cab_2007/090.Dodge_Dakota_Club_Cab_2007_05813.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Dakota"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Dakota\"}"
+  },
+  "091.Dodge_Magnum_Wagon_2008/091.Dodge_Magnum_Wagon_2008_01082.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Magnum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Magnum\"}"
+  },
+  "091.Dodge_Magnum_Wagon_2008/091.Dodge_Magnum_Wagon_2008_03803.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Magnum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Magnum\"}"
+  },
+  "091.Dodge_Magnum_Wagon_2008/091.Dodge_Magnum_Wagon_2008_06018.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Magnum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Magnum\"}"
+  },
+  "092.Dodge_Challenger_SRT8_2011/092.Dodge_Challenger_SRT8_2011_01545.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Challenger SRT8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Challenger SRT8\"}"
+  },
+  "092.Dodge_Challenger_SRT8_2011/092.Dodge_Challenger_SRT8_2011_02719.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Challenger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Challenger\"}"
+  },
+  "092.Dodge_Challenger_SRT8_2011/092.Dodge_Challenger_SRT8_2011_05403.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Challenger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Challenger\"\n}"
+  },
+  "093.Dodge_Durango_SUV_2012/093.Dodge_Durango_SUV_2012_03869.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Durango"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dodge Durango\"\n}"
+  },
+  "093.Dodge_Durango_SUV_2012/093.Dodge_Durango_SUV_2012_04889.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Durango"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Durango\"}"
+  },
+  "093.Dodge_Durango_SUV_2012/093.Dodge_Durango_SUV_2012_07332.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Durango"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Durango\"}"
+  },
+  "094.Dodge_Durango_SUV_2007/094.Dodge_Durango_SUV_2007_00951.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Durango"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Durango\"}"
+  },
+  "094.Dodge_Durango_SUV_2007/094.Dodge_Durango_SUV_2007_01260.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Durango"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Durango\"}"
+  },
+  "094.Dodge_Durango_SUV_2007/094.Dodge_Durango_SUV_2007_05252.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Durango"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Durango\"}"
+  },
+  "095.Dodge_Charger_Sedan_2012/095.Dodge_Charger_Sedan_2012_04541.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Charger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Charger\"}"
+  },
+  "095.Dodge_Charger_Sedan_2012/095.Dodge_Charger_Sedan_2012_05450.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Charger SRT8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dodge Charger SRT8\"}"
+  },
+  "095.Dodge_Charger_Sedan_2012/095.Dodge_Charger_Sedan_2012_06970.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Charger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dodge Charger\"}"
+  },
+  "096.Dodge_Charger_SRT_8_2009/096.Dodge_Charger_SRT_8_2009_02040.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Charger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Charger\"}"
+  },
+  "096.Dodge_Charger_SRT_8_2009/096.Dodge_Charger_SRT_8_2009_04485.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Charger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Charger\"}"
+  },
+  "096.Dodge_Charger_SRT_8_2009/096.Dodge_Charger_SRT_8_2009_06903.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Charger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Charger\"}"
+  },
+  "097.Eagle_Talon_Hatchback_1998/097.Eagle_Talon_Hatchback_1998_00550.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Stealth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Stealth\"}"
+  },
+  "097.Eagle_Talon_Hatchback_1998/097.Eagle_Talon_Hatchback_1998_06694.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Eclipse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mitsubishi Eclipse\"}"
+  },
+  "097.Eagle_Talon_Hatchback_1998/097.Eagle_Talon_Hatchback_1998_07091.jpg": {
+    "guessed_classnames": {
+      "1": "Pontiac Sunfire"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Pontiac Sunfire\"}"
+  },
+  "098.FIAT_500_Abarth_2012/098.FIAT_500_Abarth_2012_05508.jpg": {
+    "guessed_classnames": {
+      "1": "Fiat 500 Abarth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fiat 500 Abarth\"}"
+  },
+  "098.FIAT_500_Abarth_2012/098.FIAT_500_Abarth_2012_05709.jpg": {
+    "guessed_classnames": {
+      "1": "Fiat 500 Abarth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fiat 500 Abarth\"}"
+  },
+  "098.FIAT_500_Abarth_2012/098.FIAT_500_Abarth_2012_08030.jpg": {
+    "guessed_classnames": {
+      "1": "Fiat 500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fiat 500\"}"
+  },
+  "099.FIAT_500_Convertible_2012/099.FIAT_500_Convertible_2012_03196.jpg": {
+    "guessed_classnames": {
+      "1": "Fiat 500C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fiat 500C\"}"
+  },
+  "099.FIAT_500_Convertible_2012/099.FIAT_500_Convertible_2012_04055.jpg": {
+    "guessed_classnames": {
+      "1": "Fiat 500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fiat 500\"}"
+  },
+  "099.FIAT_500_Convertible_2012/099.FIAT_500_Convertible_2012_06014.jpg": {
+    "guessed_classnames": {
+      "1": "Fiat 500C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fiat 500C\"}"
+  },
+  "100.Ferrari_FF_Coupe_2012/100.Ferrari_FF_Coupe_2012_00679.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari FF"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ferrari FF\"}"
+  },
+  "100.Ferrari_FF_Coupe_2012/100.Ferrari_FF_Coupe_2012_02767.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari FF"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari FF\"}"
+  },
+  "100.Ferrari_FF_Coupe_2012/100.Ferrari_FF_Coupe_2012_07690.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari FF"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari FF\"}"
+  },
+  "101.Ferrari_California_Convertible_2012/101.Ferrari_California_Convertible_2012_02057.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari California"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari California\"}"
+  },
+  "101.Ferrari_California_Convertible_2012/101.Ferrari_California_Convertible_2012_04192.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari California"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ferrari California\"}"
+  },
+  "101.Ferrari_California_Convertible_2012/101.Ferrari_California_Convertible_2012_04232.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari California"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari California\"}"
+  },
+  "102.Ferrari_458_Italia_Convertible_2012/102.Ferrari_458_Italia_Convertible_2012_04687.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 458 Spider"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari 458 Spider\"}"
+  },
+  "102.Ferrari_458_Italia_Convertible_2012/102.Ferrari_458_Italia_Convertible_2012_04844.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 458 Spider"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari 458 Spider\"}"
+  },
+  "102.Ferrari_458_Italia_Convertible_2012/102.Ferrari_458_Italia_Convertible_2012_05078.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 458 Spider"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari 458 Spider\"}"
+  },
+  "103.Ferrari_458_Italia_Coupe_2012/103.Ferrari_458_Italia_Coupe_2012_00036.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 458 Italia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari 458 Italia\"}"
+  },
+  "103.Ferrari_458_Italia_Coupe_2012/103.Ferrari_458_Italia_Coupe_2012_04446.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 458 Italia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari 458 Italia\"}"
+  },
+  "103.Ferrari_458_Italia_Coupe_2012/103.Ferrari_458_Italia_Coupe_2012_05874.jpg": {
+    "guessed_classnames": {
+      "1": "Ferrari 458 Italia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ferrari 458 Italia\"}"
+  },
+  "104.Fisker_Karma_Sedan_2012/104.Fisker_Karma_Sedan_2012_00252.jpg": {
+    "guessed_classnames": {
+      "1": "Fisker Karma"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fisker Karma\"}"
+  },
+  "104.Fisker_Karma_Sedan_2012/104.Fisker_Karma_Sedan_2012_00489.jpg": {
+    "guessed_classnames": {
+      "1": "Fisker Karma"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fisker Karma\"}"
+  },
+  "104.Fisker_Karma_Sedan_2012/104.Fisker_Karma_Sedan_2012_04994.jpg": {
+    "guessed_classnames": {
+      "1": "Fisker Karma"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fisker Karma\"}"
+  },
+  "105.Ford_F_450_Super_Duty_Crew_Cab_2012/105.Ford_F_450_Super_Duty_Crew_Cab_2012_00005.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-350"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-350\"}"
+  },
+  "105.Ford_F_450_Super_Duty_Crew_Cab_2012/105.Ford_F_450_Super_Duty_Crew_Cab_2012_02360.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-350"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-350\"}"
+  },
+  "105.Ford_F_450_Super_Duty_Crew_Cab_2012/105.Ford_F_450_Super_Duty_Crew_Cab_2012_02634.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-350"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-350\"}"
+  },
+  "106.Ford_Mustang_Convertible_2007/106.Ford_Mustang_Convertible_2007_00893.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Mustang GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford Mustang GT\"\n}"
+  },
+  "106.Ford_Mustang_Convertible_2007/106.Ford_Mustang_Convertible_2007_01979.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Mustang"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Mustang\"}"
+  },
+  "106.Ford_Mustang_Convertible_2007/106.Ford_Mustang_Convertible_2007_01982.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Mustang"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Mustang\"}"
+  },
+  "107.Ford_Freestar_Minivan_2007/107.Ford_Freestar_Minivan_2007_00960.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Caravan\"}"
+  },
+  "107.Ford_Freestar_Minivan_2007/107.Ford_Freestar_Minivan_2007_02615.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Freestar"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford Freestar\"\n}"
+  },
+  "107.Ford_Freestar_Minivan_2007/107.Ford_Freestar_Minivan_2007_04894.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Windstar"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford Windstar\"\n}"
+  },
+  "108.Ford_Expedition_EL_SUV_2009/108.Ford_Expedition_EL_SUV_2009_01482.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Expedition"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Expedition\"}"
+  },
+  "108.Ford_Expedition_EL_SUV_2009/108.Ford_Expedition_EL_SUV_2009_04692.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Expedition"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Expedition\"}"
+  },
+  "108.Ford_Expedition_EL_SUV_2009/108.Ford_Expedition_EL_SUV_2009_06495.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Expedition"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Expedition\"}"
+  },
+  "109.Ford_Edge_SUV_2012/109.Ford_Edge_SUV_2012_04828.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Edge"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Edge\"}"
+  },
+  "109.Ford_Edge_SUV_2012/109.Ford_Edge_SUV_2012_05246.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Edge"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Edge\"}"
+  },
+  "109.Ford_Edge_SUV_2012/109.Ford_Edge_SUV_2012_06420.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Edge"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Edge\"}"
+  },
+  "110.Ford_Ranger_SuperCab_2011/110.Ford_Ranger_SuperCab_2011_04473.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Ranger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Ranger\"}"
+  },
+  "110.Ford_Ranger_SuperCab_2011/110.Ford_Ranger_SuperCab_2011_05196.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Ranger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Ranger\"}"
+  },
+  "110.Ford_Ranger_SuperCab_2011/110.Ford_Ranger_SuperCab_2011_07716.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Ranger"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford Ranger\"\n}"
+  },
+  "111.Ford_GT_Coupe_2006/111.Ford_GT_Coupe_2006_00994.jpg": {
+    "guessed_classnames": {
+      "1": "Ford GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford GT\"}"
+  },
+  "111.Ford_GT_Coupe_2006/111.Ford_GT_Coupe_2006_01887.jpg": {
+    "guessed_classnames": {
+      "1": "Ford GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ford GT\"}"
+  },
+  "111.Ford_GT_Coupe_2006/111.Ford_GT_Coupe_2006_03584.jpg": {
+    "guessed_classnames": {
+      "1": "Ford GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ford GT\"}"
+  },
+  "112.Ford_F_150_Regular_Cab_2012/112.Ford_F_150_Regular_Cab_2012_01083.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-150\"}"
+  },
+  "112.Ford_F_150_Regular_Cab_2012/112.Ford_F_150_Regular_Cab_2012_01458.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ford F-150\"}"
+  },
+  "112.Ford_F_150_Regular_Cab_2012/112.Ford_F_150_Regular_Cab_2012_06402.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-150\"}"
+  },
+  "113.Ford_F_150_Regular_Cab_2007/113.Ford_F_150_Regular_Cab_2007_00493.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-150\"}"
+  },
+  "113.Ford_F_150_Regular_Cab_2007/113.Ford_F_150_Regular_Cab_2007_06825.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ford F-150\"}"
+  },
+  "113.Ford_F_150_Regular_Cab_2007/113.Ford_F_150_Regular_Cab_2007_07543.jpg": {
+    "guessed_classnames": {
+      "1": "Ford F-150"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford F-150\"}"
+  },
+  "114.Ford_Focus_Sedan_2007/114.Ford_Focus_Sedan_2007_01296.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Focus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\":\"Ford Focus\"}"
+  },
+  "114.Ford_Focus_Sedan_2007/114.Ford_Focus_Sedan_2007_02810.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Focus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Focus\"}"
+  },
+  "114.Ford_Focus_Sedan_2007/114.Ford_Focus_Sedan_2007_06627.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Focus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Focus\"}"
+  },
+  "115.Ford_E_Series_Wagon_Van_2012/115.Ford_E_Series_Wagon_Van_2012_04235.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Econoline"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Econoline\"}"
+  },
+  "115.Ford_E_Series_Wagon_Van_2012/115.Ford_E_Series_Wagon_Van_2012_05017.jpg": {
+    "guessed_classnames": {
+      "1": "Ford E-Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford E-Series\"}"
+  },
+  "115.Ford_E_Series_Wagon_Van_2012/115.Ford_E_Series_Wagon_Van_2012_07023.jpg": {
+    "guessed_classnames": {
+      "1": "Ford E-Series Van"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford E-Series Van\"\n}"
+  },
+  "116.Ford_Fiesta_Sedan_2012/116.Ford_Fiesta_Sedan_2012_04068.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Fiesta Sedan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford Fiesta Sedan\"\n}"
+  },
+  "116.Ford_Fiesta_Sedan_2012/116.Ford_Fiesta_Sedan_2012_04759.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Fiesta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Ford Fiesta\"\n}"
+  },
+  "116.Ford_Fiesta_Sedan_2012/116.Ford_Fiesta_Sedan_2012_07612.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Fiesta Sedan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Ford Fiesta Sedan\"\n}"
+  },
+  "117.GMC_Terrain_SUV_2012/117.GMC_Terrain_SUV_2012_01118.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Terrain"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"GMC Terrain\"\n}"
+  },
+  "117.GMC_Terrain_SUV_2012/117.GMC_Terrain_SUV_2012_02460.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Traverse"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Traverse\"}"
+  },
+  "117.GMC_Terrain_SUV_2012/117.GMC_Terrain_SUV_2012_03143.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Terrain"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Terrain\"}"
+  },
+  "118.GMC_Savana_Van_2012/118.GMC_Savana_Van_2012_03463.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Savana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Savana\"}"
+  },
+  "118.GMC_Savana_Van_2012/118.GMC_Savana_Van_2012_03497.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Savana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Savana\"}"
+  },
+  "118.GMC_Savana_Van_2012/118.GMC_Savana_Van_2012_05199.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Savana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Savana\"}"
+  },
+  "119.GMC_Yukon_Hybrid_SUV_2012/119.GMC_Yukon_Hybrid_SUV_2012_00834.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Yukon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"GMC Yukon\"\n}"
+  },
+  "119.GMC_Yukon_Hybrid_SUV_2012/119.GMC_Yukon_Hybrid_SUV_2012_03131.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Yukon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"GMC Yukon\"\n}"
+  },
+  "119.GMC_Yukon_Hybrid_SUV_2012/119.GMC_Yukon_Hybrid_SUV_2012_07010.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Yukon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Yukon\"}"
+  },
+  "120.GMC_Acadia_SUV_2012/120.GMC_Acadia_SUV_2012_00301.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Acadia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"GMC Acadia\"\n}"
+  },
+  "120.GMC_Acadia_SUV_2012/120.GMC_Acadia_SUV_2012_00453.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Acadia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Acadia\"}"
+  },
+  "120.GMC_Acadia_SUV_2012/120.GMC_Acadia_SUV_2012_06749.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Acadia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"GMC Acadia\"}"
+  },
+  "121.GMC_Canyon_Extended_Cab_2012/121.GMC_Canyon_Extended_Cab_2012_00541.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Colorado"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Colorado\"}"
+  },
+  "121.GMC_Canyon_Extended_Cab_2012/121.GMC_Canyon_Extended_Cab_2012_02466.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Canyon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"GMC Canyon\"\n}"
+  },
+  "121.GMC_Canyon_Extended_Cab_2012/121.GMC_Canyon_Extended_Cab_2012_03924.jpg": {
+    "guessed_classnames": {
+      "1": "GMC Canyon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"GMC Canyon\"\n}"
+  },
+  "122.Geo_Metro_Convertible_1993/122.Geo_Metro_Convertible_1993_02781.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota MR2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota MR2\"}"
+  },
+  "122.Geo_Metro_Convertible_1993/122.Geo_Metro_Convertible_1993_05254.jpg": {
+    "guessed_classnames": {
+      "1": "Ford Festiva"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Ford Festiva\"}"
+  },
+  "122.Geo_Metro_Convertible_1993/122.Geo_Metro_Convertible_1993_08087.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota MR2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota MR2\"}"
+  },
+  "123.HUMMER_H3T_Crew_Cab_2010/123.HUMMER_H3T_Crew_Cab_2010_03798.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H3T"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hummer H3T\"}"
+  },
+  "123.HUMMER_H3T_Crew_Cab_2010/123.HUMMER_H3T_Crew_Cab_2010_04369.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H3T"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hummer H3T\"\n}"
+  },
+  "123.HUMMER_H3T_Crew_Cab_2010/123.HUMMER_H3T_Crew_Cab_2010_08134.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Hummer H3\"\n}"
+  },
+  "124.HUMMER_H2_SUT_Crew_Cab_2009/124.HUMMER_H2_SUT_Crew_Cab_2009_00335.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummer H2\"}"
+  },
+  "124.HUMMER_H2_SUT_Crew_Cab_2009/124.HUMMER_H2_SUT_Crew_Cab_2009_00381.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H2 SUT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummer H2 SUT\"}"
+  },
+  "124.HUMMER_H2_SUT_Crew_Cab_2009/124.HUMMER_H2_SUT_Crew_Cab_2009_00570.jpg": {
+    "guessed_classnames": {
+      "1": "Hummer H3"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hummer H3\"}"
+  },
+  "125.Honda_Odyssey_Minivan_2012/125.Honda_Odyssey_Minivan_2012_04715.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Odyssey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Odyssey\"}"
+  },
+  "125.Honda_Odyssey_Minivan_2012/125.Honda_Odyssey_Minivan_2012_05864.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Odyssey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Honda Odyssey\"\n}"
+  },
+  "125.Honda_Odyssey_Minivan_2012/125.Honda_Odyssey_Minivan_2012_08072.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Odyssey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Odyssey\"}"
+  },
+  "126.Honda_Odyssey_Minivan_2007/126.Honda_Odyssey_Minivan_2007_00659.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Odyssey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Odyssey\"}"
+  },
+  "126.Honda_Odyssey_Minivan_2007/126.Honda_Odyssey_Minivan_2007_01393.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Odyssey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Odyssey\"}"
+  },
+  "126.Honda_Odyssey_Minivan_2007/126.Honda_Odyssey_Minivan_2007_01863.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Odyssey"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Odyssey\"}"
+  },
+  "127.Honda_Accord_Coupe_2012/127.Honda_Accord_Coupe_2012_01637.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Accord Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Accord Coupe\"}"
+  },
+  "127.Honda_Accord_Coupe_2012/127.Honda_Accord_Coupe_2012_04169.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Accord Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Honda Accord Coupe\"\n}"
+  },
+  "127.Honda_Accord_Coupe_2012/127.Honda_Accord_Coupe_2012_05308.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Accord Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Accord Coupe\"}"
+  },
+  "128.Honda_Accord_Sedan_2012/128.Honda_Accord_Sedan_2012_00505.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Accord"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Accord\"}"
+  },
+  "128.Honda_Accord_Sedan_2012/128.Honda_Accord_Sedan_2012_00729.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Accord"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Accord\"}"
+  },
+  "128.Honda_Accord_Sedan_2012/128.Honda_Accord_Sedan_2012_07962.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Accord"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Accord\"}"
+  },
+  "129.Hyundai_Veloster_Hatchback_2012/129.Hyundai_Veloster_Hatchback_2012_03052.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Veloster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Veloster\"}"
+  },
+  "129.Hyundai_Veloster_Hatchback_2012/129.Hyundai_Veloster_Hatchback_2012_04198.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Veloster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Veloster\"}"
+  },
+  "129.Hyundai_Veloster_Hatchback_2012/129.Hyundai_Veloster_Hatchback_2012_07007.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Veloster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Veloster\"}"
+  },
+  "130.Hyundai_Santa_Fe_SUV_2012/130.Hyundai_Santa_Fe_SUV_2012_03667.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Santa Fe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyundai Santa Fe\"\n}"
+  },
+  "130.Hyundai_Santa_Fe_SUV_2012/130.Hyundai_Santa_Fe_SUV_2012_06476.jpg": {
+    "guessed_classnames": {
+      "1": "Honda Santa Fe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Honda Santa Fe\"}"
+  },
+  "130.Hyundai_Santa_Fe_SUV_2012/130.Hyundai_Santa_Fe_SUV_2012_07942.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Santa Fe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyundai Santa Fe\"\n}"
+  },
+  "131.Hyundai_Tucson_SUV_2012/131.Hyundai_Tucson_SUV_2012_00919.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Tucson"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Tucson\"}"
+  },
+  "131.Hyundai_Tucson_SUV_2012/131.Hyundai_Tucson_SUV_2012_03292.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Tucson ix"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyundai Tucson ix\"\n}"
+  },
+  "131.Hyundai_Tucson_SUV_2012/131.Hyundai_Tucson_SUV_2012_06522.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Tucson"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai Tucson\"}"
+  },
+  "132.Hyundai_Veracruz_SUV_2012/132.Hyundai_Veracruz_SUV_2012_00079.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Veracruz"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Veracruz\"}"
+  },
+  "132.Hyundai_Veracruz_SUV_2012/132.Hyundai_Veracruz_SUV_2012_01669.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Santa Fe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Hyundai Santa Fe\"\n}"
+  },
+  "132.Hyundai_Veracruz_SUV_2012/132.Hyundai_Veracruz_SUV_2012_06194.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota RAV4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota RAV4\"}"
+  },
+  "133.Hyundai_Sonata_Hybrid_Sedan_2012/133.Hyundai_Sonata_Hybrid_Sedan_2012_00260.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Sonata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai Sonata\"}"
+  },
+  "133.Hyundai_Sonata_Hybrid_Sedan_2012/133.Hyundai_Sonata_Hybrid_Sedan_2012_06733.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Genesis Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Genesis Coupe\"}"
+  },
+  "133.Hyundai_Sonata_Hybrid_Sedan_2012/133.Hyundai_Sonata_Hybrid_Sedan_2012_07887.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Sonata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyundai Sonata\"\n}"
+  },
+  "134.Hyundai_Elantra_Sedan_2007/134.Hyundai_Elantra_Sedan_2007_02414.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Camry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toyota Camry\"\n}"
+  },
+  "134.Hyundai_Elantra_Sedan_2007/134.Hyundai_Elantra_Sedan_2007_06755.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Elantra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Elantra\"}"
+  },
+  "134.Hyundai_Elantra_Sedan_2007/134.Hyundai_Elantra_Sedan_2007_07215.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Elantra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Elantra\"}"
+  },
+  "135.Hyundai_Accent_Sedan_2012/135.Hyundai_Accent_Sedan_2012_03086.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Accent"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Accent\"}"
+  },
+  "135.Hyundai_Accent_Sedan_2012/135.Hyundai_Accent_Sedan_2012_06843.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Accent"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Accent\"}"
+  },
+  "135.Hyundai_Accent_Sedan_2012/135.Hyundai_Accent_Sedan_2012_06992.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai i20"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai i20\"}"
+  },
+  "136.Hyundai_Genesis_Sedan_2012/136.Hyundai_Genesis_Sedan_2012_02463.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Genesis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai Genesis\"}"
+  },
+  "136.Hyundai_Genesis_Sedan_2012/136.Hyundai_Genesis_Sedan_2012_05299.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Genesis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Genesis\"}"
+  },
+  "136.Hyundai_Genesis_Sedan_2012/136.Hyundai_Genesis_Sedan_2012_06102.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Genesis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Genesis\"}"
+  },
+  "137.Hyundai_Sonata_Sedan_2012/137.Hyundai_Sonata_Sedan_2012_00568.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Camry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Camry\"}"
+  },
+  "137.Hyundai_Sonata_Sedan_2012/137.Hyundai_Sonata_Sedan_2012_06065.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Sonata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Hyundai Sonata\"\n}"
+  },
+  "137.Hyundai_Sonata_Sedan_2012/137.Hyundai_Sonata_Sedan_2012_06425.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Sonata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Sonata\"}"
+  },
+  "138.Hyundai_Elantra_Touring_Hatchback_2012/138.Hyundai_Elantra_Touring_Hatchback_2012_00534.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Elantra Touring"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Elantra Touring\"}"
+  },
+  "138.Hyundai_Elantra_Touring_Hatchback_2012/138.Hyundai_Elantra_Touring_Hatchback_2012_06773.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai i30"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai i30\"}"
+  },
+  "138.Hyundai_Elantra_Touring_Hatchback_2012/138.Hyundai_Elantra_Touring_Hatchback_2012_07033.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Elantra GT"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hyundai Elantra GT\"\n}"
+  },
+  "139.Hyundai_Azera_Sedan_2012/139.Hyundai_Azera_Sedan_2012_01734.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Azera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hyundai Azera\"}"
+  },
+  "139.Hyundai_Azera_Sedan_2012/139.Hyundai_Azera_Sedan_2012_05019.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Azera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Azera\"}"
+  },
+  "139.Hyundai_Azera_Sedan_2012/139.Hyundai_Azera_Sedan_2012_05827.jpg": {
+    "guessed_classnames": {
+      "1": "Hyundai Azera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hyundai Azera\"}"
+  },
+  "140.Infiniti_G_Coupe_IPL_2012/140.Infiniti_G_Coupe_IPL_2012_02647.jpg": {
+    "guessed_classnames": {
+      "1": "Infiniti G37 Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Infiniti G37 Coupe\"}"
+  },
+  "140.Infiniti_G_Coupe_IPL_2012/140.Infiniti_G_Coupe_IPL_2012_04017.jpg": {
+    "guessed_classnames": {
+      "1": "Infiniti G37 Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Infiniti G37 Coupe\"}"
+  },
+  "140.Infiniti_G_Coupe_IPL_2012/140.Infiniti_G_Coupe_IPL_2012_05521.jpg": {
+    "guessed_classnames": {
+      "1": "Infiniti G37 Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Infiniti G37 Coupe\"}"
+  },
+  "141.Infiniti_QX56_SUV_2011/141.Infiniti_QX56_SUV_2011_01466.jpg": {
+    "guessed_classnames": {
+      "1": "Infiniti QX80"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Infiniti QX80\"}"
+  },
+  "141.Infiniti_QX56_SUV_2011/141.Infiniti_QX56_SUV_2011_02120.jpg": {
+    "guessed_classnames": {
+      "1": "Infiniti QX80"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Infiniti QX80\"}"
+  },
+  "141.Infiniti_QX56_SUV_2011/141.Infiniti_QX56_SUV_2011_06569.jpg": {
+    "guessed_classnames": {
+      "1": "Infiniti QX56"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Infiniti QX56\"\n}"
+  },
+  "142.Isuzu_Ascender_SUV_2008/142.Isuzu_Ascender_SUV_2008_06400.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet TrailBlazer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet TrailBlazer\"}"
+  },
+  "142.Isuzu_Ascender_SUV_2008/142.Isuzu_Ascender_SUV_2008_06655.jpg": {
+    "guessed_classnames": {
+      "1": "Isuzu Ascender"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Isuzu Ascender\"\n}"
+  },
+  "142.Isuzu_Ascender_SUV_2008/142.Isuzu_Ascender_SUV_2008_06805.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet TrailBlazer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet TrailBlazer\"}"
+  },
+  "143.Jaguar_XK_XKR_2012/143.Jaguar_XK_XKR_2012_02159.jpg": {
+    "guessed_classnames": {
+      "1": "Jaguar F-Type"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jaguar F-Type\"}"
+  },
+  "143.Jaguar_XK_XKR_2012/143.Jaguar_XK_XKR_2012_04081.jpg": {
+    "guessed_classnames": {
+      "1": "Jaguar XKR"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jaguar XKR\"}"
+  },
+  "143.Jaguar_XK_XKR_2012/143.Jaguar_XK_XKR_2012_06379.jpg": {
+    "guessed_classnames": {
+      "1": "Jaguar XK"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Jaguar XK\"}"
+  },
+  "144.Jeep_Patriot_SUV_2012/144.Jeep_Patriot_SUV_2012_00344.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Patriot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Patriot\"}"
+  },
+  "144.Jeep_Patriot_SUV_2012/144.Jeep_Patriot_SUV_2012_06933.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Patriot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Patriot\"}"
+  },
+  "144.Jeep_Patriot_SUV_2012/144.Jeep_Patriot_SUV_2012_07504.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Patriot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "\n{\"class_name\": \"Jeep Patriot\"}"
+  },
+  "145.Jeep_Wrangler_SUV_2012/145.Jeep_Wrangler_SUV_2012_02021.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Wrangler"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Wrangler\"}"
+  },
+  "145.Jeep_Wrangler_SUV_2012/145.Jeep_Wrangler_SUV_2012_05098.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Wrangler"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Wrangler\"}"
+  },
+  "145.Jeep_Wrangler_SUV_2012/145.Jeep_Wrangler_SUV_2012_07667.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Wrangler"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Wrangler\"}"
+  },
+  "146.Jeep_Liberty_SUV_2012/146.Jeep_Liberty_SUV_2012_00119.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Liberty"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Jeep Liberty\"}"
+  },
+  "146.Jeep_Liberty_SUV_2012/146.Jeep_Liberty_SUV_2012_05627.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Liberty"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Liberty\"}"
+  },
+  "146.Jeep_Liberty_SUV_2012/146.Jeep_Liberty_SUV_2012_07088.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Liberty"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Liberty\"}"
+  },
+  "147.Jeep_Grand_Cherokee_SUV_2012/147.Jeep_Grand_Cherokee_SUV_2012_01441.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Grand Cherokee"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Grand Cherokee\"}"
+  },
+  "147.Jeep_Grand_Cherokee_SUV_2012/147.Jeep_Grand_Cherokee_SUV_2012_02064.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Grand Cherokee"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Jeep Grand Cherokee\"\n}"
+  },
+  "147.Jeep_Grand_Cherokee_SUV_2012/147.Jeep_Grand_Cherokee_SUV_2012_06899.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Grand Cherokee"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Grand Cherokee\"}"
+  },
+  "148.Jeep_Compass_SUV_2012/148.Jeep_Compass_SUV_2012_01657.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Compass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Compass\"}"
+  },
+  "148.Jeep_Compass_SUV_2012/148.Jeep_Compass_SUV_2012_03489.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Compass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Jeep Compass\"}"
+  },
+  "148.Jeep_Compass_SUV_2012/148.Jeep_Compass_SUV_2012_07218.jpg": {
+    "guessed_classnames": {
+      "1": "Jeep Compass"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Jeep Compass\"}"
+  },
+  "149.Lamborghini_Reventon_Coupe_2008/149.Lamborghini_Reventon_Coupe_2008_02925.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Estoque"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lamborghini Estoque\"}"
+  },
+  "149.Lamborghini_Reventon_Coupe_2008/149.Lamborghini_Reventon_Coupe_2008_03810.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Reventon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lamborghini Reventon\"}"
+  },
+  "149.Lamborghini_Reventon_Coupe_2008/149.Lamborghini_Reventon_Coupe_2008_06304.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Reventon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lamborghini Reventon\"\n}"
+  },
+  "150.Lamborghini_Aventador_Coupe_2012/150.Lamborghini_Aventador_Coupe_2012_02471.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Aventador"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lamborghini Aventador\"}"
+  },
+  "150.Lamborghini_Aventador_Coupe_2012/150.Lamborghini_Aventador_Coupe_2012_03414.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Aventador"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamborghini Aventador\"}"
+  },
+  "150.Lamborghini_Aventador_Coupe_2012/150.Lamborghini_Aventador_Coupe_2012_07542.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Aventador"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lamborghini Aventador\"\n}"
+  },
+  "151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012/151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012_01632.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Gallardo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamborghini Gallardo\"}"
+  },
+  "151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012/151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012_04517.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Gallardo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamborghini Gallardo\"}"
+  },
+  "151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012/151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012_06606.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Gallardo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamborghini Gallardo\"}"
+  },
+  "152.Lamborghini_Diablo_Coupe_2001/152.Lamborghini_Diablo_Coupe_2001_00521.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Diablo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lamborghini Diablo\"}"
+  },
+  "152.Lamborghini_Diablo_Coupe_2001/152.Lamborghini_Diablo_Coupe_2001_03626.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Diablo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lamborghini Diablo\"}"
+  },
+  "152.Lamborghini_Diablo_Coupe_2001/152.Lamborghini_Diablo_Coupe_2001_03983.jpg": {
+    "guessed_classnames": {
+      "1": "Lamborghini Murcielago"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lamborghini Murcielago\"}"
+  },
+  "153.Land_Rover_Range_Rover_SUV_2012/153.Land_Rover_Range_Rover_SUV_2012_01396.jpg": {
+    "guessed_classnames": {
+      "1": "Range Rover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Range Rover\"\n}"
+  },
+  "153.Land_Rover_Range_Rover_SUV_2012/153.Land_Rover_Range_Rover_SUV_2012_04415.jpg": {
+    "guessed_classnames": {
+      "1": "Range Rover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Range Rover\"\n}"
+  },
+  "153.Land_Rover_Range_Rover_SUV_2012/153.Land_Rover_Range_Rover_SUV_2012_04735.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover Range Rover"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Land Rover Range Rover\"}"
+  },
+  "154.Land_Rover_LR2_SUV_2012/154.Land_Rover_LR2_SUV_2012_03530.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover LR2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Land Rover LR2\"}"
+  },
+  "154.Land_Rover_LR2_SUV_2012/154.Land_Rover_LR2_SUV_2012_04554.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover LR2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Land Rover LR2\"}"
+  },
+  "154.Land_Rover_LR2_SUV_2012/154.Land_Rover_LR2_SUV_2012_05880.jpg": {
+    "guessed_classnames": {
+      "1": "Land Rover Freelander"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Land Rover Freelander\"\n}"
+  },
+  "155.Lincoln_Town_Car_Sedan_2011/155.Lincoln_Town_Car_Sedan_2011_02210.jpg": {
+    "guessed_classnames": {
+      "1": "Mercury Grand Marquis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercury Grand Marquis\"}"
+  },
+  "155.Lincoln_Town_Car_Sedan_2011/155.Lincoln_Town_Car_Sedan_2011_07515.jpg": {
+    "guessed_classnames": {
+      "1": "Lincoln Town Car"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lincoln Town Car\"}"
+  },
+  "155.Lincoln_Town_Car_Sedan_2011/155.Lincoln_Town_Car_Sedan_2011_07847.jpg": {
+    "guessed_classnames": {
+      "1": "Lincoln Town Car"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Lincoln Town Car\"}"
+  },
+  "156.MINI_Cooper_Roadster_Convertible_2012/156.MINI_Cooper_Roadster_Convertible_2012_03369.jpg": {
+    "guessed_classnames": {
+      "1": "MINI Cooper S Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"MINI Cooper S Convertible\"}"
+  },
+  "156.MINI_Cooper_Roadster_Convertible_2012/156.MINI_Cooper_Roadster_Convertible_2012_03713.jpg": {
+    "guessed_classnames": {
+      "1": "Mini Roadster"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mini Roadster\"}"
+  },
+  "156.MINI_Cooper_Roadster_Convertible_2012/156.MINI_Cooper_Roadster_Convertible_2012_05505.jpg": {
+    "guessed_classnames": {
+      "1": "Mini Cooper S Convertible"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mini Cooper S Convertible\"}"
+  },
+  "157.Maybach_Landaulet_Convertible_2012/157.Maybach_Landaulet_Convertible_2012_02867.jpg": {
+    "guessed_classnames": {
+      "1": "Maybach 57"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Maybach 57\"}"
+  },
+  "157.Maybach_Landaulet_Convertible_2012/157.Maybach_Landaulet_Convertible_2012_04908.jpg": {
+    "guessed_classnames": {
+      "1": "Maybach 57"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Maybach 57\"\n}"
+  },
+  "157.Maybach_Landaulet_Convertible_2012/157.Maybach_Landaulet_Convertible_2012_05316.jpg": {
+    "guessed_classnames": {
+      "1": "Maybach Exelero"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Maybach Exelero\"\n}"
+  },
+  "158.Mazda_Tribute_SUV_2011/158.Mazda_Tribute_SUV_2011_02421.jpg": {
+    "guessed_classnames": {
+      "1": "Mazda CX-9"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mazda CX-9\"}"
+  },
+  "158.Mazda_Tribute_SUV_2011/158.Mazda_Tribute_SUV_2011_05079.jpg": {
+    "guessed_classnames": {
+      "1": "Mazda Tribute"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mazda Tribute\"}"
+  },
+  "158.Mazda_Tribute_SUV_2011/158.Mazda_Tribute_SUV_2011_07527.jpg": {
+    "guessed_classnames": {
+      "1": "Mazda Tribute"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mazda Tribute\"}"
+  },
+  "159.McLaren_MP4_12C_Coupe_2012/159.McLaren_MP4_12C_Coupe_2012_00390.jpg": {
+    "guessed_classnames": {
+      "1": "McLaren MP4-12C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McLaren MP4-12C\"}"
+  },
+  "159.McLaren_MP4_12C_Coupe_2012/159.McLaren_MP4_12C_Coupe_2012_01634.jpg": {
+    "guessed_classnames": {
+      "1": "McLaren MP4-12C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"McLaren MP4-12C\"}"
+  },
+  "159.McLaren_MP4_12C_Coupe_2012/159.McLaren_MP4_12C_Coupe_2012_07141.jpg": {
+    "guessed_classnames": {
+      "1": "McLaren MP4-12C"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"McLaren MP4-12C\"}"
+  },
+  "160.Mercedes_Benz_300_Class_Convertible_1993/160.Mercedes_Benz_300_Class_Convertible_1993_02418.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz E-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz E-Class\"}"
+  },
+  "160.Mercedes_Benz_300_Class_Convertible_1993/160.Mercedes_Benz_300_Class_Convertible_1993_05565.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz E-Class Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Mercedes-Benz E-Class Cabriolet\"\n}"
+  },
+  "160.Mercedes_Benz_300_Class_Convertible_1993/160.Mercedes_Benz_300_Class_Convertible_1993_07914.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz 300CE Cabriolet"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz 300CE Cabriolet\"}"
+  },
+  "161.Mercedes_Benz_C_Class_Sedan_2012/161.Mercedes_Benz_C_Class_Sedan_2012_03535.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz C-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz C-Class\"}"
+  },
+  "161.Mercedes_Benz_C_Class_Sedan_2012/161.Mercedes_Benz_C_Class_Sedan_2012_03768.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz C-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz C-Class\"}"
+  },
+  "161.Mercedes_Benz_C_Class_Sedan_2012/161.Mercedes_Benz_C_Class_Sedan_2012_04636.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz C-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Mercedes-Benz C-Class\"\n}"
+  },
+  "162.Mercedes_Benz_SL_Class_Coupe_2009/162.Mercedes_Benz_SL_Class_Coupe_2009_00172.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz SL-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz SL-Class\"}"
+  },
+  "162.Mercedes_Benz_SL_Class_Coupe_2009/162.Mercedes_Benz_SL_Class_Coupe_2009_02189.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz SL65 AMG Black Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz SL65 AMG Black Series\"}"
+  },
+  "162.Mercedes_Benz_SL_Class_Coupe_2009/162.Mercedes_Benz_SL_Class_Coupe_2009_02839.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz SL65 AMG Black Series"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Mercedes-Benz SL65 AMG Black Series\"\n}"
+  },
+  "163.Mercedes_Benz_E_Class_Sedan_2012/163.Mercedes_Benz_E_Class_Sedan_2012_02653.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz E-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mercedes-Benz E-Class\"}"
+  },
+  "163.Mercedes_Benz_E_Class_Sedan_2012/163.Mercedes_Benz_E_Class_Sedan_2012_03993.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz E63 AMG"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz E63 AMG\"}"
+  },
+  "163.Mercedes_Benz_E_Class_Sedan_2012/163.Mercedes_Benz_E_Class_Sedan_2012_04172.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz E-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz E-Class\"}"
+  },
+  "164.Mercedes_Benz_S_Class_Sedan_2012/164.Mercedes_Benz_S_Class_Sedan_2012_02289.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz S-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz S-Class\"}"
+  },
+  "164.Mercedes_Benz_S_Class_Sedan_2012/164.Mercedes_Benz_S_Class_Sedan_2012_03396.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz S-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz S-Class\"}"
+  },
+  "164.Mercedes_Benz_S_Class_Sedan_2012/164.Mercedes_Benz_S_Class_Sedan_2012_05031.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz S-Class"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz S-Class\"}"
+  },
+  "165.Mercedes_Benz_Sprinter_Van_2012/165.Mercedes_Benz_Sprinter_Van_2012_00330.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz Sprinter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz Sprinter\"}"
+  },
+  "165.Mercedes_Benz_Sprinter_Van_2012/165.Mercedes_Benz_Sprinter_Van_2012_03024.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz Sprinter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz Sprinter\"}"
+  },
+  "165.Mercedes_Benz_Sprinter_Van_2012/165.Mercedes_Benz_Sprinter_Van_2012_06717.jpg": {
+    "guessed_classnames": {
+      "1": "Mercedes-Benz Sprinter"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mercedes-Benz Sprinter\"}"
+  },
+  "166.Mitsubishi_Lancer_Sedan_2012/166.Mitsubishi_Lancer_Sedan_2012_04766.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Lancer Evolution"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mitsubishi Lancer Evolution\"}"
+  },
+  "166.Mitsubishi_Lancer_Sedan_2012/166.Mitsubishi_Lancer_Sedan_2012_05626.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Lancer Evolution"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mitsubishi Lancer Evolution\"}"
+  },
+  "166.Mitsubishi_Lancer_Sedan_2012/166.Mitsubishi_Lancer_Sedan_2012_07936.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Lancer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mitsubishi Lancer\"}"
+  },
+  "167.Nissan_Leaf_Hatchback_2012/167.Nissan_Leaf_Hatchback_2012_00752.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Leaf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nissan Leaf\"}"
+  },
+  "167.Nissan_Leaf_Hatchback_2012/167.Nissan_Leaf_Hatchback_2012_05467.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Leaf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nissan Leaf\"}"
+  },
+  "167.Nissan_Leaf_Hatchback_2012/167.Nissan_Leaf_Hatchback_2012_06092.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Leaf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan Leaf\"}"
+  },
+  "168.Nissan_NV_Passenger_Van_2012/168.Nissan_NV_Passenger_Van_2012_00342.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan NV"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan NV\"}"
+  },
+  "168.Nissan_NV_Passenger_Van_2012/168.Nissan_NV_Passenger_Van_2012_02734.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan NV2500"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Nissan NV2500\"\n}"
+  },
+  "168.Nissan_NV_Passenger_Van_2012/168.Nissan_NV_Passenger_Van_2012_07282.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan NV Passenger Van"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Nissan NV Passenger Van\"\n}"
+  },
+  "169.Nissan_Juke_Hatchback_2012/169.Nissan_Juke_Hatchback_2012_01561.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Juke-R"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Nissan Juke-R\"\n}"
+  },
+  "169.Nissan_Juke_Hatchback_2012/169.Nissan_Juke_Hatchback_2012_03125.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Juke"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan Juke\"}"
+  },
+  "169.Nissan_Juke_Hatchback_2012/169.Nissan_Juke_Hatchback_2012_05561.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Juke-R"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Nissan Juke-R\"\n}"
+  },
+  "170.Nissan_240SX_Coupe_1998/170.Nissan_240SX_Coupe_1998_03599.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan Silvia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nissan Silvia\"}"
+  },
+  "170.Nissan_240SX_Coupe_1998/170.Nissan_240SX_Coupe_1998_05711.jpg": {
+    "guessed_classnames": {
+      "1": "Nissan 240SX"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nissan 240SX\"}"
+  },
+  "170.Nissan_240SX_Coupe_1998/170.Nissan_240SX_Coupe_1998_06093.jpg": {
+    "guessed_classnames": {
+      "1": "Mazda RX-7"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mazda RX-7\"}"
+  },
+  "171.Plymouth_Neon_Coupe_1999/171.Plymouth_Neon_Coupe_1999_01571.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Neon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Neon\"}"
+  },
+  "171.Plymouth_Neon_Coupe_1999/171.Plymouth_Neon_Coupe_1999_03485.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Neon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dodge Neon\"}"
+  },
+  "171.Plymouth_Neon_Coupe_1999/171.Plymouth_Neon_Coupe_1999_03986.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Echo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Toyota Echo\"}"
+  },
+  "172.Porsche_Panamera_Sedan_2012/172.Porsche_Panamera_Sedan_2012_02968.jpg": {
+    "guessed_classnames": {
+      "1": "Porsche Panamera Turbo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Porsche Panamera Turbo\"\n}"
+  },
+  "172.Porsche_Panamera_Sedan_2012/172.Porsche_Panamera_Sedan_2012_06281.jpg": {
+    "guessed_classnames": {
+      "1": "Porsche Cayenne"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Porsche Cayenne\"}"
+  },
+  "172.Porsche_Panamera_Sedan_2012/172.Porsche_Panamera_Sedan_2012_07932.jpg": {
+    "guessed_classnames": {
+      "1": "Porsche Panamera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Porsche Panamera\"}"
+  },
+  "173.Ram_CV_Cargo_Van_Minivan_2012/173.Ram_CV_Cargo_Van_Minivan_2012_01385.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Grand Caravan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Grand Caravan\"}"
+  },
+  "173.Ram_CV_Cargo_Van_Minivan_2012/173.Ram_CV_Cargo_Van_Minivan_2012_02447.jpg": {
+    "guessed_classnames": {
+      "1": "Dodge Ram C/V"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dodge Ram C/V\"}"
+  },
+  "173.Ram_CV_Cargo_Van_Minivan_2012/173.Ram_CV_Cargo_Van_Minivan_2012_03611.jpg": {
+    "guessed_classnames": {
+      "1": "Chrysler Town & Country"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chrysler Town & Country\"}"
+  },
+  "174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012/174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012_01776.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Phantom Drophead Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Rolls-Royce Phantom Drophead Coupe\"\n}"
+  },
+  "174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012/174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012_06998.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Phantom Drophead Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rolls-Royce Phantom Drophead Coupe\"}"
+  },
+  "174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012/174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012_07827.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Phantom Drophead Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Rolls-Royce Phantom Drophead Coupe\"\n}"
+  },
+  "175.Rolls_Royce_Ghost_Sedan_2012/175.Rolls_Royce_Ghost_Sedan_2012_01584.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Ghost"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Rolls-Royce Ghost\"}"
+  },
+  "175.Rolls_Royce_Ghost_Sedan_2012/175.Rolls_Royce_Ghost_Sedan_2012_07272.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Ghost"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rolls-Royce Ghost\"}"
+  },
+  "175.Rolls_Royce_Ghost_Sedan_2012/175.Rolls_Royce_Ghost_Sedan_2012_07461.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Ghost"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Rolls-Royce Ghost\"\n}"
+  },
+  "176.Rolls_Royce_Phantom_Sedan_2012/176.Rolls_Royce_Phantom_Sedan_2012_03368.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Phantom Coupe"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rolls-Royce Phantom Coupe\"}"
+  },
+  "176.Rolls_Royce_Phantom_Sedan_2012/176.Rolls_Royce_Phantom_Sedan_2012_07652.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Phantom"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rolls-Royce Phantom\"}"
+  },
+  "176.Rolls_Royce_Phantom_Sedan_2012/176.Rolls_Royce_Phantom_Sedan_2012_07807.jpg": {
+    "guessed_classnames": {
+      "1": "Rolls-Royce Phantom"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Rolls-Royce Phantom\"\n}"
+  },
+  "177.Scion_xD_Hatchback_2012/177.Scion_xD_Hatchback_2012_01467.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Scion xB"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Scion xB\"}"
+  },
+  "177.Scion_xD_Hatchback_2012/177.Scion_xD_Hatchback_2012_04498.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Scion xB"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Scion xB\"}"
+  },
+  "177.Scion_xD_Hatchback_2012/177.Scion_xD_Hatchback_2012_05088.jpg": {
+    "guessed_classnames": {
+      "1": "Scion xD"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Scion xD\"}"
+  },
+  "178.Spyker_C8_Convertible_2009/178.Spyker_C8_Convertible_2009_03153.jpg": {
+    "guessed_classnames": {
+      "1": "Aston Martin V8 Vantage"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Aston Martin V8 Vantage\"}"
+  },
+  "178.Spyker_C8_Convertible_2009/178.Spyker_C8_Convertible_2009_03564.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Spyder\"}"
+  },
+  "178.Spyker_C8_Convertible_2009/178.Spyker_C8_Convertible_2009_06769.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Spyder\"}"
+  },
+  "179.Spyker_C8_Coupe_2009/179.Spyker_C8_Coupe_2009_04098.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8\"}"
+  },
+  "179.Spyker_C8_Coupe_2009/179.Spyker_C8_Coupe_2009_05502.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Spyder"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Spyder\"}"
+  },
+  "179.Spyker_C8_Coupe_2009/179.Spyker_C8_Coupe_2009_07698.jpg": {
+    "guessed_classnames": {
+      "1": "Spyker C8 Aileron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Spyker C8 Aileron\"}"
+  },
+  "180.Suzuki_Aerio_Sedan_2007/180.Suzuki_Aerio_Sedan_2007_01759.jpg": {
+    "guessed_classnames": {
+      "1": "Mitsubishi Lancer"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Mitsubishi Lancer\"}"
+  },
+  "180.Suzuki_Aerio_Sedan_2007/180.Suzuki_Aerio_Sedan_2007_04228.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Aveo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Chevrolet Aveo\"}"
+  },
+  "180.Suzuki_Aerio_Sedan_2007/180.Suzuki_Aerio_Sedan_2007_04632.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki Aerio"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Suzuki Aerio\"}"
+  },
+  "181.Suzuki_Kizashi_Sedan_2012/181.Suzuki_Kizashi_Sedan_2012_04762.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki Kizashi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Suzuki Kizashi\"}"
+  },
+  "181.Suzuki_Kizashi_Sedan_2012/181.Suzuki_Kizashi_Sedan_2012_05241.jpg": {
+    "guessed_classnames": {
+      "1": "Chevrolet Cruze"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chevrolet Cruze\"}"
+  },
+  "181.Suzuki_Kizashi_Sedan_2012/181.Suzuki_Kizashi_Sedan_2012_05856.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki Kizashi"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Suzuki Kizashi\"\n}"
+  },
+  "182.Suzuki_SX4_Hatchback_2012/182.Suzuki_SX4_Hatchback_2012_03487.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki SX4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Suzuki SX4\"}"
+  },
+  "182.Suzuki_SX4_Hatchback_2012/182.Suzuki_SX4_Hatchback_2012_03919.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki Swift"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Suzuki Swift\"}"
+  },
+  "182.Suzuki_SX4_Hatchback_2012/182.Suzuki_SX4_Hatchback_2012_06170.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki SX4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Suzuki SX4\"}"
+  },
+  "183.Suzuki_SX4_Sedan_2012/183.Suzuki_SX4_Sedan_2012_00719.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki SX4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Suzuki SX4\"}"
+  },
+  "183.Suzuki_SX4_Sedan_2012/183.Suzuki_SX4_Sedan_2012_02807.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki Aerio"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Suzuki Aerio\"}"
+  },
+  "183.Suzuki_SX4_Sedan_2012/183.Suzuki_SX4_Sedan_2012_04141.jpg": {
+    "guessed_classnames": {
+      "1": "Suzuki SX4"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Suzuki SX4\"}"
+  },
+  "184.Tesla_Model_S_Sedan_2012/184.Tesla_Model_S_Sedan_2012_02583.jpg": {
+    "guessed_classnames": {
+      "1": "Tesla Model S"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tesla Model S\"}"
+  },
+  "184.Tesla_Model_S_Sedan_2012/184.Tesla_Model_S_Sedan_2012_05420.jpg": {
+    "guessed_classnames": {
+      "1": "Tesla Model S"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tesla Model S\"}"
+  },
+  "184.Tesla_Model_S_Sedan_2012/184.Tesla_Model_S_Sedan_2012_06168.jpg": {
+    "guessed_classnames": {
+      "1": "Tesla Model S"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Tesla Model S\"\n}"
+  },
+  "185.Toyota_Sequoia_SUV_2012/185.Toyota_Sequoia_SUV_2012_00543.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Sequoia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toyota Sequoia\"\n}"
+  },
+  "185.Toyota_Sequoia_SUV_2012/185.Toyota_Sequoia_SUV_2012_04501.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Sequoia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toyota Sequoia\"\n}"
+  },
+  "185.Toyota_Sequoia_SUV_2012/185.Toyota_Sequoia_SUV_2012_05974.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Sequoia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toyota Sequoia\"\n}"
+  },
+  "186.Toyota_Camry_Sedan_2012/186.Toyota_Camry_Sedan_2012_02621.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Camry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Camry\"}"
+  },
+  "186.Toyota_Camry_Sedan_2012/186.Toyota_Camry_Sedan_2012_05270.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Camry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Toyota Camry\"}"
+  },
+  "186.Toyota_Camry_Sedan_2012/186.Toyota_Camry_Sedan_2012_08036.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Camry"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Camry\"}"
+  },
+  "187.Toyota_Corolla_Sedan_2012/187.Toyota_Corolla_Sedan_2012_04416.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Corolla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Corolla\"}"
+  },
+  "187.Toyota_Corolla_Sedan_2012/187.Toyota_Corolla_Sedan_2012_05643.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Corolla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Toyota Corolla\"}"
+  },
+  "187.Toyota_Corolla_Sedan_2012/187.Toyota_Corolla_Sedan_2012_07006.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota Corolla"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toyota Corolla\"\n}"
+  },
+  "188.Toyota_4Runner_SUV_2012/188.Toyota_4Runner_SUV_2012_00892.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota 4Runner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Toyota 4Runner\"}"
+  },
+  "188.Toyota_4Runner_SUV_2012/188.Toyota_4Runner_SUV_2012_01435.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota 4Runner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Toyota 4Runner\"}"
+  },
+  "188.Toyota_4Runner_SUV_2012/188.Toyota_4Runner_SUV_2012_01449.jpg": {
+    "guessed_classnames": {
+      "1": "Toyota 4Runner"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Toyota 4Runner\"\n}"
+  },
+  "189.Volkswagen_Golf_Hatchback_2012/189.Volkswagen_Golf_Hatchback_2012_01670.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Golf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Golf\"}"
+  },
+  "189.Volkswagen_Golf_Hatchback_2012/189.Volkswagen_Golf_Hatchback_2012_05027.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Golf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Volkswagen Golf\"\n}"
+  },
+  "189.Volkswagen_Golf_Hatchback_2012/189.Volkswagen_Golf_Hatchback_2012_05941.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Golf"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Volkswagen Golf\"\n}"
+  },
+  "190.Volkswagen_Golf_Hatchback_1991/190.Volkswagen_Golf_Hatchback_1991_02011.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Jetta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volkswagen Jetta\"}"
+  },
+  "190.Volkswagen_Golf_Hatchback_1991/190.Volkswagen_Golf_Hatchback_1991_04514.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Golf MK1"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Volkswagen Golf MK1\"\n}"
+  },
+  "190.Volkswagen_Golf_Hatchback_1991/190.Volkswagen_Golf_Hatchback_1991_04661.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Golf MK2"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volkswagen Golf MK2\"}"
+  },
+  "191.Volkswagen_Beetle_Hatchback_2012/191.Volkswagen_Beetle_Hatchback_2012_02623.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Volkswagen Beetle\"\n}"
+  },
+  "191.Volkswagen_Beetle_Hatchback_2012/191.Volkswagen_Beetle_Hatchback_2012_07551.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volkswagen Beetle\"}"
+  },
+  "191.Volkswagen_Beetle_Hatchback_2012/191.Volkswagen_Beetle_Hatchback_2012_07890.jpg": {
+    "guessed_classnames": {
+      "1": "Volkswagen Beetle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volkswagen Beetle\"}"
+  },
+  "192.Volvo_C30_Hatchback_2012/192.Volvo_C30_Hatchback_2012_04355.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo C30"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volvo C30\"}"
+  },
+  "192.Volvo_C30_Hatchback_2012/192.Volvo_C30_Hatchback_2012_04976.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo C70"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Volvo C70\"}"
+  },
+  "192.Volvo_C30_Hatchback_2012/192.Volvo_C30_Hatchback_2012_04982.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo C30"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volvo C30\"}"
+  },
+  "193.Volvo_240_Sedan_1993/193.Volvo_240_Sedan_1993_00025.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo 240"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volvo 240\"}"
+  },
+  "193.Volvo_240_Sedan_1993/193.Volvo_240_Sedan_1993_02067.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo 740"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volvo 740\"}"
+  },
+  "193.Volvo_240_Sedan_1993/193.Volvo_240_Sedan_1993_05376.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo 240"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volvo 240\"}"
+  },
+  "194.Volvo_XC90_SUV_2007/194.Volvo_XC90_SUV_2007_02331.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo XC90"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volvo XC90\"}"
+  },
+  "194.Volvo_XC90_SUV_2007/194.Volvo_XC90_SUV_2007_06068.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo XC90"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volvo XC90\"}"
+  },
+  "194.Volvo_XC90_SUV_2007/194.Volvo_XC90_SUV_2007_07413.jpg": {
+    "guessed_classnames": {
+      "1": "Volvo XC90"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Volvo XC90\"}"
+  },
+  "195.smart_fortwo_Convertible_2012/195.smart_fortwo_Convertible_2012_01081.jpg": {
+    "guessed_classnames": {
+      "1": "Smart Fortwo Cabrio"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Smart Fortwo Cabrio\"\n}"
+  },
+  "195.smart_fortwo_Convertible_2012/195.smart_fortwo_Convertible_2012_02407.jpg": {
+    "guessed_classnames": {
+      "1": "Smart Fortwo"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Smart Fortwo\"}"
+  },
+  "195.smart_fortwo_Convertible_2012/195.smart_fortwo_Convertible_2012_06759.jpg": {
+    "guessed_classnames": {
+      "1": "Smart Fortwo Cabrio"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Smart Fortwo Cabrio\"}"
+  }
+}

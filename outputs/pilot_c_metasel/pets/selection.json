@@ -1,0 +1,98 @@
+{
+  "scores": {
+    "animal / species / zoologist": {
+      "mean_clip_cosine": 0.2600128173828125,
+      "self_retrieval": 0.675,
+      "parse_failures": 0,
+      "distinct_names": 26,
+      "count_in_meta_calls": 6,
+      "example_names": [
+        "Abyssinian cat",
+        "American Bulldog",
+        "American Eskimo Dog",
+        "American Staffordshire Terrier",
+        "Basset Hound",
+        "Boxer",
+        "Bulldog",
+        "Burmese cat",
+        "Canis lupus familiaris",
+        "Dachshund",
+        "Dog",
+        "Domestic Cat"
+      ]
+    },
+    "cat / breed / feline specialist": {
+      "mean_clip_cosine": 0.18658447265625,
+      "self_retrieval": 0.475,
+      "parse_failures": 10,
+      "distinct_names": 22,
+      "count_in_meta_calls": 1,
+      "example_names": [
+        "Abyssinian",
+        "American Bulldog",
+        "American Shorthair",
+        "American Staffordshire Terrier",
+        "Basset Hound",
+        "Boxer",
+        "British Shorthair",
+        "Bulldog",
+        "Dog",
+        "Egyptian Mau",
+        "English Springer Spaniel",
+        "Golden Retriever"
+      ]
+    },
+    "dog / breed / canine specialist": {
+      "mean_clip_cosine": 0.21915283203125,
+      "self_retrieval": 0.725,
+      "parse_failures": 6,
+      "distinct_names": 19,
+      "count_in_meta_calls": 2,
+      "example_names": [
+        "Abyssinian",
+        "American Bulldog",
+        "American Eskimo Dog",
+        "American Staffordshire Terrier",
+        "Basset Hound",
+        "Boxer",
+        "Dachshund",
+        "English Setter",
+        "Golden Retriever",
+        "Japanese Chin",
+        "Keeshond",
+        "Labradoodle"
+      ]
+    },
+    "pet / animal / veterinarian": {
+      "mean_clip_cosine": 0.267645263671875,
+      "self_retrieval": 0.75,
+      "parse_failures": 0,
+      "distinct_names": 27,
+      "count_in_meta_calls": 1,
+      "example_names": [
+        "Abyssinian",
+        "Abyssinian cat",
+        "American Bulldog",
+        "American Eskimo Dog",
+        "American Staffordshire Terrier",
+        "Basset Hound",
+        "Boxer",
+        "British Shorthair",
+        "Bulldog",
+        "Burmese cat",
+        "Dachshund",
+        "Domestic Shorthair"
+      ]
+    }
+  },
+  "winner": "pet / animal / veterinarian",
+  "winner_meta": {
+    "category_singular": "pet",
+    "category_plural": "pets",
+    "unit_singular": "animal",
+    "unit_plural": "animals",
+    "expert_name": "veterinarian"
+  },
+  "v1_meta": "animal / species / zoologist",
+  "same_as_v1": false
+}

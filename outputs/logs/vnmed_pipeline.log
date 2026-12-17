@@ -1,0 +1,71 @@
+10 meta requests
+  upstream_first_middle_last plant / species / botanist
+  stability_1 plant / species / botanist
+  stability_2 plant / species / botanist
+  stability_3 plant / species / botanist
+  stability_4 plant / species / botanist
+  stability_5 plant / species / botanist
+  stability_6 plant / species / botanist
+  stability_7 plant / species / botanist
+  stability_8 plant / species / botanist
+  stability_9 tree / species / botanist
+823 discovery images, 0 saved, 823 to send
+  25/823; last '{\n  "class_name": "Acacia auriculiformis"\n}'
+  50/823; last '{"class_name":"Poa annua"}'
+  75/823; last '{"class_name":"Dioscorea bulbifera"}'
+  100/823; last '{"class_name":"Spathoglottis plicata"}'
+  125/823; last '{\n  "class_name": "Philodendron"\n}'
+  150/823; last '{\n    "class_name": "Carica papaya"\n}'
+  175/823; last '{\n    "class_name": "Ocimum basilicum"\n}'
+  200/823; last '{"class_name":"Solanum linnaeanum"}'
+  225/823; last '{"class_name":"Cassia fistula"}'
+  250/823; last '{\n  "class_name": "Albizia julibrissin"\n}'
+  275/823; last '{\n    "class_name": "Kudzu"\n}'
+  300/823; last '{\n  "class_name": "Ficus religiosa"\n}'
+  325/823; last '{"class_name":"Chrysanthemum coronarium"}'
+  350/823; last '{\n  "class_name": "Peperomia polybotrya"\n}'
+  375/823; last '{\n  "class_name": "Liriodendron tulipifera"\n}'
+  400/823; last '{\n  "class_name": "Actinidia deliciosa"\n}'
+  425/823; last '{"class_name":"Ipomoea obscura"}'
+  450/823; last '{"class_name":"Bamboo"}'
+  475/823; last '{\n  "class_name": "Bambusa vulgaris"\n}'
+  500/823; last '{"class_name":"Viola odorata"}'
+  525/823; last '{\n    "class_name": "Ficus benghalensis"\n}'
+  550/823; last '{"class_name":"Gooseneck loosestrife"}'
+  575/823; last '{"class_name":"Lamium purpureum"}'
+  600/823; last '{\n  "class_name": "Clematis terniflora"\n}'
+  625/823; last '{\n  "class_name": "Abelmoschus moschatus"\n}'
+  650/823; last '{\n  "class_name": "Terminalia catappa"\n}'
+  675/823; last '{"class_name":"Trillium luteum"}'
+  700/823; last '{\n    "class_name": "Pteris ensiformis"\n}'
+  725/823; last '{\n    "class_name": "Lagerstroemia indica"\n}'
+  750/823; last '{\n  "class_name": "Mitragyna speciosa"\n}'
+  775/823; last '{"class_name":"Strobilanthes kunthiana"}'
+  800/823; last '{"class_name":"Liparis reflexa"}'
+  823/823; last '{\n  "class_name": "Selaginella kraussiana"\n}'
+balanced3 300 records
+longtail 554 records
+balanced3 {'dung_chi': '13.3%', 'dung_latin': '13.0%', 'dung_ten_anh': '2.3%', 'dung_ten_dong_nghia_latin': '0.7%', 'khac': '70.7%'}
+longtail {'dung_chi': '14.8%', 'dung_latin': '13.0%', 'dung_ten_anh': '2.2%', 'dung_ten_dong_nghia_latin': '0.2%', 'khac': '69.9%'}
+### Mốc CLIP B/16 zero-shot trên test (dùng tên đúng)
+
+| Cách viết tên lớp | Top-1 | cACC |
+|---|---:|---:|
+| Latin | 21.76 | 26.48 |
+| Tiếng Anh (nếu có, không thì Latin) | 14.05 | 22.35 |
+| Tên Việt đầu tiên | 1.55 | 7.45 |
+
+Số loài có tên tiếng Anh: 67/100.
+
+### FiNDR với tên Qwen sinh mới
+
+| Tập khám phá | Ảnh KP | Tên ứng viên | cACC | sACC (Latin) | sACC đa tên | NMI | Tên đúng (mọi loại) | Đúng chi |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `balanced3` | 300 | 207 | 27.75 ± 0.12 | 43.51 | 54.20 | 50.72 | 16.0% | 13.3% |
+| `longtail` | 554 | 316 | 28.58 ± 0.19 | 44.26 | 54.20 | 52.96 | 15.3% | 14.8% |
+
+Metadata (10 lần gọi): plant / species / botanist: 9, tree / species / botanist: 1
+
+Chi phí API: 0.2614 USD cho 833 request.
+
+[exited with code 0]

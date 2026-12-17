@@ -1,0 +1,87 @@
+{
+  "clip": {
+    "latin": {
+      "exact_top1_accuracy": 21.760978807078875,
+      "cACC": 26.480227223071886
+    },
+    "english_else_latin": {
+      "exact_top1_accuracy": 14.048503386497707,
+      "cACC": 22.350884859078
+    },
+    "vietnamese_first": {
+      "exact_top1_accuracy": 1.551234433034739,
+      "cACC": 7.450294953026
+    },
+    "species_with_english_name": 67
+  },
+  "meta_variety": {
+    "plant / species / botanist": 9,
+    "tree / species / botanist": 1
+  },
+  "cost_usd": 0.26139680000000004,
+  "requests": 833,
+  "scenarios": {
+    "balanced3": {
+      "summary": {
+        "cACC": {
+          "mean": 27.74524797902556,
+          "std_sample": 0.11535811835508648
+        },
+        "sACC": {
+          "mean": 43.510436713695526,
+          "std_sample": 0.09545705101332569
+        },
+        "sACC_multi": {
+          "mean": 54.19728070471467,
+          "std_sample": 0.09893098347377234
+        },
+        "NMI": {
+          "mean": 50.71607479047175,
+          "std_sample": 0.14148161512080548
+        },
+        "ARI": {
+          "mean": 12.51779081771924,
+          "std_sample": 0.2882944832736881
+        }
+      },
+      "name_check": {
+        "khac": 70.66666666666667,
+        "dung_latin": 13.0,
+        "dung_chi": 13.333333333333334,
+        "dung_ten_anh": 2.3333333333333335,
+        "dung_ten_dong_nghia_latin": 0.6666666666666666
+      }
+    },
+    "longtail": {
+      "summary": {
+        "cACC": {
+          "mean": 28.57548612628359,
+          "std_sample": 0.18580396121608506
+        },
+        "sACC": {
+          "mean": 44.26288425922394,
+          "std_sample": 0.09980210027495633
+        },
+        "sACC_multi": {
+          "mean": 54.20341007543334,
+          "std_sample": 0.07039144250150052
+        },
+        "NMI": {
+          "mean": 52.961379002271165,
+          "std_sample": 0.17324357128595036
+        },
+        "ARI": {
+          "mean": 10.15095609009973,
+          "std_sample": 0.4205080985423437
+        }
+      },
+      "name_check": {
+        "khac": 69.85559566787003,
+        "dung_latin": 12.99638989169675,
+        "dung_chi": 14.8014440433213,
+        "dung_ten_anh": 2.1660649819494586,
+        "dung_ten_dong_nghia_latin": 0.18050541516245489
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "chosen": {
+    "category_singular": "plant",
+    "category_plural": "plants",
+    "unit_singular": "species",
+    "unit_plural": "species",
+    "expert_name": "botanist"
+  },
+  "votes": {
+    "plant / species": 3
+  },
+  "same_as_v1": true,
+  "rerun_main": false
+}

@@ -1,0 +1,589 @@
+﻿image_key,ground_truth,prediction,category,reason,sbert_gt,sbert_multi
+000.AM_General_Hummer_SUV_2000/000.AM_General_Hummer_SUV_2000_00946.jpg,AM General Hummer SUV 2000,Hummer H2 Suv 2003,sai,khác dòng xe,0.7942,0.9616
+000.AM_General_Hummer_SUV_2000/000.AM_General_Hummer_SUV_2000_02145.jpg,AM General Hummer SUV 2000,Hummer H1 Suv 1992,dong_nghia,"cùng xe, cùng đời",0.7724,0.9461
+000.AM_General_Hummer_SUV_2000/000.AM_General_Hummer_SUV_2000_06052.jpg,AM General Hummer SUV 2000,Hummer H1 Suv 1992,dong_nghia,"cùng xe, cùng đời",0.7724,0.9461
+001.Acura_RL_Sedan_2012/001.Acura_RL_Sedan_2012_02314.jpg,Acura RL Sedan 2012,Acura Rl Sedan 2009,dong_nghia,"cùng xe, cùng đời",0.9698,0.9698
+001.Acura_RL_Sedan_2012/001.Acura_RL_Sedan_2012_04011.jpg,Acura RL Sedan 2012,Acura Rl Sedan 2009,dong_nghia,"cùng xe, cùng đời",0.9698,0.9698
+001.Acura_RL_Sedan_2012/001.Acura_RL_Sedan_2012_06624.jpg,Acura RL Sedan 2012,Acura Rl Sedan 2009,dong_nghia,"cùng xe, cùng đời",0.9698,0.9698
+002.Acura_TL_Sedan_2012/002.Acura_TL_Sedan_2012_03881.jpg,Acura TL Sedan 2012,Acura Tl Sedan 2012,dung,khớp tên lớp,1.0,1.0
+002.Acura_TL_Sedan_2012/002.Acura_TL_Sedan_2012_06751.jpg,Acura TL Sedan 2012,Acura Tl Sedan 2009,dong_nghia,"cùng xe, cùng đời",0.9674,0.9674
+002.Acura_TL_Sedan_2012/002.Acura_TL_Sedan_2012_08005.jpg,Acura TL Sedan 2012,Acura Rl Sedan 2009,sai,khác dòng xe,0.8961,0.8961
+003.Acura_TL_Type_S_2008/003.Acura_TL_Type_S_2008_07050.jpg,Acura TL Type-S 2008,Acura Tl Type S Sedan 2007,dong_nghia,"cùng xe, cùng đời",0.9161,0.9161
+003.Acura_TL_Type_S_2008/003.Acura_TL_Type_S_2008_07364.jpg,Acura TL Type-S 2008,Acura Tl Sedan 2009,sai_doi,năm [2009] ngoài đời 2004–2008,0.8585,0.8585
+003.Acura_TL_Type_S_2008/003.Acura_TL_Type_S_2008_07445.jpg,Acura TL Type-S 2008,Acura Tl Sedan 2009,sai_doi,năm [2009] ngoài đời 2004–2008,0.8585,0.8585
+004.Acura_TSX_Sedan_2012/004.Acura_TSX_Sedan_2012_01972.jpg,Acura TSX Sedan 2012,Acura Tl Sedan 2011,sai,khác dòng xe,0.7562,0.7562
+004.Acura_TSX_Sedan_2012/004.Acura_TSX_Sedan_2012_02111.jpg,Acura TSX Sedan 2012,Volkswagen Cc Sedan 2010,sai,khác dòng xe,0.612,0.612
+004.Acura_TSX_Sedan_2012/004.Acura_TSX_Sedan_2012_03191.jpg,Acura TSX Sedan 2012,Acura Tsx Sedan 2012,dung,khớp tên lớp,1.0,1.0
+005.Acura_Integra_Type_R_2001/005.Acura_Integra_Type_R_2001_00308.jpg,Acura Integra Type R 2001,Honda Integra Type R Sedan 1995,dong_nghia,xe rebadge/đổi tên cùng đời,0.8471,0.9332
+005.Acura_Integra_Type_R_2001/005.Acura_Integra_Type_R_2001_03968.jpg,Acura Integra Type R 2001,Acura Integra Type R Sedan 1998,dong_nghia,"cùng xe, cùng đời",0.9378,0.9378
+005.Acura_Integra_Type_R_2001/005.Acura_Integra_Type_R_2001_05916.jpg,Acura Integra Type R 2001,Acura Integra Type R Sedan From 1998,dong_nghia,"cùng xe, cùng đời",0.8406,0.8406
+006.Acura_ZDX_Hatchback_2012/006.Acura_ZDX_Hatchback_2012_00244.jpg,Acura ZDX Hatchback 2012,Acura Zdx Suv 2010,dong_nghia,"cùng xe, cùng đời",0.8116,0.8116
+006.Acura_ZDX_Hatchback_2012/006.Acura_ZDX_Hatchback_2012_00912.jpg,Acura ZDX Hatchback 2012,Acura Zdx Suv 2010,dong_nghia,"cùng xe, cùng đời",0.8116,0.8116
+006.Acura_ZDX_Hatchback_2012/006.Acura_ZDX_Hatchback_2012_05349.jpg,Acura ZDX Hatchback 2012,Acura Zdx Suv 2010,dong_nghia,"cùng xe, cùng đời",0.8116,0.8116
+007.Aston_Martin_V8_Vantage_Convertible_2012/007.Aston_Martin_V8_Vantage_Convertible_2012_04186.jpg,Aston Martin V8 Vantage Convertible 2012,Aston Martin V8 Vantage Roadster Convertible 2006,dong_nghia,"cùng xe, cùng đời",0.9459,0.9459
+007.Aston_Martin_V8_Vantage_Convertible_2012/007.Aston_Martin_V8_Vantage_Convertible_2012_04216.jpg,Aston Martin V8 Vantage Convertible 2012,Aston Martin V8 Vantage Roadster 2007,dong_nghia,"cùng xe, cùng đời",0.8447,0.9646
+007.Aston_Martin_V8_Vantage_Convertible_2012/007.Aston_Martin_V8_Vantage_Convertible_2012_04396.jpg,Aston Martin V8 Vantage Convertible 2012,Aston Martin V8 Vantage Roadster Convertible 2005,dong_nghia,"cùng xe, cùng đời",0.9335,0.9335
+008.Aston_Martin_V8_Vantage_Coupe_2012/008.Aston_Martin_V8_Vantage_Coupe_2012_04750.jpg,Aston Martin V8 Vantage Coupe 2012,Aston Martin V8 Vantage Coupe 2007,dong_nghia,"cùng xe, cùng đời",0.9646,0.9646
+008.Aston_Martin_V8_Vantage_Coupe_2012/008.Aston_Martin_V8_Vantage_Coupe_2012_05306.jpg,Aston Martin V8 Vantage Coupe 2012,Aston Martin V8 Vantage Coupe 2005,dong_nghia,"cùng xe, cùng đời",0.9552,0.9552
+008.Aston_Martin_V8_Vantage_Coupe_2012/008.Aston_Martin_V8_Vantage_Coupe_2012_05694.jpg,Aston Martin V8 Vantage Coupe 2012,Aston Martin V8 Vantage Coupe,cung_dong,đúng xe nhưng thiếu năm,0.9617,0.9617
+009.Aston_Martin_Virage_Convertible_2012/009.Aston_Martin_Virage_Convertible_2012_00292.jpg,Aston Martin Virage Convertible 2012,Aston Martin Vanquish Volante Convertible 2013,sai,khác dòng xe,0.8805,0.8805
+009.Aston_Martin_Virage_Convertible_2012/009.Aston_Martin_Virage_Convertible_2012_05023.jpg,Aston Martin Virage Convertible 2012,Aston Martin Vanquish S Volante Convertible 2013,sai,khác dòng xe,0.8666,0.8666
+009.Aston_Martin_Virage_Convertible_2012/009.Aston_Martin_Virage_Convertible_2012_05718.jpg,Aston Martin Virage Convertible 2012,Aston Martin Virage Volante Convertible 2011,dong_nghia,"cùng xe, cùng đời",0.9566,0.9566
+010.Aston_Martin_Virage_Coupe_2012/010.Aston_Martin_Virage_Coupe_2012_00206.jpg,Aston Martin Virage Coupe 2012,Aston Martin Vanquish S Coupe 2012,sai,khác dòng xe,0.8489,0.8489
+010.Aston_Martin_Virage_Coupe_2012/010.Aston_Martin_Virage_Coupe_2012_03905.jpg,Aston Martin Virage Coupe 2012,Aston Martin Vanquish Sedan 2013,sai,khác dòng xe,0.8192,0.8192
+010.Aston_Martin_Virage_Coupe_2012/010.Aston_Martin_Virage_Coupe_2012_07610.jpg,Aston Martin Virage Coupe 2012,Aston Martin Dbs Coupe 2008,sai,khác dòng xe,0.7672,0.7672
+011.Audi_RS_4_Convertible_2008/011.Audi_RS_4_Convertible_2008_00201.jpg,Audi RS 4 Convertible 2008,Audi A4 Cabriolet 2005,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.6796,0.8786
+011.Audi_RS_4_Convertible_2008/011.Audi_RS_4_Convertible_2008_03167.jpg,Audi RS 4 Convertible 2008,Audi A4 Cabriolet 2006,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7008,0.8921
+011.Audi_RS_4_Convertible_2008/011.Audi_RS_4_Convertible_2008_04497.jpg,Audi RS 4 Convertible 2008,Audi Rs4 Cabriolet 2008,dong_nghia,"cùng xe, cùng đời",0.7952,1.0
+012.Audi_A5_Coupe_2012/012.Audi_A5_Coupe_2012_03233.jpg,Audi A5 Coupe 2012,Audi A5 Coupe 2009,dong_nghia,"cùng xe, cùng đời",0.9742,0.9742
+012.Audi_A5_Coupe_2012/012.Audi_A5_Coupe_2012_03418.jpg,Audi A5 Coupe 2012,Audi A5 Coupe 2007,dong_nghia,"cùng xe, cùng đời",0.9623,0.9623
+012.Audi_A5_Coupe_2012/012.Audi_A5_Coupe_2012_04918.jpg,Audi A5 Coupe 2012,Audi A5 Coupe 2010,dong_nghia,"cùng xe, cùng đời",0.9771,0.9771
+013.Audi_TTS_Coupe_2012/013.Audi_TTS_Coupe_2012_02598.jpg,Audi TTS Coupe 2012,Audi Tt Coupe 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9385,0.9385
+013.Audi_TTS_Coupe_2012/013.Audi_TTS_Coupe_2012_03838.jpg,Audi TTS Coupe 2012,Audi Tt Coupe 2006,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9483,0.9483
+013.Audi_TTS_Coupe_2012/013.Audi_TTS_Coupe_2012_06227.jpg,Audi TTS Coupe 2012,Audi Tt Coupe 2006,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9483,0.9483
+014.Audi_R8_Coupe_2012/014.Audi_R8_Coupe_2012_05086.jpg,Audi R8 Coupe 2012,Audi R8 Coupe 2006,dong_nghia,"cùng xe, cùng đời",0.9678,0.9678
+014.Audi_R8_Coupe_2012/014.Audi_R8_Coupe_2012_05138.jpg,Audi R8 Coupe 2012,Audi R8 Coupe 2007,dong_nghia,"cùng xe, cùng đời",0.962,0.962
+014.Audi_R8_Coupe_2012/014.Audi_R8_Coupe_2012_07727.jpg,Audi R8 Coupe 2012,Audi R8 Coupe 2007,dong_nghia,"cùng xe, cùng đời",0.962,0.962
+015.Audi_V8_Sedan_1994/015.Audi_V8_Sedan_1994_03791.jpg,Audi V8 Sedan 1994,Audi 100 C3 Sedan 1986,sai,khác dòng xe,0.8706,0.8706
+015.Audi_V8_Sedan_1994/015.Audi_V8_Sedan_1994_04312.jpg,Audi V8 Sedan 1994,Audi V8 Sedan 1989,dong_nghia,"cùng xe, cùng đời",0.9681,0.9681
+015.Audi_V8_Sedan_1994/015.Audi_V8_Sedan_1994_04931.jpg,Audi V8 Sedan 1994,Audi Ninety Quattro Sedan 1987,sai,khác dòng xe,0.8799,0.8799
+016.Audi_100_Sedan_1994/016.Audi_100_Sedan_1994_00266.jpg,Audi 100 Sedan 1994,Audi Two Hundred Sedan 1990,sai,khác dòng xe,0.9338,0.9338
+016.Audi_100_Sedan_1994/016.Audi_100_Sedan_1994_05326.jpg,Audi 100 Sedan 1994,Audi Eighty Sedan 1991,sai,khác dòng xe,0.9426,0.9426
+016.Audi_100_Sedan_1994/016.Audi_100_Sedan_1994_05594.jpg,Audi 100 Sedan 1994,Audi Eighty Coupe 1986,sai,khác dòng xe,0.8935,0.8935
+017.Audi_100_Wagon_1994/017.Audi_100_Wagon_1994_01097.jpg,Audi 100 Wagon 1994,Audi Eighty Avant Wagon 1993,sai,khác dòng xe,0.9073,0.9107
+017.Audi_100_Wagon_1994/017.Audi_100_Wagon_1994_04567.jpg,Audi 100 Wagon 1994,Ford Taurus Station Wagon 1992,sai,khác dòng xe,0.5938,0.5938
+017.Audi_100_Wagon_1994/017.Audi_100_Wagon_1994_04744.jpg,Audi 100 Wagon 1994,Volkswagen Passat Variant Station Wagon 1997,sai,khác dòng xe,0.6358,0.6358
+018.Audi_TT_Hatchback_2011/018.Audi_TT_Hatchback_2011_04702.jpg,Audi TT Hatchback 2011,Audi Tt Coupe 2000,sai_doi,năm [2000] ngoài đời 2006–2014,0.8026,0.8026
+018.Audi_TT_Hatchback_2011/018.Audi_TT_Hatchback_2011_07142.jpg,Audi TT Hatchback 2011,Audi T T Coupe 2007,dong_nghia,"cùng xe, cùng đời",0.7478,0.7478
+018.Audi_TT_Hatchback_2011/018.Audi_TT_Hatchback_2011_07879.jpg,Audi TT Hatchback 2011,Audi Tt Coupe 2007,dong_nghia,"cùng xe, cùng đời",0.797,0.797
+019.Audi_S6_Sedan_2011/019.Audi_S6_Sedan_2011_00772.jpg,Audi S6 Sedan 2011,Audi S6 Sedan 2009,dong_nghia,"cùng xe, cùng đời",0.9797,0.9797
+019.Audi_S6_Sedan_2011/019.Audi_S6_Sedan_2011_05162.jpg,Audi S6 Sedan 2011,Audi S4 Sedan 2006,sai,khác dòng xe,0.9021,0.9021
+019.Audi_S6_Sedan_2011/019.Audi_S6_Sedan_2011_06151.jpg,Audi S6 Sedan 2011,Audi A6 Sedan 2008,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8798,0.8798
+020.Audi_S5_Convertible_2012/020.Audi_S5_Convertible_2012_02041.jpg,Audi S5 Convertible 2012,Audi S5 Cabriolet 2010,dong_nghia,"cùng xe, cùng đời",0.7659,0.9882
+020.Audi_S5_Convertible_2012/020.Audi_S5_Convertible_2012_02395.jpg,Audi S5 Convertible 2012,Audi A5 Cabriolet 2010,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.6901,0.8841
+020.Audi_S5_Convertible_2012/020.Audi_S5_Convertible_2012_07854.jpg,Audi S5 Convertible 2012,Audi A5 Cabriolet 2009,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.6967,0.8814
+021.Audi_S5_Coupe_2012/021.Audi_S5_Coupe_2012_03226.jpg,Audi S5 Coupe 2012,Audi A7 Coupe 2011,sai,khác dòng xe,0.7912,0.7912
+021.Audi_S5_Coupe_2012/021.Audi_S5_Coupe_2012_06193.jpg,Audi S5 Coupe 2012,Audi Rs5 Coupe 2010,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8878,0.8878
+021.Audi_S5_Coupe_2012/021.Audi_S5_Coupe_2012_06778.jpg,Audi S5 Coupe 2012,Audi Rs5 Coupe 2010,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8878,0.8878
+022.Audi_S4_Sedan_2012/022.Audi_S4_Sedan_2012_02059.jpg,Audi S4 Sedan 2012,Audi S4 Sedan 2006,sai_doi,năm [2006] ngoài đời 2009–2016,0.9644,0.9644
+022.Audi_S4_Sedan_2012/022.Audi_S4_Sedan_2012_03103.jpg,Audi S4 Sedan 2012,Audi A4 Sedan 2011,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8992,0.8992
+022.Audi_S4_Sedan_2012/022.Audi_S4_Sedan_2012_06616.jpg,Audi S4 Sedan 2012,Audi S4 Sedan 2009,dong_nghia,"cùng xe, cùng đời",0.9718,0.9718
+023.Audi_S4_Sedan_2007/023.Audi_S4_Sedan_2007_00446.jpg,Audi S4 Sedan 2007,Audi A4 Sedan 2006,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8895,0.8895
+023.Audi_S4_Sedan_2007/023.Audi_S4_Sedan_2007_02680.jpg,Audi S4 Sedan 2007,Audi S4 2006,dong_nghia,"cùng xe, cùng đời",0.9451,0.9451
+023.Audi_S4_Sedan_2007/023.Audi_S4_Sedan_2007_08026.jpg,Audi S4 Sedan 2007,Audi A4 B8 Sedan 2008,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8522,0.8522
+024.Audi_TT_RS_Coupe_2012/024.Audi_TT_RS_Coupe_2012_02323.jpg,Audi TT RS Coupe 2012,Audi Tt Rs Plus Coupe 2014,dong_nghia,"cùng xe, cùng đời",0.9593,0.9593
+024.Audi_TT_RS_Coupe_2012/024.Audi_TT_RS_Coupe_2012_03349.jpg,Audi TT RS Coupe 2012,Audi Tt Rs Coupe 2010,dong_nghia,"cùng xe, cùng đời",0.9779,0.9779
+024.Audi_TT_RS_Coupe_2012/024.Audi_TT_RS_Coupe_2012_04357.jpg,Audi TT RS Coupe 2012,Audi Tt Rs Plus Coupe 2013,dong_nghia,"cùng xe, cùng đời",0.9699,0.9699
+025.BMW_ActiveHybrid_5_Sedan_2012/025.BMW_ActiveHybrid_5_Sedan_2012_01890.jpg,BMW ActiveHybrid 5 Sedan 2012,Bmw Five Series Sedan 2010,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7557,0.7557
+025.BMW_ActiveHybrid_5_Sedan_2012/025.BMW_ActiveHybrid_5_Sedan_2012_02835.jpg,BMW ActiveHybrid 5 Sedan 2012,Bmw 5 Series Sedan 2010,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7584,0.7584
+025.BMW_ActiveHybrid_5_Sedan_2012/025.BMW_ActiveHybrid_5_Sedan_2012_03360.jpg,BMW ActiveHybrid 5 Sedan 2012,Bmw 5 Series Sedan 2012,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7985,0.7985
+026.BMW_1_Series_Convertible_2012/026.BMW_1_Series_Convertible_2012_00798.jpg,BMW 1 Series Convertible 2012,Bmw 135i Convertible 2007,dong_nghia,"cùng xe, cùng đời",0.8723,0.8723
+026.BMW_1_Series_Convertible_2012/026.BMW_1_Series_Convertible_2012_03162.jpg,BMW 1 Series Convertible 2012,Bmw 1 Series Convertible 2007,dong_nghia,"cùng xe, cùng đời",0.9766,0.9766
+026.BMW_1_Series_Convertible_2012/026.BMW_1_Series_Convertible_2012_07144.jpg,BMW 1 Series Convertible 2012,Bmw One Series Convertible 2011,dong_nghia,"cùng xe, cùng đời",0.9847,0.9847
+027.BMW_1_Series_Coupe_2012/027.BMW_1_Series_Coupe_2012_02416.jpg,BMW 1 Series Coupe 2012,Bmw One Series M Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.9467,0.9467
+027.BMW_1_Series_Coupe_2012/027.BMW_1_Series_Coupe_2012_02504.jpg,BMW 1 Series Coupe 2012,Bmw One Series Coupe 2007,dong_nghia,"cùng xe, cùng đời",0.9444,0.9444
+027.BMW_1_Series_Coupe_2012/027.BMW_1_Series_Coupe_2012_02758.jpg,BMW 1 Series Coupe 2012,Bmw One Series M Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.9467,0.9467
+028.BMW_3_Series_Sedan_2012/028.BMW_3_Series_Sedan_2012_01115.jpg,BMW 3 Series Sedan 2012,Bmw 3 Series Sedan 2011,sai_doi,năm [2011] ngoài đời 2012–2019,0.9812,0.9812
+028.BMW_3_Series_Sedan_2012/028.BMW_3_Series_Sedan_2012_01127.jpg,BMW 3 Series Sedan 2012,Bmw 3 Series Sedan 2013,dong_nghia,"cùng xe, cùng đời",0.9865,0.9865
+028.BMW_3_Series_Sedan_2012/028.BMW_3_Series_Sedan_2012_02367.jpg,BMW 3 Series Sedan 2012,Bmw 3 Series Sedan 2012,dung,khớp tên lớp,1.0,1.0
+029.BMW_3_Series_Wagon_2012/029.BMW_3_Series_Wagon_2012_02419.jpg,BMW 3 Series Wagon 2012,Bmw 3 Series Touring Station Wagon 2019,sai_doi,năm [2019] ngoài đời 2005–2012,0.8586,0.8586
+029.BMW_3_Series_Wagon_2012/029.BMW_3_Series_Wagon_2012_03214.jpg,BMW 3 Series Wagon 2012,Bmw 3 Series Touring Station Wagon 2008,dong_nghia,"cùng xe, cùng đời",0.8796,0.8796
+029.BMW_3_Series_Wagon_2012/029.BMW_3_Series_Wagon_2012_07269.jpg,BMW 3 Series Wagon 2012,Bmw 3 Series Touring 2012,dong_nghia,"cùng xe, cùng đời",0.834,1.0
+030.BMW_6_Series_Convertible_2007/030.BMW_6_Series_Convertible_2007_00257.jpg,BMW 6 Series Convertible 2007,Bmw 6 Series Convertible 2004,dong_nghia,"cùng xe, cùng đời",0.9737,0.9737
+030.BMW_6_Series_Convertible_2007/030.BMW_6_Series_Convertible_2007_04792.jpg,BMW 6 Series Convertible 2007,Bmw 6 Series Convertible 2004,dong_nghia,"cùng xe, cùng đời",0.9737,0.9737
+030.BMW_6_Series_Convertible_2007/030.BMW_6_Series_Convertible_2007_07793.jpg,BMW 6 Series Convertible 2007,Bmw 6 Series 650i Convertible 2007,dong_nghia,"cùng xe, cùng đời",0.9394,0.9394
+031.BMW_X5_SUV_2007/031.BMW_X5_SUV_2007_06907.jpg,BMW X5 SUV 2007,Bmw X5 Suv 2007,dung,khớp tên lớp,1.0,1.0
+031.BMW_X5_SUV_2007/031.BMW_X5_SUV_2007_07308.jpg,BMW X5 SUV 2007,Bmw X5 Suv 2006,sai_doi,năm [2006] ngoài đời 2007–2013,0.9806,0.9806
+031.BMW_X5_SUV_2007/031.BMW_X5_SUV_2007_08058.jpg,BMW X5 SUV 2007,Bmw X5 Suv 2007,dung,khớp tên lớp,1.0,1.0
+032.BMW_X6_SUV_2012/032.BMW_X6_SUV_2012_02410.jpg,BMW X6 SUV 2012,Bmw X6 Hybrid Suv 2008,dong_nghia,"cùng xe, cùng đời",0.9079,0.9079
+032.BMW_X6_SUV_2012/032.BMW_X6_SUV_2012_07651.jpg,BMW X6 SUV 2012,Bmw X6 2009 First Generation Suv,dong_nghia,"cùng xe, cùng đời",0.9258,0.9258
+032.BMW_X6_SUV_2012/032.BMW_X6_SUV_2012_07678.jpg,BMW X6 SUV 2012,Bmw X6 Suv 2008,dong_nghia,"cùng xe, cùng đời",0.9701,0.9701
+033.BMW_M3_Coupe_2012/033.BMW_M3_Coupe_2012_02287.jpg,BMW M3 Coupe 2012,Bmw M3 Sedan 2007,sai_kieu,kiểu thân ['sedan'] khác coupe,0.9368,0.9368
+033.BMW_M3_Coupe_2012/033.BMW_M3_Coupe_2012_05477.jpg,BMW M3 Coupe 2012,Bmw M3 Sedan 2007,sai_kieu,kiểu thân ['sedan'] khác coupe,0.9368,0.9368
+033.BMW_M3_Coupe_2012/033.BMW_M3_Coupe_2012_06758.jpg,BMW M3 Coupe 2012,Bmw M3 Sedan 2007,sai_kieu,kiểu thân ['sedan'] khác coupe,0.9368,0.9368
+034.BMW_M5_Sedan_2010/034.BMW_M5_Sedan_2010_01675.jpg,BMW M5 Sedan 2010,BMW M5 Sedan 2006,dong_nghia,"cùng xe, cùng đời",0.9661,0.9661
+034.BMW_M5_Sedan_2010/034.BMW_M5_Sedan_2010_03111.jpg,BMW M5 Sedan 2010,Bmw M5 Sedan 2007,dong_nghia,"cùng xe, cùng đời",0.9682,0.9682
+034.BMW_M5_Sedan_2010/034.BMW_M5_Sedan_2010_03486.jpg,BMW M5 Sedan 2010,Bmw M5 Sedan 2005,dong_nghia,"cùng xe, cùng đời",0.9741,0.9741
+035.BMW_M6_Convertible_2010/035.BMW_M6_Convertible_2010_03066.jpg,BMW M6 Convertible 2010,Bmw Z4 M Roadster Convertible 2006,sai,khác dòng xe,0.8497,0.8497
+035.BMW_M6_Convertible_2010/035.BMW_M6_Convertible_2010_04339.jpg,BMW M6 Convertible 2010,Bmw Z4 M Roadster Convertible 2006,sai,khác dòng xe,0.8497,0.8497
+035.BMW_M6_Convertible_2010/035.BMW_M6_Convertible_2010_07759.jpg,BMW M6 Convertible 2010,Bmw M6 Convertible 2007,dong_nghia,"cùng xe, cùng đời",0.9809,0.9809
+036.BMW_X3_SUV_2012/036.BMW_X3_SUV_2012_00164.jpg,BMW X3 SUV 2012,Bmw X3 Suv 2005,sai_doi,năm [2005] ngoài đời 2011–2017,0.9546,0.9546
+036.BMW_X3_SUV_2012/036.BMW_X3_SUV_2012_01348.jpg,BMW X3 SUV 2012,Bmw X3 Suv 2007,sai_doi,năm [2007] ngoài đời 2011–2017,0.9678,0.9678
+036.BMW_X3_SUV_2012/036.BMW_X3_SUV_2012_05897.jpg,BMW X3 SUV 2012,Bmw X3 Suv 2011,dong_nghia,"cùng xe, cùng đời",0.988,0.988
+037.BMW_Z4_Convertible_2012/037.BMW_Z4_Convertible_2012_00337.jpg,BMW Z4 Convertible 2012,Bmw Z4 Sdrive35is Coupe 2010,sai_kieu,kiểu thân ['coupe'] khác convertible,0.8155,0.8443
+037.BMW_Z4_Convertible_2012/037.BMW_Z4_Convertible_2012_01593.jpg,BMW Z4 Convertible 2012,Bmw Z4 Coupe 2009,sai_kieu,kiểu thân ['coupe'] khác convertible,0.8716,0.9137
+037.BMW_Z4_Convertible_2012/037.BMW_Z4_Convertible_2012_06051.jpg,BMW Z4 Convertible 2012,Bmw Z4 Coupe 2009,sai_kieu,kiểu thân ['coupe'] khác convertible,0.8716,0.9137
+038.Bentley_Continental_Supersports_Conv._Convertible_2012/038.Bentley_Continental_Supersports_Conv._Convertible_2012_02528.jpg,Bentley Continental Supersports Conv. Convertible 2012,Bentley Continental Gt Convertible 2014,sai_doi,năm [2014] ngoài đời 2003–2012,0.899,0.9218
+038.Bentley_Continental_Supersports_Conv._Convertible_2012/038.Bentley_Continental_Supersports_Conv._Convertible_2012_04461.jpg,Bentley Continental Supersports Conv. Convertible 2012,Bentley Continental Gt Speed Convertible 2012,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9005,0.9197
+038.Bentley_Continental_Supersports_Conv._Convertible_2012/038.Bentley_Continental_Supersports_Conv._Convertible_2012_05640.jpg,Bentley Continental Supersports Conv. Convertible 2012,Bentley Continental Supersports Convertible 2010,dong_nghia,"cùng xe, cùng đời",0.9737,0.9922
+039.Bentley_Arnage_Sedan_2009/039.Bentley_Arnage_Sedan_2009_00513.jpg,Bentley Arnage Sedan 2009,Bentley Arnage Sedan 1998,dong_nghia,"cùng xe, cùng đời",0.9498,0.9498
+039.Bentley_Arnage_Sedan_2009/039.Bentley_Arnage_Sedan_2009_01352.jpg,Bentley Arnage Sedan 2009,Bentley Arnage R Sedan 2005,dong_nghia,"cùng xe, cùng đời",0.9552,0.9552
+039.Bentley_Arnage_Sedan_2009/039.Bentley_Arnage_Sedan_2009_08124.jpg,Bentley Arnage Sedan 2009,Bentley Arnage Sedan 1998 2009,dong_nghia,"cùng xe, cùng đời",0.9637,0.9637
+040.Bentley_Mulsanne_Sedan_2011/040.Bentley_Mulsanne_Sedan_2011_01552.jpg,Bentley Mulsanne Sedan 2011,Bentley Mulsanne Sedan 2011,dung,khớp tên lớp,1.0,1.0
+040.Bentley_Mulsanne_Sedan_2011/040.Bentley_Mulsanne_Sedan_2011_05763.jpg,Bentley Mulsanne Sedan 2011,Bentley Mulsanne Sedan 2010,dong_nghia,"cùng xe, cùng đời",0.9879,0.9879
+040.Bentley_Mulsanne_Sedan_2011/040.Bentley_Mulsanne_Sedan_2011_07433.jpg,Bentley Mulsanne Sedan 2011,Bentley Mulsanne Sedan 2011,dung,khớp tên lớp,1.0,1.0
+041.Bentley_Continental_GT_Coupe_2012/041.Bentley_Continental_GT_Coupe_2012_00146.jpg,Bentley Continental GT Coupe 2012,Bentley Continental Gt Coupe 2003,sai_doi,năm [2003] ngoài đời 2011–2018,0.9599,0.9599
+041.Bentley_Continental_GT_Coupe_2012/041.Bentley_Continental_GT_Coupe_2012_00926.jpg,Bentley Continental GT Coupe 2012,Bentley Continental Gt Coupe 2012,dung,khớp tên lớp,1.0,1.0
+041.Bentley_Continental_GT_Coupe_2012/041.Bentley_Continental_GT_Coupe_2012_07754.jpg,Bentley Continental GT Coupe 2012,Bentley Continental Gt Coupe 2012,dung,khớp tên lớp,1.0,1.0
+042.Bentley_Continental_GT_Coupe_2007/042.Bentley_Continental_GT_Coupe_2007_01485.jpg,Bentley Continental GT Coupe 2007,Bentley Continental Gt Coupe 2003,dong_nghia,"cùng xe, cùng đời",0.9755,0.9755
+042.Bentley_Continental_GT_Coupe_2007/042.Bentley_Continental_GT_Coupe_2007_03975.jpg,Bentley Continental GT Coupe 2007,Bentley Continental GT Coupe 2003,dong_nghia,"cùng xe, cùng đời",0.9755,0.9755
+042.Bentley_Continental_GT_Coupe_2007/042.Bentley_Continental_GT_Coupe_2007_04353.jpg,Bentley Continental GT Coupe 2007,Bentley Continental Gt Coupe 2003,dong_nghia,"cùng xe, cùng đời",0.9755,0.9755
+043.Bentley_Continental_Flying_Spur_Sedan_2007/043.Bentley_Continental_Flying_Spur_Sedan_2007_00749.jpg,Bentley Continental Flying Spur Sedan 2007,Bentley Continental Flying Spur Sedan 2010,dong_nghia,"cùng xe, cùng đời",0.992,0.992
+043.Bentley_Continental_Flying_Spur_Sedan_2007/043.Bentley_Continental_Flying_Spur_Sedan_2007_02452.jpg,Bentley Continental Flying Spur Sedan 2007,Bentley Continental Flying Spur Sedan 2006,dong_nghia,"cùng xe, cùng đời",0.9945,0.9945
+043.Bentley_Continental_Flying_Spur_Sedan_2007/043.Bentley_Continental_Flying_Spur_Sedan_2007_06635.jpg,Bentley Continental Flying Spur Sedan 2007,Bentley Continental Flying Spur Sedan 2005,dong_nghia,"cùng xe, cùng đời",0.9942,0.9942
+044.Bugatti_Veyron_16.4_Convertible_2009/044.Bugatti_Veyron_16.4_Convertible_2009_02155.jpg,Bugatti Veyron 16.4 Convertible 2009,Bugatti Veyron Sedan 2005,sai_doi,năm [2005] ngoài đời 2009–2015,0.845,0.845
+044.Bugatti_Veyron_16.4_Convertible_2009/044.Bugatti_Veyron_16.4_Convertible_2009_02541.jpg,Bugatti Veyron 16.4 Convertible 2009,Bugatti Veyron Grand Sport 2009,dong_nghia,"cùng xe, cùng đời",0.8115,1.0
+044.Bugatti_Veyron_16.4_Convertible_2009/044.Bugatti_Veyron_16.4_Convertible_2009_05351.jpg,Bugatti Veyron 16.4 Convertible 2009,Bugatti Veyron Grand Sport Roadster Convertible 2010,dong_nghia,"cùng xe, cùng đời",0.8548,0.8643
+045.Bugatti_Veyron_16.4_Coupe_2009/045.Bugatti_Veyron_16.4_Coupe_2009_00944.jpg,Bugatti Veyron 16.4 Coupe 2009,Bugatti Veyron Super Sport Coupe 2010,dong_nghia,"cùng xe, cùng đời",0.8748,0.8748
+045.Bugatti_Veyron_16.4_Coupe_2009/045.Bugatti_Veyron_16.4_Coupe_2009_01703.jpg,Bugatti Veyron 16.4 Coupe 2009,Bugatti Veyron Sedan 2005,sai_kieu,kiểu thân ['sedan'] khác coupe,0.8832,0.8832
+045.Bugatti_Veyron_16.4_Coupe_2009/045.Bugatti_Veyron_16.4_Coupe_2009_02309.jpg,Bugatti Veyron 16.4 Coupe 2009,Bugatti Veyron Grand Sport Convertible 2009,sai_kieu,kiểu thân ['convertible'] khác coupe,0.8414,0.8414
+046.Buick_Regal_GS_2012/046.Buick_Regal_GS_2012_01433.jpg,Buick Regal GS 2012,Buick Regal Gs Sedan 2012,dong_nghia,"cùng xe, cùng đời",0.974,0.974
+046.Buick_Regal_GS_2012/046.Buick_Regal_GS_2012_03372.jpg,Buick Regal GS 2012,Buick Regal Sedan 2011,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9232,0.9232
+046.Buick_Regal_GS_2012/046.Buick_Regal_GS_2012_05374.jpg,Buick Regal GS 2012,Buick Regal Gs Sedan 2012,dong_nghia,"cùng xe, cùng đời",0.974,0.974
+047.Buick_Rainier_SUV_2007/047.Buick_Rainier_SUV_2007_00193.jpg,Buick Rainier SUV 2007,Buick Rainier SUV 2005,dong_nghia,"cùng xe, cùng đời",0.9885,0.9885
+047.Buick_Rainier_SUV_2007/047.Buick_Rainier_SUV_2007_02109.jpg,Buick Rainier SUV 2007,Buick Rainier Suv 2004,dong_nghia,"cùng xe, cùng đời",0.9812,0.9812
+047.Buick_Rainier_SUV_2007/047.Buick_Rainier_SUV_2007_02181.jpg,Buick Rainier SUV 2007,Buick Rainier Suv 2004,dong_nghia,"cùng xe, cùng đời",0.9812,0.9812
+048.Buick_Verano_Sedan_2012/048.Buick_Verano_Sedan_2012_02450.jpg,Buick Verano Sedan 2012,Buick Verano Sedan 2012,dung,khớp tên lớp,1.0,1.0
+048.Buick_Verano_Sedan_2012/048.Buick_Verano_Sedan_2012_03872.jpg,Buick Verano Sedan 2012,Buick Regal Sedan 2014,sai,khác dòng xe,0.789,0.789
+048.Buick_Verano_Sedan_2012/048.Buick_Verano_Sedan_2012_07951.jpg,Buick Verano Sedan 2012,Buick Regal Sedan 2012,sai,khác dòng xe,0.8086,0.8086
+049.Buick_Enclave_SUV_2012/049.Buick_Enclave_SUV_2012_02303.jpg,Buick Enclave SUV 2012,Buick Enclave Suv 2013,dong_nghia,"cùng xe, cùng đời",0.9926,0.9926
+049.Buick_Enclave_SUV_2012/049.Buick_Enclave_SUV_2012_06124.jpg,Buick Enclave SUV 2012,Buick Enclave Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9826,0.9826
+049.Buick_Enclave_SUV_2012/049.Buick_Enclave_SUV_2012_07341.jpg,Buick Enclave SUV 2012,Buick Enclave Suv 2008,dong_nghia,"cùng xe, cùng đời",0.982,0.982
+050.Cadillac_CTS_V_Sedan_2012/050.Cadillac_CTS_V_Sedan_2012_02586.jpg,Cadillac CTS-V Sedan 2012,Cadillac Cts V Sedan 2009,dong_nghia,"cùng xe, cùng đời",0.9568,0.9568
+050.Cadillac_CTS_V_Sedan_2012/050.Cadillac_CTS_V_Sedan_2012_07029.jpg,Cadillac CTS-V Sedan 2012,Cadillac Cts Sedan 2007,sai_doi,năm [2007] ngoài đời 2008–2014,0.9378,0.9378
+050.Cadillac_CTS_V_Sedan_2012/050.Cadillac_CTS_V_Sedan_2012_07665.jpg,Cadillac CTS-V Sedan 2012,Cadillac Cts V Sedan 2009,dong_nghia,"cùng xe, cùng đời",0.9568,0.9568
+051.Cadillac_SRX_SUV_2012/051.Cadillac_SRX_SUV_2012_03866.jpg,Cadillac SRX SUV 2012,Cadillac Srx Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9785,0.9785
+051.Cadillac_SRX_SUV_2012/051.Cadillac_SRX_SUV_2012_04757.jpg,Cadillac SRX SUV 2012,Cadillac Srx Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9785,0.9785
+051.Cadillac_SRX_SUV_2012/051.Cadillac_SRX_SUV_2012_05054.jpg,Cadillac SRX SUV 2012,Cadillac Srx Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9785,0.9785
+052.Cadillac_Escalade_EXT_Crew_Cab_2007/052.Cadillac_Escalade_EXT_Crew_Cab_2007_01026.jpg,Cadillac Escalade EXT Crew Cab 2007,Chevrolet Avalanche Cargo Van 2002,sai,khác dòng xe,0.5359,0.5359
+052.Cadillac_Escalade_EXT_Crew_Cab_2007/052.Cadillac_Escalade_EXT_Crew_Cab_2007_03879.jpg,Cadillac Escalade EXT Crew Cab 2007,Cadillac Escalade EXT Pickup Truck 2007,dong_nghia,"cùng xe, cùng đời",0.858,0.858
+052.Cadillac_Escalade_EXT_Crew_Cab_2007/052.Cadillac_Escalade_EXT_Crew_Cab_2007_06556.jpg,Cadillac Escalade EXT Crew Cab 2007,Cadillac Escalade Suv 2007,sai_kieu,kiểu thân ['suv'] khác pickup,0.766,0.766
+053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012/053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012_04478.jpg,Chevrolet Silverado 1500 Hybrid Crew Cab 2012,Chevrolet Silverado Sedan 2010,sai_kieu,kiểu thân ['sedan'] khác pickup,0.6539,0.6539
+053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012/053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012_04566.jpg,Chevrolet Silverado 1500 Hybrid Crew Cab 2012,Chevrolet Silverado HD Pickup Truck 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7143,0.7143
+053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012/053.Chevrolet_Silverado_1500_Hybrid_Crew_Cab_2012_04774.jpg,Chevrolet Silverado 1500 Hybrid Crew Cab 2012,Chevrolet Silverado Pickup Truck 2017,sai_doi,năm [2017] ngoài đời 2007–2013,0.7159,0.7159
+054.Chevrolet_Corvette_Convertible_2012/054.Chevrolet_Corvette_Convertible_2012_00348.jpg,Chevrolet Corvette Convertible 2012,Chevrolet Corvette C6 Coupe 2005,sai_kieu,kiểu thân ['coupe'] khác convertible,0.8555,0.8555
+054.Chevrolet_Corvette_Convertible_2012/054.Chevrolet_Corvette_Convertible_2012_01573.jpg,Chevrolet Corvette Convertible 2012,Chevrolet Corvette Convertible 2005,dong_nghia,"cùng xe, cùng đời",0.965,0.965
+054.Chevrolet_Corvette_Convertible_2012/054.Chevrolet_Corvette_Convertible_2012_08125.jpg,Chevrolet Corvette Convertible 2012,Chevrolet Corvette Convertible 2006,dong_nghia,"cùng xe, cùng đời",0.974,0.974
+055.Chevrolet_Corvette_ZR1_2012/055.Chevrolet_Corvette_ZR1_2012_00339.jpg,Chevrolet Corvette ZR1 2012,Chevrolet Corvette C6 Coupe 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8617,0.8617
+055.Chevrolet_Corvette_ZR1_2012/055.Chevrolet_Corvette_ZR1_2012_01956.jpg,Chevrolet Corvette ZR1 2012,Chevrolet Corvette Coupe 2009 2010 2011 2012 2013,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7445,0.7445
+055.Chevrolet_Corvette_ZR1_2012/055.Chevrolet_Corvette_ZR1_2012_06270.jpg,Chevrolet Corvette ZR1 2012,Chevrolet Corvette Z06 Coupe 2006,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9178,0.9178
+056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007/056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007_00418.jpg,Chevrolet Corvette Ron Fellows Edition Z06 2007,Chevrolet Corvette Z06 Coupe 2006 2013,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8235,0.8235
+056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007/056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007_02667.jpg,Chevrolet Corvette Ron Fellows Edition Z06 2007,Chevrolet Corvette C3 Coupe 1968,sai_doi,năm [1968] ngoài đời 2005–2013,0.7126,0.7126
+056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007/056.Chevrolet_Corvette_Ron_Fellows_Edition_Z06_2007_07116.jpg,Chevrolet Corvette Ron Fellows Edition Z06 2007,Chevrolet Corvette Z06 Coupe 2006,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8325,0.8325
+057.Chevrolet_Traverse_SUV_2012/057.Chevrolet_Traverse_SUV_2012_00998.jpg,Chevrolet Traverse SUV 2012,Chevrolet Traverse Suv 2009,dong_nghia,"cùng xe, cùng đời",0.9847,0.9847
+057.Chevrolet_Traverse_SUV_2012/057.Chevrolet_Traverse_SUV_2012_06354.jpg,Chevrolet Traverse SUV 2012,Chevrolet Traverse Suv 2009,dong_nghia,"cùng xe, cùng đời",0.9847,0.9847
+057.Chevrolet_Traverse_SUV_2012/057.Chevrolet_Traverse_SUV_2012_06508.jpg,Chevrolet Traverse SUV 2012,Chevrolet Traverse Suv 2009,dong_nghia,"cùng xe, cùng đời",0.9847,0.9847
+058.Chevrolet_Camaro_Convertible_2012/058.Chevrolet_Camaro_Convertible_2012_00407.jpg,Chevrolet Camaro Convertible 2012,Chevrolet Camaro Convertible 2010,dong_nghia,"cùng xe, cùng đời",0.972,0.972
+058.Chevrolet_Camaro_Convertible_2012/058.Chevrolet_Camaro_Convertible_2012_02673.jpg,Chevrolet Camaro Convertible 2012,Chevrolet Camaro Convertible 2006,sai_doi,năm [2006] ngoài đời 2010–2015,0.9702,0.9702
+058.Chevrolet_Camaro_Convertible_2012/058.Chevrolet_Camaro_Convertible_2012_05983.jpg,Chevrolet Camaro Convertible 2012,Chevrolet Camaro Convertible 2010,dong_nghia,"cùng xe, cùng đời",0.972,0.972
+059.Chevrolet_HHR_SS_2010/059.Chevrolet_HHR_SS_2010_01071.jpg,Chevrolet HHR SS 2010,Chevrolet Hhr Ss Sedan 2008,sai_kieu,kiểu thân ['sedan'] khác wagon,0.9242,0.9242
+059.Chevrolet_HHR_SS_2010/059.Chevrolet_HHR_SS_2010_01622.jpg,Chevrolet HHR SS 2010,Chevrolet Hhr Ss Sedan 2007,sai_kieu,kiểu thân ['sedan'] khác wagon,0.9282,0.9282
+059.Chevrolet_HHR_SS_2010/059.Chevrolet_HHR_SS_2010_05786.jpg,Chevrolet HHR SS 2010,Chevrolet Hhr Ss Sedan 2007,sai_kieu,kiểu thân ['sedan'] khác wagon,0.9282,0.9282
+060.Chevrolet_Impala_Sedan_2007/060.Chevrolet_Impala_Sedan_2007_00745.jpg,Chevrolet Impala Sedan 2007,Chevrolet Impala Sedan 2006,dong_nghia,"cùng xe, cùng đời",0.977,0.977
+060.Chevrolet_Impala_Sedan_2007/060.Chevrolet_Impala_Sedan_2007_05013.jpg,Chevrolet Impala Sedan 2007,Chevrolet Impala Sedan 2006,dong_nghia,"cùng xe, cùng đời",0.977,0.977
+060.Chevrolet_Impala_Sedan_2007/060.Chevrolet_Impala_Sedan_2007_05338.jpg,Chevrolet Impala Sedan 2007,Chevrolet Impala Sedan 2006,dong_nghia,"cùng xe, cùng đời",0.977,0.977
+061.Chevrolet_Tahoe_Hybrid_SUV_2012/061.Chevrolet_Tahoe_Hybrid_SUV_2012_00978.jpg,Chevrolet Tahoe Hybrid SUV 2012,Chevrolet Tahoe Suv 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8813,0.8813
+061.Chevrolet_Tahoe_Hybrid_SUV_2012/061.Chevrolet_Tahoe_Hybrid_SUV_2012_02883.jpg,Chevrolet Tahoe Hybrid SUV 2012,Gmc Yukon Suv 2007,sai,khác dòng xe,0.7077,0.7077
+061.Chevrolet_Tahoe_Hybrid_SUV_2012/061.Chevrolet_Tahoe_Hybrid_SUV_2012_07969.jpg,Chevrolet Tahoe Hybrid SUV 2012,Chevrolet Tahoe Hybrid Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9772,0.9772
+062.Chevrolet_Sonic_Sedan_2012/062.Chevrolet_Sonic_Sedan_2012_00601.jpg,Chevrolet Sonic Sedan 2012,Chevrolet Sonic Sedan 2012,dung,khớp tên lớp,1.0,1.0
+062.Chevrolet_Sonic_Sedan_2012/062.Chevrolet_Sonic_Sedan_2012_04321.jpg,Chevrolet Sonic Sedan 2012,Chevrolet Sonic Hatchback 2012,sai_kieu,kiểu thân ['hatchback'] khác sedan,0.8701,0.8701
+062.Chevrolet_Sonic_Sedan_2012/062.Chevrolet_Sonic_Sedan_2012_05141.jpg,Chevrolet Sonic Sedan 2012,Chevrolet Sonic Sedan 2012,dung,khớp tên lớp,1.0,1.0
+063.Chevrolet_Express_Cargo_Van_2007/063.Chevrolet_Express_Cargo_Van_2007_01679.jpg,Chevrolet Express Cargo Van 2007,Chevrolet Express Cargo Van 2003,dong_nghia,"cùng xe, cùng đời",0.9748,0.9748
+063.Chevrolet_Express_Cargo_Van_2007/063.Chevrolet_Express_Cargo_Van_2007_02317.jpg,Chevrolet Express Cargo Van 2007,Ford Transit Van,sai,khác dòng xe,0.7414,0.7414
+063.Chevrolet_Express_Cargo_Van_2007/063.Chevrolet_Express_Cargo_Van_2007_04111.jpg,Chevrolet Express Cargo Van 2007,Chevrolet Express Cargo Van 2003,dong_nghia,"cùng xe, cùng đời",0.9748,0.9748
+064.Chevrolet_Avalanche_Crew_Cab_2012/064.Chevrolet_Avalanche_Crew_Cab_2012_00058.jpg,Chevrolet Avalanche Crew Cab 2012,Chevrolet Avalanche Suv 2002,sai_doi,năm [2002] ngoài đời 2007–2013,0.7703,0.7703
+064.Chevrolet_Avalanche_Crew_Cab_2012/064.Chevrolet_Avalanche_Crew_Cab_2012_02515.jpg,Chevrolet Avalanche Crew Cab 2012,Chevrolet Tahoe Suv 2007,sai,khác dòng xe,0.6405,0.6405
+064.Chevrolet_Avalanche_Crew_Cab_2012/064.Chevrolet_Avalanche_Crew_Cab_2012_05818.jpg,Chevrolet Avalanche Crew Cab 2012,Chevrolet Avalanche Suv 2006,sai_doi,năm [2006] ngoài đời 2007–2013,0.7821,0.7821
+065.Chevrolet_Cobalt_SS_2010/065.Chevrolet_Cobalt_SS_2010_00033.jpg,Chevrolet Cobalt SS 2010,Chevrolet Cobalt Ss Coupe 2007,dong_nghia,"cùng xe, cùng đời",0.9237,0.9237
+065.Chevrolet_Cobalt_SS_2010/065.Chevrolet_Cobalt_SS_2010_02368.jpg,Chevrolet Cobalt SS 2010,Pontiac Gto Coupe 2006,sai,khác dòng xe,0.6019,0.6019
+065.Chevrolet_Cobalt_SS_2010/065.Chevrolet_Cobalt_SS_2010_06726.jpg,Chevrolet Cobalt SS 2010,Chevrolet Cobalt Ss Sedan 2006,dong_nghia,"cùng xe, cùng đời",0.9355,0.9355
+066.Chevrolet_Malibu_Hybrid_Sedan_2010/066.Chevrolet_Malibu_Hybrid_Sedan_2010_00341.jpg,Chevrolet Malibu Hybrid Sedan 2010,Chevrolet Malibu Sedan 2008,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8999,0.8999
+066.Chevrolet_Malibu_Hybrid_Sedan_2010/066.Chevrolet_Malibu_Hybrid_Sedan_2010_03484.jpg,Chevrolet Malibu Hybrid Sedan 2010,Chevrolet Malibu Hybrid Sedan 2008,dong_nghia,"cùng xe, cùng đời",0.9718,0.9718
+066.Chevrolet_Malibu_Hybrid_Sedan_2010/066.Chevrolet_Malibu_Hybrid_Sedan_2010_07432.jpg,Chevrolet Malibu Hybrid Sedan 2010,Chevrolet Malibu Hybrid Sedan 2010,dung,khớp tên lớp,1.0,1.0
+067.Chevrolet_TrailBlazer_SS_2009/067.Chevrolet_TrailBlazer_SS_2009_00779.jpg,Chevrolet TrailBlazer SS 2009,Chevrolet Trailblazer Ss Suv 2006,dong_nghia,"cùng xe, cùng đời",0.9126,0.9126
+067.Chevrolet_TrailBlazer_SS_2009/067.Chevrolet_TrailBlazer_SS_2009_00812.jpg,Chevrolet TrailBlazer SS 2009,Chevrolet Trail Blazer Ss Suv 2006,dong_nghia,"cùng xe, cùng đời",0.8359,0.8359
+067.Chevrolet_TrailBlazer_SS_2009/067.Chevrolet_TrailBlazer_SS_2009_02854.jpg,Chevrolet TrailBlazer SS 2009,Chevrolet Trailblazer Suv 2006,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8746,0.8746
+068.Chevrolet_Silverado_2500HD_Regular_Cab_2012/068.Chevrolet_Silverado_2500HD_Regular_Cab_2012_01736.jpg,Chevrolet Silverado 2500HD Regular Cab 2012,Chevrolet Silverado Pickup Truck 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7786,0.7786
+068.Chevrolet_Silverado_2500HD_Regular_Cab_2012/068.Chevrolet_Silverado_2500HD_Regular_Cab_2012_01905.jpg,Chevrolet Silverado 2500HD Regular Cab 2012,Chevrolet Silverado Hybrid 2500HD Truck 2014,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8174,0.8174
+068.Chevrolet_Silverado_2500HD_Regular_Cab_2012/068.Chevrolet_Silverado_2500HD_Regular_Cab_2012_05222.jpg,Chevrolet Silverado 2500HD Regular Cab 2012,Chevrolet Silverado 2500 H D 2007 To 2013,dong_nghia,"cùng xe, cùng đời",0.7451,0.7451
+069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007/069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007_01477.jpg,Chevrolet Silverado 1500 Classic Extended Cab 2007,Chevrolet Silverado 1500 Pickup Truck 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8295,0.8295
+069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007/069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007_01921.jpg,Chevrolet Silverado 1500 Classic Extended Cab 2007,Chevrolet Silverado Sedan 2003,sai_kieu,kiểu thân ['sedan'] khác pickup,0.7127,0.7127
+069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007/069.Chevrolet_Silverado_1500_Classic_Extended_Cab_2007_05451.jpg,Chevrolet Silverado 1500 Classic Extended Cab 2007,Chevrolet Silverado Classic Pickup Truck 2007,dong_nghia,"cùng xe, cùng đời",0.818,0.818
+070.Chevrolet_Express_Van_2007/070.Chevrolet_Express_Van_2007_05020.jpg,Chevrolet Express Van 2007,Chevrolet Express Cargo Van 2014,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8393,0.8393
+070.Chevrolet_Express_Van_2007/070.Chevrolet_Express_Van_2007_06971.jpg,Chevrolet Express Van 2007,Chevrolet Express Cargo Van 2014,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8393,0.8393
+070.Chevrolet_Express_Van_2007/070.Chevrolet_Express_Van_2007_08037.jpg,Chevrolet Express Van 2007,Chevrolet Express Van 2004,dong_nghia,"cùng xe, cùng đời",0.968,0.968
+071.Chevrolet_Monte_Carlo_Coupe_2007/071.Chevrolet_Monte_Carlo_Coupe_2007_01963.jpg,Chevrolet Monte Carlo Coupe 2007,Chevrolet Monte Carlo Coupe 2005,sai_doi,năm [2005] ngoài đời 2006–2007,0.9678,0.9678
+071.Chevrolet_Monte_Carlo_Coupe_2007/071.Chevrolet_Monte_Carlo_Coupe_2007_06139.jpg,Chevrolet Monte Carlo Coupe 2007,Chevrolet Monte Carlo Lt Sedan 2006,sai_kieu,kiểu thân ['sedan'] khác coupe,0.9347,0.9347
+071.Chevrolet_Monte_Carlo_Coupe_2007/071.Chevrolet_Monte_Carlo_Coupe_2007_07548.jpg,Chevrolet Monte Carlo Coupe 2007,Chevrolet Impala Sedan 2006,sai,khác dòng xe,0.7203,0.7203
+072.Chevrolet_Malibu_Sedan_2007/072.Chevrolet_Malibu_Sedan_2007_04032.jpg,Chevrolet Malibu Sedan 2007,Chevrolet Malibu Sedan 2008,sai_doi,năm [2008] ngoài đời 2004–2007,0.9745,0.9745
+072.Chevrolet_Malibu_Sedan_2007/072.Chevrolet_Malibu_Sedan_2007_06033.jpg,Chevrolet Malibu Sedan 2007,Chevrolet Malibu Sedan 2007,dung,khớp tên lớp,1.0,1.0
+072.Chevrolet_Malibu_Sedan_2007/072.Chevrolet_Malibu_Sedan_2007_07802.jpg,Chevrolet Malibu Sedan 2007,Chevrolet Malibu Sedan 2004,dong_nghia,"cùng xe, cùng đời",0.9645,0.9645
+073.Chevrolet_Silverado_1500_Extended_Cab_2012/073.Chevrolet_Silverado_1500_Extended_Cab_2012_01327.jpg,Chevrolet Silverado 1500 Extended Cab 2012,Chevrolet Silverado 1500 Pickup Truck 2014,sai_doi,năm [2014] ngoài đời 2007–2013,0.7445,0.7445
+073.Chevrolet_Silverado_1500_Extended_Cab_2012/073.Chevrolet_Silverado_1500_Extended_Cab_2012_04187.jpg,Chevrolet Silverado 1500 Extended Cab 2012,Chevrolet Silverado Pickup Truck 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.6843,0.6843
+073.Chevrolet_Silverado_1500_Extended_Cab_2012/073.Chevrolet_Silverado_1500_Extended_Cab_2012_06848.jpg,Chevrolet Silverado 1500 Extended Cab 2012,Chevrolet Silverado Pickup Truck 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.6843,0.6843
+074.Chevrolet_Silverado_1500_Regular_Cab_2012/074.Chevrolet_Silverado_1500_Regular_Cab_2012_00957.jpg,Chevrolet Silverado 1500 Regular Cab 2012,Chevrolet Silverado Pickup Truck 2009,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7902,0.7902
+074.Chevrolet_Silverado_1500_Regular_Cab_2012/074.Chevrolet_Silverado_1500_Regular_Cab_2012_01546.jpg,Chevrolet Silverado 1500 Regular Cab 2012,Chevrolet Silverado Pick Up Truck 2007 To 2013,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7241,0.7241
+074.Chevrolet_Silverado_1500_Regular_Cab_2012/074.Chevrolet_Silverado_1500_Regular_Cab_2012_07387.jpg,Chevrolet Silverado 1500 Regular Cab 2012,Chevrolet Silverado Single Cab Pickup Truck 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8725,0.8725
+075.Chrysler_Aspen_SUV_2009/075.Chrysler_Aspen_SUV_2009_01802.jpg,Chrysler Aspen SUV 2009,Dodge Durango Suv 2004,sai,khác dòng xe,0.7058,0.7058
+075.Chrysler_Aspen_SUV_2009/075.Chrysler_Aspen_SUV_2009_02369.jpg,Chrysler Aspen SUV 2009,Lincoln Navigator Suv 2007,sai,khác dòng xe,0.6331,0.6331
+075.Chrysler_Aspen_SUV_2009/075.Chrysler_Aspen_SUV_2009_06590.jpg,Chrysler Aspen SUV 2009,Chrysler Aspen Suv 2007,dong_nghia,"cùng xe, cùng đời",0.9874,0.9874
+076.Chrysler_Sebring_Convertible_2010/076.Chrysler_Sebring_Convertible_2010_02614.jpg,Chrysler Sebring Convertible 2010,Chrysler Sebring Convertible 2007,sai_doi,năm [2007] ngoài đời 2008–2010,0.9749,0.9749
+076.Chrysler_Sebring_Convertible_2010/076.Chrysler_Sebring_Convertible_2010_06010.jpg,Chrysler Sebring Convertible 2010,Chrysler Sebring Sedan 2007,sai_doi,năm [2007] ngoài đời 2008–2010,0.8947,0.8947
+076.Chrysler_Sebring_Convertible_2010/076.Chrysler_Sebring_Convertible_2010_07763.jpg,Chrysler Sebring Convertible 2010,Chrysler Sebring Convertible 2007,sai_doi,năm [2007] ngoài đời 2008–2010,0.9749,0.9749
+077.Chrysler_Town_and_Country_Minivan_2012/077.Chrysler_Town_and_Country_Minivan_2012_02855.jpg,Chrysler Town and Country Minivan 2012,Chrysler Town And Country Minivan 2011,dong_nghia,"cùng xe, cùng đời",0.9863,0.9863
+077.Chrysler_Town_and_Country_Minivan_2012/077.Chrysler_Town_and_Country_Minivan_2012_07104.jpg,Chrysler Town and Country Minivan 2012,Chrysler Town And Country Minivan 2011,dong_nghia,"cùng xe, cùng đời",0.9863,0.9863
+077.Chrysler_Town_and_Country_Minivan_2012/077.Chrysler_Town_and_Country_Minivan_2012_07123.jpg,Chrysler Town and Country Minivan 2012,Chrysler Town And Country Van 2011,dong_nghia,"cùng xe, cùng đời",0.9117,0.9117
+078.Chrysler_300_SRT_8_2010/078.Chrysler_300_SRT_8_2010_04050.jpg,Chrysler 300 SRT-8 2010,Chrysler 300 Srt 8 Sedan 2006,dong_nghia,"cùng xe, cùng đời",0.9325,0.9325
+078.Chrysler_300_SRT_8_2010/078.Chrysler_300_SRT_8_2010_04346.jpg,Chrysler 300 SRT-8 2010,Chrysler 300c Sedan 2005,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7661,0.7661
+078.Chrysler_300_SRT_8_2010/078.Chrysler_300_SRT_8_2010_05628.jpg,Chrysler 300 SRT-8 2010,Chrysler 300C SRT8 Sedan 2005,dong_nghia,"cùng xe, cùng đời",0.9078,0.9078
+079.Chrysler_Crossfire_Convertible_2008/079.Chrysler_Crossfire_Convertible_2008_01437.jpg,Chrysler Crossfire Convertible 2008,Chrysler Crossfire Coupe 2004,sai_kieu,kiểu thân ['coupe'] khác convertible,0.868,0.868
+079.Chrysler_Crossfire_Convertible_2008/079.Chrysler_Crossfire_Convertible_2008_01577.jpg,Chrysler Crossfire Convertible 2008,Chrysler Crossfire Coupe 2005,sai_kieu,kiểu thân ['coupe'] khác convertible,0.8728,0.8728
+079.Chrysler_Crossfire_Convertible_2008/079.Chrysler_Crossfire_Convertible_2008_05866.jpg,Chrysler Crossfire Convertible 2008,Chrysler Crossfire Coupe 2004,sai_kieu,kiểu thân ['coupe'] khác convertible,0.868,0.868
+080.Chrysler_PT_Cruiser_Convertible_2008/080.Chrysler_PT_Cruiser_Convertible_2008_01823.jpg,Chrysler PT Cruiser Convertible 2008,Chrysler Pt Cruiser Convertible 2005,dong_nghia,"cùng xe, cùng đời",0.9819,0.9819
+080.Chrysler_PT_Cruiser_Convertible_2008/080.Chrysler_PT_Cruiser_Convertible_2008_02596.jpg,Chrysler PT Cruiser Convertible 2008,Chrysler Pt Cruiser Convertible 2005,dong_nghia,"cùng xe, cùng đời",0.9819,0.9819
+080.Chrysler_PT_Cruiser_Convertible_2008/080.Chrysler_PT_Cruiser_Convertible_2008_04043.jpg,Chrysler PT Cruiser Convertible 2008,Chrysler Pt Cruiser Convertible 2006,dong_nghia,"cùng xe, cùng đời",0.9854,0.9854
+081.Daewoo_Nubira_Wagon_2002/081.Daewoo_Nubira_Wagon_2002_00814.jpg,Daewoo Nubira Wagon 2002,Kia Sportage Suv 1995,sai,khác dòng xe,0.5862,0.5862
+081.Daewoo_Nubira_Wagon_2002/081.Daewoo_Nubira_Wagon_2002_01047.jpg,Daewoo Nubira Wagon 2002,Kia Sportage Suv 1995,sai,khác dòng xe,0.5862,0.5862
+081.Daewoo_Nubira_Wagon_2002/081.Daewoo_Nubira_Wagon_2002_04525.jpg,Daewoo Nubira Wagon 2002,Daewoo Nubira Station Wagon 1997,dong_nghia,"cùng xe, cùng đời",0.9527,0.9527
+082.Dodge_Caliber_Wagon_2012/082.Dodge_Caliber_Wagon_2012_00646.jpg,Dodge Caliber Wagon 2012,Dodge Caliber Hatchback 2007,sai_doi,năm [2007] ngoài đời 2010–2012,0.7408,0.7408
+082.Dodge_Caliber_Wagon_2012/082.Dodge_Caliber_Wagon_2012_05184.jpg,Dodge Caliber Wagon 2012,Dodge Caliber Hatchback 2007,sai_doi,năm [2007] ngoài đời 2010–2012,0.7408,0.7408
+082.Dodge_Caliber_Wagon_2012/082.Dodge_Caliber_Wagon_2012_07478.jpg,Dodge Caliber Wagon 2012,Dodge Caliber Sedan 2007,sai_doi,năm [2007] ngoài đời 2010–2012,0.8409,0.8409
+083.Dodge_Caliber_Wagon_2007/083.Dodge_Caliber_Wagon_2007_01943.jpg,Dodge Caliber Wagon 2007,Dodge Caliber Hatchback 2006,sai_doi,năm [2006] ngoài đời 2007–2009,0.7421,0.7421
+083.Dodge_Caliber_Wagon_2007/083.Dodge_Caliber_Wagon_2007_03650.jpg,Dodge Caliber Wagon 2007,Dodge Caliber Hatchback Two Thousand Eleven,sai_doi,năm [2011] ngoài đời 2007–2009,0.6426,0.6426
+083.Dodge_Caliber_Wagon_2007/083.Dodge_Caliber_Wagon_2007_07381.jpg,Dodge Caliber Wagon 2007,Dodge Caliber Hatchback 2007,dong_nghia,"cùng xe, cùng đời",0.7788,0.7788
+084.Dodge_Caravan_Minivan_1997/084.Dodge_Caravan_Minivan_1997_00014.jpg,Dodge Caravan Minivan 1997,Dodge Caravan Van 1999,dong_nghia,"cùng xe, cùng đời",0.9095,0.9095
+084.Dodge_Caravan_Minivan_1997/084.Dodge_Caravan_Minivan_1997_00423.jpg,Dodge Caravan Minivan 1997,Dodge Caravan Van 1998,dong_nghia,"cùng xe, cùng đời",0.9205,0.9205
+084.Dodge_Caravan_Minivan_1997/084.Dodge_Caravan_Minivan_1997_05500.jpg,Dodge Caravan Minivan 1997,Dodge Caravan Van 1996,dong_nghia,"cùng xe, cùng đời",0.9249,0.9249
+085.Dodge_Ram_Pickup_3500_Crew_Cab_2010/085.Dodge_Ram_Pickup_3500_Crew_Cab_2010_00693.jpg,Dodge Ram Pickup 3500 Crew Cab 2010,Ram TwoThousandFiftyFive SUV TwentyElevenThruEighteen,sai,khác dòng xe,0.3438,0.3438
+085.Dodge_Ram_Pickup_3500_Crew_Cab_2010/085.Dodge_Ram_Pickup_3500_Crew_Cab_2010_02684.jpg,Dodge Ram Pickup 3500 Crew Cab 2010,Dodge Ram 1500 Pickup Truck 2014,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7761,0.7761
+085.Dodge_Ram_Pickup_3500_Crew_Cab_2010/085.Dodge_Ram_Pickup_3500_Crew_Cab_2010_02893.jpg,Dodge Ram Pickup 3500 Crew Cab 2010,Ram 3500 Hybrid Pickup Truck 2015,dong_nghia,"cùng xe, cùng đời",0.707,0.707
+086.Dodge_Ram_Pickup_3500_Quad_Cab_2009/086.Dodge_Ram_Pickup_3500_Quad_Cab_2009_01481.jpg,Dodge Ram Pickup 3500 Quad Cab 2009,Toyota Camry Sedan 2022,sai,khác dòng xe,0.298,0.298
+086.Dodge_Ram_Pickup_3500_Quad_Cab_2009/086.Dodge_Ram_Pickup_3500_Quad_Cab_2009_01789.jpg,Dodge Ram Pickup 3500 Quad Cab 2009,Dodge Ram 1500 Pickup Truck 2006,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8023,0.8023
+086.Dodge_Ram_Pickup_3500_Quad_Cab_2009/086.Dodge_Ram_Pickup_3500_Quad_Cab_2009_02318.jpg,Dodge Ram Pickup 3500 Quad Cab 2009,Dodge Ram 3500 Cargo Van 2006,sai_kieu,kiểu thân ['van'] khác pickup,0.7389,0.7389
+087.Dodge_Sprinter_Cargo_Van_2009/087.Dodge_Sprinter_Cargo_Van_2009_01788.jpg,Dodge Sprinter Cargo Van 2009,Dodge Sprinter Van,cung_dong,đúng xe nhưng thiếu năm,0.8564,0.8564
+087.Dodge_Sprinter_Cargo_Van_2009/087.Dodge_Sprinter_Cargo_Van_2009_02483.jpg,Dodge Sprinter Cargo Van 2009,Dodge Sprinter Cargo Van 2010,dong_nghia,"cùng xe, cùng đời",0.9919,0.9919
+087.Dodge_Sprinter_Cargo_Van_2009/087.Dodge_Sprinter_Cargo_Van_2009_04062.jpg,Dodge Sprinter Cargo Van 2009,Mercedes Benz Sprinter Van 2006,dong_nghia,xe rebadge/đổi tên cùng đời,0.788,0.942
+088.Dodge_Journey_SUV_2012/088.Dodge_Journey_SUV_2012_02522.jpg,Dodge Journey SUV 2012,Dodge Journey Suv 2009,dong_nghia,"cùng xe, cùng đời",0.9845,0.9845
+088.Dodge_Journey_SUV_2012/088.Dodge_Journey_SUV_2012_02638.jpg,Dodge Journey SUV 2012,Dodge Journey Suv 2013,dong_nghia,"cùng xe, cùng đời",0.992,0.992
+088.Dodge_Journey_SUV_2012/088.Dodge_Journey_SUV_2012_05291.jpg,Dodge Journey SUV 2012,Dodge Journey Suv 2011,dong_nghia,"cùng xe, cùng đời",0.9917,0.9917
+089.Dodge_Dakota_Crew_Cab_2010/089.Dodge_Dakota_Crew_Cab_2010_02761.jpg,Dodge Dakota Crew Cab 2010,Dodge Dakota Quad Cab 2005,dong_nghia,"cùng xe, cùng đời",0.9223,0.9223
+089.Dodge_Dakota_Crew_Cab_2010/089.Dodge_Dakota_Crew_Cab_2010_03984.jpg,Dodge Dakota Crew Cab 2010,Dodge Ram 1500 Pickup Truck 2005,sai,khác dòng xe,0.6559,0.6559
+089.Dodge_Dakota_Crew_Cab_2010/089.Dodge_Dakota_Crew_Cab_2010_04888.jpg,Dodge Dakota Crew Cab 2010,Dodge Dakota Pickup Truck 2005,dong_nghia,"cùng xe, cùng đời",0.785,0.785
+090.Dodge_Dakota_Club_Cab_2007/090.Dodge_Dakota_Club_Cab_2007_00879.jpg,Dodge Dakota Club Cab 2007,Dodge Dakota Quadracab 2005,dong_nghia,"cùng xe, cùng đời",0.7612,0.7612
+090.Dodge_Dakota_Club_Cab_2007/090.Dodge_Dakota_Club_Cab_2007_02448.jpg,Dodge Dakota Club Cab 2007,Dodge Dakota Pickup Truck 2005,dong_nghia,"cùng xe, cùng đời",0.8033,0.8033
+090.Dodge_Dakota_Club_Cab_2007/090.Dodge_Dakota_Club_Cab_2007_05813.jpg,Dodge Dakota Club Cab 2007,Dodge Dakota 2005 Sedan,sai_kieu,kiểu thân ['sedan'] khác pickup,0.7867,0.7867
+091.Dodge_Magnum_Wagon_2008/091.Dodge_Magnum_Wagon_2008_01082.jpg,Dodge Magnum Wagon 2008,Dodge Magnum Sedan 2008,sai_kieu,kiểu thân ['sedan'] khác wagon,0.9056,0.9056
+091.Dodge_Magnum_Wagon_2008/091.Dodge_Magnum_Wagon_2008_03803.jpg,Dodge Magnum Wagon 2008,Dodge Magnum Sedan 2005,sai_kieu,kiểu thân ['sedan'] khác wagon,0.8711,0.8711
+091.Dodge_Magnum_Wagon_2008/091.Dodge_Magnum_Wagon_2008_06018.jpg,Dodge Magnum Wagon 2008,Chrysler Pacifica Minivan 2004,sai,khác dòng xe,0.5566,0.5566
+092.Dodge_Challenger_SRT8_2011/092.Dodge_Challenger_SRT8_2011_01545.jpg,Dodge Challenger SRT8 2011,Dodge Challenger Srt8 Coupe 2008,dong_nghia,"cùng xe, cùng đời",0.9452,0.9452
+092.Dodge_Challenger_SRT8_2011/092.Dodge_Challenger_SRT8_2011_02719.jpg,Dodge Challenger SRT8 2011,Dodge Challenger Srt8 Coupe 2009,dong_nghia,"cùng xe, cùng đời",0.9499,0.9499
+092.Dodge_Challenger_SRT8_2011/092.Dodge_Challenger_SRT8_2011_05403.jpg,Dodge Challenger SRT8 2011,Dodge Challenger Srt8 Sedan 2008 To 2014,sai_kieu,kiểu thân ['sedan'] khác coupe,0.8545,0.8545
+093.Dodge_Durango_SUV_2012/093.Dodge_Durango_SUV_2012_03869.jpg,Dodge Durango SUV 2012,Dodge Durango Suv 2011,dong_nghia,"cùng xe, cùng đời",0.9866,0.9866
+093.Dodge_Durango_SUV_2012/093.Dodge_Durango_SUV_2012_04889.jpg,Dodge Durango SUV 2012,Dodge Durango Suv 2014,dong_nghia,"cùng xe, cùng đời",0.98,0.98
+093.Dodge_Durango_SUV_2012/093.Dodge_Durango_SUV_2012_07332.jpg,Dodge Durango SUV 2012,Dodge Durango Srt-8 Suv 2009,sai_doi,năm [2009] ngoài đời 2011–2025,0.8969,0.8969
+094.Dodge_Durango_SUV_2007/094.Dodge_Durango_SUV_2007_00951.jpg,Dodge Durango SUV 2007,Dodge Durango Limited Suv 2004,dong_nghia,"cùng xe, cùng đời",0.9665,0.9665
+094.Dodge_Durango_SUV_2007/094.Dodge_Durango_SUV_2007_01260.jpg,Dodge Durango SUV 2007,Dodge Durango Suv 2004,dong_nghia,"cùng xe, cùng đời",0.9758,0.9758
+094.Dodge_Durango_SUV_2007/094.Dodge_Durango_SUV_2007_05252.jpg,Dodge Durango SUV 2007,Dodge Durango Suv 2005,dong_nghia,"cùng xe, cùng đời",0.9811,0.9811
+095.Dodge_Charger_Sedan_2012/095.Dodge_Charger_Sedan_2012_04541.jpg,Dodge Charger Sedan 2012,Dodge Charger Sedan 2011,dong_nghia,"cùng xe, cùng đời",0.9809,0.9809
+095.Dodge_Charger_Sedan_2012/095.Dodge_Charger_Sedan_2012_05450.jpg,Dodge Charger Sedan 2012,Dodge Charger Srt8 Super Bee Sedan 2007,sai_doi,năm [2007] ngoài đời 2011–2023,0.7624,0.7624
+095.Dodge_Charger_Sedan_2012/095.Dodge_Charger_Sedan_2012_06970.jpg,Dodge Charger Sedan 2012,Dodge Charger Sedan 2011,dong_nghia,"cùng xe, cùng đời",0.9809,0.9809
+096.Dodge_Charger_SRT_8_2009/096.Dodge_Charger_SRT_8_2009_02040.jpg,Dodge Charger SRT-8 2009,Dodge Charger Srt8 Sedan 2009,dong_nghia,"cùng xe, cùng đời",0.9487,0.9487
+096.Dodge_Charger_SRT_8_2009/096.Dodge_Charger_SRT_8_2009_04485.jpg,Dodge Charger SRT-8 2009,Dodge Charger Sedan 2006,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8082,0.8082
+096.Dodge_Charger_SRT_8_2009/096.Dodge_Charger_SRT_8_2009_06903.jpg,Dodge Charger SRT-8 2009,Dodge Charger Srt 8 Sedan 2006,dong_nghia,"cùng xe, cùng đời",0.9266,0.9266
+097.Eagle_Talon_Hatchback_1998/097.Eagle_Talon_Hatchback_1998_00550.jpg,Eagle Talon Hatchback 1998,Dodge Stealth Coupe 1996,sai,khác dòng xe,0.5828,0.5828
+097.Eagle_Talon_Hatchback_1998/097.Eagle_Talon_Hatchback_1998_06694.jpg,Eagle Talon Hatchback 1998,Mitsubishi Eclipse Coupe 1999,dong_nghia,xe rebadge/đổi tên cùng đời,0.4821,0.9509
+097.Eagle_Talon_Hatchback_1998/097.Eagle_Talon_Hatchback_1998_07091.jpg,Eagle Talon Hatchback 1998,Mercury Cougar Xr7 Coupe 1995,sai,khác dòng xe,0.5323,0.5323
+098.FIAT_500_Abarth_2012/098.FIAT_500_Abarth_2012_05508.jpg,FIAT 500 Abarth 2012,Fiat Five Hundred Abarth Hatchback 2012,dong_nghia,"cùng xe, cùng đời",0.7944,0.7944
+098.FIAT_500_Abarth_2012/098.FIAT_500_Abarth_2012_05709.jpg,FIAT 500 Abarth 2012,Fiat Five Hundred Abarth Coupe,cung_dong,đúng xe nhưng thiếu năm,0.8235,0.8235
+098.FIAT_500_Abarth_2012/098.FIAT_500_Abarth_2012_08030.jpg,FIAT 500 Abarth 2012,Fiat Five Hundred Abarth 2012,dung,khớp tên lớp,0.929,0.929
+099.FIAT_500_Convertible_2012/099.FIAT_500_Convertible_2012_03196.jpg,FIAT 500 Convertible 2012,Fiat Five hundred C Convertible 2009,dong_nghia,"cùng xe, cùng đời",0.8769,0.8769
+099.FIAT_500_Convertible_2012/099.FIAT_500_Convertible_2012_04055.jpg,FIAT 500 Convertible 2012,Fiat Five Hundred Convertible 2011,dong_nghia,"cùng xe, cùng đời",0.9022,0.9022
+099.FIAT_500_Convertible_2012/099.FIAT_500_Convertible_2012_06014.jpg,FIAT 500 Convertible 2012,Fiat 500C Convertible 2009,dong_nghia,"cùng xe, cùng đời",0.9374,0.9374
+100.Ferrari_FF_Coupe_2012/100.Ferrari_FF_Coupe_2012_00679.jpg,Ferrari FF Coupe 2012,Ferrari Ff Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.9802,0.9802
+100.Ferrari_FF_Coupe_2012/100.Ferrari_FF_Coupe_2012_02767.jpg,Ferrari FF Coupe 2012,Ferrari Ff Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.9802,0.9802
+100.Ferrari_FF_Coupe_2012/100.Ferrari_FF_Coupe_2012_07690.jpg,Ferrari FF Coupe 2012,Ferrari Ff Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.9802,0.9802
+101.Ferrari_California_Convertible_2012/101.Ferrari_California_Convertible_2012_02057.jpg,Ferrari California Convertible 2012,Ferrari California Convertible 2008,dong_nghia,"cùng xe, cùng đời",0.9799,0.9799
+101.Ferrari_California_Convertible_2012/101.Ferrari_California_Convertible_2012_04192.jpg,Ferrari California Convertible 2012,Ferrari California T Coupe 2014,sai_doi,năm [2014] ngoài đời 2008–2013,0.8489,0.8489
+101.Ferrari_California_Convertible_2012/101.Ferrari_California_Convertible_2012_04232.jpg,Ferrari California Convertible 2012,Ferrari California Convertible 2008,dong_nghia,"cùng xe, cùng đời",0.9799,0.9799
+102.Ferrari_458_Italia_Convertible_2012/102.Ferrari_458_Italia_Convertible_2012_04687.jpg,Ferrari 458 Italia Convertible 2012,Ferrari 458 Spider Convertible 2013,dong_nghia,"cùng xe, cùng đời",0.8498,0.919
+102.Ferrari_458_Italia_Convertible_2012/102.Ferrari_458_Italia_Convertible_2012_04844.jpg,Ferrari 458 Italia Convertible 2012,Ferrari 458 Spider Convertible 2013,dong_nghia,"cùng xe, cùng đời",0.8498,0.919
+102.Ferrari_458_Italia_Convertible_2012/102.Ferrari_458_Italia_Convertible_2012_05078.jpg,Ferrari 458 Italia Convertible 2012,Ferrari 458 Spider Convertible,cung_dong,đúng xe nhưng thiếu năm,0.8248,0.8773
+103.Ferrari_458_Italia_Coupe_2012/103.Ferrari_458_Italia_Coupe_2012_00036.jpg,Ferrari 458 Italia Coupe 2012,Ferrari 458 Italia Coupe 2010,dong_nghia,"cùng xe, cùng đời",0.9815,0.9815
+103.Ferrari_458_Italia_Coupe_2012/103.Ferrari_458_Italia_Coupe_2012_04446.jpg,Ferrari 458 Italia Coupe 2012,Ferrari Four Hundred Fifty Eight Italia Coupe Production Year Unscheduled,cung_dong,đúng xe nhưng thiếu năm,0.6828,0.6828
+103.Ferrari_458_Italia_Coupe_2012/103.Ferrari_458_Italia_Coupe_2012_05874.jpg,Ferrari 458 Italia Coupe 2012,Ferrari 458 Italia Coupe 2010,dong_nghia,"cùng xe, cùng đời",0.9815,0.9815
+104.Fisker_Karma_Sedan_2012/104.Fisker_Karma_Sedan_2012_00252.jpg,Fisker Karma Sedan 2012,Fisker Karma Hybrid Sedan 2010,dong_nghia,"cùng xe, cùng đời",0.9288,0.9288
+104.Fisker_Karma_Sedan_2012/104.Fisker_Karma_Sedan_2012_00489.jpg,Fisker Karma Sedan 2012,Fisker Karma Hybrid Coupe 2011,sai_kieu,kiểu thân ['coupe'] khác sedan,0.9179,0.9179
+104.Fisker_Karma_Sedan_2012/104.Fisker_Karma_Sedan_2012_04994.jpg,Fisker Karma Sedan 2012,Fisker Karma Plug In Hybrid Sedan 2010,dong_nghia,"cùng xe, cùng đời",0.6905,0.6905
+105.Ford_F_450_Super_Duty_Crew_Cab_2012/105.Ford_F_450_Super_Duty_Crew_Cab_2012_00005.jpg,Ford F-450 Super Duty Crew Cab 2012,Ford F Series Super Duty Pickup Truck 2017,sai_doi,năm [2017] ngoài đời 2011–2016,0.7561,0.7561
+105.Ford_F_450_Super_Duty_Crew_Cab_2012/105.Ford_F_450_Super_Duty_Crew_Cab_2012_02360.jpg,Ford F-450 Super Duty Crew Cab 2012,Ford F-350 Super Duty Crew Cab 2015,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9566,0.9566
+105.Ford_F_450_Super_Duty_Crew_Cab_2012/105.Ford_F_450_Super_Duty_Crew_Cab_2012_02634.jpg,Ford F-450 Super Duty Crew Cab 2012,Ford F-350 Super Duty Truck 2011,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7831,0.7831
+106.Ford_Mustang_Convertible_2007/106.Ford_Mustang_Convertible_2007_00893.jpg,Ford Mustang Convertible 2007,Ford Mustang Gt Convertible 2007,dong_nghia,"cùng xe, cùng đời",0.9831,0.9831
+106.Ford_Mustang_Convertible_2007/106.Ford_Mustang_Convertible_2007_01979.jpg,Ford Mustang Convertible 2007,Ford Mustang Convertible 2010,dong_nghia,"cùng xe, cùng đời",0.9617,0.9617
+106.Ford_Mustang_Convertible_2007/106.Ford_Mustang_Convertible_2007_01982.jpg,Ford Mustang Convertible 2007,Ford Mustang Convertible 2010,dong_nghia,"cùng xe, cùng đời",0.9617,0.9617
+107.Ford_Freestar_Minivan_2007/107.Ford_Freestar_Minivan_2007_00960.jpg,Ford Freestar Minivan 2007,Dodge Caravan Minivan 1998,sai,khác dòng xe,0.6501,0.6501
+107.Ford_Freestar_Minivan_2007/107.Ford_Freestar_Minivan_2007_02615.jpg,Ford Freestar Minivan 2007,Ford Freestar Van 2006,dong_nghia,"cùng xe, cùng đời",0.8798,0.8798
+107.Ford_Freestar_Minivan_2007/107.Ford_Freestar_Minivan_2007_04894.jpg,Ford Freestar Minivan 2007,Ford Windstar Van 1994,sai,khác dòng xe,0.6941,0.6941
+108.Ford_Expedition_EL_SUV_2009/108.Ford_Expedition_EL_SUV_2009_01482.jpg,Ford Expedition EL SUV 2009,Ford Expedition Suv 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9537,0.9537
+108.Ford_Expedition_EL_SUV_2009/108.Ford_Expedition_EL_SUV_2009_04692.jpg,Ford Expedition EL SUV 2009,Ford Expedition Suv 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9537,0.9537
+108.Ford_Expedition_EL_SUV_2009/108.Ford_Expedition_EL_SUV_2009_06495.jpg,Ford Expedition EL SUV 2009,Ford Expedition Suv 2011,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9576,0.9576
+109.Ford_Edge_SUV_2012/109.Ford_Edge_SUV_2012_04828.jpg,Ford Edge SUV 2012,Ford Edge Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9815,0.9815
+109.Ford_Edge_SUV_2012/109.Ford_Edge_SUV_2012_05246.jpg,Ford Edge SUV 2012,Ford Edge Suv 2015,sai_doi,năm [2015] ngoài đời 2007–2014,0.9833,0.9833
+109.Ford_Edge_SUV_2012/109.Ford_Edge_SUV_2012_06420.jpg,Ford Edge SUV 2012,Ford Edge Suv 2015,sai_doi,năm [2015] ngoài đời 2007–2014,0.9833,0.9833
+110.Ford_Ranger_SuperCab_2011/110.Ford_Ranger_SuperCab_2011_04473.jpg,Ford Ranger SuperCab 2011,Ford Ranger Pickup 2006,dong_nghia,"cùng xe, cùng đời",0.8267,0.8267
+110.Ford_Ranger_SuperCab_2011/110.Ford_Ranger_SuperCab_2011_05196.jpg,Ford Ranger SuperCab 2011,Ford Ranger Pickup Truck 2006,dong_nghia,"cùng xe, cùng đời",0.8253,0.8253
+110.Ford_Ranger_SuperCab_2011/110.Ford_Ranger_SuperCab_2011_07716.jpg,Ford Ranger SuperCab 2011,Ford Ranger Pickup Truck 2006,dong_nghia,"cùng xe, cùng đời",0.8253,0.8253
+111.Ford_GT_Coupe_2006/111.Ford_GT_Coupe_2006_00994.jpg,Ford GT Coupe 2006,Ford Gt Coupe 2006,dung,khớp tên lớp,1.0,1.0
+111.Ford_GT_Coupe_2006/111.Ford_GT_Coupe_2006_01887.jpg,Ford GT Coupe 2006,Ford Gt Coupe 2006,dung,khớp tên lớp,1.0,1.0
+111.Ford_GT_Coupe_2006/111.Ford_GT_Coupe_2006_03584.jpg,Ford GT Coupe 2006,Ford Gt Coupe 2005,dong_nghia,"cùng xe, cùng đời",0.9691,0.9691
+112.Ford_F_150_Regular_Cab_2012/112.Ford_F_150_Regular_Cab_2012_01083.jpg,Ford F-150 Regular Cab 2012,Ford F-150 Fx4 Off-Road Package Truck 2009,dong_nghia,"cùng xe, cùng đời",0.7371,0.7371
+112.Ford_F_150_Regular_Cab_2012/112.Ford_F_150_Regular_Cab_2012_01458.jpg,Ford F-150 Regular Cab 2012,Ford F-150 Pickup Truck 2009,dong_nghia,"cùng xe, cùng đời",0.7847,0.7847
+112.Ford_F_150_Regular_Cab_2012/112.Ford_F_150_Regular_Cab_2012_06402.jpg,Ford F-150 Regular Cab 2012,Ford F 150 Pickup Truck 2009,dong_nghia,"cùng xe, cùng đời",0.7764,0.7764
+113.Ford_F_150_Regular_Cab_2007/113.Ford_F_150_Regular_Cab_2007_00493.jpg,Ford F-150 Regular Cab 2007,Ford F-150 Stx Pickup Truck 2009,sai_doi,năm [2009] ngoài đời 2004–2008,0.8004,0.8004
+113.Ford_F_150_Regular_Cab_2007/113.Ford_F_150_Regular_Cab_2007_06825.jpg,Ford F-150 Regular Cab 2007,Ford F-150 Pickup Truck 2004 To 2008,dong_nghia,"cùng xe, cùng đời",0.7748,0.7748
+113.Ford_F_150_Regular_Cab_2007/113.Ford_F_150_Regular_Cab_2007_07543.jpg,Ford F-150 Regular Cab 2007,Ford F-150 Pickup Truck 2004,dong_nghia,"cùng xe, cùng đời",0.8333,0.8333
+114.Ford_Focus_Sedan_2007/114.Ford_Focus_Sedan_2007_01296.jpg,Ford Focus Sedan 2007,Ford Focus Sedan 2000,dong_nghia,"cùng xe, cùng đời",0.9518,0.9518
+114.Ford_Focus_Sedan_2007/114.Ford_Focus_Sedan_2007_02810.jpg,Ford Focus Sedan 2007,Ford Focus Sedan 2005,dong_nghia,"cùng xe, cùng đời",0.9756,0.9756
+114.Ford_Focus_Sedan_2007/114.Ford_Focus_Sedan_2007_06627.jpg,Ford Focus Sedan 2007,Ford Focus Sedan 2005,dong_nghia,"cùng xe, cùng đời",0.9756,0.9756
+115.Ford_E_Series_Wagon_Van_2012/115.Ford_E_Series_Wagon_Van_2012_04235.jpg,Ford E-Series Wagon Van 2012,Ford Econoline Van 2000,dong_nghia,"cùng xe, cùng đời",0.7995,0.7995
+115.Ford_E_Series_Wagon_Van_2012/115.Ford_E_Series_Wagon_Van_2012_05017.jpg,Ford E-Series Wagon Van 2012,Ford E Series Van 2008,dong_nghia,"cùng xe, cùng đời",0.9131,0.9131
+115.Ford_E_Series_Wagon_Van_2012/115.Ford_E_Series_Wagon_Van_2012_07023.jpg,Ford E-Series Wagon Van 2012,Ford E Series Van 2010,dong_nghia,"cùng xe, cùng đời",0.9196,0.9196
+116.Ford_Fiesta_Sedan_2012/116.Ford_Fiesta_Sedan_2012_04068.jpg,Ford Fiesta Sedan 2012,Ford Fiesta Sedan 2014,dong_nghia,"cùng xe, cùng đời",0.9844,0.9844
+116.Ford_Fiesta_Sedan_2012/116.Ford_Fiesta_Sedan_2012_04759.jpg,Ford Fiesta Sedan 2012,Ford Fiesta Hatchback 2011,sai_kieu,kiểu thân ['hatchback'] khác sedan,0.8535,0.8535
+116.Ford_Fiesta_Sedan_2012/116.Ford_Fiesta_Sedan_2012_07612.jpg,Ford Fiesta Sedan 2012,Ford Fiesta Sedan 2011,dong_nghia,"cùng xe, cùng đời",0.9882,0.9882
+117.GMC_Terrain_SUV_2012/117.GMC_Terrain_SUV_2012_01118.jpg,GMC Terrain SUV 2012,Gmc Terrain Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9728,0.9728
+117.GMC_Terrain_SUV_2012/117.GMC_Terrain_SUV_2012_02460.jpg,GMC Terrain SUV 2012,Gmc Terrain Suv 2012,dung,khớp tên lớp,1.0,1.0
+117.GMC_Terrain_SUV_2012/117.GMC_Terrain_SUV_2012_03143.jpg,GMC Terrain SUV 2012,GMC Terrain Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9728,0.9728
+118.GMC_Savana_Van_2012/118.GMC_Savana_Van_2012_03463.jpg,GMC Savana Van 2012,Gmc Savana Van 2023,dong_nghia,"cùng xe, cùng đời",0.9309,0.9309
+118.GMC_Savana_Van_2012/118.GMC_Savana_Van_2012_03497.jpg,GMC Savana Van 2012,Gmc Savana Cargo Van 2019,dong_nghia,"cùng xe, cùng đời",0.8942,0.8942
+118.GMC_Savana_Van_2012/118.GMC_Savana_Van_2012_05199.jpg,GMC Savana Van 2012,GMC Savana Van 2015,dong_nghia,"cùng xe, cùng đời",0.982,0.982
+119.GMC_Yukon_Hybrid_SUV_2012/119.GMC_Yukon_Hybrid_SUV_2012_00834.jpg,GMC Yukon Hybrid SUV 2012,Gmc Yukon Suv 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9151,0.9151
+119.GMC_Yukon_Hybrid_SUV_2012/119.GMC_Yukon_Hybrid_SUV_2012_03131.jpg,GMC Yukon Hybrid SUV 2012,Gmc Yukon Denali Suv 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8607,0.8607
+119.GMC_Yukon_Hybrid_SUV_2012/119.GMC_Yukon_Hybrid_SUV_2012_07010.jpg,GMC Yukon Hybrid SUV 2012,Gmc Yukon Xl Suv 2004,sai_doi,năm [2004] ngoài đời 2007–2014,0.8822,0.8822
+120.GMC_Acadia_SUV_2012/120.GMC_Acadia_SUV_2012_00301.jpg,GMC Acadia SUV 2012,Isuzu Ascender Suv 2005,sai,khác dòng xe,0.6025,0.6025
+120.GMC_Acadia_SUV_2012/120.GMC_Acadia_SUV_2012_00453.jpg,GMC Acadia SUV 2012,Gmc Acadia Suv 2007,dong_nghia,"cùng xe, cùng đời",0.976,0.976
+120.GMC_Acadia_SUV_2012/120.GMC_Acadia_SUV_2012_06749.jpg,GMC Acadia SUV 2012,Gmc Acadia Suv 2007,dong_nghia,"cùng xe, cùng đời",0.976,0.976
+121.GMC_Canyon_Extended_Cab_2012/121.GMC_Canyon_Extended_Cab_2012_00541.jpg,GMC Canyon Extended Cab 2012,GMC Canyon Sedan 2004,sai_kieu,kiểu thân ['sedan'] khác pickup,0.7035,0.7035
+121.GMC_Canyon_Extended_Cab_2012/121.GMC_Canyon_Extended_Cab_2012_02466.jpg,GMC Canyon Extended Cab 2012,Gmc Canyon Pickup 2009,dong_nghia,"cùng xe, cùng đời",0.761,0.761
+121.GMC_Canyon_Extended_Cab_2012/121.GMC_Canyon_Extended_Cab_2012_03924.jpg,GMC Canyon Extended Cab 2012,Gmc Canyon Pickup Truck 2015,sai_doi,năm [2015] ngoài đời 2004–2012,0.7448,0.7448
+122.Geo_Metro_Convertible_1993/122.Geo_Metro_Convertible_1993_02781.jpg,Geo Metro Convertible 1993,Geo Metro Convertible 1991,dong_nghia,"cùng xe, cùng đời",0.981,0.981
+122.Geo_Metro_Convertible_1993/122.Geo_Metro_Convertible_1993_05254.jpg,Geo Metro Convertible 1993,Ford Festiva Sedan 1993,sai,khác dòng xe,0.612,0.612
+122.Geo_Metro_Convertible_1993/122.Geo_Metro_Convertible_1993_08087.jpg,Geo Metro Convertible 1993,Ford Focus Convertible 1998,sai,khác dòng xe,0.6334,0.6334
+123.HUMMER_H3T_Crew_Cab_2010/123.HUMMER_H3T_Crew_Cab_2010_03798.jpg,HUMMER H3T Crew Cab 2010,Hummer H3T Alpha Pickup Truck 2010,dong_nghia,"cùng xe, cùng đời",0.8744,0.8744
+123.HUMMER_H3T_Crew_Cab_2010/123.HUMMER_H3T_Crew_Cab_2010_04369.jpg,HUMMER H3T Crew Cab 2010,Hummer H3T Pickup Truck 2010,dong_nghia,"cùng xe, cùng đời",0.8899,0.8899
+123.HUMMER_H3T_Crew_Cab_2010/123.HUMMER_H3T_Crew_Cab_2010_08134.jpg,HUMMER H3T Crew Cab 2010,Hummer H3 Alpha Suv 2008,sai_doi,năm [2008] ngoài đời 2009–2010,0.7958,0.7958
+124.HUMMER_H2_SUT_Crew_Cab_2009/124.HUMMER_H2_SUT_Crew_Cab_2009_00335.jpg,HUMMER H2 SUT Crew Cab 2009,Hummer H2 2003,sai_doi,năm [2003] ngoài đời 2005–2009,0.7884,0.7884
+124.HUMMER_H2_SUT_Crew_Cab_2009/124.HUMMER_H2_SUT_Crew_Cab_2009_00381.jpg,HUMMER H2 SUT Crew Cab 2009,Hummer H2 Sut 2006,dong_nghia,"cùng xe, cùng đời",0.8563,0.8563
+124.HUMMER_H2_SUT_Crew_Cab_2009/124.HUMMER_H2_SUT_Crew_Cab_2009_00570.jpg,HUMMER H2 SUT Crew Cab 2009,Hummer H3 Suv 2006,sai,khác dòng xe,0.7783,0.7783
+125.Honda_Odyssey_Minivan_2012/125.Honda_Odyssey_Minivan_2012_04715.jpg,Honda Odyssey Minivan 2012,Honda Odyssey Minivan 2011,dong_nghia,"cùng xe, cùng đời",0.9824,0.9824
+125.Honda_Odyssey_Minivan_2012/125.Honda_Odyssey_Minivan_2012_05864.jpg,Honda Odyssey Minivan 2012,Honda Odyssey Minivan 2011,dong_nghia,"cùng xe, cùng đời",0.9824,0.9824
+125.Honda_Odyssey_Minivan_2012/125.Honda_Odyssey_Minivan_2012_08072.jpg,Honda Odyssey Minivan 2012,Honda Odyssey Minivan 2014,dong_nghia,"cùng xe, cùng đời",0.9724,0.9724
+126.Honda_Odyssey_Minivan_2007/126.Honda_Odyssey_Minivan_2007_00659.jpg,Honda Odyssey Minivan 2007,Honda Odyssey Minivan 2007,dung,khớp tên lớp,1.0,1.0
+126.Honda_Odyssey_Minivan_2007/126.Honda_Odyssey_Minivan_2007_01393.jpg,Honda Odyssey Minivan 2007,Honda Odyssey Minivan 2007,dung,khớp tên lớp,1.0,1.0
+126.Honda_Odyssey_Minivan_2007/126.Honda_Odyssey_Minivan_2007_01863.jpg,Honda Odyssey Minivan 2007,Honda Odyssey Minivan 2006,dong_nghia,"cùng xe, cùng đời",0.9818,0.9818
+127.Honda_Accord_Coupe_2012/127.Honda_Accord_Coupe_2012_01637.jpg,Honda Accord Coupe 2012,Honda Accord Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.9777,0.9777
+127.Honda_Accord_Coupe_2012/127.Honda_Accord_Coupe_2012_04169.jpg,Honda Accord Coupe 2012,Honda Accord Coupe 2013,sai_doi,năm [2013] ngoài đời 2008–2012,0.9829,0.9829
+127.Honda_Accord_Coupe_2012/127.Honda_Accord_Coupe_2012_05308.jpg,Honda Accord Coupe 2012,Honda Accord Coupe 2013,sai_doi,năm [2013] ngoài đời 2008–2012,0.9829,0.9829
+128.Honda_Accord_Sedan_2012/128.Honda_Accord_Sedan_2012_00505.jpg,Honda Accord Sedan 2012,Honda Accord Sedan 2013,sai_doi,năm [2013] ngoài đời 2008–2012,0.9827,0.9827
+128.Honda_Accord_Sedan_2012/128.Honda_Accord_Sedan_2012_00729.jpg,Honda Accord Sedan 2012,Honda Accord Sedan 2008,dong_nghia,"cùng xe, cùng đời",0.9557,0.9557
+128.Honda_Accord_Sedan_2012/128.Honda_Accord_Sedan_2012_07962.jpg,Honda Accord Sedan 2012,Honda Accord Sedan 2008,dong_nghia,"cùng xe, cùng đời",0.9557,0.9557
+129.Hyundai_Veloster_Hatchback_2012/129.Hyundai_Veloster_Hatchback_2012_03052.jpg,Hyundai Veloster Hatchback 2012,Hyundai Veloster Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.8299,0.8299
+129.Hyundai_Veloster_Hatchback_2012/129.Hyundai_Veloster_Hatchback_2012_04198.jpg,Hyundai Veloster Hatchback 2012,Hyundai Veloster Coupe 2012,dong_nghia,"cùng xe, cùng đời",0.8398,0.8398
+129.Hyundai_Veloster_Hatchback_2012/129.Hyundai_Veloster_Hatchback_2012_07007.jpg,Hyundai Veloster Hatchback 2012,Hyundai Veloster Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.8299,0.8299
+130.Hyundai_Santa_Fe_SUV_2012/130.Hyundai_Santa_Fe_SUV_2012_03667.jpg,Hyundai Santa Fe SUV 2012,Hyundai Santa Fe Suv 2013,sai_doi,năm [2013] ngoài đời 2007–2012,0.9917,0.9917
+130.Hyundai_Santa_Fe_SUV_2012/130.Hyundai_Santa_Fe_SUV_2012_06476.jpg,Hyundai Santa Fe SUV 2012,Hyundai Santa Fe Se V6 Suv 2007,dong_nghia,"cùng xe, cùng đời",0.9233,0.9233
+130.Hyundai_Santa_Fe_SUV_2012/130.Hyundai_Santa_Fe_SUV_2012_07942.jpg,Hyundai Santa Fe SUV 2012,Hyundai Santa Fe Suv 2013,sai_doi,năm [2013] ngoài đời 2007–2012,0.9917,0.9917
+131.Hyundai_Tucson_SUV_2012/131.Hyundai_Tucson_SUV_2012_00919.jpg,Hyundai Tucson SUV 2012,Hyundai Tucson Suv 2013,dong_nghia,"cùng xe, cùng đời",0.9939,0.9939
+131.Hyundai_Tucson_SUV_2012/131.Hyundai_Tucson_SUV_2012_03292.jpg,Hyundai Tucson SUV 2012,Hyundai Tucson Hybrid SUV 2009,sai_doi,năm [2009] ngoài đời 2010–2015,0.9158,0.9158
+131.Hyundai_Tucson_SUV_2012/131.Hyundai_Tucson_SUV_2012_06522.jpg,Hyundai Tucson SUV 2012,Hyundai Tucson Suv 2010,dong_nghia,"cùng xe, cùng đời",0.981,0.981
+132.Hyundai_Veracruz_SUV_2012/132.Hyundai_Veracruz_SUV_2012_00079.jpg,Hyundai Veracruz SUV 2012,Hyundai Veracruz Suv 2007,dong_nghia,"cùng xe, cùng đời",0.9849,0.9849
+132.Hyundai_Veracruz_SUV_2012/132.Hyundai_Veracruz_SUV_2012_01669.jpg,Hyundai Veracruz SUV 2012,Hyundai Santa Fe Suv 2007,sai,khác dòng xe,0.8663,0.8663
+132.Hyundai_Veracruz_SUV_2012/132.Hyundai_Veracruz_SUV_2012_06194.jpg,Hyundai Veracruz SUV 2012,Toyota Highlander Suv 2008,sai,khác dòng xe,0.6944,0.6944
+133.Hyundai_Sonata_Hybrid_Sedan_2012/133.Hyundai_Sonata_Hybrid_Sedan_2012_00260.jpg,Hyundai Sonata Hybrid Sedan 2012,Hyundai Sonata Hybrid Sedan 2011,dong_nghia,"cùng xe, cùng đời",0.9886,0.9886
+133.Hyundai_Sonata_Hybrid_Sedan_2012/133.Hyundai_Sonata_Hybrid_Sedan_2012_06733.jpg,Hyundai Sonata Hybrid Sedan 2012,Hyundai Genesis Coupe 2013,sai,khác dòng xe,0.7867,0.7867
+133.Hyundai_Sonata_Hybrid_Sedan_2012/133.Hyundai_Sonata_Hybrid_Sedan_2012_07887.jpg,Hyundai Sonata Hybrid Sedan 2012,Hyundai Sonata Sedan 2011,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9194,0.9194
+134.Hyundai_Elantra_Sedan_2007/134.Hyundai_Elantra_Sedan_2007_02414.jpg,Hyundai Elantra Sedan 2007,Toyota Camry Sedan 2002,sai,khác dòng xe,0.759,0.759
+134.Hyundai_Elantra_Sedan_2007/134.Hyundai_Elantra_Sedan_2007_06755.jpg,Hyundai Elantra Sedan 2007,Hyundai Elantra Sedan 2011,sai_doi,năm [2011] ngoài đời 2007–2010,0.9665,0.9665
+134.Hyundai_Elantra_Sedan_2007/134.Hyundai_Elantra_Sedan_2007_07215.jpg,Hyundai Elantra Sedan 2007,Hyundai Elantra Sedan 2011,sai_doi,năm [2011] ngoài đời 2007–2010,0.9665,0.9665
+135.Hyundai_Accent_Sedan_2012/135.Hyundai_Accent_Sedan_2012_03086.jpg,Hyundai Accent Sedan 2012,Hyundai Accent Sedan 2012,dung,khớp tên lớp,1.0,1.0
+135.Hyundai_Accent_Sedan_2012/135.Hyundai_Accent_Sedan_2012_06843.jpg,Hyundai Accent Sedan 2012,Hyundai Accent Sedan 2015,dong_nghia,"cùng xe, cùng đời",0.9712,0.9712
+135.Hyundai_Accent_Sedan_2012/135.Hyundai_Accent_Sedan_2012_06992.jpg,Hyundai Accent Sedan 2012,Hyundai I20 Hatchback 2012,sai,khác dòng xe,0.7071,0.7071
+136.Hyundai_Genesis_Sedan_2012/136.Hyundai_Genesis_Sedan_2012_02463.jpg,Hyundai Genesis Sedan 2012,Hyundai Genesis Sedan 2012,dung,khớp tên lớp,1.0,1.0
+136.Hyundai_Genesis_Sedan_2012/136.Hyundai_Genesis_Sedan_2012_05299.jpg,Hyundai Genesis Sedan 2012,Hyundai Genesis Sedan 2011,dong_nghia,"cùng xe, cùng đời",0.9918,0.9918
+136.Hyundai_Genesis_Sedan_2012/136.Hyundai_Genesis_Sedan_2012_06102.jpg,Hyundai Genesis Sedan 2012,Hyundai Genesis Sedan 2011,dong_nghia,"cùng xe, cùng đời",0.9918,0.9918
+137.Hyundai_Sonata_Sedan_2012/137.Hyundai_Sonata_Sedan_2012_00568.jpg,Hyundai Sonata Sedan 2012,Hyundai Sonata Sedan 2012,dung,khớp tên lớp,1.0,1.0
+137.Hyundai_Sonata_Sedan_2012/137.Hyundai_Sonata_Sedan_2012_06065.jpg,Hyundai Sonata Sedan 2012,Hyundai Sonata Sedan 2011,dong_nghia,"cùng xe, cùng đời",0.9841,0.9841
+137.Hyundai_Sonata_Sedan_2012/137.Hyundai_Sonata_Sedan_2012_06425.jpg,Hyundai Sonata Sedan 2012,Hyundai Sonata Sedan 2011,dong_nghia,"cùng xe, cùng đời",0.9841,0.9841
+138.Hyundai_Elantra_Touring_Hatchback_2012/138.Hyundai_Elantra_Touring_Hatchback_2012_00534.jpg,Hyundai Elantra Touring Hatchback 2012,Hyundai Elantra Touring Wagon 2007,dong_nghia,"cùng xe, cùng đời",0.8692,0.972
+138.Hyundai_Elantra_Touring_Hatchback_2012/138.Hyundai_Elantra_Touring_Hatchback_2012_06773.jpg,Hyundai Elantra Touring Hatchback 2012,Hyundai I30 Hatchback 2010,dong_nghia,"cùng xe, cùng đời",0.7243,0.8247
+138.Hyundai_Elantra_Touring_Hatchback_2012/138.Hyundai_Elantra_Touring_Hatchback_2012_07033.jpg,Hyundai Elantra Touring Hatchback 2012,Hyundai Elantra Gt Hatchback 2007,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.9546,0.9546
+139.Hyundai_Azera_Sedan_2012/139.Hyundai_Azera_Sedan_2012_01734.jpg,Hyundai Azera Sedan 2012,Hyundai Azera Sedan 2012,dung,khớp tên lớp,1.0,1.0
+139.Hyundai_Azera_Sedan_2012/139.Hyundai_Azera_Sedan_2012_05019.jpg,Hyundai Azera Sedan 2012,Hyundai Azera Sedan 2011,sai_doi,năm [2011] ngoài đời 2012–2017,0.9904,0.9904
+139.Hyundai_Azera_Sedan_2012/139.Hyundai_Azera_Sedan_2012_05827.jpg,Hyundai Azera Sedan 2012,Hyundai Genesis Sedan 2008,sai,khác dòng xe,0.767,0.8383
+140.Infiniti_G_Coupe_IPL_2012/140.Infiniti_G_Coupe_IPL_2012_02647.jpg,Infiniti G Coupe IPL 2012,Infiniti G37 Coupe 2009,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7352,0.7352
+140.Infiniti_G_Coupe_IPL_2012/140.Infiniti_G_Coupe_IPL_2012_04017.jpg,Infiniti G Coupe IPL 2012,Infiniti G37 Coupe 2009,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7352,0.7352
+140.Infiniti_G_Coupe_IPL_2012/140.Infiniti_G_Coupe_IPL_2012_05521.jpg,Infiniti G Coupe IPL 2012,Infiniti G37 Coupe 2009,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.7352,0.7352
+141.Infiniti_QX56_SUV_2011/141.Infiniti_QX56_SUV_2011_01466.jpg,Infiniti QX56 SUV 2011,Infiniti Qx80 Suv 2011,dong_nghia,xe rebadge/đổi tên cùng đời,0.9394,1.0
+141.Infiniti_QX56_SUV_2011/141.Infiniti_QX56_SUV_2011_02120.jpg,Infiniti QX56 SUV 2011,Infiniti Qx80 Suv 2011,dong_nghia,xe rebadge/đổi tên cùng đời,0.9394,1.0
+141.Infiniti_QX56_SUV_2011/141.Infiniti_QX56_SUV_2011_06569.jpg,Infiniti QX56 SUV 2011,Infiniti Qx56 Suv 2011,dung,khớp tên lớp,1.0,1.0
+142.Isuzu_Ascender_SUV_2008/142.Isuzu_Ascender_SUV_2008_06400.jpg,Isuzu Ascender SUV 2008,Dodge Durango Suv 2002,sai,khác dòng xe,0.5662,0.6833
+142.Isuzu_Ascender_SUV_2008/142.Isuzu_Ascender_SUV_2008_06655.jpg,Isuzu Ascender SUV 2008,Gmc Envoy Xuv Suv 2004,dong_nghia,xe rebadge/đổi tên cùng đời,0.5984,0.9077
+142.Isuzu_Ascender_SUV_2008/142.Isuzu_Ascender_SUV_2008_06805.jpg,Isuzu Ascender SUV 2008,Chevrolet TrailBlazer Suv 2002,sai,khác dòng xe,0.6237,0.6991
+143.Jaguar_XK_XKR_2012/143.Jaguar_XK_XKR_2012_02159.jpg,Jaguar XK XKR 2012,Jaguar F Type Coupe 2013,sai,khác dòng xe,0.7598,0.7598
+143.Jaguar_XK_XKR_2012/143.Jaguar_XK_XKR_2012_04081.jpg,Jaguar XK XKR 2012,Jaguar Xkr S Coupe 2012,dong_nghia,"cùng xe, cùng đời",0.9117,0.9117
+143.Jaguar_XK_XKR_2012/143.Jaguar_XK_XKR_2012_06379.jpg,Jaguar XK XKR 2012,Jaguar Xk R Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.9033,0.9033
+144.Jeep_Patriot_SUV_2012/144.Jeep_Patriot_SUV_2012_00344.jpg,Jeep Patriot SUV 2012,Jeep Patriot Suv 2014,dong_nghia,"cùng xe, cùng đời",0.983,0.983
+144.Jeep_Patriot_SUV_2012/144.Jeep_Patriot_SUV_2012_06933.jpg,Jeep Patriot SUV 2012,Jeep Patriot Suv 2011,dong_nghia,"cùng xe, cùng đời",0.9897,0.9897
+144.Jeep_Patriot_SUV_2012/144.Jeep_Patriot_SUV_2012_07504.jpg,Jeep Patriot SUV 2012,Jeep Patriot Suv 2014,dong_nghia,"cùng xe, cùng đời",0.983,0.983
+145.Jeep_Wrangler_SUV_2012/145.Jeep_Wrangler_SUV_2012_02021.jpg,Jeep Wrangler SUV 2012,Jeep Wrangler Jk Suv 2007 To 2018,dong_nghia,"cùng xe, cùng đời",0.8141,0.8141
+145.Jeep_Wrangler_SUV_2012/145.Jeep_Wrangler_SUV_2012_05098.jpg,Jeep Wrangler SUV 2012,Jeep Wrangler Jk Suv 2007,dong_nghia,"cùng xe, cùng đời",0.8968,0.8968
+145.Jeep_Wrangler_SUV_2012/145.Jeep_Wrangler_SUV_2012_07667.jpg,Jeep Wrangler SUV 2012,Jeep Wrangler Sahara Suv 2010,dong_nghia,"cùng xe, cùng đời",0.8831,0.8831
+146.Jeep_Liberty_SUV_2012/146.Jeep_Liberty_SUV_2012_00119.jpg,Jeep Liberty SUV 2012,Jeep Liberty Renegade Suv 2008,dong_nghia,"cùng xe, cùng đời",0.9223,0.9223
+146.Jeep_Liberty_SUV_2012/146.Jeep_Liberty_SUV_2012_05627.jpg,Jeep Liberty SUV 2012,Jeep Liberty Suv 2008,dong_nghia,"cùng xe, cùng đời",0.9718,0.9718
+146.Jeep_Liberty_SUV_2012/146.Jeep_Liberty_SUV_2012_07088.jpg,Jeep Liberty SUV 2012,Jeep Liberty Sedan 2008,sai_kieu,kiểu thân ['sedan'] khác suv,0.8941,0.8941
+147.Jeep_Grand_Cherokee_SUV_2012/147.Jeep_Grand_Cherokee_SUV_2012_01441.jpg,Jeep Grand Cherokee SUV 2012,Jeep Grand Cherokee 2011,dong_nghia,"cùng xe, cùng đời",0.9256,0.9256
+147.Jeep_Grand_Cherokee_SUV_2012/147.Jeep_Grand_Cherokee_SUV_2012_02064.jpg,Jeep Grand Cherokee SUV 2012,Jeep Grand Cherokee Suv 2011,dong_nghia,"cùng xe, cùng đời",0.9839,0.9839
+147.Jeep_Grand_Cherokee_SUV_2012/147.Jeep_Grand_Cherokee_SUV_2012_06899.jpg,Jeep Grand Cherokee SUV 2012,Jeep Grand Cherokee SuV 2014,dong_nghia,"cùng xe, cùng đời",0.9725,0.9725
+148.Jeep_Compass_SUV_2012/148.Jeep_Compass_SUV_2012_01657.jpg,Jeep Compass SUV 2012,Jeep Compass Suv 2007,dong_nghia,"cùng xe, cùng đời",0.9784,0.9784
+148.Jeep_Compass_SUV_2012/148.Jeep_Compass_SUV_2012_03489.jpg,Jeep Compass SUV 2012,Jeep Compass Suv 2007,dong_nghia,"cùng xe, cùng đời",0.9784,0.9784
+148.Jeep_Compass_SUV_2012/148.Jeep_Compass_SUV_2012_07218.jpg,Jeep Compass SUV 2012,Jeep Compass Suv 2014,dong_nghia,"cùng xe, cùng đời",0.9873,0.9873
+149.Lamborghini_Reventon_Coupe_2008/149.Lamborghini_Reventon_Coupe_2008_02925.jpg,Lamborghini Reventon Coupe 2008,Lamborghini Estoque Sedan 2008,sai,khác dòng xe,0.7729,0.7729
+149.Lamborghini_Reventon_Coupe_2008/149.Lamborghini_Reventon_Coupe_2008_03810.jpg,Lamborghini Reventon Coupe 2008,Lamborghini Reventon Coupe 2008,dung,khớp tên lớp,1.0,1.0
+149.Lamborghini_Reventon_Coupe_2008/149.Lamborghini_Reventon_Coupe_2008_06304.jpg,Lamborghini Reventon Coupe 2008,Lamborghini Reventon Coupe 2008,dung,khớp tên lớp,1.0,1.0
+150.Lamborghini_Aventador_Coupe_2012/150.Lamborghini_Aventador_Coupe_2012_02471.jpg,Lamborghini Aventador Coupe 2012,Lamborghini Aventador Lp700-4 Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.8892,0.8892
+150.Lamborghini_Aventador_Coupe_2012/150.Lamborghini_Aventador_Coupe_2012_03414.jpg,Lamborghini Aventador Coupe 2012,Lamborghini Aventador Lp700-4 Coupe,cung_dong,đúng xe nhưng thiếu năm,0.8382,0.8382
+150.Lamborghini_Aventador_Coupe_2012/150.Lamborghini_Aventador_Coupe_2012_07542.jpg,Lamborghini Aventador Coupe 2012,Lamborghini Aventador Roadster 2012,sai_kieu,kiểu thân ['convertible'] khác coupe,0.9156,0.9156
+151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012/151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012_01632.jpg,Lamborghini Gallardo LP 570-4 Superleggera 2012,Lamborghini Gallardo Lp 570-4 Superleggera Coupe 2010,dong_nghia,"cùng xe, cùng đời",0.9672,0.9672
+151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012/151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012_04517.jpg,Lamborghini Gallardo LP 570-4 Superleggera 2012,Lamborghini Gallardo Lp570 4 Superleggera Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.9475,0.9475
+151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012/151.Lamborghini_Gallardo_LP_570_4_Superleggera_2012_06606.jpg,Lamborghini Gallardo LP 570-4 Superleggera 2012,Lamborghini Gallardo Lp560-4 Coupe 2008,cung_dong,đúng dòng xe nhưng thiếu/khác phiên bản,0.8999,0.8999
+152.Lamborghini_Diablo_Coupe_2001/152.Lamborghini_Diablo_Coupe_2001_00521.jpg,Lamborghini Diablo Coupe 2001,Lamborghini Murciélago Coupe 2002,sai,khác dòng xe,0.7295,0.7295
+152.Lamborghini_Diablo_Coupe_2001/152.Lamborghini_Diablo_Coupe_2001_03626.jpg,Lamborghini Diablo Coupe 2001,Lamborghini Diablo Vt Coupe 1998,dong_nghia,"cùng xe, cùng đời",0.9274,0.9274
+152.Lamborghini_Diablo_Coupe_2001/152.Lamborghini_Diablo_Coupe_2001_03983.jpg,Lamborghini Diablo Coupe 2001,Lamborghini Murciélago Coupe 2001,sai,khác dòng xe,0.7418,0.7418
+153.Land_Rover_Range_Rover_SUV_2012/153.Land_Rover_Range_Rover_SUV_2012_01396.jpg,Land Rover Range Rover SUV 2012,Range Rover Vogue 2010,dong_nghia,"cùng xe, cùng đời",0.7782,0.7782
+153.Land_Rover_Range_Rover_SUV_2012/153.Land_Rover_Range_Rover_SUV_2012_04415.jpg,Land Rover Range Rover SUV 2012,Range Rover Vogue Sedan 2011,sai_kieu,kiểu thân ['sedan'] khác suv,0.7754,0.7754
+153.Land_Rover_Range_Rover_SUV_2012/153.Land_Rover_Range_Rover_SUV_2012_04735.jpg,Land Rover Range Rover SUV 2012,Land Rover Range Rover Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9508,0.9508
+154.Land_Rover_LR2_SUV_2012/154.Land_Rover_LR2_SUV_2012_03530.jpg,Land Rover LR2 SUV 2012,Land Rover Range Rover Sport Suv 2006,sai,khác dòng xe,0.8535,0.8535
+154.Land_Rover_LR2_SUV_2012/154.Land_Rover_LR2_SUV_2012_04554.jpg,Land Rover LR2 SUV 2012,Land Rover Freelander Suv 2011,dong_nghia,"cùng xe, cùng đời",0.7976,0.9734
+154.Land_Rover_LR2_SUV_2012/154.Land_Rover_LR2_SUV_2012_05880.jpg,Land Rover LR2 SUV 2012,Land Rover Freelander Two Sedan 2013,sai_kieu,kiểu thân ['sedan'] khác suv,0.7586,0.9267
+155.Lincoln_Town_Car_Sedan_2011/155.Lincoln_Town_Car_Sedan_2011_02210.jpg,Lincoln Town Car Sedan 2011,Lincoln Town Car Sedan 2008,dong_nghia,"cùng xe, cùng đời",0.968,0.968
+155.Lincoln_Town_Car_Sedan_2011/155.Lincoln_Town_Car_Sedan_2011_07515.jpg,Lincoln Town Car Sedan 2011,Lincoln Town Car 2008,dong_nghia,"cùng xe, cùng đời",0.9315,0.9315
+155.Lincoln_Town_Car_Sedan_2011/155.Lincoln_Town_Car_Sedan_2011_07847.jpg,Lincoln Town Car Sedan 2011,Lincoln Town Car Sedan 2003,dong_nghia,"cùng xe, cùng đời",0.9472,0.9472
+156.MINI_Cooper_Roadster_Convertible_2012/156.MINI_Cooper_Roadster_Convertible_2012_03369.jpg,MINI Cooper Roadster Convertible 2012,Mini Cooper S Convertible 2010,sai_doi,năm [2010] ngoài đời 2012–2015,0.8977,0.8977
+156.MINI_Cooper_Roadster_Convertible_2012/156.MINI_Cooper_Roadster_Convertible_2012_03713.jpg,MINI Cooper Roadster Convertible 2012,Mini Roadster Convertible 2012,dong_nghia,"cùng xe, cùng đời",0.9145,0.9145
+156.MINI_Cooper_Roadster_Convertible_2012/156.MINI_Cooper_Roadster_Convertible_2012_05505.jpg,MINI Cooper Roadster Convertible 2012,Mini Cooper S Convertible 2011,sai_doi,năm [2011] ngoài đời 2012–2015,0.9109,0.9109
+157.Maybach_Landaulet_Convertible_2012/157.Maybach_Landaulet_Convertible_2012_02867.jpg,Maybach Landaulet Convertible 2012,Maybach 57 Sedan 2002,sai_doi,năm [2002] ngoài đời 2009–2012,0.8074,0.8074
+157.Maybach_Landaulet_Convertible_2012/157.Maybach_Landaulet_Convertible_2012_04908.jpg,Maybach Landaulet Convertible 2012,Maybach 57S Convertible 2006,sai_doi,năm [2006] ngoài đời 2009–2012,0.8526,0.8526
+157.Maybach_Landaulet_Convertible_2012/157.Maybach_Landaulet_Convertible_2012_05316.jpg,Maybach Landaulet Convertible 2012,Maybach 57S Sedan 2005,sai_doi,năm [2005] ngoài đời 2009–2012,0.7941,0.7941
+158.Mazda_Tribute_SUV_2011/158.Mazda_Tribute_SUV_2011_02421.jpg,Mazda Tribute SUV 2011,Mazda Cx-9 Suv 2008,sai,khác dòng xe,0.73,0.73
+158.Mazda_Tribute_SUV_2011/158.Mazda_Tribute_SUV_2011_05079.jpg,Mazda Tribute SUV 2011,Mazda Tribute SUV 2007,sai_doi,năm [2007] ngoài đời 2008–2011,0.9833,0.9833
+158.Mazda_Tribute_SUV_2011/158.Mazda_Tribute_SUV_2011_07527.jpg,Mazda Tribute SUV 2011,Mazda Tribute Suv 2008,dong_nghia,"cùng xe, cùng đời",0.981,0.981
+159.McLaren_MP4_12C_Coupe_2012/159.McLaren_MP4_12C_Coupe_2012_00390.jpg,McLaren MP4-12C Coupe 2012,Mclaren Mp4-12C Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.9918,0.9918
+159.McLaren_MP4_12C_Coupe_2012/159.McLaren_MP4_12C_Coupe_2012_01634.jpg,McLaren MP4-12C Coupe 2012,Mc Laren Mp4 12C Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.8078,0.8078
+159.McLaren_MP4_12C_Coupe_2012/159.McLaren_MP4_12C_Coupe_2012_07141.jpg,McLaren MP4-12C Coupe 2012,Mclaren Mp4-12C Coupe 2011,dong_nghia,"cùng xe, cùng đời",0.9918,0.9918
+160.Mercedes_Benz_300_Class_Convertible_1993/160.Mercedes_Benz_300_Class_Convertible_1993_02418.jpg,Mercedes-Benz 300-Class Convertible 1993,Mercedes Benz 300Sl Convertible 1990,sai,khác dòng xe,0.9078,0.9078
+160.Mercedes_Benz_300_Class_Convertible_1993/160.Mercedes_Benz_300_Class_Convertible_1993_05565.jpg,Mercedes-Benz 300-Class Convertible 1993,Mercedes Benz E320 Cabriolet 1994,dong_nghia,"cùng xe, cùng đời",0.6883,0.9724
+160.Mercedes_Benz_300_Class_Convertible_1993/160.Mercedes_Benz_300_Class_Convertible_1993_07914.jpg,Mercedes-Benz 300-Class Convertible 1993,Mercedes Benz 300Ce 24 Cabriolet 1993,dong_nghia,"cùng xe, cùng đời",0.7913,0.9525
+161.Mercedes_Benz_C_Class_Sedan_2012/161.Mercedes_Benz_C_Class_Sedan_2012_03535.jpg,Mercedes-Benz C-Class Sedan 2012,Mercedes Benz C Class Sedan 2008,dong_nghia,"cùng xe, cùng đời",0.9214,0.9214
+161.Mercedes_Benz_C_Class_Sedan_2012/161.Mercedes_Benz_C_Class_Sedan_2012_03768.jpg,Mercedes-Benz C-Class Sedan 2012,Mercedes Benz C Class Sedan 2012,dung,khớp tên lớp,0.9673,0.9673
+161.Mercedes_Benz_C_Class_Sedan_2012/161.Mercedes_Benz_C_Class_Sedan_2012_04636.jpg,Mercedes-Benz C-Class Sedan 2012,Mercedes Benz C Class Sedan 2007,sai_doi,năm [2007] ngoài đời 2008–2014,0.9136,0.9136
+162.Mercedes_Benz_SL_Class_Coupe_2009/162.Mercedes_Benz_SL_Class_Coupe_2009_00172.jpg,Mercedes-Benz SL-Class Coupe 2009,Mercedes Benz Sl65 Amg Coupe 2007,dong_nghia,"cùng xe, cùng đời",0.834,0.834
+162.Mercedes_Benz_SL_Class_Coupe_2009/162.Mercedes_Benz_SL_Class_Coupe_2009_02189.jpg,Mercedes-Benz SL-Class Coupe 2009,Mercedes Benz Sl65 Amg Black Series Coupe 2010,dong_nghia,"cùng xe, cùng đời",0.8306,0.8306
+162.Mercedes_Benz_SL_Class_Coupe_2009/162.Mercedes_Benz_SL_Class_Coupe_2009_02839.jpg,Mercedes-Benz SL-Class Coupe 2009,Mercedes Benz SL65 Amg Black Series Convertible 2010,dong_nghia,"cùng xe, cùng đời",0.7638,0.7638
+163.Mercedes_Benz_E_Class_Sedan_2012/163.Mercedes_Benz_E_Class_Sedan_2012_02653.jpg,Mercedes-Benz E-Class Sedan 2012,Mercedes Benz E Class Sedan 2014,dong_nghia,"cùng xe, cùng đời",0.9359,0.9359
+163.Mercedes_Benz_E_Class_Sedan_2012/163.Mercedes_Benz_E_Class_Sedan_2012_03993.jpg,Mercedes-Benz E-Class Sedan 2012,Mercedes Benz E Class Sedan 2012,dung,khớp tên lớp,0.9669,0.9669
+163.Mercedes_Benz_E_Class_Sedan_2012/163.Mercedes_Benz_E_Class_Sedan_2012_04172.jpg,Mercedes-Benz E-Class Sedan 2012,Mercedes Benz E Class Hybrid Sedan 2009,sai_doi,năm [2009] ngoài đời 2010–2016,0.8309,0.8309
+164.Mercedes_Benz_S_Class_Sedan_2012/164.Mercedes_Benz_S_Class_Sedan_2012_02289.jpg,Mercedes-Benz S-Class Sedan 2012,Mercedes Benz S Class Sedan 2014,sai_doi,năm [2014] ngoài đời 2007–2013,0.9281,0.9281
+164.Mercedes_Benz_S_Class_Sedan_2012/164.Mercedes_Benz_S_Class_Sedan_2012_03396.jpg,Mercedes-Benz S-Class Sedan 2012,Mercedes-Benz S-Class Wagon Hybrid 2009,sai_kieu,kiểu thân ['wagon'] khác sedan,0.7679,0.7679
+164.Mercedes_Benz_S_Class_Sedan_2012/164.Mercedes_Benz_S_Class_Sedan_2012_05031.jpg,Mercedes-Benz S-Class Sedan 2012,Mercedes-Benz S-Class S63 Amg Sedan 2010,dong_nghia,"cùng xe, cùng đời",0.9139,0.9139
+165.Mercedes_Benz_Sprinter_Van_2012/165.Mercedes_Benz_Sprinter_Van_2012_00330.jpg,Mercedes-Benz Sprinter Van 2012,Mercedes Benz Sprinter Van,cung_dong,đúng xe nhưng thiếu năm,0.9206,0.9206
+165.Mercedes_Benz_Sprinter_Van_2012/165.Mercedes_Benz_Sprinter_Van_2012_03024.jpg,Mercedes-Benz Sprinter Van 2012,Mercedes Benz Sprinter Van 2006 To 2018,dong_nghia,"cùng xe, cùng đời",0.865,0.865
+165.Mercedes_Benz_Sprinter_Van_2012/165.Mercedes_Benz_Sprinter_Van_2012_06717.jpg,Mercedes-Benz Sprinter Van 2012,Mercedes Benz Sprinter Van,cung_dong,đúng xe nhưng thiếu năm,0.9206,0.9206
+166.Mitsubishi_Lancer_Sedan_2012/166.Mitsubishi_Lancer_Sedan_2012_04766.jpg,Mitsubishi Lancer Sedan 2012,Mitsubishi Lancer Sedan 2012,dung,khớp tên lớp,1.0,1.0
+166.Mitsubishi_Lancer_Sedan_2012/166.Mitsubishi_Lancer_Sedan_2012_05626.jpg,Mitsubishi Lancer Sedan 2012,Mitsubishi Lancer Evolution X Sedan 2008,dong_nghia,"cùng xe, cùng đời",0.883,0.883
+166.Mitsubishi_Lancer_Sedan_2012/166.Mitsubishi_Lancer_Sedan_2012_07936.jpg,Mitsubishi Lancer Sedan 2012,Mitsubishi Lancer Tenth Generation Sedan 2007,dong_nghia,"cùng xe, cùng đời",0.9215,0.9215
+167.Nissan_Leaf_Hatchback_2012/167.Nissan_Leaf_Hatchback_2012_00752.jpg,Nissan Leaf Hatchback 2012,Nissan Leaf Compact Electric Car 2011,dong_nghia,"cùng xe, cùng đời",0.7552,0.7552
+167.Nissan_Leaf_Hatchback_2012/167.Nissan_Leaf_Hatchback_2012_05467.jpg,Nissan Leaf Hatchback 2012,Nissan Leaf Electric Vehicle 2011,dong_nghia,"cùng xe, cùng đời",0.7262,0.7262
+167.Nissan_Leaf_Hatchback_2012/167.Nissan_Leaf_Hatchback_2012_06092.jpg,Nissan Leaf Hatchback 2012,Nissan Leaf Sedan 2013,sai_kieu,kiểu thân ['sedan'] khác hatchback,0.8491,0.8491
+168.Nissan_NV_Passenger_Van_2012/168.Nissan_NV_Passenger_Van_2012_00342.jpg,Nissan NV Passenger Van 2012,Nissan Nv Van 2012,dong_nghia,"cùng xe, cùng đời",0.9112,0.9112
+168.Nissan_NV_Passenger_Van_2012/168.Nissan_NV_Passenger_Van_2012_02734.jpg,Nissan NV Passenger Van 2012,Nissan Nv200 Cargo Van 2013,sai,khác dòng xe,0.8717,0.8717
+168.Nissan_NV_Passenger_Van_2012/168.Nissan_NV_Passenger_Van_2012_07282.jpg,Nissan NV Passenger Van 2012,Nissan Nv Passenger Van 2012,dung,khớp tên lớp,1.0,1.0
+169.Nissan_Juke_Hatchback_2012/169.Nissan_Juke_Hatchback_2012_01561.jpg,Nissan Juke Hatchback 2012,Nissan Juke R Hybrid Coupe 2011,sai,khác dòng xe,0.7439,0.7439
+169.Nissan_Juke_Hatchback_2012/169.Nissan_Juke_Hatchback_2012_03125.jpg,Nissan Juke Hatchback 2012,Nissan Juke Rs Hybrid Suv 2015,dong_nghia,"cùng xe, cùng đời",0.7228,0.7228
+169.Nissan_Juke_Hatchback_2012/169.Nissan_Juke_Hatchback_2012_05561.jpg,Nissan Juke Hatchback 2012,Nissan Juke R Hybrid Coupe 2011,sai,khác dòng xe,0.7439,0.7439
+170.Nissan_240SX_Coupe_1998/170.Nissan_240SX_Coupe_1998_03599.jpg,Nissan 240SX Coupe 1998,Nissan Silvia S14 Coupe 1995,dong_nghia,xe rebadge/đổi tên cùng đời,0.6245,0.9704
+170.Nissan_240SX_Coupe_1998/170.Nissan_240SX_Coupe_1998_05711.jpg,Nissan 240SX Coupe 1998,Nissan Three Hundred Zx Coupe 1995,sai,khác dòng xe,0.8046,0.8046
+170.Nissan_240SX_Coupe_1998/170.Nissan_240SX_Coupe_1998_06093.jpg,Nissan 240SX Coupe 1998,Mazda Rx Seven Coupe 1993,sai,khác dòng xe,0.6089,0.6089
+171.Plymouth_Neon_Coupe_1999/171.Plymouth_Neon_Coupe_1999_01571.jpg,Plymouth Neon Coupe 1999,Dodge Neon Sedan 1997,sai_kieu,kiểu thân ['sedan'] khác coupe,0.8627,0.8627
+171.Plymouth_Neon_Coupe_1999/171.Plymouth_Neon_Coupe_1999_03485.jpg,Plymouth Neon Coupe 1999,Dodge Neon Sedan 1995,sai_kieu,kiểu thân ['sedan'] khác coupe,0.8581,0.8581
+171.Plymouth_Neon_Coupe_1999/171.Plymouth_Neon_Coupe_1999_03986.jpg,Plymouth Neon Coupe 1999,Honda Civic Sedan 1995,sai,khác dòng xe,0.6106,0.6106
+172.Porsche_Panamera_Sedan_2012/172.Porsche_Panamera_Sedan_2012_02968.jpg,Porsche Panamera Sedan 2012,Porsche Panamera Turbo Sedan 2010,dong_nghia,"cùng xe, cùng đời",0.8771,0.8771
+172.Porsche_Panamera_Sedan_2012/172.Porsche_Panamera_Sedan_2012_06281.jpg,Porsche Panamera Sedan 2012,Porsche Cayenne Suv 2007,sai,khác dòng xe,0.7794,0.7794
+172.Porsche_Panamera_Sedan_2012/172.Porsche_Panamera_Sedan_2012_07932.jpg,Porsche Panamera Sedan 2012,Porsche Panamera Sedan 2010,dong_nghia,"cùng xe, cùng đời",0.9717,0.9717
+173.Ram_CV_Cargo_Van_Minivan_2012/173.Ram_CV_Cargo_Van_Minivan_2012_01385.jpg,Ram CV Cargo Van Minivan 2012,Dodge Grand Caravan Van 2011,sai_doi,năm [2011] ngoài đời 2012–2015,0.7214,0.7214
+173.Ram_CV_Cargo_Van_Minivan_2012/173.Ram_CV_Cargo_Van_Minivan_2012_02447.jpg,Ram CV Cargo Van Minivan 2012,Ram C V Cargo Van 2012,dong_nghia,"cùng xe, cùng đời",0.8693,0.8693
+173.Ram_CV_Cargo_Van_Minivan_2012/173.Ram_CV_Cargo_Van_Minivan_2012_03611.jpg,Ram CV Cargo Van Minivan 2012,Chrysler Town And Country Minivan 2011,sai,khác dòng xe,0.657,0.657
+174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012/174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012_01776.jpg,Rolls-Royce Phantom Drophead Coupe Convertible 2012,Rolls Royce Phantom Drophead Coupe 2008,dong_nghia,"cùng xe, cùng đời",0.8941,0.8941
+174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012/174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012_06998.jpg,Rolls-Royce Phantom Drophead Coupe Convertible 2012,Rolls Royce Phantom Drophead Coupe Convertible 2008,dong_nghia,"cùng xe, cùng đời",0.9398,0.9398
+174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012/174.Rolls_Royce_Phantom_Drophead_Coupe_Convertible_2012_07827.jpg,Rolls-Royce Phantom Drophead Coupe Convertible 2012,Rolls Royce Phantom Drophead Coupe 2007,dong_nghia,"cùng xe, cùng đời",0.8912,0.8912
+175.Rolls_Royce_Ghost_Sedan_2012/175.Rolls_Royce_Ghost_Sedan_2012_01584.jpg,Rolls-Royce Ghost Sedan 2012,Rolls Royce Ghost Sedan 2010,dong_nghia,"cùng xe, cùng đời",0.9516,0.9516
+175.Rolls_Royce_Ghost_Sedan_2012/175.Rolls_Royce_Ghost_Sedan_2012_07272.jpg,Rolls-Royce Ghost Sedan 2012,Rolls Royce Ghost Prototype Sedan 2009,dong_nghia,"cùng xe, cùng đời",0.8937,0.8937
+175.Rolls_Royce_Ghost_Sedan_2012/175.Rolls_Royce_Ghost_Sedan_2012_07461.jpg,Rolls-Royce Ghost Sedan 2012,Rolls Royce Ghost Sedan 2010,dong_nghia,"cùng xe, cùng đời",0.9516,0.9516
+176.Rolls_Royce_Phantom_Sedan_2012/176.Rolls_Royce_Phantom_Sedan_2012_03368.jpg,Rolls-Royce Phantom Sedan 2012,Rolls Royce Phantom Coupe 2012,sai_kieu,kiểu thân ['coupe'] khác sedan,0.9475,0.9475
+176.Rolls_Royce_Phantom_Sedan_2012/176.Rolls_Royce_Phantom_Sedan_2012_07652.jpg,Rolls-Royce Phantom Sedan 2012,Rolls Royce Phantom Sedan 2017,dong_nghia,"cùng xe, cùng đời",0.9426,0.9426
+176.Rolls_Royce_Phantom_Sedan_2012/176.Rolls_Royce_Phantom_Sedan_2012_07807.jpg,Rolls-Royce Phantom Sedan 2012,Rolls Royce Phantom Sedan 2003,dong_nghia,"cùng xe, cùng đời",0.9037,0.9037
+177.Scion_xD_Hatchback_2012/177.Scion_xD_Hatchback_2012_01467.jpg,Scion xD Hatchback 2012,Scion Xb Hatchback 2008,sai,khác dòng xe,0.8961,0.8961
+177.Scion_xD_Hatchback_2012/177.Scion_xD_Hatchback_2012_04498.jpg,Scion xD Hatchback 2012,Toyota Scion Xb Hatchback 2008 To 2015,sai,khác dòng xe,0.7922,0.7922
+177.Scion_xD_Hatchback_2012/177.Scion_xD_Hatchback_2012_05088.jpg,Scion xD Hatchback 2012,Scion Xd Hatchback 2008,dong_nghia,"cùng xe, cùng đời",0.9767,0.9767
+178.Spyker_C8_Convertible_2009/178.Spyker_C8_Convertible_2009_03153.jpg,Spyker C8 Convertible 2009,Aston Martin V8 Vantage Series 4 Coupe 2011,sai,khác dòng xe,0.4946,0.4946
+178.Spyker_C8_Convertible_2009/178.Spyker_C8_Convertible_2009_03564.jpg,Spyker C8 Convertible 2009,Spyker C8 Spyder Coupe 2005,dong_nghia,"cùng xe, cùng đời",0.9122,0.9201
+178.Spyker_C8_Convertible_2009/178.Spyker_C8_Convertible_2009_06769.jpg,Spyker C8 Convertible 2009,Spyker C8 Spyder Spyder 2001,dong_nghia,"cùng xe, cùng đời",0.8041,0.9167
+179.Spyker_C8_Coupe_2009/179.Spyker_C8_Coupe_2009_04098.jpg,Spyker C8 Coupe 2009,Spyker C12 La Turbie Coupe 2006,sai,khác dòng xe,0.7711,0.7711
+179.Spyker_C8_Coupe_2009/179.Spyker_C8_Coupe_2009_05502.jpg,Spyker C8 Coupe 2009,Spyker C8 Laviolette Coupe 2005,dong_nghia,"cùng xe, cùng đời",0.9015,0.9015
+179.Spyker_C8_Coupe_2009/179.Spyker_C8_Coupe_2009_07698.jpg,Spyker C8 Coupe 2009,Spyker C8 Aileron Coupe 2010,dong_nghia,"cùng xe, cùng đời",0.9075,0.9075
+180.Suzuki_Aerio_Sedan_2007/180.Suzuki_Aerio_Sedan_2007_01759.jpg,Suzuki Aerio Sedan 2007,Mitsubishi Lancer Sedan 2003,sai,khác dòng xe,0.5933,0.5933
+180.Suzuki_Aerio_Sedan_2007/180.Suzuki_Aerio_Sedan_2007_04228.jpg,Suzuki Aerio Sedan 2007,Chevrolet Aveo Sedan 2004 To 2011,sai,khác dòng xe,0.6103,0.6103
+180.Suzuki_Aerio_Sedan_2007/180.Suzuki_Aerio_Sedan_2007_04632.jpg,Suzuki Aerio Sedan 2007,Suzuki Aerio Sedan 2005,dong_nghia,"cùng xe, cùng đời",0.9874,0.9874
+181.Suzuki_Kizashi_Sedan_2012/181.Suzuki_Kizashi_Sedan_2012_04762.jpg,Suzuki Kizashi Sedan 2012,Suzuki Kizashi Sport Sedan 2011,dong_nghia,"cùng xe, cùng đời",0.9758,0.9758
+181.Suzuki_Kizashi_Sedan_2012/181.Suzuki_Kizashi_Sedan_2012_05241.jpg,Suzuki Kizashi Sedan 2012,Saturn Ion Sedan 2008,sai,khác dòng xe,0.5201,0.5201
+181.Suzuki_Kizashi_Sedan_2012/181.Suzuki_Kizashi_Sedan_2012_05856.jpg,Suzuki Kizashi Sedan 2012,Suzuki Kizashi Sedan 2011,dong_nghia,"cùng xe, cùng đời",0.9849,0.9849
+182.Suzuki_SX4_Hatchback_2012/182.Suzuki_SX4_Hatchback_2012_03487.jpg,Suzuki SX4 Hatchback 2012,Suzuki Sx4 Suv 2009,dong_nghia,"cùng xe, cùng đời",0.8387,0.8387
+182.Suzuki_SX4_Hatchback_2012/182.Suzuki_SX4_Hatchback_2012_03919.jpg,Suzuki SX4 Hatchback 2012,Suzuki Swift Sport Hatchback 2007,sai,khác dòng xe,0.7122,0.7122
+182.Suzuki_SX4_Hatchback_2012/182.Suzuki_SX4_Hatchback_2012_06170.jpg,Suzuki SX4 Hatchback 2012,Suzuki Sx4 Sedan 2007,sai_kieu,kiểu thân ['sedan'] khác hatchback,0.8578,0.8578
+183.Suzuki_SX4_Sedan_2012/183.Suzuki_SX4_Sedan_2012_00719.jpg,Suzuki SX4 Sedan 2012,Suzuki Sx4 Hybrid Crossover 2010,sai_kieu,kiểu thân ['suv'] khác sedan,0.792,0.792
+183.Suzuki_SX4_Sedan_2012/183.Suzuki_SX4_Sedan_2012_02807.jpg,Suzuki SX4 Sedan 2012,Suzuki Aerio Sedan 2004,sai,khác dòng xe,0.6758,0.6758
+183.Suzuki_SX4_Sedan_2012/183.Suzuki_SX4_Sedan_2012_04141.jpg,Suzuki SX4 Sedan 2012,Suzuki Sx4 Sedan 2008,dong_nghia,"cùng xe, cùng đời",0.9699,0.9699
+184.Tesla_Model_S_Sedan_2012/184.Tesla_Model_S_Sedan_2012_02583.jpg,Tesla Model S Sedan 2012,Tesla Model S Sedan 2012,dung,khớp tên lớp,1.0,1.0
+184.Tesla_Model_S_Sedan_2012/184.Tesla_Model_S_Sedan_2012_05420.jpg,Tesla Model S Sedan 2012,Tesla Model S Sedan 2012,dung,khớp tên lớp,1.0,1.0
+184.Tesla_Model_S_Sedan_2012/184.Tesla_Model_S_Sedan_2012_06168.jpg,Tesla Model S Sedan 2012,Tesla Model S Sedan 2012,dung,khớp tên lớp,1.0,1.0
+185.Toyota_Sequoia_SUV_2012/185.Toyota_Sequoia_SUV_2012_00543.jpg,Toyota Sequoia SUV 2012,Toyota Sequoia Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9664,0.9664
+185.Toyota_Sequoia_SUV_2012/185.Toyota_Sequoia_SUV_2012_04501.jpg,Toyota Sequoia SUV 2012,Toyota Sequoia Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9664,0.9664
+185.Toyota_Sequoia_SUV_2012/185.Toyota_Sequoia_SUV_2012_05974.jpg,Toyota Sequoia SUV 2012,Toyota Sequoia Suv 2008,dong_nghia,"cùng xe, cùng đời",0.9614,0.9614
+186.Toyota_Camry_Sedan_2012/186.Toyota_Camry_Sedan_2012_02621.jpg,Toyota Camry Sedan 2012,Toyota Camry Sedan 2012,dung,khớp tên lớp,1.0,1.0
+186.Toyota_Camry_Sedan_2012/186.Toyota_Camry_Sedan_2012_05270.jpg,Toyota Camry Sedan 2012,Toyota Camry Sedan 2012,dung,khớp tên lớp,1.0,1.0
+186.Toyota_Camry_Sedan_2012/186.Toyota_Camry_Sedan_2012_08036.jpg,Toyota Camry Sedan 2012,Toyota Avalon Sedan 2011,sai,khác dòng xe,0.8073,0.8073
+187.Toyota_Corolla_Sedan_2012/187.Toyota_Corolla_Sedan_2012_04416.jpg,Toyota Corolla Sedan 2012,Toyota Corolla Sedan 2010,dong_nghia,"cùng xe, cùng đời",0.9546,0.9546
+187.Toyota_Corolla_Sedan_2012/187.Toyota_Corolla_Sedan_2012_05643.jpg,Toyota Corolla Sedan 2012,Toyota Corolla Sedan 2012,dung,khớp tên lớp,1.0,1.0
+187.Toyota_Corolla_Sedan_2012/187.Toyota_Corolla_Sedan_2012_07006.jpg,Toyota Corolla Sedan 2012,Toyota Corolla Sedan 2014,sai_doi,năm [2014] ngoài đời 2009–2013,0.9637,0.9637
+188.Toyota_4Runner_SUV_2012/188.Toyota_4Runner_SUV_2012_00892.jpg,Toyota 4Runner SUV 2012,Toyota Four Runner Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9234,0.9234
+188.Toyota_4Runner_SUV_2012/188.Toyota_4Runner_SUV_2012_01435.jpg,Toyota 4Runner SUV 2012,Toyota Four Runner Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9234,0.9234
+188.Toyota_4Runner_SUV_2012/188.Toyota_4Runner_SUV_2012_01449.jpg,Toyota 4Runner SUV 2012,Toyota Four Runner Suv 2010,dong_nghia,"cùng xe, cùng đời",0.9234,0.9234
+189.Volkswagen_Golf_Hatchback_2012/189.Volkswagen_Golf_Hatchback_2012_01670.jpg,Volkswagen Golf Hatchback 2012,Volkswagen Golf Mk6 Hatchback 2010,dong_nghia,"cùng xe, cùng đời",0.9231,0.9231
+189.Volkswagen_Golf_Hatchback_2012/189.Volkswagen_Golf_Hatchback_2012_05027.jpg,Volkswagen Golf Hatchback 2012,Volkswagen Golf Hatchback 2010,dong_nghia,"cùng xe, cùng đời",0.9713,0.9713
+189.Volkswagen_Golf_Hatchback_2012/189.Volkswagen_Golf_Hatchback_2012_05941.jpg,Volkswagen Golf Hatchback 2012,Volkswagen Golf Hatchback 2010,dong_nghia,"cùng xe, cùng đời",0.9713,0.9713
+190.Volkswagen_Golf_Hatchback_1991/190.Volkswagen_Golf_Hatchback_1991_02011.jpg,Volkswagen Golf Hatchback 1991,Volkswagen Jetta Sedan 1984,sai,khác dòng xe,0.7071,0.7071
+190.Volkswagen_Golf_Hatchback_1991/190.Volkswagen_Golf_Hatchback_1991_04514.jpg,Volkswagen Golf Hatchback 1991,Volkswagen Golf Mk1 Sedan 1974,sai_doi,năm [1974] ngoài đời 1983–1992,0.7765,0.7765
+190.Volkswagen_Golf_Hatchback_1991/190.Volkswagen_Golf_Hatchback_1991_04661.jpg,Volkswagen Golf Hatchback 1991,Volkswagen Golf Mk3 Vr6 Sedan 1992,sai_kieu,kiểu thân ['sedan'] khác hatchback,0.8166,0.8166
+191.Volkswagen_Beetle_Hatchback_2012/191.Volkswagen_Beetle_Hatchback_2012_02623.jpg,Volkswagen Beetle Hatchback 2012,Volkswagen Beetle Sedan 2012,sai_kieu,kiểu thân ['sedan'] khác hatchback,0.8922,0.8922
+191.Volkswagen_Beetle_Hatchback_2012/191.Volkswagen_Beetle_Hatchback_2012_07551.jpg,Volkswagen Beetle Hatchback 2012,Volkswagen Beetle Sedan 2012,sai_kieu,kiểu thân ['sedan'] khác hatchback,0.8922,0.8922
+191.Volkswagen_Beetle_Hatchback_2012/191.Volkswagen_Beetle_Hatchback_2012_07890.jpg,Volkswagen Beetle Hatchback 2012,Volkswagen Beetle Sedan 2012,sai_kieu,kiểu thân ['sedan'] khác hatchback,0.8922,0.8922
+192.Volvo_C30_Hatchback_2012/192.Volvo_C30_Hatchback_2012_04355.jpg,Volvo C30 Hatchback 2012,Volvo C30 Hatchback 2008,dong_nghia,"cùng xe, cùng đời",0.9824,0.9824
+192.Volvo_C30_Hatchback_2012/192.Volvo_C30_Hatchback_2012_04976.jpg,Volvo C30 Hatchback 2012,Volvo C70 Convertible 2006,sai,khác dòng xe,0.8067,0.8067
+192.Volvo_C30_Hatchback_2012/192.Volvo_C30_Hatchback_2012_04982.jpg,Volvo C30 Hatchback 2012,Volvo C30 Hatchback 2007,dong_nghia,"cùng xe, cùng đời",0.9797,0.9797
+193.Volvo_240_Sedan_1993/193.Volvo_240_Sedan_1993_00025.jpg,Volvo 240 Sedan 1993,Volvo 244 Sedan 1987,dong_nghia,"cùng xe, cùng đời",0.903,0.903
+193.Volvo_240_Sedan_1993/193.Volvo_240_Sedan_1993_02067.jpg,Volvo 240 Sedan 1993,Volvo Two Hundred Forty Four Dl Or Gl Sedan Eighties,cung_dong,đúng xe nhưng thiếu năm,0.7579,0.7579
+193.Volvo_240_Sedan_1993/193.Volvo_240_Sedan_1993_05376.jpg,Volvo 240 Sedan 1993,Volvo 240 Series Sedan 1983,dong_nghia,"cùng xe, cùng đời",0.9613,0.9613
+194.Volvo_XC90_SUV_2007/194.Volvo_XC90_SUV_2007_02331.jpg,Volvo XC90 SUV 2007,Volvo Xc90 Suv 2003,dong_nghia,"cùng xe, cùng đời",0.9739,0.9739
+194.Volvo_XC90_SUV_2007/194.Volvo_XC90_SUV_2007_06068.jpg,Volvo XC90 SUV 2007,Volvo Xc90 Suv 2005,dong_nghia,"cùng xe, cùng đời",0.9816,0.9816
+194.Volvo_XC90_SUV_2007/194.Volvo_XC90_SUV_2007_07413.jpg,Volvo XC90 SUV 2007,Volvo Xc90 Suv 2003,dong_nghia,"cùng xe, cùng đời",0.9739,0.9739
+195.smart_fortwo_Convertible_2012/195.smart_fortwo_Convertible_2012_01081.jpg,smart fortwo Convertible 2012,Smart Fortwo Cabrio Convertible 2007,dong_nghia,"cùng xe, cùng đời",0.912,0.9255
+195.smart_fortwo_Convertible_2012/195.smart_fortwo_Convertible_2012_02407.jpg,smart fortwo Convertible 2012,Smart Fortwo Cabrio 2007,dong_nghia,"cùng xe, cùng đời",0.8352,0.977
+195.smart_fortwo_Convertible_2012/195.smart_fortwo_Convertible_2012_06759.jpg,smart fortwo Convertible 2012,Smart Fortwo Cabrio 2008,dong_nghia,"cùng xe, cùng đời",0.8321,0.9745

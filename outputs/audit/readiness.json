@@ -1,0 +1,316 @@
+{
+  "status": "local_preparation_and_published_replay_complete_vlm_deferred",
+  "fresh_end_to_end_pilot_complete": false,
+  "api_calls_made": 0,
+  "feature_artifacts_verified": 36,
+  "feature_checks": {
+    "pets_replay": {
+      "discovery_L14.pt": {
+        "shape": [
+          111,
+          768
+        ],
+        "sha256": "1575610f90f5d7457f13c42cca4a1877ac9245b9ea9c49b4e75765ad391c56ae"
+      },
+      "test_B16.pt": {
+        "shape": [
+          3669,
+          512
+        ],
+        "sha256": "8da03381f63cf81c0f43eaf1a3caf20904c3d4e064d8305bce908189a978f107"
+      },
+      "discovery_B16_views_seed1.pt": {
+        "shape": [
+          111,
+          11,
+          512
+        ],
+        "sha256": "b54af9241e9c7996d35cdc790a688cf76bf7daab06f8729ad6701645e963b4c9"
+      },
+      "discovery_B16_views_seed2.pt": {
+        "shape": [
+          111,
+          11,
+          512
+        ],
+        "sha256": "68658ee8c61e18a84395268cf88f658488962222c846feb65554511332a47969"
+      },
+      "discovery_B16_views_seed3.pt": {
+        "shape": [
+          111,
+          11,
+          512
+        ],
+        "sha256": "d4a17a9108470cf61fcb6df5d315cde0adc2bcb5e9cf4d0eb5abf03894da66a8"
+      },
+      "discovery_B16_views_seed4.pt": {
+        "shape": [
+          111,
+          11,
+          512
+        ],
+        "sha256": "2e0f2912b378aaf56e54133ad739983013e1cc442b9a23693b780d5a58850c36"
+      },
+      "discovery_B16_views_seed5.pt": {
+        "shape": [
+          111,
+          11,
+          512
+        ],
+        "sha256": "c39681127e8212fb0c22ebbf6c2363268d0a5c62c8a6c6ab5e17b14e378e5840"
+      },
+      "discovery_B16_views_seed6.pt": {
+        "shape": [
+          111,
+          11,
+          512
+        ],
+        "sha256": "d0e46e8823d4011eec03a59804fe7bd21fdd5259618b808944be90b3b817f51c"
+      },
+      "discovery_B16_views_seed7.pt": {
+        "shape": [
+          111,
+          11,
+          512
+        ],
+        "sha256": "320ec91258d28884ee3fc2da5424fd9cc38091095e563e4376e3ba451c9bb8e6"
+      },
+      "discovery_B16_views_seed8.pt": {
+        "shape": [
+          111,
+          11,
+          512
+        ],
+        "sha256": "bdea45e449bc01678da9d696fa577fc446648f8b5296ad74572adfb4e6ea8b0a"
+      },
+      "discovery_B16_views_seed9.pt": {
+        "shape": [
+          111,
+          11,
+          512
+        ],
+        "sha256": "cd7cb8167d41a58b9edf5bd943546913a01f8342539e04daf5ad61f1100496b4"
+      },
+      "discovery_B16_views_seed10.pt": {
+        "shape": [
+          111,
+          11,
+          512
+        ],
+        "sha256": "221d52509b47c72eb2c0e79df17919bad227cbe925b99beb5a3e31227108ef48"
+      }
+    },
+    "birds_diagnostic": {
+      "discovery_L14.pt": {
+        "shape": [
+          600,
+          768
+        ],
+        "sha256": "d2d13c735a9a0321554a75bb54458388e5baf0bf2d183de9877210d5729e9be7"
+      },
+      "test_B16.pt": {
+        "shape": [
+          5194,
+          512
+        ],
+        "sha256": "ca1a76ec82a226fd517a186da434ac8ae8a3b1dac8aa8fa29f25cdde7daf77b9"
+      },
+      "discovery_B16_views_seed1.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "46ff1541a90ae2e1632fbb46bce73c1adf28a7e07f48c1e42f34a5daa790920b"
+      },
+      "discovery_B16_views_seed2.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "0bd34384fd1538cbfd058b6e3aba0eb9b015095f46f442b79d1abd9e86b11eda"
+      },
+      "discovery_B16_views_seed3.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "0fc897a22190dbf6d8282b134d71eebf89a562b87d0a803b6f39a774550a2733"
+      },
+      "discovery_B16_views_seed4.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "7e5492734ac0c1783ab6bfa1477c014d11e2d62bde4a9fdbcf59f040f00ac913"
+      },
+      "discovery_B16_views_seed5.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "9e626c6aa3c1b4ac078d4eb74584df6a9d79d05217d3037c4c4e96a9d59fb08d"
+      },
+      "discovery_B16_views_seed6.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "b76178ad693f462ebaf7b11ceb0bef12ae624ecaae515c39c033751a13acedc8"
+      },
+      "discovery_B16_views_seed7.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "321b2f3777bc867b2513e9505831998cc847cc63f756e81c0f5ba7d216302d7a"
+      },
+      "discovery_B16_views_seed8.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "c95ba3caa2000f3dd2d5107795ac634808c31084d64af9051622f8ba42379d99"
+      },
+      "discovery_B16_views_seed9.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "6adca6e6d8ee923b0200457be5bed4c57aef0fa292c9de38015c18c7c7356635"
+      },
+      "discovery_B16_views_seed10.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "dcb82474fc5adca771f1733a9890b9f2ebbdff57b28b250fb0b560019285994f"
+      }
+    },
+    "birds_clean": {
+      "discovery_L14.pt": {
+        "shape": [
+          600,
+          768
+        ],
+        "sha256": "8abc2139c5db5e3979dab6b615f6abeebcbcdae4bf589480336aa23bd4225e61"
+      },
+      "test_B16.pt": {
+        "shape": [
+          5794,
+          512
+        ],
+        "sha256": "527ca9322757ff33a967365f4299445ac6ca98251119f51a05dc38862c3de194"
+      },
+      "discovery_B16_views_seed1.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "b84392c506f2d00d34f14c25fc0a9b4dbd56409712f10fd833419e77095c8181"
+      },
+      "discovery_B16_views_seed2.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "e48d02a24f43df47115d164aa06e408dc45491990b3b90795d7561e1b428bd8c"
+      },
+      "discovery_B16_views_seed3.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "5c77fdefb1012f99ce080558b559adbf38259300a9aafa79869400f793741c40"
+      },
+      "discovery_B16_views_seed4.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "6528cc4f2e5d95d93324dcca16a7f735954d8aa45474ae49e27a20ae2109c360"
+      },
+      "discovery_B16_views_seed5.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "283746b0836e1e6376a31d51395f1863620a2f92987da3c6b39c6e2db9961d69"
+      },
+      "discovery_B16_views_seed6.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "ec7fcf124f7dc5ca8ca266a4e97db18b74f712e8ef4cc8c76e3b1cd3f9147927"
+      },
+      "discovery_B16_views_seed7.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "d60863cab9063c5ba0639304b7ae5716a15c66b78082207707b10c651967d715"
+      },
+      "discovery_B16_views_seed8.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "c4d2647709314244aebdcb3511e6a00a27efac572b8071fb01a03f4879844e98"
+      },
+      "discovery_B16_views_seed9.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "009b5018655161127e890f90003692300a46fdca55df62cdbd294f46388af9bf"
+      },
+      "discovery_B16_views_seed10.pt": {
+        "shape": [
+          600,
+          11,
+          512
+        ],
+        "sha256": "4e15d29487242303cd331a386fde6443cd3cfdc2069cff658fb41231e57dc7fc"
+      }
+    }
+  },
+  "name_audit": {
+    "pets": {
+      "images": 111,
+      "exact_normalized_matches": 56,
+      "needs_semantic_review": 55,
+      "note": "Mismatches are not automatically wrong; synonyms and generic names need separate review."
+    },
+    "birds": {
+      "images": 600,
+      "exact_normalized_matches": 284,
+      "needs_semantic_review": 316,
+      "note": "Mismatches are not automatically wrong; synonyms and generic names need separate review."
+    }
+  },
+  "planned_vlm_requests_before_retries": 713,
+  "remaining": [
+    "Fresh VLM metadata and class names.",
+    "Local parsing, name-dependent classification and scoring after VLM responses.",
+    "Semantic review of non-exact names; no unverified synonym/wrong-name counts."
+  ]
+}

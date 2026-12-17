@@ -1,0 +1,16 @@
+pets: 1 text-only merge request, 75 names
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 429: Too Many Requests
+  retry 4/39 after 20s: HTTP Error 429: Too Many Requests
+  retry 5/39 after 25s: HTTP Error 429: Too Many Requests
+  retry 6/39 after 30s: HTTP Error 429: Too Many Requests
+  4 groups, 0 unknown names ignored
+birds: 1 text-only merge request, 241 names
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  4 groups, 0 unknown names ignored
+plantnet: 1 text-only merge request, 330 names
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  4 groups, 0 unknown names ignored
+vnmed: 1 text-only merge request, 411 names
+  198 groups, 2 unknown names ignored

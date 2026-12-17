@@ -1,0 +1,10 @@
+{
+  "dataset": "pets",
+  "seed": 1,
+  "selected_name_sets_equal": true,
+  "classifier_max_abs_difference": 0.0,
+  "test_prediction_agreement": 1.0,
+  "test_images": 3669,
+  "api_calls_made": 0,
+  "method": "upstream function AST; local model, manifest, path and stable set-order adapters; same augmentation seed"
+}

@@ -1,0 +1,6 @@
+{
+  "original_main_prompt": "What is the exact pet breed in the provided image?",
+  "effective_main_prompt": "What is the exact pet breed in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+  "meta_sha256": "7d2f9942f29dc38b9b372e2f8cb85cfe73f33478b52f0e7e9684c6ce1e2a7849",
+  "variant": "meta_upstream"
+}

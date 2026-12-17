@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-06",
+  "model": "qwen/qwen2.5-vl-72b-instruct via OpenRouter",
+  "correction": "run_local.py writes `data_provenance.source` (copied from the\nmanifest) and `limitations[0]` as \"published outputs reused\" for every run. For imported\nruns those two strings are wrong; `vlm_source: imported_outputs` is right. run_local.py is\nleft unchanged so the code hash of the earlier replays stays valid; this report states the\ncorrect source instead.",
+  "runs": {
+    "pets/fresh": {
+      "role": "chính: metadata do Qwen tự tạo (META_INFO_AUTO=True, đúng mã gốc)",
+      "metadata": {
+        "category_singular": "animal",
+        "category_plural": "animals",
+        "unit_singular": "species",
+        "unit_plural": "species",
+        "expert_name": "zoologist"
+      },
+      "cACC": {
+        "mean": 79.34041973289725,
+        "std_sample": 0.26920200581501086
+      },
+      "sACC": {
+        "mean": 81.57800853252411,
+        "std_sample": 0.06912674671489558
+      },
+      "NMI": {
+        "mean": 85.81513902027082,
+        "std_sample": 0.14394079965508014
+      },
+      "ARI": {
+        "mean": 70.35248045963786,
+        "std_sample": 0.28419879449943225
+      },
+      "reference_table1": {
+        "cACC": 86.5,
+        "sACC": 83.7
+      },
+      "comparable_to_table1": true,
+      "cACC_absolute_difference": 7.159580267102754,
+      "within_1_5_points": false,
+      "cACC_minus_table1": -7.159580267102754,
+      "published_replay": {
+        "cACC": 85.02861815208504,
+        "sACC": 83.62766861915588,
+        "comparable_to_table1": true
+      },
+      "clip_gt_baseline": {
+        "cACC": 81.65712728263831,
+        "sACC": 87.79765367507935,
+        "exact_top1_accuracy": 81.65712728263831
+      },
+      "candidate_names": 50,
+      "selected_names": 40,
+      "discovery_images": 111,
+      "test_images": 3669,
+      "vlm_names_source": "fresh Qwen2.5-VL-72B responses via OpenRouter, imported with vlm_boundary",
+      "summary_fields_not_applicable": [
+        "data_provenance.source",
+        "limitations[0]"
+      ],
+      "api_usage": {
+        "requests_saved": 112,
+        "meta_request": true,
+        "prompt_tokens": 36262,
+        "completion_tokens": 1303,
+        "cost_usd": 0.0282198,
+        "providers": [
+          "Parasail"
+        ],
+        "models": [
+          "qwen/qwen2.5-vl-72b-instruct"
+        ],
+        "first_sent_unix": 1796544849.30051,
+        "last_sent_unix": 1796545737.5348105,
+        "responses_sha256": "9f7b4e6194d4e57da78e6151959cc25c48d5726ac5c4ed730f086a531d1cd480"
+      },
+      "name_audit": {
+        "images": 111,
+        "records_sha256": "cf98a1ea97d59c5b0a872e113ff3941188a1270d7181e31544d0af7d0f82019f",
+        "output": "outputs\\audit\\pets_fresh_name_audit_v1.csv",
+        "categories": {
+          "dung": {
+            "images": 75,
+            "percent": 67.56756756756756,
+            "mean_sbert_cosine": 0.9500771697362264
+          },
+          "dong_nghia": {
+            "images": 0,
+            "percent": 0.0,
+            "mean_sbert_cosine": null
+          },
+          "rong_hon": {
+            "images": 13,
+            "percent": 11.711711711711711,
+            "mean_sbert_cosine": 0.27916545879382354
+          },
+          "sai": {
+            "images": 22,
+            "percent": 19.81981981981982,
+            "mean_sbert_cosine": 0.5204098393971269
+          },
+          "chua_ro": {
+            "images": 1,
+            "percent": 0.9009009009009009,
+            "mean_sbert_cosine": 0.9336389899253845
+          }
+        },
+        "strict_correct_percent": 67.56756756756756,
+        "correct_or_synonym_percent": 67.56756756756756,
+        "exact_normalized_match_percent": 54.054054054054056,
+        "mean_sbert_cosine_all": 0.786191891891892,
+        "nonexistent_name_images": 0,
+        "distinct_names": 50
+      },
+      "summary_sha256": "782b6208bd36d539622bf370dc8fa8a6b0f8b479285af1c885244499962cddb0"
+    },
+    "pets/fresh_meta_upstream": {
+      "role": "biến thể: metadata thủ công của upstream (pet/breed/zoologist)",
+      "metadata": {
+        "category_singular": "pet",
+        "category_plural": "pets",
+        "unit_singular": "breed",
+        "unit_plural": "breeds",
+        "expert_name": "zoologist"
+      },
+      "cACC": {
+        "mean": 86.93104388116653,
+        "std_sample": 0.17105633127794154
+      },
+      "sACC": {
+        "mean": 87.62749135494232,
+        "std_sample": 0.06855006116764108
+      },
+      "NMI": {
+        "mean": 88.89672798393,
+        "std_sample": 0.16612984025216787
+      },
+      "ARI": {
+        "mean": 79.49845385535711,
+        "std_sample": 0.2669416931371994
+      },
+      "reference_table1": {
+        "cACC": 86.5,
+        "sACC": 83.7
+      },
+      "comparable_to_table1": true,
+      "cACC_absolute_difference": 0.4310438811665307,
+      "within_1_5_points": true,
+      "cACC_minus_table1": 0.4310438811665307,
+      "published_replay": {
+        "cACC": 85.02861815208504,
+        "sACC": 83.62766861915588,
+        "comparable_to_table1": true
+      },
+      "clip_gt_baseline": {
+        "cACC": 81.65712728263831,
+        "sACC": 87.79765367507935,
+        "exact_top1_accuracy": 81.65712728263831
+      },
+      "candidate_names": 48,
+      "selected_names": 40,
+      "discovery_images": 111,
+      "test_images": 3669,
+      "vlm_names_source": "fresh Qwen2.5-VL-72B responses via OpenRouter, imported with vlm_boundary",
+      "summary_fields_not_applicable": [
+        "data_provenance.source",
+        "limitations[0]"
+      ],
+      "api_usage": {
+        "requests_saved": 111,
+        "meta_request": false,
+        "prompt_tokens": 35329,
+        "completion_tokens": 1200,
+        "cost_usd": 0.0273512,
+        "providers": [
+          "Parasail"
+        ],
+        "models": [
+          "qwen/qwen2.5-vl-72b-instruct"
+        ],
+        "first_sent_unix": 1796546028.4944315,
+        "last_sent_unix": 1796546639.151621,
+        "responses_sha256": "cef576a239970ead86b869456dff7db894d3dfb8376c25ebd17d759fbd5d2a3a"
+      },
+      "name_audit": {
+        "images": 111,
+        "records_sha256": "61034daf4f06b3f5ae6f0a5a928bbb3da056c0e46a635bf39a9df46f013e5368",
+        "output": "outputs\\audit\\pets_fresh_meta_upstream_name_audit_v1.csv",
+        "categories": {
+          "dung": {
+            "images": 88,
+            "percent": 79.27927927927928,
+            "mean_sbert_cosine": 0.9742865399880842
+          },
+          "dong_nghia": {
+            "images": 0,
+            "percent": 0.0,
+            "mean_sbert_cosine": null
+          },
+          "rong_hon": {
+            "images": 1,
+            "percent": 0.9009009009009009,
+            "mean_sbert_cosine": 0.09894604235887527
+          },
+          "sai": {
+            "images": 22,
+            "percent": 19.81981981981982,
+            "mean_sbert_cosine": 0.48933582549745386
+          },
+          "chua_ro": {
+            "images": 0,
+            "percent": 0.0,
+            "mean_sbert_cosine": null
+          }
+        },
+        "strict_correct_percent": 79.27927927927928,
+        "correct_or_synonym_percent": 79.27927927927928,
+        "exact_normalized_match_percent": 72.07207207207207,
+        "mean_sbert_cosine_all": 0.8702828828828827,
+        "nonexistent_name_images": 0,
+        "distinct_names": 48
+      },
+      "summary_sha256": "91f0d721f2460b66d16411fb3182ba1190ed96bead4558e79a4105b16d0bf7c6"
+    },
+    "birds/fresh": {
+      "role": "chính: metadata do Qwen tự tạo, discovery sạch từ train",
+      "metadata": {
+        "category_singular": "bird",
+        "category_plural": "birds",
+        "unit_singular": "species",
+        "unit_plural": "species",
+        "expert_name": "ornithologist"
+      },
+      "cACC": {
+        "mean": 58.08249913703831,
+        "std_sample": 0.12473702447379717
+      },
+      "sACC": {
+        "mean": 76.09432518482208,
+        "std_sample": 0.060607031384790795
+      },
+      "NMI": {
+        "mean": 79.20066321530997,
+        "std_sample": 0.06090523053149639
+      },
+      "ARI": {
+        "mean": 42.7300602735895,
+        "std_sample": 0.24925544876600272
+      },
+      "reference_table1": {
+        "cACC": 58.8,
+        "sACC": 76.9
+      },
+      "comparable_to_table1": true,
+      "cACC_absolute_difference": 0.7175008629616855,
+      "within_1_5_points": true,
+      "cACC_minus_table1": -0.7175008629616855,
+      "published_replay": {
+        "cACC": 57.69926838659992,
+        "sACC": 76.56731009483337,
+        "comparable_to_table1": false
+      },
+      "clip_gt_baseline": {
+        "cACC": 57.317915084570245,
+        "sACC": 80.62831163406372,
+        "exact_top1_accuracy": 56.38591646530894
+      },
+      "candidate_names": 244,
+      "selected_names": 194,
+      "discovery_images": 600,
+      "test_images": 5794,
+      "vlm_names_source": "fresh Qwen2.5-VL-72B responses via OpenRouter, imported with vlm_boundary",
+      "summary_fields_not_applicable": [
+        "data_provenance.source",
+        "limitations[0]"
+      ],
+      "api_usage": {
+        "requests_saved": 601,
+        "meta_request": true,
+        "prompt_tokens": 177640,
+        "completion_tokens": 7303,
+        "cost_usd": 0.1379334,
+        "providers": [
+          "Parasail"
+        ],
+        "models": [
+          "qwen/qwen2.5-vl-72b-instruct"
+        ],
+        "first_sent_unix": 1796545746.2952433,
+        "last_sent_unix": 1796547485.3072608,
+        "responses_sha256": "31ded6ab43ce2909c10605ab021f516f2babd68e4c18ff3d4ddea55c42d9ca01"
+      },
+      "name_audit": {
+        "images": 600,
+        "records_sha256": "99fecd7918ad3530047c8b75d2166788a0ec9a3271fa122c59f555051a9c22f1",
+        "output": "outputs\\audit\\birds_fresh_name_audit_v1.csv",
+        "categories": {
+          "dung": {
+            "images": 309,
+            "percent": 51.5,
+            "mean_sbert_cosine": 0.9941656819053453
+          },
+          "dong_nghia": {
+            "images": 26,
+            "percent": 4.333333333333333,
+            "mean_sbert_cosine": 0.7635610648072683
+          },
+          "rong_hon": {
+            "images": 7,
+            "percent": 1.1666666666666667,
+            "mean_sbert_cosine": 0.7862694263458252
+          },
+          "sai": {
+            "images": 250,
+            "percent": 41.666666666666664,
+            "mean_sbert_cosine": 0.5866548614799977
+          },
+          "chua_ro": {
+            "images": 8,
+            "percent": 1.3333333333333333,
+            "mean_sbert_cosine": 0.6978144999593496
+          }
+        },
+        "strict_correct_percent": 51.5,
+        "correct_or_synonym_percent": 55.833333333333336,
+        "exact_normalized_match_percent": 48.833333333333336,
+        "mean_sbert_cosine_all": 0.8080006666666666,
+        "nonexistent_name_images": 1,
+        "distinct_names": 244
+      },
+      "summary_sha256": "f4af1013b4c003f757950b68243558847323e1dde52d6f068e701d1c43976a5d"
+    }
+  },
+  "total_cost_usd": 0.19350440000000002
+}

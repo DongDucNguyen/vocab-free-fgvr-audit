@@ -1,0 +1,69 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "quantization": "q4",
+  "assets": {
+    "repository": "unsloth/Qwen3.5-9B-GGUF",
+    "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+    "runtime_tag": "b10000",
+    "files": [
+      {
+        "path": "qwen35_9b_q4/models/Qwen3.5-9B-Q4_K_M.gguf",
+        "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q4_K_M.gguf?download=true",
+        "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+        "bytes": 5680522464
+      },
+      {
+        "path": "qwen35_9b_q8/models/Qwen3.5-9B-Q8_0.gguf",
+        "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/Qwen3.5-9B-Q8_0.gguf?download=true",
+        "sha256": "809626574d0cb43d4becfa56169980da2bb448f2299270f7be443cb89d0a6ae4",
+        "bytes": 9527502048
+      },
+      {
+        "path": "shared/mmproj-F16.gguf",
+        "url": "https://huggingface.co/unsloth/Qwen3.5-9B-GGUF/resolve/3885219b6810b007914f3a7950a8d1b469d598a5/mmproj-F16.gguf?download=true",
+        "sha256": "f70dc3509053962b0d0d3ee8a7eacebf5d60aa560cad78254ae8698516ae029f",
+        "bytes": 918166080
+      },
+      {
+        "path": "shared/llama-b10000-bin-win-cuda-13.3-x64.zip",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b10000/llama-b10000-bin-win-cuda-13.3-x64.zip",
+        "sha256": "52612eb890cac41d4bdf35e56b82a45467af74986aff9a5b118f0c63b921ce59",
+        "bytes": 145609300
+      },
+      {
+        "path": "shared/cudart-llama-bin-win-cuda-13.3-x64.zip",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/download/b10000/cudart-llama-bin-win-cuda-13.3-x64.zip",
+        "sha256": "1462a050eb4c684921ba51dcc4cc488a036674c3e73e9945ee705b854808d03e",
+        "bytes": 390970417
+      }
+    ]
+  },
+  "runtime": {
+    "version": "0.40.16",
+    "url": "https://github.com/ollama/ollama/releases/download/v0.40.16/ollama-windows-amd64.zip",
+    "sha256": "50fcf5ad54277f2fa5d173ebfc93bcb017adbc0c9ef2314daabc96ca9e6aa64e",
+    "bytes": 1618244995
+  },
+  "backend": "Ollama",
+  "think": false,
+  "options": {
+    "temperature": 0,
+    "seed": 20261113,
+    "top_k": 1,
+    "top_p": 1.0,
+    "num_ctx": 8192,
+    "num_batch": 256,
+    "num_gpu": 99,
+    "num_thread": 8
+  },
+  "image_preprocessing": "Original JPEG bytes; runtime native vision preprocessing.",
+  "schema_constrained": true,
+  "remote_inference_calls": 0,
+  "meta_prompt": "You are given a set of images representing a specific object category. Analyze these images and provide information about the main object in the images:\n1. The category describing these specific objects (sungular and plural forms).\n2. The word typically used to describe a unit (or a sub-category) of this category, to distinct such specific similar objects (singular and plural forms).\n3. The word typically used to describe an recognized expert or professional who studied this category and is able to easily distinct its units.\n\nPlease provide this information in this specific format as a JSON object with the following fields:\n{\n    \"category_singular\": \"<category_singular>\",\n    \"category_plural\": \"<category_plural>\",\n    \"unit_singular\": \"<unit_singular>\",\n    \"unit_plural\": \"<unit_plural>\",\n    \"expert_name\": \"<expert_name>\"\n}\n\nDo not provide any additional word or information.\n",
+  "code_sha256": "e45f485d493ad71c129a03bc145bca635acfba543a361956f3f2c74889324757",
+  "helper_sha256": "f1a464fbe5f4b9b8e35ae0586e9f482c152c18333dbc6a79f27120cdf9a0996c",
+  "manifests": {
+    "pets": "4e806d55dd67bfdf5236048288ca4f4cc22862fb8035d07d6e089ac644141238",
+    "birds": "e6c28241454eec7ec8a666704207d3f4a03bb13ffbc3f08caa2e191b0250d890"
+  }
+}

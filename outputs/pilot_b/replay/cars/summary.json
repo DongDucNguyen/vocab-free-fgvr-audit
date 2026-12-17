@@ -1,0 +1,109 @@
+{
+  "dataset": "cars",
+  "runs": 10,
+  "upstream_commit": "93ca20b70fdee7430d3ddada6544ce359b6ed8d3",
+  "vlm_source": "author_published_outputs",
+  "api_calls_made": 0,
+  "network_disabled": true,
+  "comparable_to_table1": true,
+  "metrics": {
+    "cACC": {
+      "mean": 56.66210670314638,
+      "std_sample": 0.2140258216674528
+    },
+    "sACC": {
+      "mean": 83.51488471031189,
+      "std_sample": 0.0542473689495823
+    },
+    "sACC_multi_v1": {
+      "mean": 84.63107748691189,
+      "std_sample": 0.05592789396250217
+    },
+    "name_accept_v1": {
+      "mean": 45.83509513742071,
+      "std_sample": 0.23561168976206753
+    },
+    "sACC_multi_v2": {
+      "mean": 84.63107748691189,
+      "std_sample": 0.05592789396250217
+    },
+    "name_accept_v2": {
+      "mean": 46.335032956099994,
+      "std_sample": 0.22681175980782126
+    },
+    "sACC_upstream_label_minus1": {
+      "mean": 64.32738065719604,
+      "std_sample": 0.026388125838823117
+    },
+    "NMI": {
+      "mean": 80.45463665476836,
+      "std_sample": 0.094561220414631
+    },
+    "ARI": {
+      "mean": 45.20195962339709,
+      "std_sample": 0.2585344257539812
+    }
+  },
+  "baseline_clip_gt": {
+    "cACC": 63.22596691953737,
+    "sACC": 90.17877578735352,
+    "sACC_multi_v1": 90.36384044580385,
+    "name_accept_v1": 62.75338888197985,
+    "sACC_multi_v2": 90.36384044580385,
+    "name_accept_v2": 63.16378559880612,
+    "sACC_upstream_label_minus1": 66.29325747489929,
+    "NMI": 80.94535802027202,
+    "ARI": 47.93964144509884,
+    "exact_top1_accuracy": 62.442482278323595
+  },
+  "reference_table1": {
+    "FiNDR": {
+      "cACC": 56.1,
+      "sACC": 64.4
+    },
+    "CLIP_GT": {
+      "cACC": 63.1,
+      "sACC": 66.3
+    }
+  },
+  "cACC_absolute_difference": 0.5621067031463767,
+  "within_1_5_points": true,
+  "baseline_cACC_absolute_difference": 0.12596691953736894,
+  "candidate_names": 489,
+  "selected_names": [
+    286,
+    286,
+    286,
+    286,
+    286,
+    286,
+    286,
+    286,
+    286,
+    286
+  ],
+  "discovery_images": 588,
+  "test_images": 8041,
+  "multi_name_definition": "max SBERT cosine over GT name + accepted synonyms (flowers: class+scientific+common; cars: class+alt_names); name_accept = rule category dung/dong_nghia",
+  "elapsed_seconds": 12.517652988433838,
+  "python": "3.12.10",
+  "torch": "2.7.1+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "manifest_sha256": "bd033fb1128d3f4ed5f36722a1b479bb9e26eb06b2c20f581a0afa6bf8a7d499",
+  "records_sha256": "55d7b21a245d733f962e9f59584d2f984ac370cb7e7581f51de26ab41d247dcb",
+  "code_sha256": {
+    "pilot_b/replay.py": "b99882abc12baf44b5bf7015ac543ea2469187ba6fe2d9acd4462f4c50a118ac",
+    "pilot_a/run_local.py": "e90a6e9809491c355517120d5231974dbe44daced586528cdba0ae4b16f06995",
+    "pilot_b/matching.py": "195b6e377f7cfc1241a9070d0c9c1f671f12b6840aaffecb4da027074df73f5b"
+  },
+  "clip_sha256": {
+    "ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "ViT-L-14.pt": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+  },
+  "features_signature": "b75a7c86e60ebed5",
+  "limitations": [
+    "Published VLM outputs reused; no fresh VLM reproduction.",
+    "Synonym lists are AI-authored (v2 cross-checked with Wikidata/Wikipedia), not expert-reviewed.",
+    "Stable ordering and independent augmentation seeds differ from upstream RNG stream."
+  ]
+}

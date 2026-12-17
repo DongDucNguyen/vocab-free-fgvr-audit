@@ -1,0 +1,40 @@
+{
+  "flowers": {
+    "Osteospermum": {
+      "FiNDR v3_label-v2": -100.0,
+      "FiNDR v3-v2": -100.0
+    },
+    "Prince Of Wales Feathers": {
+      "FiNDR v3-v2": 67.0
+    },
+    "Geranium": {
+      "FiNDR v3-v2": 100.0
+    },
+    "Watercress": {
+      "FiNDR v3-v2": 88.8,
+      "E-FineR v3-v2": 45.9,
+      "FineR v3-v2": 71.7
+    },
+    "Ball Moss": {
+      "FiNDR v3-v2": 70.8
+    },
+    "Purple Coneflower": {
+      "E-FineR v3_label-v2": -16.0,
+      "E-FineR v3-v2": -16.0
+    },
+    "Azalea": {
+      "E-FineR v3_label-v2": -81.7,
+      "E-FineR v3-v2": -81.7,
+      "FineR v3_label-v2": -86.2,
+      "FineR v3-v2": -86.2
+    }
+  },
+  "cars": {
+    "GMC Savana Van 2012": {
+      "CLIP v3-v2": 79.4,
+      "FiNDR v3-v2": 81.6,
+      "E-FineR v3-v2": 55.7,
+      "FineR v3-v2": 49.3
+    }
+  }
+}

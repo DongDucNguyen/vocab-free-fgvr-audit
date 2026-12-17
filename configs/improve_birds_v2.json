@@ -1,0 +1,77 @@
+{
+  "experiment": "birds_local_improvement_v2",
+  "purpose": "Rerun of birds_v1 on the clean train-only discovery set with fresh Qwen names (06/12), so the result is comparable to Table 1; v1 code and outputs untouched",
+  "names_source": "fresh Qwen2.5-VL-72B Birds outputs of 06/12/2026 (outputs/imported/birds/fresh/records.json), as outputs/results/birds/fresh",
+  "manifest": "outputs/manifests/birds.json (600 clean train-only discovery images, full official test 5,794)",
+  "comparable_to_table1": true,
+  "selection_split": "10 images/class from official CUB train, excluding the clean train-only discovery set (outputs/manifests/birds.json) and any image byte-identical to any discovery/test image",
+  "selection_seed": 20261121,
+  "images_per_class": 10,
+  "augmentation_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "encoders": [
+    "B16",
+    "L14"
+  ],
+  "preprocessing": [
+    "clip"
+  ],
+  "preprocessing_note": "Birds reference code already uses CLIP mean/std for voting and test; the Pets-only ImageNet 'legacy' variant does not exist for Birds",
+  "prompts": [
+    "raw",
+    "ensemble"
+  ],
+  "retention": [
+    "voted",
+    "all"
+  ],
+  "normalize_mixed": [
+    false,
+    true
+  ],
+  "alpha": [
+    0.3,
+    0.5,
+    0.7,
+    0.9,
+    1.0
+  ],
+  "templates": [
+    "a photo of a {}.",
+    "a close-up photo of a {}.",
+    "a photo of the {}."
+  ],
+  "pets_transfer_configs": {
+    "pets_B16": {
+      "encoder": "B16",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "all",
+      "normalize_mixed": false,
+      "alpha": 0.9
+    },
+    "pets_overall": {
+      "encoder": "L14",
+      "preprocessing": "clip",
+      "prompt": "raw",
+      "retention": "voted",
+      "normalize_mixed": true,
+      "alpha": 1.0
+    }
+  },
+  "selection_rule": "maximum validation mean cACC, subject to validation mean sACC >= reference minus 0.1 points; ties by mean sACC then config ID",
+  "test_policy": "freeze Birds-selected B16/overall and the two Pets transfer configs before test scoring; no test-based reselection",
+  "labels_usage": "validation labels select hyperparameters only; no labels/GT names in classifier construction",
+  "api_calls": 0,
+  "registered": "16/12/2026, before any v2 validation or test scoring; grid, seeds, selection rule and Pets transfer configs identical to v1"
+}

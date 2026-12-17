@@ -1,0 +1,2450 @@
+{
+  "000.Pink_Primrose/000.Pink_Primrose_image_06744.jpg": {
+    "guessed_classnames": {
+      "1": "Evening Primrose"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Evening Primrose\"}"
+  },
+  "000.Pink_Primrose/000.Pink_Primrose_image_06750.jpg": {
+    "guessed_classnames": {
+      "1": "Evening Primrose"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Evening Primrose\"}"
+  },
+  "000.Pink_Primrose/000.Pink_Primrose_image_06773.jpg": {
+    "guessed_classnames": {
+      "1": "Evening Primrose"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Evening Primrose\"}"
+  },
+  "001.Hard_leaved_Pocket_Orchid/001.Hard_leaved_Pocket_Orchid_image_05091.jpg": {
+    "guessed_classnames": {
+      "1": "Paphiopedilum rothschildianum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Paphiopedilum rothschildianum\"}"
+  },
+  "001.Hard_leaved_Pocket_Orchid/001.Hard_leaved_Pocket_Orchid_image_05100.jpg": {
+    "guessed_classnames": {
+      "1": "Lady's Slipper Orchid"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Lady's Slipper Orchid\"\n}"
+  },
+  "001.Hard_leaved_Pocket_Orchid/001.Hard_leaved_Pocket_Orchid_image_05145.jpg": {
+    "guessed_classnames": {
+      "1": "Paphiopedilum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Paphiopedilum\"\n}"
+  },
+  "002.Canterbury_Bells/002.Canterbury_Bells_image_06616.jpg": {
+    "guessed_classnames": {
+      "1": "Campanula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Campanula\"}"
+  },
+  "002.Canterbury_Bells/002.Canterbury_Bells_image_06632.jpg": {
+    "guessed_classnames": {
+      "1": "Campanula medium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Campanula medium\"}"
+  },
+  "002.Canterbury_Bells/002.Canterbury_Bells_image_06638.jpg": {
+    "guessed_classnames": {
+      "1": "Campanula medium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Campanula medium\"}"
+  },
+  "003.Sweet_Pea/003.Sweet_Pea_image_05635.jpg": {
+    "guessed_classnames": {
+      "1": "Sweet Pea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Sweet Pea\"\n}"
+  },
+  "003.Sweet_Pea/003.Sweet_Pea_image_05674.jpg": {
+    "guessed_classnames": {
+      "1": "Sweet Pea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Sweet Pea\"\n}"
+  },
+  "003.Sweet_Pea/003.Sweet_Pea_image_05684.jpg": {
+    "guessed_classnames": {
+      "1": "Lathyrus odoratus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Lathyrus odoratus\"}"
+  },
+  "004.English_Marigold/004.English_Marigold_image_05186.jpg": {
+    "guessed_classnames": {
+      "1": "Calendula officinalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Calendula officinalis\"}"
+  },
+  "004.English_Marigold/004.English_Marigold_image_05192.jpg": {
+    "guessed_classnames": {
+      "1": "Calendula officinalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Calendula officinalis\"}"
+  },
+  "004.English_Marigold/004.English_Marigold_image_05211.jpg": {
+    "guessed_classnames": {
+      "1": "Calendula officinalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Calendula officinalis\"}"
+  },
+  "005.Tiger_Lily/005.Tiger_Lily_image_07171.jpg": {
+    "guessed_classnames": {
+      "1": "Tiger Lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tiger Lily\"}"
+  },
+  "005.Tiger_Lily/005.Tiger_Lily_image_07195.jpg": {
+    "guessed_classnames": {
+      "1": "Tiger Lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Tiger Lily\"\n}"
+  },
+  "005.Tiger_Lily/005.Tiger_Lily_image_08105.jpg": {
+    "guessed_classnames": {
+      "1": "Tiger Lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tiger Lily\"}"
+  },
+  "006.Moon_Orchid/006.Moon_Orchid_image_07215.jpg": {
+    "guessed_classnames": {
+      "1": "Phalaenopsis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Phalaenopsis\"}"
+  },
+  "006.Moon_Orchid/006.Moon_Orchid_image_07218.jpg": {
+    "guessed_classnames": {
+      "1": "Phalaenopsis amabilis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Phalaenopsis amabilis\"}"
+  },
+  "006.Moon_Orchid/006.Moon_Orchid_image_07229.jpg": {
+    "guessed_classnames": {
+      "1": "Phalaenopsis amabilis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Phalaenopsis amabilis\"}"
+  },
+  "007.Bird_Of_Paradise/007.Bird_Of_Paradise_image_03302.jpg": {
+    "guessed_classnames": {
+      "1": "Bird of Paradise"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bird of Paradise\"}"
+  },
+  "007.Bird_Of_Paradise/007.Bird_Of_Paradise_image_03315.jpg": {
+    "guessed_classnames": {
+      "1": "Bird of Paradise"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bird of Paradise\"}"
+  },
+  "007.Bird_Of_Paradise/007.Bird_Of_Paradise_image_03346.jpg": {
+    "guessed_classnames": {
+      "1": "Bird of Paradise"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bird of Paradise\"}"
+  },
+  "008.Monkshood/008.Monkshood_image_06403.jpg": {
+    "guessed_classnames": {
+      "1": "Aconitum napellus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Aconitum napellus\"}"
+  },
+  "008.Monkshood/008.Monkshood_image_06424.jpg": {
+    "guessed_classnames": {
+      "1": "Aconitum napellus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Aconitum napellus\"\n}"
+  },
+  "008.Monkshood/008.Monkshood_image_06427.jpg": {
+    "guessed_classnames": {
+      "1": "Aconitum napellus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Aconitum napellus\"}"
+  },
+  "009.Globe_Thistle/009.Globe_Thistle_image_07096.jpg": {
+    "guessed_classnames": {
+      "1": "Echinops ritro"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Echinops ritro\"}"
+  },
+  "009.Globe_Thistle/009.Globe_Thistle_image_07099.jpg": {
+    "guessed_classnames": {
+      "1": "Globe Thistle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Globe Thistle\"\n}"
+  },
+  "009.Globe_Thistle/009.Globe_Thistle_image_08095.jpg": {
+    "guessed_classnames": {
+      "1": "Globe Thistle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Globe Thistle\"}"
+  },
+  "010.Snapdragon/010.Snapdragon_image_03101.jpg": {
+    "guessed_classnames": {
+      "1": "Snapdragon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Snapdragon\"\n}"
+  },
+  "010.Snapdragon/010.Snapdragon_image_03104.jpg": {
+    "guessed_classnames": {
+      "1": "Snapdragon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Snapdragon\"\n}"
+  },
+  "010.Snapdragon/010.Snapdragon_image_03128.jpg": {
+    "guessed_classnames": {
+      "1": "Snapdragon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Snapdragon\"}"
+  },
+  "011.Colt'S_Foot/011.Colt'S_Foot_image_04036.jpg": {
+    "guessed_classnames": {
+      "1": "Coltsfoot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Coltsfoot\"}"
+  },
+  "011.Colt'S_Foot/011.Colt'S_Foot_image_04058.jpg": {
+    "guessed_classnames": {
+      "1": "Coltsfoot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Coltsfoot\"}"
+  },
+  "011.Colt'S_Foot/011.Colt'S_Foot_image_04062.jpg": {
+    "guessed_classnames": {
+      "1": "Coltsfoot"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Coltsfoot\"}"
+  },
+  "012.King_Protea/012.King_Protea_image_05772.jpg": {
+    "guessed_classnames": {
+      "1": "King Protea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"King Protea\"}"
+  },
+  "012.King_Protea/012.King_Protea_image_05774.jpg": {
+    "guessed_classnames": {
+      "1": "King Protea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"King Protea\"}"
+  },
+  "012.King_Protea/012.King_Protea_image_05779.jpg": {
+    "guessed_classnames": {
+      "1": "Protea cynaroides"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Protea cynaroides\"}"
+  },
+  "013.Spear_Thistle/013.Spear_Thistle_image_06051.jpg": {
+    "guessed_classnames": {
+      "1": "Bull Thistle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bull Thistle\"}"
+  },
+  "013.Spear_Thistle/013.Spear_Thistle_image_06058.jpg": {
+    "guessed_classnames": {
+      "1": "Bull Thistle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bull Thistle\"}"
+  },
+  "013.Spear_Thistle/013.Spear_Thistle_image_06075.jpg": {
+    "guessed_classnames": {
+      "1": "Bull Thistle"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bull Thistle\"}"
+  },
+  "014.Yellow_Iris/014.Yellow_Iris_image_06386.jpg": {
+    "guessed_classnames": {
+      "1": "Iris pseudacorus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Iris pseudacorus\"}"
+  },
+  "014.Yellow_Iris/014.Yellow_Iris_image_06387.jpg": {
+    "guessed_classnames": {
+      "1": "Yellow Flag Iris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Yellow Flag Iris\"}"
+  },
+  "014.Yellow_Iris/014.Yellow_Iris_image_06393.jpg": {
+    "guessed_classnames": {
+      "1": "Yellow Flag Iris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Yellow Flag Iris\"}"
+  },
+  "015.Globe_Flower/015.Globe_Flower_image_06652.jpg": {
+    "guessed_classnames": {
+      "1": "Trollius europaeus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trollius europaeus\"}"
+  },
+  "015.Globe_Flower/015.Globe_Flower_image_06662.jpg": {
+    "guessed_classnames": {
+      "1": "Adonis ramosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Adonis ramosa\"}"
+  },
+  "015.Globe_Flower/015.Globe_Flower_image_06688.jpg": {
+    "guessed_classnames": {
+      "1": "Globeflower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Globeflower\"\n}"
+  },
+  "016.Purple_Coneflower/016.Purple_Coneflower_image_03843.jpg": {
+    "guessed_classnames": {
+      "1": "Echinacea purpurea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Echinacea purpurea\"\n}"
+  },
+  "016.Purple_Coneflower/016.Purple_Coneflower_image_03908.jpg": {
+    "guessed_classnames": {
+      "1": "Echinacea purpurea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Echinacea purpurea\"}"
+  },
+  "016.Purple_Coneflower/016.Purple_Coneflower_image_03912.jpg": {
+    "guessed_classnames": {
+      "1": "Echinacea purpurea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Echinacea purpurea\"}"
+  },
+  "017.Peruvian_Lily/017.Peruvian_Lily_image_04260.jpg": {
+    "guessed_classnames": {
+      "1": "Alstroemeria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Alstroemeria\"}"
+  },
+  "017.Peruvian_Lily/017.Peruvian_Lily_image_04279.jpg": {
+    "guessed_classnames": {
+      "1": "Alstroemeria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Alstroemeria\"}"
+  },
+  "017.Peruvian_Lily/017.Peruvian_Lily_image_04296.jpg": {
+    "guessed_classnames": {
+      "1": "Alstroemeria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Alstroemeria\"}"
+  },
+  "018.Balloon_Flower/018.Balloon_Flower_image_06155.jpg": {
+    "guessed_classnames": {
+      "1": "Platycodon grandiflorus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Platycodon grandiflorus\"\n}"
+  },
+  "018.Balloon_Flower/018.Balloon_Flower_image_06169.jpg": {
+    "guessed_classnames": {
+      "1": "Platycodon grandiflorus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Platycodon grandiflorus\"}"
+  },
+  "018.Balloon_Flower/018.Balloon_Flower_image_06189.jpg": {
+    "guessed_classnames": {
+      "1": "Platycodon grandiflorus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Platycodon grandiflorus\"}"
+  },
+  "019.Giant_White_Arum_Lily/019.Giant_White_Arum_Lily_image_04916.jpg": {
+    "guessed_classnames": {
+      "1": "Calla Lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Calla Lily\"}"
+  },
+  "019.Giant_White_Arum_Lily/019.Giant_White_Arum_Lily_image_04936.jpg": {
+    "guessed_classnames": {
+      "1": "Zantedeschia aethiopica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Zantedeschia aethiopica\"}"
+  },
+  "019.Giant_White_Arum_Lily/019.Giant_White_Arum_Lily_image_04947.jpg": {
+    "guessed_classnames": {
+      "1": "Calla lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Calla lily\"}"
+  },
+  "020.Fire_Lily/020.Fire_Lily_image_06794.jpg": {
+    "guessed_classnames": {
+      "1": "Glory Lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Glory Lily\"}"
+  },
+  "020.Fire_Lily/020.Fire_Lily_image_06799.jpg": {
+    "guessed_classnames": {
+      "1": "Glory Lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Glory Lily\"\n}"
+  },
+  "020.Fire_Lily/020.Fire_Lily_image_06800.jpg": {
+    "guessed_classnames": {
+      "1": "Glory Lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Glory Lily\"}"
+  },
+  "021.Pincushion_Flower/021.Pincushion_Flower_image_05367.jpg": {
+    "guessed_classnames": {
+      "1": "Sweet Scabious"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sweet Scabious\"}"
+  },
+  "021.Pincushion_Flower/021.Pincushion_Flower_image_05376.jpg": {
+    "guessed_classnames": {
+      "1": "Scabiosa columbaria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Scabiosa columbaria\"}"
+  },
+  "021.Pincushion_Flower/021.Pincushion_Flower_image_05396.jpg": {
+    "guessed_classnames": {
+      "1": "Sweet Scabious"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Sweet Scabious\"}"
+  },
+  "022.Fritillary/022.Fritillary_image_03420.jpg": {
+    "guessed_classnames": {
+      "1": "Snake's Head Fritillary"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Snake's Head Fritillary\"}"
+  },
+  "022.Fritillary/022.Fritillary_image_03440.jpg": {
+    "guessed_classnames": {
+      "1": "Fritillaria meleagris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Fritillaria meleagris\"}"
+  },
+  "022.Fritillary/022.Fritillary_image_03442.jpg": {
+    "guessed_classnames": {
+      "1": "Fritillaria meleagris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Fritillaria meleagris\"}"
+  },
+  "023.Red_Ginger/023.Red_Ginger_image_06816.jpg": {
+    "guessed_classnames": {
+      "1": "Alpinia purpurata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Alpinia purpurata\"}"
+  },
+  "023.Red_Ginger/023.Red_Ginger_image_06833.jpg": {
+    "guessed_classnames": {
+      "1": "Alpinia purpurata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Alpinia purpurata\"\n}"
+  },
+  "023.Red_Ginger/023.Red_Ginger_image_06845.jpg": {
+    "guessed_classnames": {
+      "1": "Alpinia purpurata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Alpinia purpurata\"\n}"
+  },
+  "024.Grape_Hyacinth/024.Grape_Hyacinth_image_06577.jpg": {
+    "guessed_classnames": {
+      "1": "Grape Hyacinth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Grape Hyacinth\"}"
+  },
+  "024.Grape_Hyacinth/024.Grape_Hyacinth_image_06580.jpg": {
+    "guessed_classnames": {
+      "1": "Grape Hyacinth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Grape Hyacinth\"\n}"
+  },
+  "024.Grape_Hyacinth/024.Grape_Hyacinth_image_06594.jpg": {
+    "guessed_classnames": {
+      "1": "Grape Hyacinth"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Grape Hyacinth\"\n}"
+  },
+  "025.Corn_Poppy/025.Corn_Poppy_image_06518.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Papaver rhoeas\"}"
+  },
+  "025.Corn_Poppy/025.Corn_Poppy_image_06519.jpg": {
+    "guessed_classnames": {
+      "1": "Gentiana"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gentiana\"}"
+  },
+  "025.Corn_Poppy/025.Corn_Poppy_image_06525.jpg": {
+    "guessed_classnames": {
+      "1": "Papaver rhoeas"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Papaver rhoeas\"}"
+  },
+  "026.Prince_Of_Wales_Feathers/026.Prince_Of_Wales_Feathers_image_06867.jpg": {
+    "guessed_classnames": {
+      "1": "Celosia cristata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Celosia cristata\"}"
+  },
+  "026.Prince_Of_Wales_Feathers/026.Prince_Of_Wales_Feathers_image_06869.jpg": {
+    "guessed_classnames": {
+      "1": "Celosia argentea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Celosia argentea\"}"
+  },
+  "026.Prince_Of_Wales_Feathers/026.Prince_Of_Wales_Feathers_image_06885.jpg": {
+    "guessed_classnames": {
+      "1": "Celosia argentea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Celosia argentea\"}"
+  },
+  "027.Stemless_Gentian/027.Stemless_Gentian_image_05235.jpg": {
+    "guessed_classnames": {
+      "1": "Gentiana acaulis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gentiana acaulis\"}"
+  },
+  "027.Stemless_Gentian/027.Stemless_Gentian_image_05243.jpg": {
+    "guessed_classnames": {
+      "1": "Gentiana scabra"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Gentiana scabra\"\n}"
+  },
+  "027.Stemless_Gentian/027.Stemless_Gentian_image_05261.jpg": {
+    "guessed_classnames": {
+      "1": "Gentiana acaulis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Gentiana acaulis\"\n}"
+  },
+  "028.Artichoke/028.Artichoke_image_04089.jpg": {
+    "guessed_classnames": {
+      "1": "Cardoon"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cardoon\"}"
+  },
+  "028.Artichoke/028.Artichoke_image_04100.jpg": {
+    "guessed_classnames": {
+      "1": "Artichoke"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Artichoke\"}"
+  },
+  "028.Artichoke/028.Artichoke_image_04110.jpg": {
+    "guessed_classnames": {
+      "1": "Artichoke"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Artichoke\"}"
+  },
+  "029.Sweet_William/029.Sweet_William_image_03488.jpg": {
+    "guessed_classnames": {
+      "1": "Dianthus barbatus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Dianthus barbatus\"\n}"
+  },
+  "029.Sweet_William/029.Sweet_William_image_03518.jpg": {
+    "guessed_classnames": {
+      "1": "Dianthus barbatus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dianthus barbatus\"}"
+  },
+  "029.Sweet_William/029.Sweet_William_image_03538.jpg": {
+    "guessed_classnames": {
+      "1": "Dianthus barbatus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dianthus barbatus\"}"
+  },
+  "030.Carnation/030.Carnation_image_06894.jpg": {
+    "guessed_classnames": {
+      "1": "Dianthus barbatus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dianthus barbatus\"}"
+  },
+  "030.Carnation/030.Carnation_image_06911.jpg": {
+    "guessed_classnames": {
+      "1": "Dianthus caryophyllus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dianthus caryophyllus\"}"
+  },
+  "030.Carnation/030.Carnation_image_06922.jpg": {
+    "guessed_classnames": {
+      "1": "Rosa 'Iceberg'"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Rosa 'Iceberg'\"}"
+  },
+  "031.Garden_Phlox/031.Garden_Phlox_image_05592.jpg": {
+    "guessed_classnames": {
+      "1": "Phlox paniculata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Phlox paniculata\"\n}"
+  },
+  "031.Garden_Phlox/031.Garden_Phlox_image_05608.jpg": {
+    "guessed_classnames": {
+      "1": "Phlox paniculata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Phlox paniculata\"}"
+  },
+  "031.Garden_Phlox/031.Garden_Phlox_image_05625.jpg": {
+    "guessed_classnames": {
+      "1": "Phlox paniculata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Phlox paniculata\"}"
+  },
+  "032.Love_In_The_Mist/032.Love_In_The_Mist_image_06441.jpg": {
+    "guessed_classnames": {
+      "1": "Love-in-a-mist"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Love-in-a-mist\"}"
+  },
+  "032.Love_In_The_Mist/032.Love_In_The_Mist_image_06460.jpg": {
+    "guessed_classnames": {
+      "1": "Love-in-a-mist"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Love-in-a-mist\"}"
+  },
+  "032.Love_In_The_Mist/032.Love_In_The_Mist_image_06481.jpg": {
+    "guessed_classnames": {
+      "1": "Love-in-a-mist"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Love-in-a-mist\"}"
+  },
+  "033.Mexican_Aster/033.Mexican_Aster_image_06947.jpg": {
+    "guessed_classnames": {
+      "1": "Cosmos bipinnatus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cosmos bipinnatus\"}"
+  },
+  "033.Mexican_Aster/033.Mexican_Aster_image_06956.jpg": {
+    "guessed_classnames": {
+      "1": "Cosmos bipinnatus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Cosmos bipinnatus\"\n}"
+  },
+  "033.Mexican_Aster/033.Mexican_Aster_image_06964.jpg": {
+    "guessed_classnames": {
+      "1": "Cosmos bipinnatus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Cosmos bipinnatus\"}"
+  },
+  "034.Alpine_Sea_Holly/034.Alpine_Sea_Holly_image_06971.jpg": {
+    "guessed_classnames": {
+      "1": "Eryngium planum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Eryngium planum\"}"
+  },
+  "034.Alpine_Sea_Holly/034.Alpine_Sea_Holly_image_06989.jpg": {
+    "guessed_classnames": {
+      "1": "Eryngium planum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Eryngium planum\"\n}"
+  },
+  "034.Alpine_Sea_Holly/034.Alpine_Sea_Holly_image_08087.jpg": {
+    "guessed_classnames": {
+      "1": "Eryngium maritimum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Eryngium maritimum\"}"
+  },
+  "035.Ruby_lipped_Cattleya/035.Ruby_lipped_Cattleya_image_04350.jpg": {
+    "guessed_classnames": {
+      "1": "Cattleya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cattleya\"}"
+  },
+  "035.Ruby_lipped_Cattleya/035.Ruby_lipped_Cattleya_image_04358.jpg": {
+    "guessed_classnames": {
+      "1": "Dendrobium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dendrobium\"}"
+  },
+  "035.Ruby_lipped_Cattleya/035.Ruby_lipped_Cattleya_image_04388.jpg": {
+    "guessed_classnames": {
+      "1": "Cattleya"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cattleya\"}"
+  },
+  "036.Cape_Flower/036.Cape_Flower_image_03761.jpg": {
+    "guessed_classnames": {
+      "1": "Nerine sarniensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nerine sarniensis\"}"
+  },
+  "036.Cape_Flower/036.Cape_Flower_image_03789.jpg": {
+    "guessed_classnames": {
+      "1": "Nerine bowdenii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nerine bowdenii\"}"
+  },
+  "036.Cape_Flower/036.Cape_Flower_image_03791.jpg": {
+    "guessed_classnames": {
+      "1": "Nerine bowdenii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Nerine bowdenii\"\n}"
+  },
+  "037.Great_Masterwort/037.Great_Masterwort_image_05797.jpg": {
+    "guessed_classnames": {
+      "1": "Astrantia major"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Astrantia major\"}"
+  },
+  "037.Great_Masterwort/037.Great_Masterwort_image_05809.jpg": {
+    "guessed_classnames": {
+      "1": "Astrantia major"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Astrantia major\"}"
+  },
+  "037.Great_Masterwort/037.Great_Masterwort_image_05842.jpg": {
+    "guessed_classnames": {
+      "1": "Astrantia major"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Astrantia major\"\n}"
+  },
+  "038.Siam_Tulip/038.Siam_Tulip_image_07026.jpg": {
+    "guessed_classnames": {
+      "1": "Curcuma zedoaria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Curcuma zedoaria\"\n}"
+  },
+  "038.Siam_Tulip/038.Siam_Tulip_image_07039.jpg": {
+    "guessed_classnames": {
+      "1": "Siam Tulip"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Siam Tulip\"}"
+  },
+  "038.Siam_Tulip/038.Siam_Tulip_image_07043.jpg": {
+    "guessed_classnames": {
+      "1": "Curcuma zedoaria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Curcuma zedoaria\"\n}"
+  },
+  "039.Lenten_Rose/039.Lenten_Rose_image_04558.jpg": {
+    "guessed_classnames": {
+      "1": "Helleborus orientalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Helleborus orientalis\"}"
+  },
+  "039.Lenten_Rose/039.Lenten_Rose_image_04559.jpg": {
+    "guessed_classnames": {
+      "1": "Helleborus orientalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Helleborus orientalis\"}"
+  },
+  "039.Lenten_Rose/039.Lenten_Rose_image_04572.jpg": {
+    "guessed_classnames": {
+      "1": "Helleborus orientalis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Helleborus orientalis\"}"
+  },
+  "040.Barbeton_Daisy/040.Barbeton_Daisy_image_02204.jpg": {
+    "guessed_classnames": {
+      "1": "Barberton daisy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Barberton daisy\"}"
+  },
+  "040.Barbeton_Daisy/040.Barbeton_Daisy_image_02205.jpg": {
+    "guessed_classnames": {
+      "1": "Barberton daisy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Barberton daisy\"}"
+  },
+  "040.Barbeton_Daisy/040.Barbeton_Daisy_image_02242.jpg": {
+    "guessed_classnames": {
+      "1": "Barberton daisy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Barberton daisy\"}"
+  },
+  "041.Daffodil/041.Daffodil_image_05685.jpg": {
+    "guessed_classnames": {
+      "1": "Narcissus cyclamineus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Narcissus cyclamineus\"\n}"
+  },
+  "041.Daffodil/041.Daffodil_image_05709.jpg": {
+    "guessed_classnames": {
+      "1": "Narcissus pseudonarcissus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Narcissus pseudonarcissus\"}"
+  },
+  "041.Daffodil/041.Daffodil_image_05722.jpg": {
+    "guessed_classnames": {
+      "1": "Narcissus pseudonarcissus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Narcissus pseudonarcissus\"}"
+  },
+  "042.Sword_Lily/042.Sword_Lily_image_02350.jpg": {
+    "guessed_classnames": {
+      "1": "Hemerocallis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hemerocallis\"}"
+  },
+  "042.Sword_Lily/042.Sword_Lily_image_02353.jpg": {
+    "guessed_classnames": {
+      "1": "Gladiolus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Gladiolus\"\n}"
+  },
+  "042.Sword_Lily/042.Sword_Lily_image_02404.jpg": {
+    "guessed_classnames": {
+      "1": "Gladiolus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gladiolus\"}"
+  },
+  "043.Poinsettia/043.Poinsettia_image_01521.jpg": {
+    "guessed_classnames": {
+      "1": "Poinsettia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Poinsettia\"}"
+  },
+  "043.Poinsettia/043.Poinsettia_image_01525.jpg": {
+    "guessed_classnames": {
+      "1": "Poinsettia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Poinsettia\"}"
+  },
+  "043.Poinsettia/043.Poinsettia_image_01539.jpg": {
+    "guessed_classnames": {
+      "1": "White Poinsettia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"White Poinsettia\"\n}"
+  },
+  "044.Bolero_Deep_Blue/044.Bolero_Deep_Blue_image_07125.jpg": {
+    "guessed_classnames": {
+      "1": "Eustoma grandiflorum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Eustoma grandiflorum\"}"
+  },
+  "044.Bolero_Deep_Blue/044.Bolero_Deep_Blue_image_07140.jpg": {
+    "guessed_classnames": {
+      "1": "Eustoma"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Eustoma\"}"
+  },
+  "044.Bolero_Deep_Blue/044.Bolero_Deep_Blue_image_07142.jpg": {
+    "guessed_classnames": {
+      "1": "Campanula"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Campanula\"}"
+  },
+  "045.Wallflower/045.Wallflower_image_01010.jpg": {
+    "guessed_classnames": {
+      "1": "Wallflower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Wallflower\"}"
+  },
+  "045.Wallflower/045.Wallflower_image_01089.jpg": {
+    "guessed_classnames": {
+      "1": "Erysimum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Erysimum\"}"
+  },
+  "045.Wallflower/045.Wallflower_image_01101.jpg": {
+    "guessed_classnames": {
+      "1": "Wallflower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Wallflower\"}"
+  },
+  "046.Marigold/046.Marigold_image_04965.jpg": {
+    "guessed_classnames": {
+      "1": "African Marigold"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"African Marigold\"}"
+  },
+  "046.Marigold/046.Marigold_image_04970.jpg": {
+    "guessed_classnames": {
+      "1": "African Marigold"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"African Marigold\"\n}"
+  },
+  "046.Marigold/046.Marigold_image_05019.jpg": {
+    "guessed_classnames": {
+      "1": "Tagetes erecta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tagetes erecta\"}"
+  },
+  "047.Buttercup/047.Buttercup_image_04654.jpg": {
+    "guessed_classnames": {
+      "1": "Buttercup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Buttercup\"}"
+  },
+  "047.Buttercup/047.Buttercup_image_04690.jpg": {
+    "guessed_classnames": {
+      "1": "Buttercup"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Buttercup\"}"
+  },
+  "047.Buttercup/047.Buttercup_image_04693.jpg": {
+    "guessed_classnames": {
+      "1": "Ranunculus aquatilis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ranunculus aquatilis\"}"
+  },
+  "048.Oxeye_Daisy/048.Oxeye_Daisy_image_06213.jpg": {
+    "guessed_classnames": {
+      "1": "Chamomile"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Chamomile\"}"
+  },
+  "048.Oxeye_Daisy/048.Oxeye_Daisy_image_06225.jpg": {
+    "guessed_classnames": {
+      "1": "Bellis perennis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bellis perennis\"}"
+  },
+  "048.Oxeye_Daisy/048.Oxeye_Daisy_image_06229.jpg": {
+    "guessed_classnames": {
+      "1": "Bellis perennis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Bellis perennis\"}"
+  },
+  "049.Common_Dandelion/049.Common_Dandelion_image_06313.jpg": {
+    "guessed_classnames": {
+      "1": "Dandelion"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dandelion\"}"
+  },
+  "049.Common_Dandelion/049.Common_Dandelion_image_06534.jpg": {
+    "guessed_classnames": {
+      "1": "Dandelion"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dandelion\"}"
+  },
+  "049.Common_Dandelion/049.Common_Dandelion_image_06556.jpg": {
+    "guessed_classnames": {
+      "1": "Dandelion"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dandelion\"}"
+  },
+  "050.Petunia/050.Petunia_image_01413.jpg": {
+    "guessed_classnames": {
+      "1": "Petunia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Petunia\"}"
+  },
+  "050.Petunia/050.Petunia_image_01455.jpg": {
+    "guessed_classnames": {
+      "1": "Petunia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Petunia\"}"
+  },
+  "050.Petunia/050.Petunia_image_03923.jpg": {
+    "guessed_classnames": {
+      "1": "Petunia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Petunia\"}"
+  },
+  "051.Wild_Pansy/051.Wild_Pansy_image_04166.jpg": {
+    "guessed_classnames": {
+      "1": "Viola tricolor"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Viola tricolor\"}"
+  },
+  "051.Wild_Pansy/051.Wild_Pansy_image_04181.jpg": {
+    "guessed_classnames": {
+      "1": "Viola cornuta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Viola cornuta\"}"
+  },
+  "051.Wild_Pansy/051.Wild_Pansy_image_04236.jpg": {
+    "guessed_classnames": {
+      "1": "Viola cornuta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Viola cornuta\"}"
+  },
+  "052.Primula/052.Primula_image_03659.jpg": {
+    "guessed_classnames": {
+      "1": "Primula veris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Primula veris\"\n}"
+  },
+  "052.Primula/052.Primula_image_03675.jpg": {
+    "guessed_classnames": {
+      "1": "Primula vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Primula vulgaris\"\n}"
+  },
+  "052.Primula/052.Primula_image_03719.jpg": {
+    "guessed_classnames": {
+      "1": "Primula vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Primula vulgaris\"}"
+  },
+  "053.Sunflower/053.Sunflower_image_05400.jpg": {
+    "guessed_classnames": {
+      "1": "Helianthus annuus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Helianthus annuus\"}"
+  },
+  "053.Sunflower/053.Sunflower_image_05419.jpg": {
+    "guessed_classnames": {
+      "1": "Helianthus annuus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Helianthus annuus\"}"
+  },
+  "053.Sunflower/053.Sunflower_image_05425.jpg": {
+    "guessed_classnames": {
+      "1": "Helianthus annuus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Helianthus annuus\"}"
+  },
+  "054.Pelargonium/054.Pelargonium_image_04698.jpg": {
+    "guessed_classnames": {
+      "1": "Hibiscus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hibiscus\"}"
+  },
+  "054.Pelargonium/054.Pelargonium_image_04723.jpg": {
+    "guessed_classnames": {
+      "1": "Hibiscus trionum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hibiscus trionum\"\n}"
+  },
+  "054.Pelargonium/054.Pelargonium_image_04761.jpg": {
+    "guessed_classnames": {
+      "1": "Hibiscus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Hibiscus\"}"
+  },
+  "055.Bishop_of_Llandaff/055.Bishop_of_Llandaff_image_02833.jpg": {
+    "guessed_classnames": {
+      "1": "Dahlia pinnata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dahlia pinnata\"}"
+  },
+  "055.Bishop_of_Llandaff/055.Bishop_of_Llandaff_image_02841.jpg": {
+    "guessed_classnames": {
+      "1": "Dahlia pinnata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dahlia pinnata\"}"
+  },
+  "055.Bishop_of_Llandaff/055.Bishop_of_Llandaff_image_02846.jpg": {
+    "guessed_classnames": {
+      "1": "Dahlia pinnata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dahlia pinnata\"}"
+  },
+  "056.Gaura/056.Gaura_image_07247.jpg": {
+    "guessed_classnames": {
+      "1": "Gaura lindheimeri"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gaura lindheimeri\"}"
+  },
+  "056.Gaura/056.Gaura_image_07252.jpg": {
+    "guessed_classnames": {
+      "1": "Gaura lindheimeri"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gaura lindheimeri\"}"
+  },
+  "056.Gaura/056.Gaura_image_07264.jpg": {
+    "guessed_classnames": {
+      "1": "Gaura lindheimeri"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gaura lindheimeri\"}"
+  },
+  "057.Geranium/057.Geranium_image_02642.jpg": {
+    "guessed_classnames": {
+      "1": "Pelargonium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pelargonium\"}"
+  },
+  "057.Geranium/057.Geranium_image_02684.jpg": {
+    "guessed_classnames": {
+      "1": "Pelargonium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pelargonium\"}"
+  },
+  "057.Geranium/057.Geranium_image_02748.jpg": {
+    "guessed_classnames": {
+      "1": "Pelargonium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Pelargonium\"}"
+  },
+  "058.Orange_Dahlia/058.Orange_Dahlia_image_05022.jpg": {
+    "guessed_classnames": {
+      "1": "Mexican sunflower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mexican sunflower\"}"
+  },
+  "058.Orange_Dahlia/058.Orange_Dahlia_image_05046.jpg": {
+    "guessed_classnames": {
+      "1": "Mexican sunflower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mexican sunflower\"}"
+  },
+  "058.Orange_Dahlia/058.Orange_Dahlia_image_05081.jpg": {
+    "guessed_classnames": {
+      "1": "Mexican sunflower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Mexican sunflower\"}"
+  },
+  "059.Pink_yellow_Dahlia/059.Pink_yellow_Dahlia_image_02939.jpg": {
+    "guessed_classnames": {
+      "1": "Dahlia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Dahlia\"\n}"
+  },
+  "059.Pink_yellow_Dahlia/059.Pink_yellow_Dahlia_image_03013.jpg": {
+    "guessed_classnames": {
+      "1": "Dahlia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Dahlia\"}"
+  },
+  "059.Pink_yellow_Dahlia/059.Pink_yellow_Dahlia_image_03027.jpg": {
+    "guessed_classnames": {
+      "1": "Dahlia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Dahlia\"}"
+  },
+  "060.Cautleya_Spicata/060.Cautleya_Spicata_image_06248.jpg": {
+    "guessed_classnames": {
+      "1": "Costus woodsonii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Costus woodsonii\"\n}"
+  },
+  "060.Cautleya_Spicata/060.Cautleya_Spicata_image_06255.jpg": {
+    "guessed_classnames": {
+      "1": "Alpinia purpurata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Alpinia purpurata\"\n}"
+  },
+  "060.Cautleya_Spicata/060.Cautleya_Spicata_image_06285.jpg": {
+    "guessed_classnames": {
+      "1": "Alpinia purpurata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Alpinia purpurata\"\n}"
+  },
+  "061.Japanese_Anemone/061.Japanese_Anemone_image_08175.jpg": {
+    "guessed_classnames": {
+      "1": "Japanese Anemone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Japanese Anemone\"}"
+  },
+  "061.Japanese_Anemone/061.Japanese_Anemone_image_08177.jpg": {
+    "guessed_classnames": {
+      "1": "Anemone hupehensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Anemone hupehensis\"}"
+  },
+  "061.Japanese_Anemone/061.Japanese_Anemone_image_08182.jpg": {
+    "guessed_classnames": {
+      "1": "Japanese Anemone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Japanese Anemone\"}"
+  },
+  "062.Black_eyed_Susan/062.Black_eyed_Susan_image_05858.jpg": {
+    "guessed_classnames": {
+      "1": "Black-eyed Susan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Black-eyed Susan\"}"
+  },
+  "062.Black_eyed_Susan/062.Black_eyed_Susan_image_05876.jpg": {
+    "guessed_classnames": {
+      "1": "Black-eyed Susan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Black-eyed Susan\"}"
+  },
+  "062.Black_eyed_Susan/062.Black_eyed_Susan_image_05902.jpg": {
+    "guessed_classnames": {
+      "1": "Black-eyed Susan"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Black-eyed Susan\"}"
+  },
+  "063.Silverbush/063.Silverbush_image_06105.jpg": {
+    "guessed_classnames": {
+      "1": "Convolvulus sabatius"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Convolvulus sabatius\"}"
+  },
+  "063.Silverbush/063.Silverbush_image_06133.jpg": {
+    "guessed_classnames": {
+      "1": "Convolvulus arvensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Convolvulus arvensis\"}"
+  },
+  "063.Silverbush/063.Silverbush_image_06144.jpg": {
+    "guessed_classnames": {
+      "1": "Convolvulus arvensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Convolvulus arvensis\"\n}"
+  },
+  "064.Californian_Poppy/064.Californian_Poppy_image_03202.jpg": {
+    "guessed_classnames": {
+      "1": "California poppy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"California poppy\"}"
+  },
+  "064.Californian_Poppy/064.Californian_Poppy_image_03269.jpg": {
+    "guessed_classnames": {
+      "1": "California poppy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"California poppy\"}"
+  },
+  "064.Californian_Poppy/064.Californian_Poppy_image_03276.jpg": {
+    "guessed_classnames": {
+      "1": "California Poppy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"California Poppy\"}"
+  },
+  "065.Osteospermum/065.Osteospermum_image_05530.jpg": {
+    "guessed_classnames": {
+      "1": "African Daisy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"African Daisy\"}"
+  },
+  "065.Osteospermum/065.Osteospermum_image_05550.jpg": {
+    "guessed_classnames": {
+      "1": "African Daisy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"African Daisy\"}"
+  },
+  "065.Osteospermum/065.Osteospermum_image_05564.jpg": {
+    "guessed_classnames": {
+      "1": "African Daisy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"African Daisy\"}"
+  },
+  "066.Spring_Crocus/066.Spring_Crocus_image_07063.jpg": {
+    "guessed_classnames": {
+      "1": "Crocus sativus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Crocus sativus\"\n}"
+  },
+  "066.Spring_Crocus/066.Spring_Crocus_image_07077.jpg": {
+    "guessed_classnames": {
+      "1": "Crocus vernus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Crocus vernus\"\n}"
+  },
+  "066.Spring_Crocus/066.Spring_Crocus_image_07080.jpg": {
+    "guessed_classnames": {
+      "1": "Crocus sativus"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Crocus sativus\"}"
+  },
+  "067.Bearded_Iris/067.Bearded_Iris_image_05926.jpg": {
+    "guessed_classnames": {
+      "1": "Iris germanica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Iris germanica\"}"
+  },
+  "067.Bearded_Iris/067.Bearded_Iris_image_05945.jpg": {
+    "guessed_classnames": {
+      "1": "Iris germanica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Iris germanica\"}"
+  },
+  "067.Bearded_Iris/067.Bearded_Iris_image_05956.jpg": {
+    "guessed_classnames": {
+      "1": "Iris germanica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Iris germanica\"}"
+  },
+  "068.Windflower/068.Windflower_image_05962.jpg": {
+    "guessed_classnames": {
+      "1": "Wood Anemone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Wood Anemone\"\n}"
+  },
+  "068.Windflower/068.Windflower_image_05972.jpg": {
+    "guessed_classnames": {
+      "1": "Wood Anemone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Wood Anemone\"}"
+  },
+  "068.Windflower/068.Windflower_image_05983.jpg": {
+    "guessed_classnames": {
+      "1": "Wood Anemone"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Wood Anemone\"}"
+  },
+  "069.Tree_Poppy/069.Tree_Poppy_image_05291.jpg": {
+    "guessed_classnames": {
+      "1": "Matilija poppy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Matilija poppy\"}"
+  },
+  "069.Tree_Poppy/069.Tree_Poppy_image_05320.jpg": {
+    "guessed_classnames": {
+      "1": "Matilija poppy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Matilija poppy\"}"
+  },
+  "069.Tree_Poppy/069.Tree_Poppy_image_05330.jpg": {
+    "guessed_classnames": {
+      "1": "Matilija poppy"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Matilija poppy\"\n}"
+  },
+  "070.Gazania/070.Gazania_image_04515.jpg": {
+    "guessed_classnames": {
+      "1": "Gazania rigens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gazania rigens\"}"
+  },
+  "070.Gazania/070.Gazania_image_04524.jpg": {
+    "guessed_classnames": {
+      "1": "Gazania rigens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gazania rigens\"}"
+  },
+  "070.Gazania/070.Gazania_image_04538.jpg": {
+    "guessed_classnames": {
+      "1": "Gazania rigens"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Gazania rigens\"\n}"
+  },
+  "071.Azalea/071.Azalea_image_03561.jpg": {
+    "guessed_classnames": {
+      "1": "Azalea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Azalea\"}"
+  },
+  "071.Azalea/071.Azalea_image_03566.jpg": {
+    "guessed_classnames": {
+      "1": "Rhododendron"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Rhododendron\"}"
+  },
+  "071.Azalea/071.Azalea_image_03601.jpg": {
+    "guessed_classnames": {
+      "1": "Rhododendron calendulaceum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Rhododendron calendulaceum\"}"
+  },
+  "072.Water_Lily/072.Water_Lily_image_00274.jpg": {
+    "guessed_classnames": {
+      "1": "Nymphaea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nymphaea\"}"
+  },
+  "072.Water_Lily/072.Water_Lily_image_00304.jpg": {
+    "guessed_classnames": {
+      "1": "Nymphaea odorata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nymphaea odorata\"}"
+  },
+  "072.Water_Lily/072.Water_Lily_image_00366.jpg": {
+    "guessed_classnames": {
+      "1": "Nymphaea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nymphaea\"}"
+  },
+  "073.Rose/073.Rose_image_01147.jpg": {
+    "guessed_classnames": {
+      "1": "Rosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Rosa\"}"
+  },
+  "073.Rose/073.Rose_image_01152.jpg": {
+    "guessed_classnames": {
+      "1": "Rosa 'Iceberg'"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Rosa 'Iceberg'\"}"
+  },
+  "073.Rose/073.Rose_image_01221.jpg": {
+    "guessed_classnames": {
+      "1": "Rosa"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Rosa\"}"
+  },
+  "074.Thorn_Apple/074.Thorn_Apple_image_02158.jpg": {
+    "guessed_classnames": {
+      "1": "Moonflower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Moonflower\"}"
+  },
+  "074.Thorn_Apple/074.Thorn_Apple_image_02183.jpg": {
+    "guessed_classnames": {
+      "1": "Datura wrightii"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Datura wrightii\"}"
+  },
+  "074.Thorn_Apple/074.Thorn_Apple_image_02185.jpg": {
+    "guessed_classnames": {
+      "1": "Thorn Apple"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Thorn Apple\"}"
+  },
+  "075.Morning_Glory/075.Morning_Glory_image_02477.jpg": {
+    "guessed_classnames": {
+      "1": "Ipomoea obscura"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ipomoea obscura\"}"
+  },
+  "075.Morning_Glory/075.Morning_Glory_image_02492.jpg": {
+    "guessed_classnames": {
+      "1": "Morning Glory"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Morning Glory\"}"
+  },
+  "075.Morning_Glory/075.Morning_Glory_image_02521.jpg": {
+    "guessed_classnames": {
+      "1": "Morning Glory"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Morning Glory\"}"
+  },
+  "076.Passion_Flower/076.Passion_Flower_image_00055.jpg": {
+    "guessed_classnames": {
+      "1": "Passionflower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Passionflower\"}"
+  },
+  "076.Passion_Flower/076.Passion_Flower_image_00079.jpg": {
+    "guessed_classnames": {
+      "1": "Passiflora edulis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Passiflora edulis\"}"
+  },
+  "076.Passion_Flower/076.Passion_Flower_image_00216.jpg": {
+    "guessed_classnames": {
+      "1": "Passiflora caerulea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Passiflora caerulea\"}"
+  },
+  "077.Lotus/077.Lotus_image_01847.jpg": {
+    "guessed_classnames": {
+      "1": "Nelumbo nucifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nelumbo nucifera\"}"
+  },
+  "077.Lotus/077.Lotus_image_01852.jpg": {
+    "guessed_classnames": {
+      "1": "Nelumbo nucifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nelumbo nucifera\"}"
+  },
+  "077.Lotus/077.Lotus_image_01907.jpg": {
+    "guessed_classnames": {
+      "1": "Nelumbo nucifera"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nelumbo nucifera\"}"
+  },
+  "078.Toad_Lily/078.Toad_Lily_image_06696.jpg": {
+    "guessed_classnames": {
+      "1": "Tricyrtis hirta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tricyrtis hirta\"}"
+  },
+  "078.Toad_Lily/078.Toad_Lily_image_06700.jpg": {
+    "guessed_classnames": {
+      "1": "Tricyrtis hirta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Tricyrtis hirta\"}"
+  },
+  "078.Toad_Lily/078.Toad_Lily_image_06719.jpg": {
+    "guessed_classnames": {
+      "1": "Tricyrtis hirta"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tricyrtis hirta\"}"
+  },
+  "079.Anthurium/079.Anthurium_image_01988.jpg": {
+    "guessed_classnames": {
+      "1": "Anthurium andraeanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n    \"class_name\": \"Anthurium andraeanum\"\n}"
+  },
+  "079.Anthurium/079.Anthurium_image_01997.jpg": {
+    "guessed_classnames": {
+      "1": "Anthurium andraeanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Anthurium andraeanum\"}"
+  },
+  "079.Anthurium/079.Anthurium_image_02055.jpg": {
+    "guessed_classnames": {
+      "1": "Anthurium andraeanum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Anthurium andraeanum\"\n}"
+  },
+  "080.Frangipani/080.Frangipani_image_00839.jpg": {
+    "guessed_classnames": {
+      "1": "Plumeria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Plumeria\"}"
+  },
+  "080.Frangipani/080.Frangipani_image_00911.jpg": {
+    "guessed_classnames": {
+      "1": "Plumeria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Plumeria\"}"
+  },
+  "080.Frangipani/080.Frangipani_image_00945.jpg": {
+    "guessed_classnames": {
+      "1": "Plumeria"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Plumeria\"}"
+  },
+  "081.Clematis/081.Clematis_image_01587.jpg": {
+    "guessed_classnames": {
+      "1": "Clematis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Clematis\"}"
+  },
+  "081.Clematis/081.Clematis_image_01654.jpg": {
+    "guessed_classnames": {
+      "1": "Clematis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Clematis\"}"
+  },
+  "081.Clematis/081.Clematis_image_01688.jpg": {
+    "guessed_classnames": {
+      "1": "Clematis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Clematis\"}"
+  },
+  "082.Hibiscus/082.Hibiscus_image_01759.jpg": {
+    "guessed_classnames": {
+      "1": "Hibiscus rosa-sinensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hibiscus rosa-sinensis\"}"
+  },
+  "082.Hibiscus/082.Hibiscus_image_01781.jpg": {
+    "guessed_classnames": {
+      "1": "Hibiscus rosa-sinensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hibiscus rosa-sinensis\"}"
+  },
+  "082.Hibiscus/082.Hibiscus_image_01789.jpg": {
+    "guessed_classnames": {
+      "1": "Hibiscus rosa-sinensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hibiscus rosa-sinensis\"}"
+  },
+  "083.Columbine/083.Columbine_image_02600.jpg": {
+    "guessed_classnames": {
+      "1": "Columbine"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Columbine\"}"
+  },
+  "083.Columbine/083.Columbine_image_02630.jpg": {
+    "guessed_classnames": {
+      "1": "Aquilegia canadensis"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Aquilegia canadensis\"}"
+  },
+  "083.Columbine/083.Columbine_image_02634.jpg": {
+    "guessed_classnames": {
+      "1": "Aquilegia vulgaris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Aquilegia vulgaris\"}"
+  },
+  "084.Desert_Rose/084.Desert_Rose_image_04770.jpg": {
+    "guessed_classnames": {
+      "1": "Adenium obesum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Adenium obesum\"}"
+  },
+  "084.Desert_Rose/084.Desert_Rose_image_04797.jpg": {
+    "guessed_classnames": {
+      "1": "Adenium obesum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Adenium obesum\"}"
+  },
+  "084.Desert_Rose/084.Desert_Rose_image_04806.jpg": {
+    "guessed_classnames": {
+      "1": "Adenium obesum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Adenium obesum\"}"
+  },
+  "085.Tree_Mallow/085.Tree_Mallow_image_02873.jpg": {
+    "guessed_classnames": {
+      "1": "Hollyhock"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hollyhock\"}"
+  },
+  "085.Tree_Mallow/085.Tree_Mallow_image_02879.jpg": {
+    "guessed_classnames": {
+      "1": "Malva sylvestris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Malva sylvestris\"}"
+  },
+  "085.Tree_Mallow/085.Tree_Mallow_image_02894.jpg": {
+    "guessed_classnames": {
+      "1": "Malva sylvestris"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Malva sylvestris\"}"
+  },
+  "086.Magnolia/086.Magnolia_image_05472.jpg": {
+    "guessed_classnames": {
+      "1": "Magnolia denudata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Magnolia denudata\"}"
+  },
+  "086.Magnolia/086.Magnolia_image_05484.jpg": {
+    "guessed_classnames": {
+      "1": "Magnolia stellata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Magnolia stellata\"}"
+  },
+  "086.Magnolia/086.Magnolia_image_05506.jpg": {
+    "guessed_classnames": {
+      "1": "Magnolia stellata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Magnolia stellata\"}"
+  },
+  "087.Cyclamen_/087.Cyclamen__image_00495.jpg": {
+    "guessed_classnames": {
+      "1": "Cyclamen persicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cyclamen persicum\"}"
+  },
+  "087.Cyclamen_/087.Cyclamen__image_00549.jpg": {
+    "guessed_classnames": {
+      "1": "Cyclamen persicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cyclamen persicum\"}"
+  },
+  "087.Cyclamen_/087.Cyclamen__image_00570.jpg": {
+    "guessed_classnames": {
+      "1": "Cyclamen persicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Cyclamen persicum\"}"
+  },
+  "088.Watercress/088.Watercress_image_00628.jpg": {
+    "guessed_classnames": {
+      "1": "Nasturtium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nasturtium\"}"
+  },
+  "088.Watercress/088.Watercress_image_00665.jpg": {
+    "guessed_classnames": {
+      "1": "Nasturtium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Nasturtium\"}"
+  },
+  "088.Watercress/088.Watercress_image_00706.jpg": {
+    "guessed_classnames": {
+      "1": "Nasturtium"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Nasturtium\"}"
+  },
+  "089.Canna_Lily/089.Canna_Lily_image_04418.jpg": {
+    "guessed_classnames": {
+      "1": "Canna indica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Canna indica\"}"
+  },
+  "089.Canna_Lily/089.Canna_Lily_image_04429.jpg": {
+    "guessed_classnames": {
+      "1": "Canna indica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Canna indica\"\n}"
+  },
+  "089.Canna_Lily/089.Canna_Lily_image_04475.jpg": {
+    "guessed_classnames": {
+      "1": "Canna indica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Canna indica\"}"
+  },
+  "090.Hippeastrum_/090.Hippeastrum__image_04846.jpg": {
+    "guessed_classnames": {
+      "1": "Hippeastrum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hippeastrum\"\n}"
+  },
+  "090.Hippeastrum_/090.Hippeastrum__image_04847.jpg": {
+    "guessed_classnames": {
+      "1": "Hippeastrum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Hippeastrum\"\n}"
+  },
+  "090.Hippeastrum_/090.Hippeastrum__image_04851.jpg": {
+    "guessed_classnames": {
+      "1": "Hippeastrum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Hippeastrum\"}"
+  },
+  "091.Bee_Balm/091.Bee_Balm_image_03048.jpg": {
+    "guessed_classnames": {
+      "1": "Monarda didyma"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Monarda didyma\"}"
+  },
+  "091.Bee_Balm/091.Bee_Balm_image_03058.jpg": {
+    "guessed_classnames": {
+      "1": "Monarda didyma"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Monarda didyma\"}"
+  },
+  "091.Bee_Balm/091.Bee_Balm_image_03086.jpg": {
+    "guessed_classnames": {
+      "1": "Monarda didyma"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Monarda didyma\"}"
+  },
+  "092.Ball_Moss/092.Ball_Moss_image_06013.jpg": {
+    "guessed_classnames": {
+      "1": "Neoregelia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Neoregelia\"\n}"
+  },
+  "092.Ball_Moss/092.Ball_Moss_image_06033.jpg": {
+    "guessed_classnames": {
+      "1": "Neoregelia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Neoregelia\"}"
+  },
+  "092.Ball_Moss/092.Ball_Moss_image_08115.jpg": {
+    "guessed_classnames": {
+      "1": "Tillandsia cyanea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Tillandsia cyanea\"}"
+  },
+  "093.Foxglove/093.Foxglove_image_07307.jpg": {
+    "guessed_classnames": {
+      "1": "Digitalis purpurea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Digitalis purpurea\"\n}"
+  },
+  "093.Foxglove/093.Foxglove_image_07325.jpg": {
+    "guessed_classnames": {
+      "1": "Digitalis purpurea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Digitalis purpurea\"}"
+  },
+  "093.Foxglove/093.Foxglove_image_07386.jpg": {
+    "guessed_classnames": {
+      "1": "Digitalis purpurea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Digitalis purpurea\"\n}"
+  },
+  "094.Bougainvillea/094.Bougainvillea_image_07491.jpg": {
+    "guessed_classnames": {
+      "1": "Bougainvillea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Bougainvillea\"\n}"
+  },
+  "094.Bougainvillea/094.Bougainvillea_image_07494.jpg": {
+    "guessed_classnames": {
+      "1": "Bougainvillea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bougainvillea\"}"
+  },
+  "094.Bougainvillea/094.Bougainvillea_image_07564.jpg": {
+    "guessed_classnames": {
+      "1": "Bougainvillea"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Bougainvillea\"}"
+  },
+  "095.Camellia/095.Camellia_image_07600.jpg": {
+    "guessed_classnames": {
+      "1": "Camellia japonica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Camellia japonica\"}"
+  },
+  "095.Camellia/095.Camellia_image_07617.jpg": {
+    "guessed_classnames": {
+      "1": "Camellia japonica"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Camellia japonica\"}"
+  },
+  "095.Camellia/095.Camellia_image_07674.jpg": {
+    "guessed_classnames": {
+      "1": "Abutilon hybridum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Abutilon hybridum\"}"
+  },
+  "096.Mallow/096.Mallow_image_07711.jpg": {
+    "guessed_classnames": {
+      "1": "Abutilon hybridum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Abutilon hybridum\"}"
+  },
+  "096.Mallow/096.Mallow_image_07731.jpg": {
+    "guessed_classnames": {
+      "1": "Abutilon hybridum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Abutilon hybridum\"}"
+  },
+  "096.Mallow/096.Mallow_image_07748.jpg": {
+    "guessed_classnames": {
+      "1": "Abutilon megapotamicum"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Abutilon megapotamicum\"\n}"
+  },
+  "097.Mexican_Petunia/097.Mexican_Petunia_image_07802.jpg": {
+    "guessed_classnames": {
+      "1": "Ruellia simplex"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Ruellia simplex\"}"
+  },
+  "097.Mexican_Petunia/097.Mexican_Petunia_image_07803.jpg": {
+    "guessed_classnames": {
+      "1": "Petunia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Petunia\"\n}"
+  },
+  "097.Mexican_Petunia/097.Mexican_Petunia_image_07804.jpg": {
+    "guessed_classnames": {
+      "1": "Petunia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Petunia\"}"
+  },
+  "098.Bromelia/098.Bromelia_image_07833.jpg": {
+    "guessed_classnames": {
+      "1": "Neoregelia"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Neoregelia\"}"
+  },
+  "098.Bromelia/098.Bromelia_image_07835.jpg": {
+    "guessed_classnames": {
+      "1": "Guzmania lingulata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Guzmania lingulata\"}"
+  },
+  "098.Bromelia/098.Bromelia_image_07857.jpg": {
+    "guessed_classnames": {
+      "1": "Guzmania lingulata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Guzmania lingulata\"}"
+  },
+  "099.Blanket_Flower/099.Blanket_Flower_image_07908.jpg": {
+    "guessed_classnames": {
+      "1": "Gaillardia aristata"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gaillardia aristata\"}"
+  },
+  "099.Blanket_Flower/099.Blanket_Flower_image_07928.jpg": {
+    "guessed_classnames": {
+      "1": "Blanket Flower"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\n  \"class_name\": \"Blanket Flower\"\n}"
+  },
+  "099.Blanket_Flower/099.Blanket_Flower_image_07932.jpg": {
+    "guessed_classnames": {
+      "1": "Gaillardia pulchella"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Gaillardia pulchella\"}"
+  },
+  "100.Trumpet_Creeper/100.Trumpet_Creeper_image_07952.jpg": {
+    "guessed_classnames": {
+      "1": "Trumpetbush"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trumpetbush\"}"
+  },
+  "100.Trumpet_Creeper/100.Trumpet_Creeper_image_07991.jpg": {
+    "guessed_classnames": {
+      "1": "Trumpet creeper"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Trumpet creeper\"}"
+  },
+  "100.Trumpet_Creeper/100.Trumpet_Creeper_image_07999.jpg": {
+    "guessed_classnames": {
+      "1": "Trumpetbush"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\":\"Trumpetbush\"}"
+  },
+  "101.Blackberry_Lily/101.Blackberry_Lily_image_08003.jpg": {
+    "guessed_classnames": {
+      "1": "Blackberry Lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Blackberry Lily\"}"
+  },
+  "101.Blackberry_Lily/101.Blackberry_Lily_image_08018.jpg": {
+    "guessed_classnames": {
+      "1": "Blackberry Lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Blackberry Lily\"}"
+  },
+  "101.Blackberry_Lily/101.Blackberry_Lily_image_08042.jpg": {
+    "guessed_classnames": {
+      "1": "Blackberry lily"
+    },
+    "model_main_success": true,
+    "model_service_success": true,
+    "model_main_response": "{\"class_name\": \"Blackberry lily\"}"
+  }
+}

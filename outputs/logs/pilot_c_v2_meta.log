@@ -1,0 +1,70 @@
+pets: 3 meta requests with 9 images each
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/11 after 10s: HTTP Error 429: Too Many Requests
+  multi_1 animal / species / zoologist
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/11 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/11 after 15s: HTTP Error 429: Too Many Requests
+  retry 4/11 after 20s: HTTP Error 429: Too Many Requests
+  retry 5/11 after 25s: HTTP Error 429: Too Many Requests
+  retry 6/11 after 30s: HTTP Error 429: Too Many Requests
+  multi_2 animal / species / zoologist
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/11 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/11 after 15s: HTTP Error 429: Too Many Requests
+  retry 4/11 after 20s: HTTP Error 429: Too Many Requests
+  retry 5/11 after 25s: HTTP Error 429: Too Many Requests
+  retry 6/11 after 30s: HTTP Error 429: Too Many Requests
+  retry 7/11 after 35s: HTTP Error 429: Too Many Requests
+  retry 8/11 after 40s: HTTP Error 429: Too Many Requests
+  retry 9/11 after 45s: HTTP Error 429: Too Many Requests
+  retry 10/11 after 50s: HTTP Error 429: Too Many Requests
+  multi_3 animal / species / zoologist
+  pets: chosen ('animal', 'species'), same as v1: True
+birds: 3 meta requests with 9 images each
+  retry 1/11 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/11 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/11 after 15s: HTTP Error 429: Too Many Requests
+  retry 4/11 after 20s: HTTP Error 429: Too Many Requests
+  retry 5/11 after 25s: HTTP Error 429: Too Many Requests
+  retry 6/11 after 30s: HTTP Error 429: Too Many Requests
+  retry 7/11 after 35s: HTTP Error 429: Too Many Requests
+  retry 8/11 after 40s: HTTP Error 429: Too Many Requests
+  retry 9/11 after 45s: HTTP Error 429: Too Many Requests
+  retry 10/11 after 50s: HTTP Error 429: Too Many Requests
+  retry 11/11 after 55s: HTTP Error 429: Too Many Requests
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\Nexus\scripts\pilot_c_v2.py", line 537, in <module>
+    main()
+  File "C:\Users\Admin\Desktop\Nexus\scripts\pilot_c_v2.py", line 532, in main
+    {'plan': plan, 'offline': offline, 'meta': meta, 'main': main_stage, 'import': import_stage,
+  File "C:\Users\Admin\Desktop\Nexus\scripts\pilot_c_v2.py", line 325, in meta
+    response = call([{'role': 'user', 'content': content}])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\Nexus\scripts\pilot_c_v2.py", line 306, in <lambda>
+    return image_part, (lambda messages: with_retry(messages, key, args))
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\Nexus\scripts\send_vlm_openrouter.py", line 64, in with_retry
+    return post(messages, key, args.timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\Nexus\scripts\send_vlm_openrouter.py", line 52, in post
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\new\Downloads_TopoCons\runtime\python312\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\new\Downloads_TopoCons\runtime\python312\Lib\urllib\request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\new\Downloads_TopoCons\runtime\python312\Lib\urllib\request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\new\Downloads_TopoCons\runtime\python312\Lib\urllib\request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\new\Downloads_TopoCons\runtime\python312\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\new\Downloads_TopoCons\runtime\python312\Lib\urllib\request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too Many Requests

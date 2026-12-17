@@ -1,0 +1,11 @@
+{
+  "latin": {
+    "exact_top1_accuracy": 34.690173710137415,
+    "cACC": 39.30515945035001
+  },
+  "english_else_latin": {
+    "exact_top1_accuracy": 33.31604874254602,
+    "cACC": 36.401348198081415
+  },
+  "species_with_english_name": 93
+}

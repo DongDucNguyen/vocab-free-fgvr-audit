@@ -1,0 +1,11 @@
+{
+  "source": "datasets\\vn_medicinal\\raw_meta\\merged_species_with_gbif_metadata.csv",
+  "source_sha256": "4ab9d595389d491aeffcdf9e151597cecec207ab1d8b583c46c1840c9b51dc02",
+  "species": 3892,
+  "with_english_name": 1684,
+  "with_latin_synonyms": 3490,
+  "mean_vietnamese_names": 2.3106372045220964,
+  "mean_latin_synonyms": 13.859198355601233,
+  "families": 286,
+  "genera": 1604
+}

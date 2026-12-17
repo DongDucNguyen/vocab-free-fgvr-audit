@@ -1,0 +1,15 @@
+{
+  "latin": {
+    "exact_top1_accuracy": 21.760978807078875,
+    "cACC": 26.480227223071886
+  },
+  "english_else_latin": {
+    "exact_top1_accuracy": 14.048503386497707,
+    "cACC": 22.350884859078
+  },
+  "vietnamese_first": {
+    "exact_top1_accuracy": 1.551234433034739,
+    "cACC": 7.450294953026
+  },
+  "species_with_english_name": 67
+}

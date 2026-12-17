@@ -1,0 +1,120 @@
+{
+  "method": "Semantic audit of the fresh Qwen2.5-VL names (Pilot A, OpenRouter run of 06/12/2026).\n\nSame categories and labeler as scripts/audit_published_names.py (Claude, names only, not\nimages; must be spot-checked by a person before publication):\n  dung, dong_nghia, rong_hon, sai, chua_ro.\nOrder of rules for each discovery image:\n  1. exact match after lower-casing and dropping non-alphanumerics -> dung\n  2. same after also dropping a possessive \"'s\" and a trailing generic word\n     (cat/dog/duck/bird/kitten) -> dung (formatting only)\n  3. explicit label in FRESH_PETS / FRESH_BIRDS below, then in the published-name tables\n     (matched on normalized strings; the published Birds catch-all \"sai\" is NOT reused)\n  4. anything left raises an error, so every pair has been looked at.\nReads outputs/imported/<dataset>/<tag>/records.json and the run's manifest; writes\noutputs/audit/<dataset>_<tag>_name_audit_v1.csv and fresh_name_audit_v1_summary.json/_tables.md.",
+  "labeler": "Claude (AI), names only, needs human spot-check",
+  "runs": {
+    "pets/fresh": {
+      "images": 111,
+      "records_sha256": "cf98a1ea97d59c5b0a872e113ff3941188a1270d7181e31544d0af7d0f82019f",
+      "output": "outputs\\audit\\pets_fresh_name_audit_v1.csv",
+      "categories": {
+        "dung": {
+          "images": 75,
+          "percent": 67.56756756756756,
+          "mean_sbert_cosine": 0.9500771697362264
+        },
+        "dong_nghia": {
+          "images": 0,
+          "percent": 0.0,
+          "mean_sbert_cosine": null
+        },
+        "rong_hon": {
+          "images": 13,
+          "percent": 11.711711711711711,
+          "mean_sbert_cosine": 0.27916545879382354
+        },
+        "sai": {
+          "images": 22,
+          "percent": 19.81981981981982,
+          "mean_sbert_cosine": 0.5204098393971269
+        },
+        "chua_ro": {
+          "images": 1,
+          "percent": 0.9009009009009009,
+          "mean_sbert_cosine": 0.9336389899253845
+        }
+      },
+      "strict_correct_percent": 67.56756756756756,
+      "correct_or_synonym_percent": 67.56756756756756,
+      "exact_normalized_match_percent": 54.054054054054056,
+      "mean_sbert_cosine_all": 0.786191891891892,
+      "nonexistent_name_images": 0,
+      "distinct_names": 50
+    },
+    "pets/fresh_meta_upstream": {
+      "images": 111,
+      "records_sha256": "61034daf4f06b3f5ae6f0a5a928bbb3da056c0e46a635bf39a9df46f013e5368",
+      "output": "outputs\\audit\\pets_fresh_meta_upstream_name_audit_v1.csv",
+      "categories": {
+        "dung": {
+          "images": 88,
+          "percent": 79.27927927927928,
+          "mean_sbert_cosine": 0.9742865399880842
+        },
+        "dong_nghia": {
+          "images": 0,
+          "percent": 0.0,
+          "mean_sbert_cosine": null
+        },
+        "rong_hon": {
+          "images": 1,
+          "percent": 0.9009009009009009,
+          "mean_sbert_cosine": 0.09894604235887527
+        },
+        "sai": {
+          "images": 22,
+          "percent": 19.81981981981982,
+          "mean_sbert_cosine": 0.48933582549745386
+        },
+        "chua_ro": {
+          "images": 0,
+          "percent": 0.0,
+          "mean_sbert_cosine": null
+        }
+      },
+      "strict_correct_percent": 79.27927927927928,
+      "correct_or_synonym_percent": 79.27927927927928,
+      "exact_normalized_match_percent": 72.07207207207207,
+      "mean_sbert_cosine_all": 0.8702828828828827,
+      "nonexistent_name_images": 0,
+      "distinct_names": 48
+    },
+    "birds/fresh": {
+      "images": 600,
+      "records_sha256": "99fecd7918ad3530047c8b75d2166788a0ec9a3271fa122c59f555051a9c22f1",
+      "output": "outputs\\audit\\birds_fresh_name_audit_v1.csv",
+      "categories": {
+        "dung": {
+          "images": 309,
+          "percent": 51.5,
+          "mean_sbert_cosine": 0.9941656819053453
+        },
+        "dong_nghia": {
+          "images": 26,
+          "percent": 4.333333333333333,
+          "mean_sbert_cosine": 0.7635610648072683
+        },
+        "rong_hon": {
+          "images": 7,
+          "percent": 1.1666666666666667,
+          "mean_sbert_cosine": 0.7862694263458252
+        },
+        "sai": {
+          "images": 250,
+          "percent": 41.666666666666664,
+          "mean_sbert_cosine": 0.5866548614799977
+        },
+        "chua_ro": {
+          "images": 8,
+          "percent": 1.3333333333333333,
+          "mean_sbert_cosine": 0.6978144999593496
+        }
+      },
+      "strict_correct_percent": 51.5,
+      "correct_or_synonym_percent": 55.833333333333336,
+      "exact_normalized_match_percent": 48.833333333333336,
+      "mean_sbert_cosine_all": 0.8080006666666666,
+      "nonexistent_name_images": 1,
+      "distinct_names": 244
+    }
+  }
+}

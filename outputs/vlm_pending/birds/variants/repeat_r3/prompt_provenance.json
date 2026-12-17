@@ -1,0 +1,6 @@
+{
+  "original_main_prompt": "What is the exact bird species in the provided image?",
+  "effective_main_prompt": "What is the exact bird species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+  "meta_sha256": "c45a6ce855cee384f209f7ec50a425a6d0e03ae34163eb42de7a70f670e29781",
+  "variant": "repeat_r3"
+}

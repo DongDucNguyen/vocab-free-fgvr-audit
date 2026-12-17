@@ -1,0 +1,1242 @@
+{
+  "pilot_c_pets/Abyssinian_126": {
+    "raw_text": "{\n    \"class_name\": \" Abyssinian\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 333,
+      "completion_tokens": 13,
+      "total_tokens": 346,
+      "cost": 0.0002794,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002794,
+        "upstream_inference_prompt_cost": 0.0002664,
+        "upstream_inference_completions_cost": 1.3e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550763-YKQ8lYulJVZYEfX7YDW8",
+    "seconds": 1.2185497283935547,
+    "sent_at_unix": 1796550763.3864608
+  },
+  "pilot_c_pets/Abyssinian_148": {
+    "raw_text": "{\n    \"class_name\": \"Abyssinian\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 14,
+      "total_tokens": 311,
+      "cost": 0.0002324,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002324,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1.4e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550765-AOkKZplEpdGjbEIiHu9y",
+    "seconds": 1.4752426147460938,
+    "sent_at_unix": 1796550764.6070116
+  },
+  "pilot_c_pets/Abyssinian_150": {
+    "raw_text": "{}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 2,
+      "total_tokens": 299,
+      "cost": 0.0002204,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002204,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 2e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550766-d2N53KfJypoHHqDhhuWc",
+    "seconds": 0.9208896160125732,
+    "sent_at_unix": 1796550766.083254
+  },
+  "pilot_c_pets/Bengal_153": {
+    "raw_text": "{}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 2,
+      "total_tokens": 153,
+      "cost": 0.0001036,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001036,
+        "upstream_inference_prompt_cost": 0.0001016,
+        "upstream_inference_completions_cost": 2e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550767-j3pjZEjvh7gDEVwMMds6",
+    "seconds": 0.7873055934906006,
+    "sent_at_unix": 1796550767.0051441
+  },
+  "pilot_c_pets/Bengal_180": {
+    "raw_text": "{}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 2,
+      "total_tokens": 153,
+      "cost": 0.0001036,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001036,
+        "upstream_inference_prompt_cost": 0.0001016,
+        "upstream_inference_completions_cost": 2e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550768-if23CafYpBN4RBfd2Cu8",
+    "seconds": 0.7114524841308594,
+    "sent_at_unix": 1796550767.7934492
+  },
+  "pilot_c_pets/Bombay_179": {
+    "raw_text": "{\n    \"class_name\": \"Not a dog\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 333,
+      "completion_tokens": 13,
+      "total_tokens": 346,
+      "cost": 0.0002602,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002602,
+        "upstream_inference_prompt_cost": 0.0002472,
+        "upstream_inference_completions_cost": 1.3e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550769-BLB4HM3HdIqerjraTTf2",
+    "seconds": 1.136380910873413,
+    "sent_at_unix": 1796550768.5067616
+  },
+  "pilot_c_pets/Egyptian_Mau_110": {
+    "raw_text": "{}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 126,
+      "completion_tokens": 2,
+      "total_tokens": 128,
+      "cost": 8.36e-05,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 8.36e-05,
+        "upstream_inference_prompt_cost": 8.16e-05,
+        "upstream_inference_completions_cost": 2e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550770-24ElOataLaT8eyOrfu4Z",
+    "seconds": 0.712876558303833,
+    "sent_at_unix": 1796550769.6441426
+  },
+  "pilot_c_pets/Egyptian_Mau_126": {
+    "raw_text": "{\n    \"class_name\": \"Not a dog\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 217,
+      "completion_tokens": 13,
+      "total_tokens": 230,
+      "cost": 0.0001674,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001674,
+        "upstream_inference_prompt_cost": 0.0001544,
+        "upstream_inference_completions_cost": 1.3e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550770-AN7ovdQrb7uVnPRhXLiK",
+    "seconds": 1.4520483016967773,
+    "sent_at_unix": 1796550770.3580196
+  },
+  "pilot_c_pets/Ragdoll_130": {
+    "raw_text": "{\n    \"class_name\": \"cat\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 11,
+      "total_tokens": 290,
+      "cost": 0.000215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000215,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550772-bGw30cRx7MXqfyMrF08C",
+    "seconds": 1.5144119262695312,
+    "sent_at_unix": 1796550771.812074
+  },
+  "pilot_c_pets/Russian_Blue_140": {
+    "raw_text": "{}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 2,
+      "total_tokens": 281,
+      "cost": 0.000206,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000206,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 2e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550773-Nxyw6srbqbddEIP72UB6",
+    "seconds": 0.9385097026824951,
+    "sent_at_unix": 1796550773.3274858
+  },
+  "pilot_c_pets/Siamese_104": {
+    "raw_text": "{}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 315,
+      "completion_tokens": 2,
+      "total_tokens": 317,
+      "cost": 0.0002348,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002348,
+        "upstream_inference_prompt_cost": 0.0002328,
+        "upstream_inference_completions_cost": 2e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550774-isJ4q0MEw9c0tzfnmU3g",
+    "seconds": 1.0735363960266113,
+    "sent_at_unix": 1796550774.2679958
+  },
+  "pilot_c_pets/Sphynx_169": {
+    "raw_text": "{\n    \"class_name\": \"Sphynx\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 14,
+      "total_tokens": 293,
+      "cost": 0.000218,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000218,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.4e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550775-OcUBKpaJ3zzvUT56wMBW",
+    "seconds": 1.0546996593475342,
+    "sent_at_unix": 1796550775.3435318
+  },
+  "pilot_c_pets/american_bulldog_10": {
+    "raw_text": "{\"class_name\":\"American Bulldog\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 9,
+      "total_tokens": 288,
+      "cost": 0.000213,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000213,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 9e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550782-Tcx4hVQgGAToYR9DnEuc",
+    "seconds": 1.0851943492889404,
+    "sent_at_unix": 1796550781.9330506
+  },
+  "pilot_c_pets/american_bulldog_172": {
+    "raw_text": "\n{\"class_name\":\"American Bulldog\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 10,
+      "total_tokens": 307,
+      "cost": 0.0002284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002284,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550783-rWtLKzsAY6UoxBIBZcQt",
+    "seconds": 1.5323140621185303,
+    "sent_at_unix": 1796550783.02075
+  },
+  "pilot_c_pets/american_bulldog_201": {
+    "raw_text": "{\"class_name\":\"American Bulldog\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 9,
+      "total_tokens": 288,
+      "cost": 0.000213,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000213,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 9e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550785-haxgALUvYvyHAnukftJs",
+    "seconds": 1.579035997390747,
+    "sent_at_unix": 1796550784.555074
+  },
+  "pilot_c_pets/american_pit_bull_terrier_115": {
+    "raw_text": "{\n  \"class_name\": \"American Staffordshire Terrier\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 140,
+      "completion_tokens": 15,
+      "total_tokens": 155,
+      "cost": 0.0001078,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001078,
+        "upstream_inference_prompt_cost": 9.28e-05,
+        "upstream_inference_completions_cost": 1.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550786-4qWyHm7tkj08eK7AFN9g",
+    "seconds": 1.5867607593536377,
+    "sent_at_unix": 1796550786.1351109
+  },
+  "pilot_c_pets/american_pit_bull_terrier_118": {
+    "raw_text": "{\"class_name\":\"American Staffordshire Terrier\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 140,
+      "completion_tokens": 11,
+      "total_tokens": 151,
+      "cost": 0.0001038,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001038,
+        "upstream_inference_prompt_cost": 9.28e-05,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550793-36Z2cH2Gtj6EFA0oCu7E",
+    "seconds": 0.8634889125823975,
+    "sent_at_unix": 1796550793.1164498
+  },
+  "pilot_c_pets/american_pit_bull_terrier_133": {
+    "raw_text": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 15,
+      "total_tokens": 166,
+      "cost": 0.0001166,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001166,
+        "upstream_inference_prompt_cost": 0.0001016,
+        "upstream_inference_completions_cost": 1.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550794-vjv94yKficObzmXF8XyQ",
+    "seconds": 2.024977445602417,
+    "sent_at_unix": 1796550793.980931
+  },
+  "pilot_c_pets/american_pit_bull_terrier_136": {
+    "raw_text": "{\"class_name\":\"American Staffordshire Terrier\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 11,
+      "total_tokens": 162,
+      "cost": 0.0001126,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001126,
+        "upstream_inference_prompt_cost": 0.0001016,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550796-iIH7acFF7RXwn6zc5ZtV",
+    "seconds": 1.151412010192871,
+    "sent_at_unix": 1796550796.0069082
+  },
+  "pilot_c_pets/american_pit_bull_terrier_139": {
+    "raw_text": "{\n    \"class_name\": \"American Bulldog\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 13,
+      "total_tokens": 164,
+      "cost": 0.0001146,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001146,
+        "upstream_inference_prompt_cost": 0.0001016,
+        "upstream_inference_completions_cost": 1.3e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550797-UVNdBtF4SdZDAa6vZZVw",
+    "seconds": 0.9743936061859131,
+    "sent_at_unix": 1796550797.1603205
+  },
+  "pilot_c_pets/american_pit_bull_terrier_151": {
+    "raw_text": "{\n  \"class_name\": \"American Staffordshire Terrier\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 173,
+      "completion_tokens": 15,
+      "total_tokens": 188,
+      "cost": 0.0001342,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001342,
+        "upstream_inference_prompt_cost": 0.0001192,
+        "upstream_inference_completions_cost": 1.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550798-KHaTGj2f8BgO0GNCnkAJ",
+    "seconds": 1.096276044845581,
+    "sent_at_unix": 1796550798.13722
+  },
+  "pilot_c_pets/american_pit_bull_terrier_152": {
+    "raw_text": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 15,
+      "total_tokens": 166,
+      "cost": 0.0001166,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001166,
+        "upstream_inference_prompt_cost": 0.0001016,
+        "upstream_inference_completions_cost": 1.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550799-HSuZC8LkEVuUXxENUwpf",
+    "seconds": 0.8327653408050537,
+    "sent_at_unix": 1796550799.2354963
+  },
+  "pilot_c_pets/american_pit_bull_terrier_155": {
+    "raw_text": "{\n    \"class_name\": \"American Staffordshire Terrier\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 15,
+      "total_tokens": 166,
+      "cost": 0.0001166,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001166,
+        "upstream_inference_prompt_cost": 0.0001016,
+        "upstream_inference_completions_cost": 1.5e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550800-Uz6AjFCtB9Jg9eiFiGpm",
+    "seconds": 0.8230314254760742,
+    "sent_at_unix": 1796550800.069765
+  },
+  "pilot_c_pets/american_pit_bull_terrier_158": {
+    "raw_text": "{\"class_name\":\"American Bulldog\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 140,
+      "completion_tokens": 9,
+      "total_tokens": 149,
+      "cost": 0.0001018,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001018,
+        "upstream_inference_prompt_cost": 9.28e-05,
+        "upstream_inference_completions_cost": 9e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550801-fNAyNPMOwGRlLQjLvXFF",
+    "seconds": 0.817317008972168,
+    "sent_at_unix": 1796550800.8947973
+  },
+  "pilot_c_pets/american_pit_bull_terrier_190": {
+    "raw_text": "{\n    \"class_name\": \"English Setter\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 12,
+      "total_tokens": 163,
+      "cost": 0.0001136,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001136,
+        "upstream_inference_prompt_cost": 0.0001016,
+        "upstream_inference_completions_cost": 1.2e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550802-2oLYnrRlKNzGMlBb6BR4",
+    "seconds": 0.7125053405761719,
+    "sent_at_unix": 1796550801.7131143
+  },
+  "pilot_c_pets/basset_hound_129": {
+    "raw_text": "\n{\"class_name\":\"Basset Hound\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 11,
+      "total_tokens": 290,
+      "cost": 0.000215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000215,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550803-2HROjmQdXA4bXIUhLpf7",
+    "seconds": 1.3013150691986084,
+    "sent_at_unix": 1796550802.4276214
+  },
+  "pilot_c_pets/boxer_126": {
+    "raw_text": "{\"class_name\":\"Boxer\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 261,
+      "completion_tokens": 8,
+      "total_tokens": 269,
+      "cost": 0.0001976,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001976,
+        "upstream_inference_prompt_cost": 0.0001896,
+        "upstream_inference_completions_cost": 8e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550804-AMIvP92RaVPijMVt1qXo",
+    "seconds": 1.8264026641845703,
+    "sent_at_unix": 1796550803.7319367
+  },
+  "pilot_c_pets/great_pyrenees_103": {
+    "raw_text": "{\"class_name\":\"Golden Retriever\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 10,
+      "total_tokens": 307,
+      "cost": 0.0002284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002284,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550806-HH5Qjr9xkviyzLU6Rh3n",
+    "seconds": 1.49365234375,
+    "sent_at_unix": 1796550805.560341
+  },
+  "pilot_c_pets/japanese_chin_101": {
+    "raw_text": "{\n    \"class_name\": \"Japanese Chin\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 12,
+      "total_tokens": 291,
+      "cost": 0.000216,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000216,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.2e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550807-3wBMDb0ePWpSN91BvtNE",
+    "seconds": 1.0103495121002197,
+    "sent_at_unix": 1796550807.0561378
+  },
+  "pilot_c_pets/keeshond_118": {
+    "raw_text": "{\"class_name\":\"Keeshond\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 9,
+      "total_tokens": 288,
+      "cost": 0.000213,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000213,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 9e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550808-U7OXnsF58SSyHbGXBY1S",
+    "seconds": 0.9948849678039551,
+    "sent_at_unix": 1796550808.0684881
+  },
+  "pilot_c_pets/miniature_pinscher_126": {
+    "raw_text": "{\"class_name\":\"Dachshund\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 151,
+      "completion_tokens": 10,
+      "total_tokens": 161,
+      "cost": 0.0001116,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001116,
+        "upstream_inference_prompt_cost": 0.0001016,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550814-zhYo8kCz9pBe9VHZTQTb",
+    "seconds": 0.7677254676818848,
+    "sent_at_unix": 1796550814.4453738
+  },
+  "pilot_c_pets/pug_186": {
+    "raw_text": "{\"class_name\":\"Pug\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 162,
+      "completion_tokens": 8,
+      "total_tokens": 170,
+      "cost": 0.0001184,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0001184,
+        "upstream_inference_prompt_cost": 0.0001104,
+        "upstream_inference_completions_cost": 8e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550815-tRsWNfRIJ8srG2dFLVot",
+    "seconds": 0.8145418167114258,
+    "sent_at_unix": 1796550815.2140996
+  },
+  "pilot_c_pets/samoyed_153": {
+    "raw_text": "{\"class_name\":\"Samoyed\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 9,
+      "total_tokens": 306,
+      "cost": 0.0002274,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002274,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 9e-06
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550816-SUjMzp8SslEpdZ91NcrD",
+    "seconds": 0.8724498748779297,
+    "sent_at_unix": 1796550816.0306401
+  },
+  "pilot_c_pets/samoyed_157": {
+    "raw_text": "{\"class_name\": \"Samoyed\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 10,
+      "total_tokens": 289,
+      "cost": 0.000214,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000214,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550817-TiREVxLDpPZn2nVDK6WP",
+    "seconds": 1.1465301513671875,
+    "sent_at_unix": 1796550816.9064565
+  },
+  "pilot_c_pets/samoyed_180": {
+    "raw_text": "{\"class_name\": \"American Eskimo Dog\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 11,
+      "total_tokens": 290,
+      "cost": 0.000215,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000215,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1.1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550818-maz2jhBouFBnMEO4bvTX",
+    "seconds": 1.085526704788208,
+    "sent_at_unix": 1796550818.054991
+  },
+  "pilot_c_pets/scottish_terrier_113": {
+    "raw_text": "{\"class_name\":\"Scottish Terrier\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 10,
+      "total_tokens": 307,
+      "cost": 0.0002284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002284,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550819-vyK95bPY4IJdC84v6xT5",
+    "seconds": 1.4285030364990234,
+    "sent_at_unix": 1796550819.143023
+  },
+  "pilot_c_pets/shiba_inu_115": {
+    "raw_text": "{\"class_name\":\"Shiba Inu\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 10,
+      "total_tokens": 307,
+      "cost": 0.0002284,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002284,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550821-3fm1nIr9cI7V21lQECta",
+    "seconds": 1.3892555236816406,
+    "sent_at_unix": 1796550820.5735273
+  },
+  "pilot_c_pets/shiba_inu_161": {
+    "raw_text": "{\n    \"class_name\": \"Shiba Inu\"\n}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 297,
+      "completion_tokens": 14,
+      "total_tokens": 311,
+      "cost": 0.0002324,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0002324,
+        "upstream_inference_prompt_cost": 0.0002184,
+        "upstream_inference_completions_cost": 1.4e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550822-ingI0bKvrthuLd4tbwqN",
+    "seconds": 1.493481159210205,
+    "sent_at_unix": 1796550821.9657834
+  },
+  "pilot_c_pets/shiba_inu_178": {
+    "raw_text": "{\"class_name\":\"Shiba Inu\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 10,
+      "total_tokens": 289,
+      "cost": 0.000214,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000214,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550829-OSvbNyrQkNNwX2hU6iF2",
+    "seconds": 1.0679354667663574,
+    "sent_at_unix": 1796550829.114031
+  },
+  "pilot_c_pets/wheaten_terrier_102": {
+    "raw_text": "{\"class_name\": \"Labradoodle\"}",
+    "model": "qwen/qwen2.5-vl-72b-instruct",
+    "provider": "Parasail",
+    "usage": {
+      "prompt_tokens": 279,
+      "completion_tokens": 10,
+      "total_tokens": 289,
+      "cost": 0.000214,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 48,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.000214,
+        "upstream_inference_prompt_cost": 0.000204,
+        "upstream_inference_completions_cost": 1e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "request_id": "gen-1796550830-ihDiefBNGPALbQAPcN6z",
+    "seconds": 1.024961233139038,
+    "sent_at_unix": 1796550830.183966
+  }
+}

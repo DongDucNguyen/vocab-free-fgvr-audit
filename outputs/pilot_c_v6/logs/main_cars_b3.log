@@ -1,0 +1,83 @@
+cars_b3: 588 images, 0 saved, 588 to send
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 25/588; last '{"class_name":"Aston Martin V8 Vantage"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 50/588; last '{"class_name":"Audi 100"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 75/588; last '{"class_name": "Audi TT RS Plus"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 100/588; last '{\n  "class_name": "BMW M3"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 125/588; last '{"class_name":"Bentley Continental GT"}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  cars_b3 150/588; last '{"class_name":"Buick Enclave"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  cars_b3 175/588; last '{"class_name":"Chevrolet Camaro"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  retry 3/39 after 15s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 200/588; last '{\n  "class_name": "Chevrolet Malibu"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 225/588; last '{"class_name":"Chevrolet Silverado"}'
+  cars_b3 250/588; last '{"class_name":"Dodge Caliber"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  cars_b3 275/588; last '{"class_name":"Dodge Magnum"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/39 after 15s: HTTP Error 402: Payment Required
+  retry 4/39 after 20s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 300/588; last '{"class_name": "Fiat 500C"}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  cars_b3 325/588; last '{"class_name":"Ford Expedition"}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 350/588; last '{\n  "class_name": "Ford Fiesta"\n}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 2/39 after 10s: HTTP Error 402: Payment Required
+  cars_b3 375/588; last '{"class_name":"Hummer H3"}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  cars_b3 400/588; last '{"class_name": "Hyundai Sonata"}'
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  retry 1/39 after 5s: HTTP Error 402: Payment Required
+  cars_b3 425/588; last '{"class_name":"Infiniti QX80"}'
+  cars_b3 450/588; last '{\n  "class_name": "Lamborghini Reventon"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 475/588; last '{"class_name":"Mazda CX-9"}'
+  cars_b3 500/588; last '{"class_name":"Mitsubishi Lancer Evolution"}'
+  cars_b3 525/588; last '{\n  "class_name": "Rolls-Royce Phantom Drophead Coupe"\n}'
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/39 after 5s: HTTP Error 429: Too Many Requests
+  cars_b3 550/588; last '{"class_name":"Suzuki SX4"}'
+  cars_b3 575/588; last '{"class_name": "Volkswagen Beetle"}'
+  cars_b3 588/588; last '{"class_name": "Smart Fortwo Cabrio"}'

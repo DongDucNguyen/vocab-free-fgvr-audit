@@ -1,0 +1,155 @@
+{
+  "multi_1": {
+    "image_keys": [
+      "pilot_c_birds/10005",
+      "pilot_c_birds/6238",
+      "pilot_c_birds/9225",
+      "pilot_c_birds/2687",
+      "pilot_c_birds/3467",
+      "pilot_c_birds/6588",
+      "pilot_c_birds/3848",
+      "pilot_c_birds/164",
+      "pilot_c_birds/9210"
+    ],
+    "parsed": {
+      "category_singular": "bird",
+      "category_plural": "birds",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "ornithologist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"bird\",\n    \"category_plural\": \"birds\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"ornithologist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 2118,
+        "completion_tokens": 49,
+        "total_tokens": 2167,
+        "cost": 0.0017434,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0017434,
+          "upstream_inference_prompt_cost": 0.0016944,
+          "upstream_inference_completions_cost": 4.9e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796806603-x1Izv49Fpv2xfuQttTZq",
+      "seconds": 3.445638418197632,
+      "sent_at_unix": 1796806602.3589933
+    }
+  },
+  "multi_2": {
+    "image_keys": [
+      "pilot_c_birds/925",
+      "pilot_c_birds/7515",
+      "pilot_c_birds/10203",
+      "pilot_c_birds/10606",
+      "pilot_c_birds/3388",
+      "pilot_c_birds/7871",
+      "pilot_c_birds/4349",
+      "pilot_c_birds/822",
+      "pilot_c_birds/1533"
+    ],
+    "parsed": {
+      "category_singular": "bird",
+      "category_plural": "birds",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "ornithologist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"bird\",\n    \"category_plural\": \"birds\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"ornithologist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 2276,
+        "completion_tokens": 49,
+        "total_tokens": 2325,
+        "cost": 0.0018698,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0018698,
+          "upstream_inference_prompt_cost": 0.0018208,
+          "upstream_inference_completions_cost": 4.9e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796806843-GJo3uthrFXCyg1tBvwsy",
+      "seconds": 7.296215057373047,
+      "sent_at_unix": 1796806842.2221942
+    }
+  },
+  "multi_3": {
+    "image_keys": [
+      "pilot_c_birds/3503",
+      "pilot_c_birds/7621",
+      "pilot_c_birds/2240",
+      "pilot_c_birds/6008",
+      "pilot_c_birds/10972",
+      "pilot_c_birds/11065",
+      "pilot_c_birds/822",
+      "pilot_c_birds/1207",
+      "pilot_c_birds/7528"
+    ],
+    "parsed": {
+      "category_singular": "bird",
+      "category_plural": "birds",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "ornithologist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"bird\",\n    \"category_plural\": \"birds\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"ornithologist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 2345,
+        "completion_tokens": 49,
+        "total_tokens": 2394,
+        "cost": 0.001925,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.001925,
+          "upstream_inference_prompt_cost": 0.001876,
+          "upstream_inference_completions_cost": 4.9e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796806884-V7mByXCPGxFMcrObaaFn",
+      "seconds": 4.200212240219116,
+      "sent_at_unix": 1796806883.4827974
+    }
+  }
+}

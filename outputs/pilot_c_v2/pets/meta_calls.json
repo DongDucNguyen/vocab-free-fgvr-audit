@@ -1,0 +1,155 @@
+{
+  "multi_1": {
+    "image_keys": [
+      "pilot_c_pets/basset_hound_186",
+      "pilot_c_pets/wheaten_terrier_101",
+      "pilot_c_pets/english_cocker_spaniel_126",
+      "pilot_c_pets/american_bulldog_178",
+      "pilot_c_pets/Egyptian_Mau_111",
+      "pilot_c_pets/Abyssinian_179",
+      "pilot_c_pets/pug_156",
+      "pilot_c_pets/newfoundland_114",
+      "pilot_c_pets/miniature_pinscher_136"
+    ],
+    "parsed": {
+      "category_singular": "animal",
+      "category_plural": "animals",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "zoologist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"animal\",\n    \"category_plural\": \"animals\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"zoologist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 1759,
+        "completion_tokens": 48,
+        "total_tokens": 1807,
+        "cost": 0.0014552,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0014552,
+          "upstream_inference_prompt_cost": 0.0014072,
+          "upstream_inference_completions_cost": 4.8e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796804209-sVIINdivl0Cf9L4Wj47C",
+      "seconds": 4.494179725646973,
+      "sent_at_unix": 1796804208.3942268
+    }
+  },
+  "multi_2": {
+    "image_keys": [
+      "pilot_c_pets/great_pyrenees_188",
+      "pilot_c_pets/basset_hound_132",
+      "pilot_c_pets/British_Shorthair_201",
+      "pilot_c_pets/Maine_Coon_176",
+      "pilot_c_pets/american_pit_bull_terrier_155",
+      "pilot_c_pets/Siamese_18",
+      "pilot_c_pets/Ragdoll_130",
+      "pilot_c_pets/Ragdoll_155",
+      "pilot_c_pets/scottish_terrier_113"
+    ],
+    "parsed": {
+      "category_singular": "animal",
+      "category_plural": "animals",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "zoologist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"animal\",\n    \"category_plural\": \"animals\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"zoologist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 2103,
+        "completion_tokens": 48,
+        "total_tokens": 2151,
+        "cost": 0.0017304,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0017304,
+          "upstream_inference_prompt_cost": 0.0016824,
+          "upstream_inference_completions_cost": 4.8e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796804327-qKw8flwjKRU2gWpRcdKc",
+      "seconds": 5.963618040084839,
+      "sent_at_unix": 1796804326.366779
+    }
+  },
+  "multi_3": {
+    "image_keys": [
+      "pilot_c_pets/leonberger_103",
+      "pilot_c_pets/chihuahua_111",
+      "pilot_c_pets/basset_hound_186",
+      "pilot_c_pets/Russian_Blue_198",
+      "pilot_c_pets/Sphynx_172",
+      "pilot_c_pets/newfoundland_179",
+      "pilot_c_pets/american_pit_bull_terrier_134",
+      "pilot_c_pets/Ragdoll_138",
+      "pilot_c_pets/Siamese_113"
+    ],
+    "parsed": {
+      "category_singular": "animal",
+      "category_plural": "animals",
+      "unit_singular": "species",
+      "unit_plural": "species",
+      "expert_name": "zoologist"
+    },
+    "response": {
+      "raw_text": "```json\n{\n    \"category_singular\": \"animal\",\n    \"category_plural\": \"animals\",\n    \"unit_singular\": \"species\",\n    \"unit_plural\": \"species\",\n    \"expert_name\": \"zoologist\"\n}\n```",
+      "model": "qwen/qwen2.5-vl-72b-instruct",
+      "provider": "Parasail",
+      "usage": {
+        "prompt_tokens": 2044,
+        "completion_tokens": 48,
+        "total_tokens": 2092,
+        "cost": 0.0016832,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0.0016832,
+          "upstream_inference_prompt_cost": 0.0016352,
+          "upstream_inference_completions_cost": 4.8e-05
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "request_id": "gen-1796804621-NkahE0K2tSVPFhD4dxmi",
+      "seconds": 4.016820907592773,
+      "sent_at_unix": 1796804620.460865
+    }
+  }
+}

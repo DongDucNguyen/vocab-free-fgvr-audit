@@ -1,0 +1,142 @@
+birds: 600 main jobs, 0 already saved, 600 to send now
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/9 after 15s: HTTP Error 429: Too Many Requests
+  retry 4/9 after 20s: HTTP Error 429: Too Many Requests
+  retry 5/9 after 25s: HTTP Error 429: Too Many Requests
+  retry 6/9 after 30s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/9 after 15s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  25/600 sent; last: '{"class_name": "Boat-tailed Grackle"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/9 after 15s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/9 after 15s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  50/600 sent; last: '{\n  "class_name": "Northern Cardinal"\n}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/9 after 15s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  75/600 sent; last: '{\n    "class_name": "Neotropic Cormorant"\n}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 3/9 after 15s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  100/600 sent; last: '{"class_name": "Gray-crowned Rosy-Finch"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  125/600 sent; last: '{"class_name": "Scarlet Tanager"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  150/600 sent; last: '{"class_name": "Black-necked Grebe"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  175/600 sent; last: '{"class_name": "Herring Gull"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  200/600 sent; last: '{"class_name": "Anna\'s Hummingbird"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  225/600 sent; last: '{"class_name":"Green Jay"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  250/600 sent; last: '\n{"class_name": "Kittiwake"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  275/600 sent; last: '{"class_name": "Common Nighthawk"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  300/600 sent; last: '{"class_name": "Peruvian Pelican"}'
+  325/600 sent; last: '{"class_name": "Eastern Towhee"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  350/600 sent; last: '{\n  "class_name": "Chipping Sparrow"\n}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  375/600 sent; last: '{"class_name": "Lincoln\'s Sparrow"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  400/600 sent; last: '{"class_name": "Superb Starling"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  425/600 sent; last: '{"class_name": "Little Tern"}'
+  450/600 sent; last: '{"class_name": "Hermit Thrush"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  475/600 sent; last: '{\n    "class_name": "Black-and-white Warbler"\n}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  500/600 sent; last: '{\n  "class_name": "Hooded Warbler"\n}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  525/600 sent; last: '\n{"class_name": "Yellow Warbler"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  550/600 sent; last: '{"class_name":"Northern Waterthrush"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 2/9 after 10s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  575/600 sent; last: '{"class_name": "Downy Woodpecker"}'
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  retry 1/9 after 5s: HTTP Error 429: Too Many Requests
+  600/600 sent; last: '{"class_name": "Common Yellowthroat"}'
+Saved 600/600 responses to outputs\vlm_runs\birds\responses.json
+
+[exited with code 0]

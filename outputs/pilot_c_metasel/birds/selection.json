@@ -1,0 +1,56 @@
+{
+  "scores": {
+    "animal / species / zoologist": {
+      "mean_clip_cosine": 0.27763671875,
+      "self_retrieval": 0.825,
+      "parse_failures": 0,
+      "distinct_names": 32,
+      "count_in_meta_calls": 1,
+      "example_names": [
+        "American White Pelican",
+        "Anna's Hummingbird",
+        "Baltimore Oriole",
+        "Black-necked Grebe",
+        "Blue-headed Vireo",
+        "Bobolink",
+        "Cactus Wren",
+        "Chipping Sparrow",
+        "Common Murre",
+        "Downy Woodpecker",
+        "Eastern Wood-Pewee",
+        "Evening Grosbeak"
+      ]
+    },
+    "bird / species / ornithologist": {
+      "mean_clip_cosine": 0.278057861328125,
+      "self_retrieval": 0.85,
+      "parse_failures": 0,
+      "distinct_names": 32,
+      "count_in_meta_calls": 9,
+      "example_names": [
+        "American White Pelican",
+        "Anna's Hummingbird",
+        "Baltimore Oriole",
+        "Black-necked Grebe",
+        "Blue-headed Vireo",
+        "Bobolink",
+        "Cactus Wren",
+        "Chipping Sparrow",
+        "Common Murre",
+        "Downy Woodpecker",
+        "Evening Grosbeak",
+        "Gadwall"
+      ]
+    }
+  },
+  "winner": "bird / species / ornithologist",
+  "winner_meta": {
+    "category_singular": "bird",
+    "category_plural": "birds",
+    "unit_singular": "species",
+    "unit_plural": "species",
+    "expert_name": "ornithologist"
+  },
+  "v1_meta": "bird / species / ornithologist",
+  "same_as_v1": true
+}

@@ -1,0 +1,66 @@
+{
+  "pets/longtail": {
+    "cACC": 75.91441809757426,
+    "many_to_one": 84.69065140365221,
+    "ceiling_gain": 8.776233306077955,
+    "classes": 37,
+    "classes_with_images": 37,
+    "selected_names": 60
+  },
+  "pets/longtail_missing20": {
+    "cACC": 66.53856636685745,
+    "many_to_one": 73.2624693376942,
+    "ceiling_gain": 6.723902970836747,
+    "classes": 37,
+    "classes_with_images": 29,
+    "selected_names": 49
+  },
+  "birds/longtail": {
+    "cACC": 57.141870900932,
+    "many_to_one": 58.85916465308941,
+    "ceiling_gain": 1.7172937521574099,
+    "classes": 200,
+    "classes_with_images": 200,
+    "selected_names": 196
+  },
+  "birds/longtail_missing20": {
+    "cACC": 51.468760787021054,
+    "many_to_one": 52.82015878494995,
+    "ceiling_gain": 1.351397997928899,
+    "classes": 200,
+    "classes_with_images": 160,
+    "selected_names": 172
+  },
+  "plantnet/balanced3": {
+    "cACC": 42.748249935182784,
+    "many_to_one": 47.13507907700285,
+    "ceiling_gain": 4.386829141820066,
+    "classes": 100,
+    "classes_with_images": 100,
+    "selected_names": 119
+  },
+  "plantnet/longtail": {
+    "cACC": 46.12652320456313,
+    "many_to_one": 53.54939071817474,
+    "ceiling_gain": 7.422867513611614,
+    "classes": 100,
+    "classes_with_images": 100,
+    "selected_names": 161
+  },
+  "vnmed/balanced3": {
+    "cACC": 27.74524797902556,
+    "many_to_one": 31.431068385405286,
+    "ceiling_gain": 3.685820406379726,
+    "classes": 100,
+    "classes_with_images": 100,
+    "selected_names": 116
+  },
+  "vnmed/longtail": {
+    "cACC": 28.57548612628359,
+    "many_to_one": 35.08193139611099,
+    "ceiling_gain": 6.506445269827399,
+    "classes": 100,
+    "classes_with_images": 100,
+    "selected_names": 176
+  }
+}

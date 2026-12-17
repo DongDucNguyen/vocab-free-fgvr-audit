@@ -1,0 +1,8 @@
+{
+  "model": "qwen/qwen2.5-vl-72b-instruct",
+  "endpoint": "https://openrouter.ai/api/v1/chat/completions",
+  "system": "You are a professional zoologist and an expert in animal classification.\n    ",
+  "prompt": "What is the exact animal species in the provided image?\nReturn only a JSON object with one field \"class_name\" containing the single most likely specific name in English. No other fields or text.",
+  "protocol_sha256": "046d04c6825ae3dc7df7ba7e4ff25ab1fb00b033be105268176ff22eb827433d",
+  "meta_sha256": "6bf929d0b7e4355844089762626e80d626620fcfb2d9b1eca2f0e294d56079fb"
+}

@@ -1,0 +1,168 @@
+C:\Users\Admin\Desktop\Nexus\.venv\Lib\site-packages\transformers\utils\hub.py:128: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+pets: local CLIP L/14, 82 candidate names
+{'run': 1, 'seed': 1, 'selected_names': 62, 'cACC': 73.91659852820932, 'sACC': 80.83599209785461, 'NMI': 85.29605378589295, 'ARI': 69.84272041480403}
+{'run': 2, 'seed': 2, 'selected_names': 62, 'cACC': 74.54347233578632, 'sACC': 80.85851073265076, 'NMI': 85.55860113071915, 'ARI': 70.27483352440905}
+{'run': 3, 'seed': 3, 'selected_names': 62, 'cACC': 74.59798310166258, 'sACC': 80.89720606803894, 'NMI': 85.71384659571305, 'ARI': 70.50432693018018}
+{'run': 4, 'seed': 4, 'selected_names': 62, 'cACC': 74.81602616516761, 'sACC': 80.70619106292725, 'NMI': 85.48133944819698, 'ARI': 70.5069292745424}
+{'run': 5, 'seed': 5, 'selected_names': 62, 'cACC': 74.76151539929135, 'sACC': 80.97779154777527, 'NMI': 85.6183446152624, 'ARI': 70.55898416571662}
+{'run': 6, 'seed': 6, 'selected_names': 62, 'cACC': 74.46170618697194, 'sACC': 80.94363212585449, 'NMI': 85.60167354368147, 'ARI': 70.41965461913766}
+{'run': 7, 'seed': 7, 'selected_names': 62, 'cACC': 74.27091850640501, 'sACC': 80.65710067749023, 'NMI': 85.41865955404285, 'ARI': 69.95832914695062}
+{'run': 8, 'seed': 8, 'selected_names': 62, 'cACC': 74.81602616516761, 'sACC': 80.58729767799377, 'NMI': 85.47748060495705, 'ARI': 70.35549222756937}
+{'run': 9, 'seed': 9, 'selected_names': 62, 'cACC': 74.87053693104389, 'sACC': 80.83585500717163, 'NMI': 85.50121562329402, 'ARI': 70.45226467355411}
+{'run': 10, 'seed': 10, 'selected_names': 62, 'cACC': 74.89779231398201, 'sACC': 80.87321519851685, 'NMI': 85.56949471287949, 'ARI': 70.6327992365688}
+{
+  "dataset": "pets",
+  "tag": "pilot_c_metasel_longtail",
+  "runs": 10,
+  "upstream_commit": "93ca20b70fdee7430d3ddada6544ce359b6ed8d3",
+  "vlm_source": "imported_outputs",
+  "api_calls_made": 0,
+  "network_disabled": true,
+  "metrics": {
+    "cACC": {
+      "mean": 74.59525756336876,
+      "std_sample": 0.31246764153362305
+    },
+    "sACC": {
+      "mean": 80.81727921962738,
+      "std_sample": 0.12672407558849977
+    },
+    "NMI": {
+      "mean": 85.52367096146395,
+      "std_sample": 0.11633330033509581
+    },
+    "ARI": {
+      "mean": 70.35063342134328,
+      "std_sample": 0.25901909063302514
+    }
+  },
+  "reference_table1": {
+    "cACC": 86.5,
+    "sACC": 83.7
+  },
+  "comparable_to_table1": false,
+  "cACC_absolute_difference": null,
+  "within_1_5_points": null,
+  "data_provenance": {
+    "dataset": "pets",
+    "source": "pilot_c_real_v1_fresh_vlm",
+    "scenario": "longtail",
+    "discovery_images": 537,
+    "classes_with_images": 37,
+    "test_images": 3669,
+    "classes": 37,
+    "selection": "longtail H=50/sqrt(rank), min 2, seed 20261206",
+    "comparable_to_table1": false,
+    "api_calls_made": 0,
+    "base_manifest_sha256": "4e806d55dd67bfdf5236048288ca4f4cc22862fb8035d07d6e089ac644141238"
+  },
+  "baseline": {
+    "cACC": 81.65712728263831,
+    "sACC": 87.79765367507935,
+    "exact_top1_accuracy": 81.65712728263831
+  },
+  "candidate_names": 82,
+  "selected_names": 62,
+  "elapsed_seconds": 9.457500457763672,
+  "python": "3.12.10",
+  "torch": "2.7.1+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "manifest_sha256": "002415fe271c063b711cda0af87dc014664589087d2f78e629be4b6a08f4d4b8",
+  "records_sha256": "35750ee3dda476e7326e3f93f162ade43879560de5a129f26400ca0144b49bc2",
+  "code_sha256": "e90a6e9809491c355517120d5231974dbe44daced586528cdba0ae4b16f06995",
+  "clip_sha256": {
+    "ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "ViT-L-14.pt": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+  },
+  "features_signature": "a835114e307bb7b6",
+  "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4",
+  "limitations": [
+    "Published VLM outputs reused; no fresh VLM reproduction.",
+    "Stable ordering and independent augmentation seeds differ from upstream RNG stream.",
+    "Modern CUDA/PyTorch required by RTX 5070 Ti."
+  ]
+}
+pets: local CLIP L/14, 68 candidate names
+{'run': 1, 'seed': 1, 'selected_names': 49, 'cACC': 64.51349141455437, 'sACC': 74.59009289741516, 'NMI': 79.79995814051095, 'ARI': 57.99819156400711}
+{'run': 2, 'seed': 2, 'selected_names': 49, 'cACC': 65.14036522213136, 'sACC': 74.66505169868469, 'NMI': 79.86624177511838, 'ARI': 58.12643862470116}
+{'run': 3, 'seed': 3, 'selected_names': 49, 'cACC': 65.44017443445081, 'sACC': 74.83019828796387, 'NMI': 80.22594836651557, 'ARI': 58.71889876159517}
+{'run': 4, 'seed': 4, 'selected_names': 49, 'cACC': 64.8950667756882, 'sACC': 74.88896250724792, 'NMI': 80.02148085735143, 'ARI': 58.47412217687824}
+{'run': 5, 'seed': 5, 'selected_names': 49, 'cACC': 65.1676206050695, 'sACC': 74.73012804985046, 'NMI': 80.05689021929659, 'ARI': 58.25443522322763}
+{'run': 6, 'seed': 6, 'selected_names': 49, 'cACC': 65.0858544562551, 'sACC': 74.71194863319397, 'NMI': 79.92126358441747, 'ARI': 58.23770655346298}
+{'run': 7, 'seed': 7, 'selected_names': 49, 'cACC': 65.27664213682203, 'sACC': 74.69033598899841, 'NMI': 79.9662510267628, 'ARI': 58.35594659930183}
+{'run': 8, 'seed': 8, 'selected_names': 49, 'cACC': 64.8950667756882, 'sACC': 74.81798529624939, 'NMI': 79.96348439019899, 'ARI': 58.34650339913211}
+{'run': 9, 'seed': 9, 'selected_names': 49, 'cACC': 65.27664213682203, 'sACC': 74.88802671432495, 'NMI': 80.0815558558996, 'ARI': 58.65429519666174}
+{'run': 10, 'seed': 10, 'selected_names': 49, 'cACC': 65.44017443445081, 'sACC': 74.68846440315247, 'NMI': 80.10294806763612, 'ARI': 58.65675281151168}
+{
+  "dataset": "pets",
+  "tag": "pilot_c_metasel_longtail_missing20",
+  "runs": 10,
+  "upstream_commit": "93ca20b70fdee7430d3ddada6544ce359b6ed8d3",
+  "vlm_source": "imported_outputs",
+  "api_calls_made": 0,
+  "network_disabled": true,
+  "metrics": {
+    "cACC": {
+      "mean": 65.11310983919324,
+      "std_sample": 0.28411912003474304
+    },
+    "sACC": {
+      "mean": 74.75011944770813,
+      "std_sample": 0.10076997770998675
+    },
+    "NMI": {
+      "mean": 80.00060222837081,
+      "std_sample": 0.1240861879906449
+    },
+    "ARI": {
+      "mean": 58.382329091047964,
+      "std_sample": 0.24112529270028243
+    }
+  },
+  "reference_table1": {
+    "cACC": 86.5,
+    "sACC": 83.7
+  },
+  "comparable_to_table1": false,
+  "cACC_absolute_difference": null,
+  "within_1_5_points": null,
+  "data_provenance": {
+    "dataset": "pets",
+    "source": "pilot_c_real_v1_fresh_vlm",
+    "scenario": "longtail_missing20",
+    "discovery_images": 468,
+    "classes_with_images": 29,
+    "test_images": 3669,
+    "classes": 37,
+    "selection": "longtail H=50/sqrt(rank), min 2, seed 20261206",
+    "comparable_to_table1": false,
+    "api_calls_made": 0,
+    "base_manifest_sha256": "4e806d55dd67bfdf5236048288ca4f4cc22862fb8035d07d6e089ac644141238"
+  },
+  "baseline": {
+    "cACC": 81.65712728263831,
+    "sACC": 87.79765367507935,
+    "exact_top1_accuracy": 81.65712728263831
+  },
+  "candidate_names": 68,
+  "selected_names": 49,
+  "elapsed_seconds": 5.698273658752441,
+  "python": "3.12.10",
+  "torch": "2.7.1+cu128",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "manifest_sha256": "3a86793424376d8a7f45cad557ab53caca3f6b2e860a7a68d60024de5206189e",
+  "records_sha256": "7b67ac2b0a87c6331edd164bd9618752ccc883838bcf5035673b27c7ed7763ae",
+  "code_sha256": "e90a6e9809491c355517120d5231974dbe44daced586528cdba0ae4b16f06995",
+  "clip_sha256": {
+    "ViT-B-16.pt": "5806e77cd80f8b59890b7e101eabd078d9fb84e6937f9e85e4ecb61988df416f",
+    "ViT-L-14.pt": "b8cca3fd41ae0c99ba7e8951adf17d267cdb84cd88be6f7c2e0eca1737a03836"
+  },
+  "features_signature": "335708941411bb63",
+  "models_provenance_sha256": "82262e52519c0889f7b04836312537e378996ab6109bd8212b1c2207315fc3c4",
+  "limitations": [
+    "Published VLM outputs reused; no fresh VLM reproduction.",
+    "Stable ordering and independent augmentation seeds differ from upstream RNG stream.",
+    "Modern CUDA/PyTorch required by RTX 5070 Ti."
+  ]
+}

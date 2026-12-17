@@ -1,0 +1,12 @@
+Downloading flowers_images from https://thor.robots.ox.ac.uk/flowers/102/102flowers.tgz
+Downloading flowers_labels from https://thor.robots.ox.ac.uk/flowers/102/imagelabels.mat
+Downloading cars from https://mbzuaiac-my.sharepoint.com/:u:/g/personal/dmitry_demidov_mbzuai_ac_ae/IQAolhbGZpdZRpr2DG8J5nZQAWfgHWB-S2pASn1K-cvjKHY?download=1
+Downloading flowers_setid from https://thor.robots.ox.ac.uk/flowers/102/setid.mat
+Ready: flowers_labels
+Ready: flowers_setid
+Ready: flowers_images
+{"source": "https://thor.robots.ox.ac.uk/flowers/102/102flowers.tgz", "official_source": "https://thor.robots.ox.ac.uk/flowers/102/102flowers.tgz", "file": "assets\\102flowers.tgz", "bytes": 344862509, "sha256": "2d01ecc807db462958cfe3d92f57a8c252b4abd240eb955770201e45f783b246", "md5": "52808999861908f626f3c1f4e79d11fa"}
+{"source": "https://thor.robots.ox.ac.uk/flowers/102/imagelabels.mat", "official_source": "https://thor.robots.ox.ac.uk/flowers/102/imagelabels.mat", "file": "assets\\flowers_imagelabels.mat", "bytes": 502, "sha256": "4903e94206bac23bf772aadf06451916df56b58fc483a62db32a97b82656651d", "md5": "e0620be6f572b9609742df49c70aed4d"}
+{"source": "https://thor.robots.ox.ac.uk/flowers/102/setid.mat", "official_source": "https://thor.robots.ox.ac.uk/flowers/102/setid.mat", "file": "assets\\flowers_setid.mat", "bytes": 14989, "sha256": "46b8678f91fd95d3c8f4feab80d271a6c834a1dd896fe29fd3e6ad9ce5c8dccd", "md5": "a5357ecc9cb78c4bef273ce3793fc85c"}
+Ready: cars
+{"source": "https://mbzuaiac-my.sharepoint.com/:u:/g/personal/dmitry_demidov_mbzuai_ac_ae/IQAolhbGZpdZRpr2DG8J5nZQAWfgHWB-S2pASn1K-cvjKHY?download=1", "official_source": "https://mbzuaiac-my.sharepoint.com/:u:/g/personal/dmitry_demidov_mbzuai_ac_ae/IQAolhbGZpdZRpr2DG8J5nZQAWfgHWB-S2pASn1K-cvjKHY?download=1", "file": "assets\\cars_196.zip", "bytes": 1045927590, "sha256": "586652da829a4f9d54bb451fd9a29fe9d054c784f7fc3f7fda632212a6a74e5b", "md5": "a92b1ae2a79bf401374539928984e5a0"}
